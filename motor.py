@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-YARVIS  (versión 7 - Community16 LLC)
+YARVIS  (versión 8 - Community16 LLC)
 - Zona Yarvis: su propia app web (ivanjalda.github.io/YARVIS) para hablarle por escrito o con voz.
 - Motor de mantenimiento: detecta fallos y los arregla solo (con vuelta atrás si no funciona).
 - Motor de mejora diaria: cada día aprende una habilidad nueva, probada antes de activarla.
@@ -196,7 +196,8 @@ def cargar_estado():
                          ("redes", []), ("redes_pend", {}), ("panel_hash", ""), ("aprobadas", {}),
                          ("aprendizaje_diario", []), ("estrategias_guerrilla", []), ("memoria", []),
                          ("recordatorios", []), ("vigia", {}), ("mantenimiento", {}), ("errores", []),
-                         ("mejoras_yarvis", []), ("hab_datos", {}), ("hab_off", [])):
+                         ("mejoras_yarvis", []), ("hab_datos", {}), ("hab_off", []),
+                         ("mejora_webs", {})):
         est.setdefault(clave, valor)
     return est, (txt or "")
 
@@ -216,6 +217,11 @@ def guardar_estado(est, original):
     est["recordatorios"] = est["recordatorios"][-100:]
     est["errores"] = est["errores"][-40:]
     est["mejoras_yarvis"] = est["mejoras_yarvis"][-60:]
+    mw = est.get("mejora_webs", {})
+    mw["historial"] = mw.get("historial", [])[-120:]
+    copias = mw.get("copias", {})
+    for k in list(copias)[:-12]:
+        copias.pop(k, None)
     nuevo = json.dumps(est, ensure_ascii=False, indent=1)
     if nuevo != original:
         escribir(memoria(), "estado.json", nuevo, "memoria")
@@ -963,6 +969,169 @@ def ver_mantenimiento(est):
         f"• {x['fecha'][5:16].replace('T', ' ')} {x['repo']}: {x['causa']}" for x in h)
 
 
+# ================================================================ MEJORA DIARIA DE LAS WEBS
+TIPOS_MEJORA = """- Posicionamiento en Google: título, descripción, palabras clave naturales, encabezados ordenados
+- Vista al compartir en redes (Open Graph) y datos estructurados (JSON-LD) honestos
+- Móvil y ancho completo: que la web ocupe TODO el ancho de la pantalla y se lea bien en el móvil
+- Velocidad: carga diferida de imágenes, quitar cosas pesadas que no se usan
+- Accesibilidad: textos alternativos en imágenes, contraste, tamaños de letra
+- Conversión: llamadas a la acción más claras, beneficios más visibles, confianza (sellos, garantías reales)
+- Diseño: espaciados, coherencia de colores y tipografía, aspecto más profesional
+- Legal: aviso legal y privacidad visibles en el pie con los datos de la empresa"""
+
+
+
+def _enlaces_pago(txt):
+    return sorted(set(u for u in re.findall(r"""https?://[^\s"'<>)]+""", txt)
+                      if any(k in u.lower() for k in ("stripe", "paypal", "checkout", "pay"))))
+
+
+def _precios(txt):
+    return sorted(re.findall(r"\d+[.,]?\d*\s?(?:€|\$|EUR|USD)|(?:€|\$)\s?\d+[.,]?\d*", txt))
+
+
+def archivo_principal(repo):
+    archivos = lista_archivos(repo)
+    if "index.html" in archivos:
+        return "index.html"
+    html = [a for a in archivos if a.endswith(".html") and not a.startswith(".github")]
+    return html[0] if html else None
+
+
+def mejorar_una_web(est, web):
+    """Revisa una web, elige UNA mejora segura y la aplica. Devuelve un resumen o None."""
+    mw = est["mejora_webs"]
+    repo = repo_completo(web["repo"])
+    archivo = archivo_principal(repo)
+    if not archivo:
+        return None
+    viejo, _ = leer(repo, archivo)
+    if not viejo or len(viejo) > 160000:
+        return None
+    hechas = "\n".join(f"- {h['mejora']}" for h in mw.get("historial", [])
+                       if h.get("repo") == web["repo"])[-1500:] or "(ninguna)"
+    pedido = f"""{REGLAS}
+{empresa_txt()}
+
+Eres el equipo de mejora continua de la web "{web['repo']}" ({web.get('descripcion', '')}, {web['url']}).
+Cada día haces UNA mejora pequeña, segura y visible que la haga más profesional y que venda más.
+Tipos de mejora posibles:
+{TIPOS_MEJORA}
+Mejoras ya hechas en esta web (no las repitas):
+{hechas}
+
+PROHIBIDO: tocar precios, enlaces de pago, botones de compra, Stripe o PayPal, claves o código de cobro;
+quitar secciones o contenido que funciona; inventar opiniones, cifras, premios o datos.
+
+Archivo "{archivo}":
+=====
+{viejo}
+=====
+Elige la mejora con más impacto y devuelve SOLO un JSON con:
+"mejora" (1 frase sencilla en español de qué cambias), "por_que" (1 frase: qué gana el negocio),
+"instrucciones" (detalle técnico exacto del cambio)."""
+    plan = a_json(gemini(pedido, solo_json=True))
+    if isinstance(plan, list):
+        plan = plan[0] if plan else {}
+    if not plan.get("instrucciones"):
+        return None
+    pedido2 = f"""{REGLAS}
+{empresa_txt()}
+
+Archivo "{archivo}" de la web "{web['repo']}":
+=====
+{viejo}
+=====
+Haz SOLO este cambio: {plan['instrucciones']}
+No toques precios, enlaces de pago ni botones de compra. No quites nada que funcione.
+Devuelve SOLO el archivo completo ya cambiado, de principio a fin, sin explicaciones."""
+    nuevo = quitar_vallas(gemini(pedido2))
+    fallo = validar_cambio(archivo, viejo, nuevo)
+    if not fallo and len(nuevo) < len(viejo) * 0.85:
+        fallo = "salió más corto de la cuenta"
+    if not fallo and "</html>" in viejo.lower() and "</html>" not in nuevo.lower():
+        fallo = "salió incompleto"
+    if not fallo and _enlaces_pago(viejo) != _enlaces_pago(nuevo):
+        fallo = "tocaba enlaces de pago"
+    if not fallo and _precios(viejo) != _precios(nuevo):
+        fallo = "tocaba precios"
+    if not fallo and nuevo.strip() == viejo.strip():
+        fallo = "no cambiaba nada"
+    if fallo:
+        registrar_error(est, f"Mejora diaria de {web['repo']} descartada: {fallo}")
+        return None
+    cid = f"{web['repo'][:20]}-{ahora().strftime('%m%d%H%M')}"
+    mw.setdefault("copias", {})[cid] = {"repo": repo, "archivo": archivo, "contenido": viejo}
+    escribir(repo, archivo, nuevo, f"Mejora diaria: {plan.get('mejora', '')[:60]}")
+    mw.setdefault("historial", []).append({"fecha": hoy(), "repo": web["repo"],
+                                           "mejora": plan.get("mejora", "")[:200]})
+    return {"id": cid, "web": web, "archivo": archivo, "mejora": plan.get("mejora", ""),
+            "por_que": plan.get("por_que", "")}
+
+
+def comprobar_mejoras(est, hechas):
+    """Tras publicar, mira que cada web sigue abriendo; si no, la devuelve sola a como estaba."""
+    time.sleep(150)
+    for h in hechas:
+        url = url_de(h["web"]["repo"], h["archivo"])
+        if web_viva(url):
+            continue
+        time.sleep(60)
+        if web_viva(url):
+            continue
+        c = est["mejora_webs"].get("copias", {}).pop(h["id"], None)
+        if c:
+            escribir(c["repo"], c["archivo"], c["contenido"], "Mejora diaria deshecha: la web no abría")
+            enviar(f"🛡️ La mejora de hoy en {h['web']['repo']} hizo que la web no abriera, "
+                   "así que la he deshecho yo solo. Ya está como antes.")
+
+
+def mejora_webs_diaria(est, forzar=False):
+    mw = est["mejora_webs"]
+    if mw.get("apagado") and not forzar:
+        return None
+    webs = mis_webs()
+    if not webs:
+        return "🌐 No encuentro webs publicadas para mejorar."
+    cuantas = min(int(CONFIG.get("webs_mejora_por_dia", 3)), len(webs))
+    turno = int(mw.get("turno", 0))
+    hechas = []
+    for i in range(cuantas):
+        web = webs[(turno + i) % len(webs)]
+        try:
+            r = mejorar_una_web(est, web)
+        except Ocupado:
+            raise
+        except Exception as e:
+            registrar_error(est, f"Mejora diaria de {web['repo']}: {str(e)[:200]}")
+            r = None
+        if r:
+            hechas.append(r)
+    mw["turno"] = (turno + cuantas) % len(webs)
+    mw["ultima"] = hoy()
+    if not hechas:
+        return "🌐 Hoy he revisado tus webs y no he encontrado una mejora segura que aplicar. Mañana sigo."
+    enviar(f"🚀 MEJORA DIARIA DE TUS WEBS ({len(hechas)} hoy · {len(mw['historial'])} en total)")
+    for h in hechas:
+        url = url_de(h["web"]["repo"], h["archivo"])
+        enviar(f"🌐 {h['web']['repo']}\n✨ {h['mejora']}\n💡 {h['por_que']}",
+               {"inline_keyboard": [[{"text": "👀 Ver cómo quedó", "url": url}],
+                                    fila(("↩️ Deshacer esta mejora", "dw:" + h["id"]))]})
+        threading.Thread(target=captura, args=(url,), daemon=True).start()
+    threading.Thread(target=comprobar_mejoras, args=(est, hechas), daemon=True).start()
+    return None
+
+
+def ver_mejoras_webs(est):
+    mw = est["mejora_webs"]
+    h = mw.get("historial", [])[-12:]
+    estado = "⏸️ En pausa (escribe /mejorawebs on)" if mw.get("apagado") else "✅ Encendida: cada día a las 11:00"
+    if not h:
+        return f"🚀 Mejora diaria de tus webs: {estado}\nAún no he hecho ninguna. Escribe /mejorawebs ya para empezar ahora."
+    return (f"🚀 Mejora diaria de tus webs: {estado}\n\nÚltimas mejoras:\n" +
+            "\n".join(f"• {x['fecha'][5:]} {x['repo']}: {x['mejora']}" for x in reversed(h)))
+
+
 # ================================================================ VENTAS AL INSTANTE
 def vigilar_ventas(est):
     """Mira Stripe cada 5 minutos y te avisa de cada venta nueva al momento."""
@@ -1628,11 +1797,14 @@ Háblame normal, escribiendo o con notas de voz, por ejemplo:
 🛡️ AUTOMÁTICO
 • Vigilo tus webs y procesos cada 30 min y ARREGLO SOLO lo que falle
   (si un arreglo no funciona, lo deshago y pruebo otro)
+• Cada día a las 11:00 mejoro tus webs (una mejora segura en cada una, por turnos)
+  y si alguna deja de abrir, la devuelvo sola a como estaba
 • Cada día a las 13:00 aprendo una habilidad nueva, la pruebo y la activo
 • Te aviso al momento de cada venta en Stripe
 • Cada mañana: informe, ideas y lo que he aprendido
 • Cada domingo a las 21:00: parte semanal
 • Busco en internet cuando hace falta información actual
+/mejorawebs – lo que he mejorado en tus webs (ya = ahora, off/on = pausar)
 /deshacer – quito el último cambio
 /reiniciar – aplico al momento mis mejoras
 
@@ -1813,6 +1985,13 @@ def boton(est, c):
             enviar("👌 Descartada. No la vuelvo a proponer.")
     elif orden == "dz":
         enviar(deshacer(est))
+    elif orden == "dw":
+        c = est["mejora_webs"].get("copias", {}).pop(dato, None)
+        if c:
+            escribir(c["repo"], c["archivo"], c["contenido"], "Mejora diaria deshecha por el dueño")
+            enviar(f"↩️ Listo: {c['repo'].split('/')[-1]} vuelve a estar como antes.")
+        else:
+            enviar("Esa mejora ya está deshecha o es antigua. Si quieres otro cambio, dímelo y lo hago.")
     elif orden == "hq":
         HABILIDADES.pop(dato, None)
         if dato not in est["hab_off"]:
@@ -1880,6 +2059,18 @@ def procesar_texto(est, texto):
         enviar(ver_habilidades(est))
     elif orden == "/mejora":
         en_cola(est, "🧬 Diseñando y probando una habilidad nueva… (2-4 minutos)", mejora_diaria, est)
+    elif orden == "/mejorawebs":
+        r = resto.strip().lower()
+        if r in ("off", "pausa", "apagar"):
+            est["mejora_webs"]["apagado"] = True
+            enviar("⏸️ Mejora diaria de webs en pausa. Escribe /mejorawebs on para encenderla.")
+        elif r in ("on", "encender", "activar"):
+            est["mejora_webs"]["apagado"] = False
+            enviar("✅ Mejora diaria de webs encendida: cada día a las 11:00.")
+        elif r in ("ya", "ahora"):
+            en_cola(est, "🚀 Revisando y mejorando tus webs… (5-10 minutos)", mejora_webs_diaria, est, True)
+        else:
+            enviar(ver_mejoras_webs(est))
     elif orden == "/mantenimiento":
         enviar(ver_mantenimiento(est))
     elif orden in {h["info"].get("comando") for h in HABILIDADES.values() if h["info"].get("comando")}:
@@ -2081,6 +2272,9 @@ def tareas_del_dia(est):
     if h.hour >= 8 and marcas.get("manana") != dia:
         marcas["manana"] = dia
         en_cola(est, None, manana, est)
+    if h.hour >= 11 and marcas.get("mejora_webs") != dia:
+        marcas["mejora_webs"] = dia
+        en_cola(est, None, mejora_webs_diaria, est)
     if h.hour >= 13 and marcas.get("mejora") != dia:
         marcas["mejora"] = dia
         en_cola(est, None, mejora_diaria, est)
