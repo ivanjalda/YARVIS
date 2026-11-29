@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-YARVIS  (versión 5 - Community16 LLC)
+YARVIS  (versión 6 - Community16 LLC)
+- Motor de mantenimiento: detecta fallos y los arregla solo (con vuelta atrás si no funciona).
+- Motor de mejora diaria: cada día aprende una habilidad nueva, probada antes de activarla.
 - Vigía 24 h, alertas de venta, memoria permanente, recordatorios, búsqueda en internet,
   parte semanal y autoaprendizaje diario.
 - Cerebro: Gemini.  Casa: GitHub.  Mando: tu bot de Telegram.  Panel: mi-panel.
@@ -9,7 +11,10 @@ YARVIS  (versión 5 - Community16 LLC)
 - Nada se publica sin tu "Sí".
 No hace falta tocar este archivo.
 """
+import ast
 import base64
+import builtins
+import types
 import hashlib
 import json
 import os
@@ -189,7 +194,8 @@ def cargar_estado():
                          ("hecho", []), ("apuntes", []), ("objetivo", 0), ("bienestar", []),
                          ("redes", []), ("redes_pend", {}), ("panel_hash", ""), ("aprobadas", {}),
                          ("aprendizaje_diario", []), ("estrategias_guerrilla", []), ("memoria", []),
-                         ("recordatorios", []), ("vigia", {})):
+                         ("recordatorios", []), ("vigia", {}), ("mantenimiento", {}), ("errores", []),
+                         ("mejoras_yarvis", []), ("hab_datos", {}), ("hab_off", [])):
         est.setdefault(clave, valor)
     return est, (txt or "")
 
@@ -207,6 +213,8 @@ def guardar_estado(est, original):
     est["estrategias_guerrilla"] = est["estrategias_guerrilla"][-20:]
     est["memoria"] = est["memoria"][-150:]
     est["recordatorios"] = est["recordatorios"][-100:]
+    est["errores"] = est["errores"][-40:]
+    est["mejoras_yarvis"] = est["mejoras_yarvis"][-60:]
     nuevo = json.dumps(est, ensure_ascii=False, indent=1)
     if nuevo != original:
         escribir(memoria(), "estado.json", nuevo, "memoria")
@@ -476,8 +484,22 @@ Devuelve SOLO un JSON con: "aprendizaje" (2-3 frases), "tactica_guerrilla" (list
 
 
 # ================================================================ VIGÍA 24 H
+def repos_vigilados():
+    nombres = [w["repo"] for w in mis_webs()]
+    if MOTOR_REPO:
+        nombres.append(MOTOR_REPO.split("/")[-1])
+    return nombres
+
+
+def _fecha_ts(iso):
+    try:
+        return datetime.fromisoformat((iso or "").replace("Z", "+00:00")).timestamp()
+    except Exception:
+        return 0
+
+
 def vigia(est, forzar=False):
-    """Vigila tus webs y tus procesos de GitHub cada 30 minutos y te avisa al momento si algo falla."""
+    """Vigila webs y procesos cada 30 minutos. Si algo falla, lo arregla solo y te lo cuenta."""
     v = est["vigia"]
     if not forzar and time.time() - v.get("ultima", 0) < 1800:
         return None
@@ -485,34 +507,458 @@ def vigia(est, forzar=False):
     caidas_antes = set(v.get("caidas", []))
     caidas, fallos = [], []
     visto = set(v.get("fallos_vistos", []))
+    arreglos = est["mantenimiento"].setdefault("arreglos", {})
     desde = (datetime.now(timezone.utc) - timedelta(hours=6)).strftime("%Y-%m-%dT%H:%M:%SZ")
     for w in mis_webs():
         if not web_viva(w["url"]) and not web_viva(w["url"]):
             caidas.append(w["repo"])
-        s, d = gh("GET", f"/repos/{dueno()}/{w['repo']}/actions/runs?per_page=5&created=%3E{desde}")
-        if s == 200:
-            for r in d.get("workflow_runs", []):
-                if r.get("conclusion") == "failure" and str(r["id"]) not in visto:
-                    visto.add(str(r["id"]))
-                    fallos.append((w["repo"], r.get("name", ""), r.get("html_url", "")))
+    for nombre in repos_vigilados():
+        repo = f"{dueno()}/{nombre}"
+        s, d = gh("GET", f"/repos/{repo}/actions/runs?per_page=8&created=%3E{desde}")
+        if s != 200:
+            continue
+        for r in d.get("workflow_runs", []):
+            clave = f"{repo}:{r.get('workflow_id')}"
+            previo = arreglos.get(clave)
+            if (previo and r.get("conclusion") == "success" and _fecha_ts(r.get("created_at")) > previo["t"]):
+                arreglos.pop(clave, None)
+                enviar(f"✅ CONFIRMADO: mi arreglo en {nombre} funciona. «{r.get('name', '')}» vuelve a ir bien.")
+            if r.get("conclusion") == "failure" and str(r["id"]) not in visto:
+                visto.add(str(r["id"]))
+                fallos.append((nombre, r))
     nuevas = [c for c in caidas if c not in caidas_antes]
     vuelven = [c for c in caidas_antes if c not in caidas]
-    v["caidas"], v["fallos_vistos"] = caidas, list(visto)[-300:]
+    v["caidas"], v["fallos_vistos"] = caidas, list(visto)[-400:]
     v["ultimo_parte"] = ahora().strftime("%d/%m %H:%M")
-    if nuevas:
-        enviar("🚨 ALERTA: estas webs NO abren ahora:\n" + "\n".join(f"🔴 {c}" for c in nuevas)
-               + "\n\nLo vuelvo a comprobar en 30 minutos. Si sigue igual, dime «arregla " + nuevas[0] + "».")
+    for c in nuevas:
+        enviar(f"🚨 La web {c} no abre. Me pongo a arreglarla yo solo…")
+        en_cola(est, None, arreglar_web_caida, est, c)
     if vuelven:
         enviar("✅ Vuelven a funcionar: " + ", ".join(vuelven))
-    for repo, nombre, url in fallos[:5]:
-        enviar(f"⚠️ Un proceso automático ha fallado en {repo}: «{nombre}».\n"
-               f"Dime «revisa el fallo de {repo}» y me pongo con ello.",
-               {"inline_keyboard": [[{"text": "👀 Ver el fallo", "url": url}]]} if url else None)
+    for nombre, r in fallos[:6]:
+        enviar(f"🛠️ Fallo detectado en {nombre} («{r.get('name', '')}»). Lo estoy arreglando yo solo…")
+        en_cola(est, None, reparar_fallo, est, nombre, r)
     if forzar:
-        return (f"🛡️ VIGÍA ({v['ultimo_parte']})\n"
-                + (f"🔴 No abren: {', '.join(caidas)}" if caidas else f"🟢 Las {len(mis_webs())} webs abren bien")
-                + (f"\n⚠️ Procesos con fallo nuevo: {len(fallos)}" if fallos else "\n🟢 Sin fallos nuevos en los procesos"))
+        return (f"🛡️ VIGÍA Y MANTENIMIENTO ({v['ultimo_parte']})\n"
+                + (f"🔴 No abren: {', '.join(caidas)} (ya lo estoy arreglando)" if caidas
+                   else f"🟢 Las {len(mis_webs())} webs abren bien")
+                + (f"\n🛠️ Fallos nuevos en procesos: {len(fallos)} (ya los estoy arreglando)" if fallos
+                   else "\n🟢 Sin fallos nuevos en los procesos")
+                + f"\n🔧 Arreglos esperando confirmación: {len(arreglos)}")
     return None
+
+
+# ================================================================ MOTOR DE MANTENIMIENTO
+class _SinRedireccion(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
+def log_de_trabajo(repo, job_id):
+    req = urllib.request.Request(f"https://api.github.com/repos/{repo}/actions/jobs/{job_id}/logs", headers={
+        "Authorization": "Bearer " + GH_TOKEN, "Accept": "application/vnd.github+json", "User-Agent": "motor-propio"})
+    try:
+        with urllib.request.build_opener(_SinRedireccion).open(req, timeout=60) as r:
+            return r.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        destino = e.headers.get("Location") if e.headers else None
+        if e.code in (301, 302, 303, 307, 308) and destino:
+            try:
+                return bajar(destino).decode("utf-8", "replace")
+            except Exception:
+                return ""
+        return ""
+    except Exception:
+        return ""
+
+
+def trozo_log(texto, maximo=9000):
+    lineas = [re.sub(r"^\d{4}-\d\d-\d\dT[\d:.]+Z ", "", l) for l in (texto or "").splitlines()]
+    errores = [i for i, l in enumerate(lineas) if "##[error]" in l or "Error" in l or "error:" in l.lower()]
+    fin = (errores[-1] + 5) if errores else len(lineas)
+    trozo = "\n".join(lineas[max(0, fin - 140):fin])
+    return trozo[-maximo:]
+
+
+def validar_cambio(archivo, viejo, nuevo):
+    if not nuevo or not nuevo.strip():
+        return "salió vacío"
+    if len(viejo) > 400 and len(nuevo) < len(viejo) * 0.6:
+        return "salió cortado"
+    if archivo.endswith(".py"):
+        try:
+            compile(nuevo, archivo, "exec")
+        except SyntaxError as e:
+            return f"tenía un fallo en la línea {e.lineno}"
+    if archivo.endswith(".json"):
+        try:
+            json.loads(nuevo)
+        except Exception:
+            return "no era un JSON válido"
+    if archivo.endswith((".yml", ".yaml")) and "jobs:" in viejo and "jobs:" not in nuevo:
+        return "perdía la parte de trabajos"
+    return None
+
+
+def borrar_archivo(repo, ruta, mensaje):
+    _, sha = leer(repo, ruta)
+    if sha:
+        gh("DELETE", f"/repos/{repo}/contents/{urllib.parse.quote(ruta)}", {"message": mensaje, "sha": sha})
+
+
+def relanzar_proceso(repo, run):
+    s, info = gh("GET", f"/repos/{repo}")
+    rama = info.get("default_branch", "main") if s == 200 else "main"
+    s, _ = gh("POST", f"/repos/{repo}/actions/workflows/{run.get('workflow_id')}/dispatches", {"ref": rama})
+    return s == 204
+
+
+def registrar_error(est, texto):
+    est.setdefault("errores", []).append({"fecha": ahora().isoformat()[:16], "texto": str(texto)[:400]})
+
+
+def reparar_fallo(est, nombre, run):
+    """Lee el registro del fallo, entiende la causa y la arregla. Si el arreglo no funciona, lo deshace."""
+    repo = repo_completo(nombre)
+    m = est["mantenimiento"]
+    clave = f"{repo}:{run.get('workflow_id')}"
+    arreglos = m.setdefault("arreglos", {})
+    intentos = m.setdefault("intentos", {})
+    reg = intentos.get(clave, {})
+    if reg.get("dia") != hoy():
+        reg = {"dia": hoy(), "n": 0}
+    previo = arreglos.pop(clave, None)
+    if previo and previo.get("backup") is not None:
+        escribir(repo, previo["archivo"], previo["backup"], "Mantenimiento de Yarvis: vuelvo atrás un arreglo")
+        enviar(f"↩️ Mi arreglo anterior en {nombre} no funcionó y lo he deshecho. Pruebo otra solución.")
+    if reg["n"] >= 2:
+        return (f"🔧 {nombre}: «{run.get('name', '')}» sigue fallando tras 2 intentos hoy. "
+                "Mañana lo vuelvo a intentar con más información.")
+    reg["n"] += 1
+    intentos[clave] = reg
+    s, d = gh("GET", f"/repos/{repo}/actions/runs/{run['id']}/jobs")
+    trabajos = [j for j in d.get("jobs", []) if j.get("conclusion") == "failure"] if s == 200 else []
+    paso, log = "", ""
+    if trabajos:
+        paso = next((p.get("name", "") for p in trabajos[0].get("steps", []) if p.get("conclusion") == "failure"), "")
+        log = trozo_log(log_de_trabajo(repo, trabajos[0]["id"]))
+    archivos = [a for a in lista_archivos(repo) if not a.startswith(("node_modules/", ".git/"))]
+    flujo = run.get("path", "")
+    flujo_txt = (leer(repo, flujo)[0] or "") if flujo else ""
+    pedido = f"""Eres el ingeniero de mantenimiento de Yarvis. Un proceso automático ha fallado.
+Proyecto: {repo}
+Proceso: {run.get('name', '')}  (archivo del proceso: {flujo})
+Paso que falló: {paso}
+Archivo del proceso:
+=====
+{flujo_txt[:6000]}
+=====
+Registro del fallo (final):
+=====
+{log}
+=====
+Archivos del proyecto:
+{chr(10).join(archivos[:250])}
+
+Diagnostica. Devuelve SOLO un JSON con:
+"tipo": "codigo" (se arregla cambiando UN archivo del proyecto), "pasajero" (fallo puntual de red, servidor
+         ocupado o límite temporal: basta con volver a lanzarlo) o "externo" (falta una clave, permiso,
+         pago o algo que debe hacer el dueño),
+"causa": la causa en una frase muy sencilla en español,
+"archivo": ruta exacta del archivo a cambiar (solo si tipo es codigo; debe estar en la lista),
+"solucion": qué hay que cambiar, en detalle (o qué debe hacer el dueño si es externo)."""
+    diag = a_json(gemini(pedido, solo_json=True))
+    if isinstance(diag, list):
+        diag = diag[0] if diag else {}
+    tipo, causa = diag.get("tipo"), diag.get("causa", "")
+    archivo, solucion = diag.get("archivo", ""), diag.get("solucion", "")
+    if tipo == "pasajero":
+        gh("POST", f"/repos/{repo}/actions/runs/{run['id']}/rerun-failed-jobs")
+        return f"🔁 {nombre}: fallo puntual ({causa}). Lo he vuelto a lanzar; te confirmo cuando vaya bien."
+    if tipo != "codigo" or archivo not in archivos:
+        return f"🔎 {nombre}: {causa}\n👉 Lo que hace falta: {solucion}"
+    if MOTOR_REPO and repo == MOTOR_REPO and archivo == "motor.py":
+        return f"🔎 Fallo en mi propio código: {causa}. Para tocar mi cerebro te pido permiso: dime «mejórate: {solucion[:200]}»."
+    viejo, _ = leer(repo, archivo)
+    if viejo is None or len(viejo) > 150000:
+        return f"🔎 {nombre}: {causa}\n👉 Solución: {solucion}"
+    pedido2 = f"""Eres el ingeniero de mantenimiento. Arregla este archivo para que el proceso deje de fallar.
+Causa: {causa}
+Solución a aplicar: {solucion}
+Registro del fallo:
+=====
+{log[-4000:]}
+=====
+Archivo "{archivo}":
+=====
+{viejo}
+=====
+Devuelve SOLO el archivo completo ya arreglado, de principio a fin, sin explicaciones.
+Cambia lo mínimo imprescindible y no toques claves ni secretos."""
+    nuevo = quitar_vallas(gemini(pedido2))
+    problema = validar_cambio(archivo, viejo, nuevo)
+    if problema:
+        registrar_error(est, f"Arreglo descartado en {repo}/{archivo}: {problema}")
+        return f"🔎 {nombre}: {causa}. Mi primer arreglo {problema}, así que no lo he aplicado. Lo reintento en la próxima ronda."
+    try:
+        escribir(repo, archivo, nuevo, f"Mantenimiento automático de Yarvis: {causa[:60]}")
+    except Exception as e:
+        return f"🔎 {nombre}: {causa}. No he podido guardar el arreglo ({str(e)[:120]})."
+    arreglos[clave] = {"t": time.time(), "archivo": archivo, "backup": viejo}
+    est["deshacer"].append({"repo": repo, "archivo": archivo, "contenido": viejo})
+    est["mantenimiento"].setdefault("historial", []).append(
+        {"fecha": ahora().isoformat()[:16], "repo": nombre, "archivo": archivo, "causa": causa[:200]})
+    est["mantenimiento"]["historial"] = est["mantenimiento"]["historial"][-50:]
+    relanzado = relanzar_proceso(repo, run)
+    enviar(f"🔧 ARREGLADO AUTOMÁTICAMENTE: {nombre}\n🩺 Causa: {causa}\n🛠️ He cambiado: {archivo}\n"
+           + ("🔁 He relanzado el proceso para comprobarlo. Te confirmo en cuanto termine."
+              if relanzado else "🔁 Se comprobará en la próxima ejecución del proceso."),
+           {"inline_keyboard": [fila(("↩️ Deshacer este arreglo", "dz:0"))]})
+    return None
+
+
+def arreglar_web_caida(est, nombre):
+    repo = repo_completo(nombre)
+    s, d = gh("GET", f"/repos/{repo}/pages")
+    if s == 404:
+        s2, info = gh("GET", f"/repos/{repo}")
+        activar_pages(repo, info.get("default_branch", "main") if s2 == 200 else "main")
+        return f"🔧 {nombre}: la publicación estaba apagada. La he vuelto a encender; en 2-3 minutos debería abrir."
+    s, b = gh("GET", f"/repos/{repo}/pages/builds/latest")
+    if s == 200 and b.get("status") == "errored":
+        gh("POST", f"/repos/{repo}/pages/builds")
+        return (f"🔧 {nombre}: la última publicación falló ({(b.get('error') or {}).get('message') or 'error'}). "
+                "La he relanzado.")
+    gh("POST", f"/repos/{repo}/pages/builds")
+    return f"🔧 {nombre}: he relanzado su publicación. Si en 30 minutos sigue sin abrir, te aviso."
+
+
+# ================================================================ MOTOR DE MEJORA DIARIA (HABILIDADES)
+CARPETA_HAB = os.path.join(AQUI, "habilidades")
+MODULOS_OK = {"json", "re", "math", "datetime", "random", "statistics", "collections", "itertools",
+              "string", "textwrap", "calendar"}
+PROHIBIDO = {"open", "exec", "eval", "compile", "__import__", "globals", "locals", "vars", "getattr",
+             "setattr", "delattr", "input", "breakpoint", "memoryview", "help", "exit", "quit"}
+HABILIDADES = {}
+
+
+def _importar(nombre, *args, **kwargs):
+    if nombre.split(".")[0] in MODULOS_OK:
+        return __import__(nombre, *args, **kwargs)
+    raise ImportError(f"Módulo no permitido en una habilidad: {nombre}")
+
+
+BUILTINS_SEGUROS = {k: v for k, v in vars(builtins).items() if k not in PROHIBIDO}
+BUILTINS_SEGUROS["__import__"] = _importar
+
+
+def revisar_codigo(codigo):
+    arbol = ast.parse(codigo)
+    for n in ast.walk(arbol):
+        if isinstance(n, ast.Import):
+            mods = [a.name for a in n.names]
+        elif isinstance(n, ast.ImportFrom):
+            mods = [n.module or ""]
+        else:
+            mods = []
+        for mm in mods:
+            if mm.split(".")[0] not in MODULOS_OK:
+                raise ValueError(f"usa un módulo no permitido ({mm})")
+        if isinstance(n, ast.Name) and n.id in PROHIBIDO:
+            raise ValueError(f"usa algo prohibido ({n.id})")
+        if isinstance(n, ast.Attribute) and (n.attr.startswith("_") or n.attr in ("format", "format_map")):
+            raise ValueError("usa partes internas prohibidas")
+    if not any(isinstance(n, ast.FunctionDef) and n.name == "ejecutar" for n in arbol.body):
+        raise ValueError("no tiene la función ejecutar")
+
+
+def activar_habilidad(nombre, codigo):
+    revisar_codigo(codigo)
+    g = {"__builtins__": BUILTINS_SEGUROS, "__name__": "habilidad_" + nombre}
+    exec(compile(codigo, f"habilidades/{nombre}.py", "exec"), g)
+    info = g.get("INFO") if isinstance(g.get("INFO"), dict) else {}
+    HABILIDADES[nombre] = {"g": g, "info": info, "fallos": 0}
+    return info
+
+
+def cargar_habilidades(est):
+    if not os.path.isdir(CARPETA_HAB):
+        return
+    for f in sorted(os.listdir(CARPETA_HAB)):
+        nombre = f[:-3]
+        if not f.endswith(".py") or nombre in est["hab_off"]:
+            continue
+        try:
+            with open(os.path.join(CARPETA_HAB, f), encoding="utf-8") as fh:
+                activar_habilidad(nombre, fh.read())
+        except Exception as e:
+            print("Aviso de habilidad:", nombre, str(e)[:150])
+
+
+def api_habilidad(est, nombre):
+    datos = est["hab_datos"].setdefault(nombre, {})
+    webs_por_nombre = lambda: {w["repo"] for w in mis_webs()}
+    return types.SimpleNamespace(
+        enviar=lambda texto: enviar(str(texto)[:3800]),
+        gemini=lambda texto, en_json=False: (a_json(gemini(texto, solo_json=True)) if en_json else gemini(texto)),
+        buscar=lambda pregunta: buscar_internet(pregunta),
+        webs=lambda: [dict(w) for w in mis_webs()],
+        leer=lambda repo, ruta: leer(repo_completo(repo), ruta)[0],
+        archivos=lambda repo: lista_archivos(repo_completo(repo)),
+        http_get=lambda url: http("GET", url)[1] if str(url).startswith("https://") else {},
+        proponer=lambda repo, resumen, instrucciones: (
+            pedir_permiso(est, {"tipo": "mejorar_web", "repo": repo, "resumen": resumen,
+                                "instrucciones": instrucciones}) if repo in webs_por_nombre() else None),
+        ventas=lambda: json.loads(json.dumps(est.get("stripe_total", {}))),
+        informe=lambda: json.loads(json.dumps(est.get("informe", {}))),
+        contexto=lambda: contexto(), hoy=hoy, ahora=ahora, euros=euros, datos=datos)
+
+
+def correr_habilidad(est, nombre, texto="", limite=150):
+    h = HABILIDADES.get(nombre)
+    if not h:
+        return None
+    caja = {}
+
+    def trabajo():
+        try:
+            caja["r"] = h["g"]["ejecutar"](api_habilidad(est, nombre), texto)
+        except Ocupado as e:
+            caja["ocupado"] = e
+        except Exception as e:
+            caja["e"] = e
+    hilo = threading.Thread(target=trabajo, daemon=True)
+    hilo.start()
+    hilo.join(limite)
+    if "ocupado" in caja:
+        raise caja["ocupado"]
+    if hilo.is_alive() or "e" in caja:
+        h["fallos"] += 1
+        error = "tardó demasiado" if hilo.is_alive() else str(caja["e"])[:200]
+        registrar_error(est, f"Habilidad {nombre}: {error}")
+        if h["fallos"] >= 3:
+            HABILIDADES.pop(nombre, None)
+            est["hab_off"].append(nombre)
+            enviar(f"🧯 He apagado la habilidad «{nombre}» porque falló 3 veces. Mañana la mejoro.")
+        raise RuntimeError(error)
+    h["fallos"] = 0
+    r = caja.get("r")
+    return r if isinstance(r, str) and r.strip() else None
+
+
+def correr_habilidades(est, cuando):
+    for nombre, h in list(HABILIDADES.items()):
+        if h["info"].get("cuando") == cuando:
+            try:
+                r = correr_habilidad(est, nombre)
+                if r:
+                    enviar(r)
+            except Ocupado:
+                raise
+            except Exception:
+                pass
+
+
+API_DOC = """api.enviar(texto) – manda un mensaje de Telegram al dueño
+api.gemini(texto, en_json=False) – pregunta a la IA (con en_json=True devuelve un dict/list)
+api.buscar(pregunta) – busca en internet y devuelve un texto
+api.webs() – lista de webs: [{"repo","descripcion","url"}]
+api.leer(repo, ruta) – texto de un archivo de una web (o None)
+api.archivos(repo) – lista de archivos de una web
+api.http_get(url) – lee una URL https que devuelva JSON (dict)
+api.proponer(repo, resumen, instrucciones) – propone al dueño una mejora de una web (él la aprueba con ✅)
+api.ventas() – datos de Stripe: {"total","cobros","monedas","por_mes","por_dia"}
+api.informe() – último informe: {"visitas","caidas","webs"}
+api.contexto() – quién es el dueño y sus reglas
+api.hoy(), api.ahora(), api.euros(numero)
+api.datos – diccionario propio de la habilidad que se guarda entre días"""
+
+
+def mejora_diaria(est, reintento=None):
+    """Cada día Yarvis diseña, prueba y activa una habilidad nueva para crecer."""
+    existentes = "\n".join(f"- {n}: {h['info'].get('descripcion', '')}" for n, h in HABILIDADES.items()) or "(ninguna)"
+    hechas = "\n".join(f"- {x['nombre']}: {x['descripcion']}" for x in est["mejoras_yarvis"][-20:]) or "(ninguna)"
+    errores = "\n".join(f"- {e['texto'][:160]}" for e in est["errores"][-8:]) or "(ninguno)"
+    charla = "\n".join(f"{c['quien']}: {c['texto'][:200]}" for c in est["charla"][-8:])
+    pedido = f"""Eres el ingeniero jefe de Yarvis, el asistente de IA de Community16 LLC. Cada día Yarvis gana UNA habilidad
+nueva para ayudar a vender más, ahorrar tiempo y dirigir mejor los negocios.
+{contexto()}
+
+Habilidades que ya tiene (no las repitas):
+{existentes}
+Mejoras de días anteriores:
+{hechas}
+Errores recientes de Yarvis (si alguno se puede resolver con una habilidad, hazlo):
+{errores}
+Lo último que ha pedido el dueño:
+{charla}
+
+Diseña UNA habilidad nueva, útil y concreta (por ejemplo: analizar las ventas y detectar el mejor día, revisar
+una web y proponer mejoras, preparar ideas de contenido, vigilar precios de la competencia con api.buscar,
+detectar webs sin aviso legal, resumir oportunidades del día...).
+
+REGLAS TÉCNICAS OBLIGATORIAS:
+- Python. Solo puedes importar: {", ".join(sorted(MODULOS_OK))}. Prohibido: open, exec, eval, getattr, atributos con "_".
+- Define INFO = {{"nombre": "...", "descripcion": "...", "cuando": "diaria" o "cada_hora" o "comando", "comando": "/algo"}}
+  ("comando" solo si cuando es "comando"; el dueño la usará escribiendo ese comando).
+- Define def ejecutar(api, texto=""): hace el trabajo y DEVUELVE un texto corto y claro en español para el dueño (o None).
+- Tiene que terminar en menos de 2 minutos. Maneja los casos sin datos sin romperse.
+- Herramientas disponibles en api:
+{API_DOC}
+{("ATENCIÓN: el intento anterior falló así: " + reintento) if reintento else ""}
+
+Devuelve SOLO un JSON con: "nombre" (minúsculas_con_guiones_bajos), "descripcion" (1 frase sencilla),
+"como_usar" (1 frase sencilla para el dueño), "codigo" (el archivo Python completo)."""
+    res = a_json(gemini(pedido, solo_json=True))
+    if isinstance(res, list):
+        res = res[0] if res else {}
+    nombre = re.sub(r"[^a-z0-9_]", "", (res.get("nombre") or "").lower())[:40] or f"habilidad_{hoy().replace('-', '')}"
+    if nombre in HABILIDADES:
+        nombre += "_" + ahora().strftime("%m%d")
+    codigo = res.get("codigo") or ""
+    try:
+        info = activar_habilidad(nombre, codigo)
+        prueba = correr_habilidad(est, nombre, "")
+    except Ocupado:
+        HABILIDADES.pop(nombre, None)
+        raise
+    except Exception as e:
+        HABILIDADES.pop(nombre, None)
+        if reintento is None:
+            return mejora_diaria(est, reintento=str(e)[:300])
+        registrar_error(est, f"Mejora diaria descartada: {str(e)[:200]}")
+        return "🧬 Hoy he diseñado una habilidad pero no pasó mis pruebas de seguridad, así que no la he activado. Mañana lo intento con otra."
+    escribir(MOTOR_REPO, f"habilidades/{nombre}.py", codigo, f"Mejora diaria de Yarvis: {nombre}")
+    est["mejoras_yarvis"].append({"fecha": hoy(), "nombre": nombre, "descripcion": res.get("descripcion", "")[:200]})
+    uso = res.get("como_usar") or ""
+    if info.get("cuando") == "comando" and info.get("comando"):
+        uso = f"escribe {info['comando']}. " + uso
+    enviar(f"🧬 MEJORA DIARIA DE YARVIS (nº {len(est['mejoras_yarvis'])})\n\n"
+           f"Hoy he aprendido: {res.get('descripcion', nombre)}\n👉 Cómo usarla: {uso}\n"
+           "✅ Ya la he probado y está activa.",
+           {"inline_keyboard": [fila(("🗑️ Quitar esta habilidad", "hq:" + nombre))]})
+    if prueba:
+        enviar("📋 Primer resultado:\n" + prueba[:3500])
+    return None
+
+
+def ver_habilidades(est):
+    if not HABILIDADES:
+        return "🧬 Aún no tengo habilidades extra. Cada día a las 13:00 aprendo una nueva (o escribe /mejora)."
+    lineas = []
+    for n, h in HABILIDADES.items():
+        i = h["info"]
+        cuando = {"diaria": "cada mañana", "cada_hora": "cada hora"}.get(i.get("cuando"), i.get("comando") or "con comando")
+        lineas.append(f"• {i.get('descripcion') or n} ({cuando})")
+    return f"🧬 MIS HABILIDADES ({len(HABILIDADES)}):\n" + "\n".join(lineas)
+
+
+def ver_mantenimiento(est):
+    h = est["mantenimiento"].get("historial", [])[-10:]
+    if not h:
+        return "🔧 Aún no he tenido que arreglar nada. Vigilo cada 30 minutos."
+    return "🔧 ÚLTIMOS ARREGLOS AUTOMÁTICOS:\n" + "\n".join(
+        f"• {x['fecha'][5:16].replace('T', ' ')} {x['repo']}: {x['causa']}" for x in h)
 
 
 # ================================================================ VENTAS AL INSTANTE
@@ -1135,6 +1581,8 @@ def publicar_panel(est):
             "aprendizaje_diario": est.get("aprendizaje_diario", [])[-10:][::-1],
             "estrategias_guerrilla": est.get("estrategias_guerrilla", [])[-10:][::-1],
             "recordatorios": est.get("recordatorios", []),
+            "mejoras_yarvis": est.get("mejoras_yarvis", [])[-20:][::-1],
+            "mantenimiento": est.get("mantenimiento", {}).get("historial", [])[-20:][::-1],
         }
         texto = json.dumps(datos, ensure_ascii=False, sort_keys=True)
         huella = hashlib.sha256(texto.encode()).hexdigest()
@@ -1164,6 +1612,9 @@ Háblame normal, escribiendo o con notas de voz, por ejemplo:
 /vigia – compruebo ahora mismo que todo funciona
 /parte – parte semanal: ventas, mejoras y plan
 /aprende – analizo tus webs y te doy 3 tácticas nuevas
+/mantenimiento – lo último que he arreglado solo
+/habilidades – mis habilidades extra
+/mejora – aprendo una habilidad nueva ahora
 
 🧠 MEMORIA Y AVISOS
 «Recuerda que…» – lo guardo para siempre y lo aplico en todo
@@ -1172,7 +1623,9 @@ Háblame normal, escribiendo o con notas de voz, por ejemplo:
 /recordatorios – tus avisos pendientes
 
 🛡️ AUTOMÁTICO
-• Vigilo tus webs cada 30 min y te aviso si alguna se cae
+• Vigilo tus webs y procesos cada 30 min y ARREGLO SOLO lo que falle
+  (si un arreglo no funciona, lo deshago y pruebo otro)
+• Cada día a las 13:00 aprendo una habilidad nueva, la pruebo y la activo
 • Te aviso al momento de cada venta en Stripe
 • Cada mañana: informe, ideas y lo que he aprendido
 • Cada domingo a las 21:00: parte semanal
@@ -1298,6 +1751,7 @@ def obrero():
             else:
                 enviar("⏳ Gemini sigue saturado hoy. Lo dejo guardado y lo retomo en mi próximo turno.")
         except Exception as e:
+            registrar_error(ESTADO, f"{getattr(tarea, '__name__', 'tarea')}: {e}")
             enviar(f"⚠️ {e}")
         finally:
             COLA.task_done()
@@ -1356,6 +1810,15 @@ def boton(est, c):
             enviar("👌 Descartada. No la vuelvo a proponer.")
     elif orden == "dz":
         enviar(deshacer(est))
+    elif orden == "hq":
+        HABILIDADES.pop(dato, None)
+        if dato not in est["hab_off"]:
+            est["hab_off"].append(dato)
+        try:
+            borrar_archivo(MOTOR_REPO, f"habilidades/{dato}.py", f"Quitada la habilidad {dato}")
+        except Exception:
+            pass
+        enviar(f"🗑️ Habilidad quitada. No la vuelvo a usar.")
     elif orden == "su":
         enviar(registrar_bienestar(est, "sueno", int(dato)))
     elif orden == "es":
@@ -1427,6 +1890,15 @@ def escuchar(est, espera=0):
                     enviar("🎯 Objetivo guardado.\n\n" + resumen_cuentas(est))
             elif orden in ("/estado", "/informe", "/tiendas"):
                 en_cola(est, "📊 Revisando todas tus webs, visitas y Stripe… (1-2 minutos)", informe, est)
+            elif orden == "/habilidades":
+                enviar(ver_habilidades(est))
+            elif orden == "/mejora":
+                en_cola(est, "🧬 Diseñando y probando una habilidad nueva… (2-4 minutos)", mejora_diaria, est)
+            elif orden == "/mantenimiento":
+                enviar(ver_mantenimiento(est))
+            elif orden in {h["info"].get("comando") for h in HABILIDADES.values() if h["info"].get("comando")}:
+                nombre_h = next(n for n, h in HABILIDADES.items() if h["info"].get("comando") == orden)
+                en_cola(est, "🧬 Un momento…", correr_habilidad, est, nombre_h, resto)
             elif orden == "/memoria":
                 enviar(ver_memoria(est))
             elif orden == "/recordatorios":
@@ -1465,6 +1937,7 @@ def manana(est):
         enviar(informe(est))
     except Exception as e:
         print("Aviso del informe:", str(e)[:150])
+    correr_habilidades(est, "diaria")
     for tarea in (ideas, nueva_publicacion, ejecutar_autoaprendizaje):
         try:
             tarea(est)
@@ -1480,6 +1953,14 @@ def tareas_del_dia(est):
     if h.hour >= 8 and marcas.get("manana") != dia:
         marcas["manana"] = dia
         en_cola(est, None, manana, est)
+    if h.hour >= 13 and marcas.get("mejora") != dia:
+        marcas["mejora"] = dia
+        en_cola(est, None, mejora_diaria, est)
+    hora_k = h.strftime("%Y-%m-%d %H")
+    if marcas.get("hora") != hora_k:
+        marcas["hora"] = hora_k
+        if any(x["info"].get("cuando") == "cada_hora" for x in HABILIDADES.values()):
+            en_cola(est, None, correr_habilidades, est, "cada_hora")
     if h.weekday() == 6 and h.hour >= 21 and marcas.get("parte") != dia:
         marcas["parte"] = dia
         en_cola(est, None, parte_semanal, est)
@@ -1513,6 +1994,7 @@ def main():
     est, original = cargar_estado()
     global ESTADO
     ESTADO = est
+    cargar_habilidades(est)
     if accion in ("manana", "ideas"):
         est.setdefault("marcas", {})["manana"] = hoy()
         try:
@@ -1543,6 +2025,7 @@ def main():
                 original = guardar_estado(est, original)
             except Exception as e:
                 print("Aviso:", str(e)[:200])
+                registrar_error(est, f"bucle: {e}")
                 time.sleep(10)
         fin = time.time() + 1500  # deja terminar lo que esté haciendo (máx. 25 min)
         while COLA.unfinished_tasks and time.time() < fin:
