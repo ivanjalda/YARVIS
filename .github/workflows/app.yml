@@ -34,7 +34,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
         run: |
-          API=https://api.github.com/repos/ivanjalda/motor-memoria/contents/yarvis.jks
+          API=https://api.github.com/repos/ivanjalda/memoria-yarvis/contents/yarvis.jks
           if ! curl -sf -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github.raw" "$API" -o "$RUNNER_TEMP/yarvis.jks"; then
             keytool -genkeypair -keystore "$RUNNER_TEMP/yarvis.jks" -alias yarvis -keyalg RSA -keysize 2048 \
               -validity 10000 -storepass yarvis-community16 -keypass yarvis-community16 \
