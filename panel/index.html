@@ -18,7 +18,7 @@ body{background:var(--f);color:var(--t);font:16px/1.45 system-ui,-apple-system,S
 header{padding:20px 18px 8px;display:flex;justify-content:space-between;align-items:center}
 h1{font-size:22px;letter-spacing:.3px}h1 span{color:var(--o)}
 .mini{color:var(--s);font-size:13px}
-main{padding:8px 14px;max-width:760px;margin:0 auto}
+main{padding:8px 24px;width:100%;display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:0 14px;align-items:start}
 .tarjeta{background:var(--c);border-radius:16px;padding:16px;margin-bottom:12px}
 .tarjeta h2{font-size:15px;color:var(--s);font-weight:600;margin-bottom:10px;text-transform:uppercase;letter-spacing:.6px}
 .grande{font-size:30px;font-weight:700}
@@ -73,7 +73,7 @@ nav button.activo{color:var(--o)}
 </div>
 
 <script>
-const SECCIONES=[["inicio","🏠","Inicio"],["negocios","📂","Negocios"],["cuentas","💶","Cuentas"],["bienestar","🌿","Bienestar"],["redes","📱","Redes"]];
+const SECCIONES=[["inicio","🏠","Inicio"],["zona","💬","Yarvis"],["negocios","📂","Negocios"],["cuentas","💶","Cuentas"],["bienestar","🌿","Bienestar"],["redes","📱","Redes"]];
 let D=null, actual="inicio";
 const $=s=>document.querySelector(s);
 const esc=t=>String(t??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -108,10 +108,10 @@ async function entrar(clave,recordar){
 
 function pintarMenu(){
   $("#menu").innerHTML=SECCIONES.map(([id,ic,nom])=>`<button data-s="${id}" class="${id===actual?"activo":""}"><i>${ic}</i>${nom}</button>`).join("");
-  $("#menu").querySelectorAll("button").forEach(b=>b.onclick=()=>{actual=b.dataset.s;pintarMenu();pintar();scrollTo(0,0)});
+  $("#menu").querySelectorAll("button").forEach(b=>b.onclick=()=>{if(b.dataset.s==="zona"){location.href="/YARVIS/";return}actual=b.dataset.s;pintarMenu();pintar();scrollTo(0,0)});
 }
 
-const telegram=()=>D.bot?`<a class="boton" href="https://t.me/${esc(D.bot)}">Abrir mi motor en Telegram</a>`:"";
+const telegram=()=>`<a class="boton" href="/YARVIS/">💬 Abrir el Centro de mando de Yarvis</a>`+(D.bot?`<a class="boton" style="background:#1f2633;color:#eaf2ff" href="https://t.me/${esc(D.bot)}">Abrir Yarvis en Telegram</a>`:"");
 
 function vInicio(){
   const c=D.cuentas||{}, pct=c.objetivo?Math.min(100,Math.round(100*Math.max(c.beneficio,0)/c.objetivo)):0;
