@@ -1,0 +1,17 @@
+{
+  "id": "/YARVIS/",
+  "name": "YARVIS",
+  "short_name": "Yarvis",
+  "description": "La zona de Yarvis: háblale escribiendo o con la voz.",
+  "start_url": "/YARVIS/",
+  "scope": "/YARVIS/",
+  "display": "standalone",
+  "background_color": "#07080c",
+  "theme_color": "#07080c",
+  "lang": "es",
+  "icons": [
+    {"src": "/mi-panel/icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/mi-panel/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/mi-panel/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

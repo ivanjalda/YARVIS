@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-YARVIS  (versión 6 - Community16 LLC)
+YARVIS  (versión 7 - Community16 LLC)
+- Zona Yarvis: su propia app web (ivanjalda.github.io/YARVIS) para hablarle por escrito o con voz.
 - Motor de mantenimiento: detecta fallos y los arregla solo (con vuelta atrás si no funciona).
 - Motor de mejora diaria: cada día aprende una habilidad nueva, probada antes de activarla.
 - Vigía 24 h, alertas de venta, memoria permanente, recordatorios, búsqueda en internet,
@@ -391,6 +392,7 @@ def enviar(texto, botones=None):
         if botones and n == len(trozos) - 1:
             datos["reply_markup"] = botones
         tg("sendMessage", datos)
+    a_zona(texto, botones)
 
 
 def fila(*pares):
@@ -1614,6 +1616,7 @@ Háblame normal, escribiendo o con notas de voz, por ejemplo:
 /aprende – analizo tus webs y te doy 3 tácticas nuevas
 /mantenimiento – lo último que he arreglado solo
 /habilidades – mis habilidades extra
+/zona – mi app propia para hablarme escribiendo o con voz
 /mejora – aprendo una habilidad nueva ahora
 
 🧠 MEMORIA Y AVISOS
@@ -1833,6 +1836,86 @@ def boton(est, c):
         en_cola(est, "🔄 Preparando otra…", nueva_publicacion, est)
 
 
+def procesar_texto(est, texto):
+    """Lo que le escribes a Yarvis, venga de Telegram o de su Zona."""
+    texto = (texto or "").strip()
+    if not texto:
+        return
+    partes = texto.split(maxsplit=1)
+    orden = partes[0].split("@")[0].lower()
+    resto = partes[1] if len(partes) > 1 else ""
+    if orden in ("/start", "/ayuda", "/help"):
+        enviar(AYUDA)
+    elif orden == "/ideas":
+        en_cola(est, "💡 Pensando ideas… (tardo unos minutos)", ideas, est)
+    elif orden == "/pendientes":
+        r = reenviar_pendientes(est)
+        if r:
+            enviar(r)
+    elif orden == "/webs":
+        enviar("🌐 Tus webs:\n" + texto_webs(mis_webs()))
+    elif orden == "/reiniciar":
+        global REINICIAR
+        REINICIAR = True
+        enviar("🔄 Me reinicio para aplicar mis cambios. Vuelvo en 1-2 minutos.")
+    elif orden == "/deshacer":
+        enviar(deshacer(est))
+    elif orden in ("/ingreso", "/gasto"):
+        n = numero(resto)
+        if n is None:
+            enviar(f"Escríbelo así: {orden} 120 concepto")
+        else:
+            concepto = re.sub(r"-?\d+(?:[.,]\d+)?\s*(€|eur|euros)?", "", resto, count=1).strip()
+            enviar(apuntar(est, orden[1:], n, concepto))
+    elif orden == "/objetivo":
+        n = numero(resto)
+        if n is None:
+            enviar("Escríbelo así: /objetivo 3000")
+        else:
+            est["objetivo"] = abs(n)
+            enviar("🎯 Objetivo guardado.\n\n" + resumen_cuentas(est))
+    elif orden in ("/estado", "/informe", "/tiendas"):
+        en_cola(est, "📊 Revisando todas tus webs, visitas y Stripe… (1-2 minutos)", informe, est)
+    elif orden == "/habilidades":
+        enviar(ver_habilidades(est))
+    elif orden == "/mejora":
+        en_cola(est, "🧬 Diseñando y probando una habilidad nueva… (2-4 minutos)", mejora_diaria, est)
+    elif orden == "/mantenimiento":
+        enviar(ver_mantenimiento(est))
+    elif orden in {h["info"].get("comando") for h in HABILIDADES.values() if h["info"].get("comando")}:
+        nombre_h = next(n for n, h in HABILIDADES.items() if h["info"].get("comando") == orden)
+        en_cola(est, "🧬 Un momento…", correr_habilidad, est, nombre_h, resto)
+    elif orden == "/memoria":
+        enviar(ver_memoria(est))
+    elif orden == "/recordatorios":
+        enviar(ver_recordatorios(est))
+    elif orden == "/vigia":
+        en_cola(est, "🛡️ Revisando todas tus webs y procesos…", vigia, est, True)
+    elif orden == "/parte":
+        en_cola(est, "🗓️ Preparando el parte semanal…", parte_semanal, est)
+    elif orden == "/aprende":
+        en_cola(est, "🧠 Analizando tus webs para aprender algo nuevo…", ejecutar_autoaprendizaje, est)
+    elif orden == "/voz":
+        est["voz"] = not est.get("voz")
+        enviar("🔊 Desde ahora te contesto también con voz." if est["voz"]
+               else "✍️ Desde ahora te contesto solo por escrito (si me mandas voz, te respondo con voz).")
+    elif orden == "/cuentas":
+        enviar(resumen_cuentas(est))
+    elif orden == "/bienestar":
+        enviar(resumen_bienestar(est))
+    elif orden == "/post":
+        en_cola(est, "📱 Preparando tu publicación…", nueva_publicacion, est)
+    elif orden == "/zona":
+        enviar(f"🏠 Mi Zona (mi app propia): https://{dueno().lower()}.github.io/{MOTOR_REPO.split('/')[-1]}/\n"
+               "Ábrela, pon tu contraseña del panel y háblame escribiendo o con el micrófono.")
+    elif orden == "/panel":
+        enviar(f"📲 Tu panel: https://{dueno().lower()}.github.io/{NOMBRE_PANEL}/" if PANEL_CLAVE
+               else "📲 Para activar tu panel falta guardar la llave PANEL_CLAVE en GitHub.")
+    else:
+        est["charla"].append({"quien": "Dueño", "texto": texto[:1500]})
+        en_cola(est, "🧠 Recibido. Lo estoy pensando…", responder, est, texto)
+
+
 def escuchar(est, espera=0):
     datos = tg("getUpdates", {"offset": est["offset"], "timeout": espera,
                               "allowed_updates": ["message", "callback_query"]})
@@ -1854,79 +1937,124 @@ def escuchar(est, espera=0):
                 continue
             if not m.get("text"):
                 continue
-            texto = m["text"].strip()
-            partes = texto.split(maxsplit=1)
-            orden = partes[0].split("@")[0].lower()
-            resto = partes[1] if len(partes) > 1 else ""
-            if orden in ("/start", "/ayuda", "/help"):
-                enviar(AYUDA)
-            elif orden == "/ideas":
-                en_cola(est, "💡 Pensando ideas… (tardo unos minutos)", ideas, est)
-            elif orden == "/pendientes":
-                r = reenviar_pendientes(est)
-                if r:
-                    enviar(r)
-            elif orden == "/webs":
-                enviar("🌐 Tus webs:\n" + texto_webs(mis_webs()))
-            elif orden == "/reiniciar":
-                global REINICIAR
-                REINICIAR = True
-                enviar("🔄 Me reinicio para aplicar mis cambios. Vuelvo en 1-2 minutos.")
-            elif orden == "/deshacer":
-                enviar(deshacer(est))
-            elif orden in ("/ingreso", "/gasto"):
-                n = numero(resto)
-                if n is None:
-                    enviar(f"Escríbelo así: {orden} 120 concepto")
-                else:
-                    concepto = re.sub(r"-?\d+(?:[.,]\d+)?\s*(€|eur|euros)?", "", resto, count=1).strip()
-                    enviar(apuntar(est, orden[1:], n, concepto))
-            elif orden == "/objetivo":
-                n = numero(resto)
-                if n is None:
-                    enviar("Escríbelo así: /objetivo 3000")
-                else:
-                    est["objetivo"] = abs(n)
-                    enviar("🎯 Objetivo guardado.\n\n" + resumen_cuentas(est))
-            elif orden in ("/estado", "/informe", "/tiendas"):
-                en_cola(est, "📊 Revisando todas tus webs, visitas y Stripe… (1-2 minutos)", informe, est)
-            elif orden == "/habilidades":
-                enviar(ver_habilidades(est))
-            elif orden == "/mejora":
-                en_cola(est, "🧬 Diseñando y probando una habilidad nueva… (2-4 minutos)", mejora_diaria, est)
-            elif orden == "/mantenimiento":
-                enviar(ver_mantenimiento(est))
-            elif orden in {h["info"].get("comando") for h in HABILIDADES.values() if h["info"].get("comando")}:
-                nombre_h = next(n for n, h in HABILIDADES.items() if h["info"].get("comando") == orden)
-                en_cola(est, "🧬 Un momento…", correr_habilidad, est, nombre_h, resto)
-            elif orden == "/memoria":
-                enviar(ver_memoria(est))
-            elif orden == "/recordatorios":
-                enviar(ver_recordatorios(est))
-            elif orden == "/vigia":
-                en_cola(est, "🛡️ Revisando todas tus webs y procesos…", vigia, est, True)
-            elif orden == "/parte":
-                en_cola(est, "🗓️ Preparando el parte semanal…", parte_semanal, est)
-            elif orden == "/aprende":
-                en_cola(est, "🧠 Analizando tus webs para aprender algo nuevo…", ejecutar_autoaprendizaje, est)
-            elif orden == "/voz":
-                est["voz"] = not est.get("voz")
-                enviar("🔊 Desde ahora te contesto también con voz." if est["voz"]
-                       else "✍️ Desde ahora te contesto solo por escrito (si me mandas voz, te respondo con voz).")
-            elif orden == "/cuentas":
-                enviar(resumen_cuentas(est))
-            elif orden == "/bienestar":
-                enviar(resumen_bienestar(est))
-            elif orden == "/post":
-                en_cola(est, "📱 Preparando tu publicación…", nueva_publicacion, est)
-            elif orden == "/panel":
-                enviar(f"📲 Tu panel: https://{dueno().lower()}.github.io/{NOMBRE_PANEL}/" if PANEL_CLAVE
-                       else "📲 Para activar tu panel falta guardar la llave PANEL_CLAVE en GitHub.")
-            else:
-                est["charla"].append({"quien": "Dueño", "texto": texto[:1500]})
-                en_cola(est, "🧠 Recibido. Lo estoy pensando…", responder, est, texto)
+            procesar_texto(est, m["text"])
         except Exception as e:
             enviar(f"⚠️ {e}")
+
+
+# ================================================================ ZONA YARVIS (su propia app)
+ZONA_SALIDA = queue.Queue()
+ZONA_ENTRADA = queue.Queue()
+_ZONA_CLAVE = None
+
+
+def temas_zona():
+    h = hashlib.sha256(("yarvis-zona:" + PANEL_CLAVE).encode("utf-8")).hexdigest()[:24]
+    return f"yv{h}e", f"yv{h}s"
+
+
+def clave_zona():
+    global _ZONA_CLAVE
+    if _ZONA_CLAVE is None:
+        sal = hashlib.sha256(b"yarvis-zona-sal").digest()[:16]
+        _ZONA_CLAVE = hashlib.pbkdf2_hmac("sha256", PANEL_CLAVE.encode("utf-8"), sal, 200000, 32)
+    return _ZONA_CLAVE
+
+
+def cifrar_zona(obj):
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    iv = os.urandom(12)
+    d = AESGCM(clave_zona()).encrypt(iv, json.dumps(obj, ensure_ascii=False).encode("utf-8"), None)
+    return base64.b64encode(iv).decode() + "." + base64.b64encode(d).decode()
+
+
+def descifrar_zona(texto):
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    iv, d = texto.strip().split(".", 1)
+    return json.loads(AESGCM(clave_zona()).decrypt(base64.b64decode(iv), base64.b64decode(d), None))
+
+
+def a_zona(texto, botones=None):
+    if PANEL_CLAVE:
+        ZONA_SALIDA.put((texto, botones))
+
+
+def _trozos_bytes(texto, maximo=2300):
+    trozos, actual = [], ""
+    for ch in texto:
+        if len((actual + ch).encode("utf-8")) > maximo:
+            trozos.append(actual)
+            actual = ""
+        actual += ch
+    trozos.append(actual)
+    return trozos
+
+
+def emisor_zona():
+    _, salida = temas_zona()
+    while True:
+        texto, botones = ZONA_SALIDA.get()
+        try:
+            teclas = []
+            for filas in (botones or {}).get("inline_keyboard", []):
+                teclas.append([{"t": b.get("text", ""), "d": b.get("callback_data"), "u": b.get("url")}
+                               for b in filas])
+            trozos = _trozos_bytes(texto or "")
+            ident = uuid.uuid4().hex[:10]
+            for n, trozo in enumerate(trozos):
+                obj = {"i": ident, "n": n, "N": len(trozos), "t": trozo, "f": ahora().strftime("%d/%m %H:%M")}
+                if n == len(trozos) - 1 and teclas:
+                    obj["b"] = teclas
+                req = urllib.request.Request(f"https://ntfy.sh/{salida}", data=cifrar_zona(obj).encode(),
+                                             headers={"Content-Type": "text/plain"})
+                urllib.request.urlopen(req, timeout=30).read()
+                time.sleep(0.4)
+        except Exception as e:
+            print("Aviso de la zona (envío):", str(e)[:150])
+            time.sleep(3)
+
+
+def receptor_zona(est):
+    entrada, _ = temas_zona()
+    desde = est.get("zona_id") or str(int(time.time()))
+    while True:
+        try:
+            with urllib.request.urlopen(f"https://ntfy.sh/{entrada}/json?since={desde}", timeout=120) as r:
+                for linea in r:
+                    try:
+                        ev = json.loads(linea)
+                    except Exception:
+                        continue
+                    if ev.get("event") != "message":
+                        continue
+                    desde = ev.get("id") or desde
+                    try:
+                        ZONA_ENTRADA.put((desde, descifrar_zona(ev.get("message", ""))))
+                    except Exception:
+                        print("Aviso de la zona: mensaje que no se puede abrir")
+        except Exception as e:
+            print("Aviso de la zona (escucha):", str(e)[:150])
+            time.sleep(5)
+
+
+def procesar_zona(est):
+    while not ZONA_ENTRADA.empty():
+        ident, d = ZONA_ENTRADA.get()
+        est["zona_id"] = ident
+        try:
+            if d.get("b"):
+                boton(est, {"id": "", "data": d["b"], "message": {"message_id": 0, "text": ""}})
+            elif d.get("t"):
+                procesar_texto(est, d["t"])
+        except Exception as e:
+            enviar(f"⚠️ {e}")
+
+
+def arrancar_zona(est):
+    if not PANEL_CLAVE:
+        return
+    threading.Thread(target=emisor_zona, daemon=True).start()
+    threading.Thread(target=receptor_zona, args=(est,), daemon=True).start()
 
 
 # ================================================================ ARRANQUE
@@ -1995,6 +2123,7 @@ def main():
     global ESTADO
     ESTADO = est
     cargar_habilidades(est)
+    arrancar_zona(est)
     if accion in ("manana", "ideas"):
         est.setdefault("marcas", {})["manana"] = hoy()
         try:
@@ -2014,7 +2143,8 @@ def main():
             try:
                 if time.time() - webs_hora > 1800:
                     _WEBS, webs_hora = None, time.time()
-                escuchar(est, espera=50)
+                escuchar(est, espera=8)
+                procesar_zona(est)
                 revisar_reintentos()
                 revisar_recordatorios(est)
                 vigilar_ventas(est)

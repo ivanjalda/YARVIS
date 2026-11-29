@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07080c">
+<title>YARVIS · Zona</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="/mi-panel/icono-192.png">
+<link rel="apple-touch-icon" href="/mi-panel/icono-180.png">
+<style>
+:root{--fondo:#07080c;--panel:#10131b;--panel2:#161a25;--borde:#252b3a;--oro:#d4af37;--oro2:#f3d77a;--texto:#eef0f5;--suave:#9aa3b5;--verde:#3ddc84;--rojo:#ff5d5d}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;width:100%}
+body{background:radial-gradient(1200px 600px at 50% -200px,#1b1a12 0%,var(--fondo) 60%);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+header{display:flex;align-items:center;gap:14px;padding:14px 22px;border-bottom:1px solid var(--borde);background:rgba(7,8,12,.85);backdrop-filter:blur(8px);width:100%}
+.orbe{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--oro2),var(--oro) 45%,#6b5316 100%);box-shadow:0 0 22px rgba(212,175,55,.55);display:grid;place-items:center;font-weight:900;color:#1a1405;font-size:22px;flex:none;position:relative}
+.orbe.habla{animation:pulso 1s infinite}
+@keyframes pulso{0%,100%{box-shadow:0 0 18px rgba(212,175,55,.5)}50%{box-shadow:0 0 38px rgba(243,215,122,.95)}}
+.titulo{flex:1;min-width:0}
+.titulo h1{font-size:20px;letter-spacing:4px;color:var(--oro2)}
+.estado{font-size:13px;color:var(--suave);display:flex;align-items:center;gap:6px}
+.punto{width:8px;height:8px;border-radius:50%;background:var(--rojo)}
+.punto.on{background:var(--verde);box-shadow:0 0 8px var(--verde)}
+.icono{background:var(--panel2);border:1px solid var(--borde);color:var(--texto);border-radius:12px;padding:10px 12px;font-size:18px;cursor:pointer;text-decoration:none}
+.icono.activo{border-color:var(--oro);color:var(--oro2)}
+#chat{flex:1;overflow-y:auto;padding:22px;display:flex;flex-direction:column;gap:12px;width:100%}
+.msg{max-width:min(860px,88%);padding:12px 16px;border-radius:16px;line-height:1.5;white-space:pre-wrap;word-wrap:break-word;font-size:16px}
+.msg.yarvis{background:var(--panel);border:1px solid var(--borde);align-self:flex-start;border-top-left-radius:4px}
+.msg.yo{background:linear-gradient(135deg,var(--oro),#b8922a);color:#17120a;align-self:flex-end;border-top-right-radius:4px;font-weight:500}
+.msg a{color:var(--oro2)}
+.msg.yo a{color:#17120a}
+.hora{font-size:11px;color:var(--suave);margin-top:6px}
+.msg.yo .hora{color:#3d3112}
+.botones{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.botones button,.botones a{background:var(--panel2);border:1px solid var(--oro);color:var(--oro2);border-radius:10px;padding:8px 12px;font-size:14px;cursor:pointer;text-decoration:none}
+.botones button:disabled{opacity:.4}
+#atajos{display:flex;gap:8px;overflow-x:auto;padding:10px 22px;border-top:1px solid var(--borde);width:100%;scrollbar-width:none}
+#atajos button{flex:none;background:var(--panel);border:1px solid var(--borde);color:var(--texto);border-radius:20px;padding:8px 14px;font-size:14px;cursor:pointer;white-space:nowrap}
+#atajos button:hover{border-color:var(--oro)}
+footer{display:flex;gap:10px;padding:12px 22px calc(12px + env(safe-area-inset-bottom));background:rgba(7,8,12,.9);width:100%;align-items:flex-end}
+#texto{flex:1;resize:none;background:var(--panel);border:1px solid var(--borde);color:var(--texto);border-radius:16px;padding:14px 16px;font-size:16px;max-height:140px;font-family:inherit}
+#texto:focus{outline:none;border-color:var(--oro)}
+.redondo{width:54px;height:54px;border-radius:50%;border:none;font-size:22px;cursor:pointer;flex:none}
+#mic{background:var(--panel2);color:var(--oro2);border:1px solid var(--oro)}
+#mic.grabando{background:var(--rojo);color:#fff;border-color:var(--rojo);animation:pulso 1s infinite}
+#enviar{background:linear-gradient(135deg,var(--oro2),var(--oro));color:#17120a}
+#entrada{position:fixed;inset:0;background:var(--fondo);display:flex;align-items:center;justify-content:center;z-index:10;padding:24px}
+.caja{width:100%;max-width:440px;text-align:center;display:flex;flex-direction:column;gap:16px;align-items:center}
+.caja .orbe{width:96px;height:96px;font-size:44px}
+.caja h2{letter-spacing:6px;color:var(--oro2)}
+.caja p{color:var(--suave)}
+.caja input{width:100%;background:var(--panel);border:1px solid var(--borde);color:var(--texto);border-radius:14px;padding:14px;font-size:17px;text-align:center}
+.caja button{width:100%;background:linear-gradient(135deg,var(--oro2),var(--oro));border:none;border-radius:14px;padding:14px;font-size:17px;font-weight:700;color:#17120a;cursor:pointer}
+#aviso{color:var(--rojo);min-height:20px}
+.oculto{display:none!important}
+.vacio{margin:auto;text-align:center;color:var(--suave);max-width:520px;line-height:1.6}
+</style>
+</head>
+<body>
+<div id="entrada">
+  <div class="caja">
+    <div class="orbe">Y</div>
+    <h2>YARVIS</h2>
+    <p>Mi zona. Escribe la contraseña de tu panel para hablar conmigo.</p>
+    <input id="clave" type="password" placeholder="Contraseña" autocomplete="current-password">
+    <button id="botonEntrar">Entrar</button>
+    <div id="aviso"></div>
+  </div>
+</div>
+
+<header>
+  <div class="orbe" id="orbe">Y</div>
+  <div class="titulo">
+    <h1>YARVIS</h1>
+    <div class="estado"><span class="punto" id="punto"></span><span id="estadoTxt">Conectando…</span></div>
+  </div>
+  <button class="icono" id="botonVoz" title="Que te hable en voz alta">🔇</button>
+  <a class="icono" href="/mi-panel/" title="Tu panel">📊</a>
+</header>
+
+<main id="chat"></main>
+
+<div id="atajos">
+  <button data-t="/estado">📊 Cómo van mis negocios</button>
+  <button data-t="/pendientes">📋 Ideas pendientes</button>
+  <button data-t="/ideas">💡 Ideas nuevas</button>
+  <button data-t="/vigia">🛡️ Revisa todo</button>
+  <button data-t="/cuentas">💶 Cuentas</button>
+  <button data-t="/mejora">🧬 Aprende algo nuevo</button>
+  <button data-t="/habilidades">🧠 Tus habilidades</button>
+  <button data-t="/mantenimiento">🔧 Arreglos</button>
+  <button data-t="/memoria">📝 Lo que recuerdas</button>
+  <button data-t="/ayuda">❓ Ayuda</button>
+</div>
+
+<footer>
+  <textarea id="texto" rows="1" placeholder="Escríbeme o pulsa el micrófono…"></textarea>
+  <button class="redondo" id="mic" title="Hablar">🎤</button>
+  <button class="redondo" id="enviar" title="Enviar">➤</button>
+</footer>
+
+<script>
+const $ = s => document.querySelector(s);
+const NTFY = "https://ntfy.sh/";
+let CLAVE = null, ENTRADA = null, SALIDA = null, fuente = null;
+let historial = [], vistos = new Set(), trozos = {}, voz = false;
+
+function guardar(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+function leer(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+const a64 = u => { let s = ""; u.forEach(x => s += String.fromCharCode(x)); return btoa(s); };
+const hex = buf => [...new Uint8Array(buf)].map(x => x.toString(16).padStart(2, "0")).join("");
+
+async function comprobarClave(clave) {
+  const r = await fetch("/mi-panel/datos.json?t=" + Date.now(), { cache: "no-store" });
+  const p = await r.json();
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(clave), "PBKDF2", false, ["deriveKey"]);
+  const k = await crypto.subtle.deriveKey({ name: "PBKDF2", salt: b64(p.sal), iterations: 200000, hash: "SHA-256" }, base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+  await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(p.iv) }, k, b64(p.datos));
+}
+
+async function prepararClave(clave) {
+  const sal = new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode("yarvis-zona-sal"))).slice(0, 16);
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(clave), "PBKDF2", false, ["deriveKey"]);
+  CLAVE = await crypto.subtle.deriveKey({ name: "PBKDF2", salt: sal, iterations: 200000, hash: "SHA-256" }, base, { name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]);
+  const h = hex(await crypto.subtle.digest("SHA-256", new TextEncoder().encode("yarvis-zona:" + clave))).slice(0, 24);
+  ENTRADA = "yv" + h + "e"; SALIDA = "yv" + h + "s";
+}
+
+async function cifrar(obj) {
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const d = await crypto.subtle.encrypt({ name: "AES-GCM", iv }, CLAVE, new TextEncoder().encode(JSON.stringify(obj)));
+  return a64(iv) + "." + a64(new Uint8Array(d));
+}
+async function descifrar(txt) {
+  const [iv, d] = txt.trim().split(".");
+  const p = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(iv) }, CLAVE, b64(d));
+  return JSON.parse(new TextDecoder().decode(p));
+}
+
+function escapar(t) { return t.replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c])); }
+function enlaces(t) { return escapar(t).replace(/https?:\/\/[^\s<]+/g, u => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`); }
+
+function pintar(m, guardarlo = true) {
+  const chat = $("#chat");
+  const v = chat.querySelector(".vacio"); if (v) v.remove();
+  const div = document.createElement("div");
+  div.className = "msg " + (m.de === "yo" ? "yo" : "yarvis");
+  div.innerHTML = enlaces(m.t || "") + `<div class="hora">${m.f || ""}</div>`;
+  if (m.b && m.b.length) {
+    const caja = document.createElement("div"); caja.className = "botones";
+    m.b.flat().forEach(b => {
+      if (b.u) { const a = document.createElement("a"); a.href = b.u; a.target = "_blank"; a.textContent = b.t; caja.appendChild(a); }
+      else if (b.d) {
+        const bt = document.createElement("button"); bt.textContent = b.t;
+        bt.onclick = async () => { caja.querySelectorAll("button").forEach(x => x.disabled = true); await mandar({ b: b.d }, "👉 " + b.t); };
+        caja.appendChild(bt);
+      }
+    });
+    div.appendChild(caja);
+  }
+  chat.appendChild(div);
+  chat.scrollTop = chat.scrollHeight;
+  if (guardarlo) { historial.push(m); historial = historial.slice(-250); guardar("zona_historial", JSON.stringify(historial)); }
+}
+
+function hablar(t) {
+  if (!voz || !("speechSynthesis" in window)) return;
+  const limpio = t.replace(/https?:\/\/\S+/g, "el enlace").replace(/[\u{1F000}-\u{1FFFF}\u{2600}-\u{27BF}]/gu, "").slice(0, 900);
+  const u = new SpeechSynthesisUtterance(limpio); u.lang = "es-ES"; u.rate = 1.03;
+  const vs = speechSynthesis.getVoices().filter(x => x.lang && x.lang.startsWith("es"));
+  if (vs.length) u.voice = vs.find(x => /es-ES/i.test(x.lang)) || vs[0];
+  u.onstart = () => $("#orbe").classList.add("habla"); u.onend = () => $("#orbe").classList.remove("habla");
+  speechSynthesis.speak(u);
+}
+
+async function recibir(ev) {
+  let e; try { e = JSON.parse(ev.data); } catch (x) { return; }
+  if (e.event !== "message" || vistos.has(e.id)) return;
+  vistos.add(e.id); guardar("zona_ultimo", e.id);
+  let d; try { d = await descifrar(e.message); } catch (x) { return; }
+  const g = trozos[d.i] || (trozos[d.i] = { partes: [], N: d.N });
+  g.partes[d.n] = d.t; if (d.b) g.b = d.b;
+  if (g.partes.filter(x => x !== undefined).length === d.N) {
+    const m = { de: "yarvis", t: g.partes.join(""), b: g.b, f: d.f };
+    delete trozos[d.i]; pintar(m); hablar(m.t);
+  }
+}
+
+function conectar() {
+  if (fuente) fuente.close();
+  const desde = leer("zona_ultimo") || "12h";
+  fuente = new EventSource(NTFY + SALIDA + "/sse?since=" + encodeURIComponent(desde));
+  fuente.onopen = () => { $("#punto").classList.add("on"); $("#estadoTxt").textContent = "En línea · te escucho"; };
+  fuente.onerror = () => { $("#punto").classList.remove("on"); $("#estadoTxt").textContent = "Reconectando…"; };
+  fuente.onmessage = recibir;
+}
+
+async function mandar(obj, mostrar) {
+  const ahora = new Date().toLocaleString("es-ES", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }).replace(",", "");
+  pintar({ de: "yo", t: mostrar, f: ahora });
+  try {
+    const r = await fetch(NTFY + ENTRADA, { method: "POST", body: await cifrar(obj) });
+    if (!r.ok) throw new Error(r.status);
+  } catch (e) { pintar({ de: "yarvis", t: "⚠️ No he podido recibirlo. Revisa la conexión y vuelve a enviarlo.", f: "" }, false); }
+}
+
+async function enviarTexto() {
+  const t = $("#texto").value.trim(); if (!t) return;
+  $("#texto").value = ""; ajustar();
+  await mandar({ t }, t);
+}
+function ajustar() { const x = $("#texto"); x.style.height = "auto"; x.style.height = Math.min(x.scrollHeight, 140) + "px"; }
+
+async function entrar(clave) {
+  $("#aviso").textContent = "Abriendo…";
+  try {
+    await comprobarClave(clave);
+    await prepararClave(clave);
+    guardar("panel_clave", clave);
+    $("#entrada").classList.add("oculto");
+    try { historial = JSON.parse(leer("zona_historial") || "[]"); } catch (e) { historial = []; }
+    if (historial.length) historial.forEach(m => pintar(m, false));
+    else $("#chat").innerHTML = '<div class="vacio"><b>Hola, soy Yarvis.</b><br>Escríbeme o pulsa 🎤 y háblame. Te respondo aquí y también en Telegram.<br>Usa los botones de abajo para lo más habitual.</div>';
+    conectar();
+  } catch (e) {
+    $("#aviso").textContent = "La contraseña no es correcta. Es la misma de tu panel.";
+  }
+}
+
+// Micrófono (dictado gratuito del propio móvil u ordenador)
+const Reco = window.SpeechRecognition || window.webkitSpeechRecognition;
+let reco = null, grabando = false;
+$("#mic").onclick = () => {
+  if (!Reco) { pintar({ de: "yarvis", t: "Este navegador no permite dictar. Abre esta página con Chrome.", f: "" }, false); return; }
+  if (grabando) { reco.stop(); return; }
+  reco = new Reco(); reco.lang = "es-ES"; reco.interimResults = true; reco.continuous = false;
+  let final = "";
+  reco.onstart = () => { grabando = true; $("#mic").classList.add("grabando"); $("#texto").placeholder = "Te escucho…"; };
+  reco.onresult = e => { let t = ""; for (const r of e.results) t += r[0].transcript; final = t; $("#texto").value = t; ajustar(); };
+  reco.onend = () => { grabando = false; $("#mic").classList.remove("grabando"); $("#texto").placeholder = "Escríbeme o pulsa el micrófono…"; if (final.trim()) enviarTexto(); };
+  reco.onerror = () => {};
+  reco.start();
+};
+
+$("#botonVoz").onclick = () => {
+  voz = !voz; guardar("zona_voz", voz ? "1" : "0");
+  $("#botonVoz").textContent = voz ? "🔊" : "🔇"; $("#botonVoz").classList.toggle("activo", voz);
+  if (voz) hablar("Te hablaré en voz alta.");
+};
+if (leer("zona_voz") === "1") { voz = true; $("#botonVoz").textContent = "🔊"; $("#botonVoz").classList.add("activo"); }
+
+$("#enviar").onclick = enviarTexto;
+$("#texto").addEventListener("input", ajustar);
+$("#texto").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); enviarTexto(); } });
+document.querySelectorAll("#atajos button").forEach(b => b.onclick = () => mandar({ t: b.dataset.t }, b.textContent));
+$("#botonEntrar").onclick = () => entrar($("#clave").value);
+$("#clave").addEventListener("keydown", e => { if (e.key === "Enter") entrar($("#clave").value); });
+document.addEventListener("visibilitychange", () => { if (!document.hidden && SALIDA && (!fuente || fuente.readyState === 2)) conectar(); });
+const guardada = leer("panel_clave"); if (guardada) entrar(guardada);
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+</script>
+</body>
+</html>
