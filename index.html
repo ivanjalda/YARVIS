@@ -3,124 +3,253 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#07080c">
-<title>YARVIS · Zona</title>
+<meta name="theme-color" content="#04060b">
+<title>YARVIS · Centro de mando</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="/mi-panel/icono-192.png">
 <link rel="apple-touch-icon" href="/mi-panel/icono-180.png">
 <style>
-:root{--fondo:#07080c;--panel:#10131b;--panel2:#161a25;--borde:#252b3a;--oro:#d4af37;--oro2:#f3d77a;--texto:#eef0f5;--suave:#9aa3b5;--verde:#3ddc84;--rojo:#ff5d5d}
+:root{--f:#04060b;--f2:#0a0e17;--c:#0e1320cc;--c2:#151b2b;--b:#1f2a40;--cian:#35e0ff;--cian2:#9ff3ff;--oro:#e2b84a;--oro2:#ffe08a;--t:#eaf2ff;--s:#8a97b2;--verde:#3ddc84;--rojo:#ff5d6c;--lila:#a78bfa}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;width:100%}
-body{background:radial-gradient(1200px 600px at 50% -200px,#1b1a12 0%,var(--fondo) 60%);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:flex;flex-direction:column;overflow:hidden}
-header{display:flex;align-items:center;gap:14px;padding:14px 22px;border-bottom:1px solid var(--borde);background:rgba(7,8,12,.85);backdrop-filter:blur(8px);width:100%}
-.orbe{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--oro2),var(--oro) 45%,#6b5316 100%);box-shadow:0 0 22px rgba(212,175,55,.55);display:grid;place-items:center;font-weight:900;color:#1a1405;font-size:22px;flex:none;position:relative}
+body{background:var(--f);color:var(--t);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden}
+body:before{content:"";position:fixed;inset:0;background:
+ radial-gradient(900px 500px at 80% -10%,#0f2a3a55,transparent 60%),
+ radial-gradient(800px 500px at -10% 110%,#2a1f0855,transparent 60%),
+ linear-gradient(#ffffff06 1px,transparent 1px) 0 0/44px 44px,
+ linear-gradient(90deg,#ffffff06 1px,transparent 1px) 0 0/44px 44px;pointer-events:none;z-index:0}
+a{color:var(--cian2)}
+.app{position:relative;z-index:1;display:grid;grid-template-columns:270px 1fr;height:100%;width:100%}
+/* barra lateral */
+aside{background:#060a12e6;border-right:1px solid var(--b);display:flex;flex-direction:column;min-height:0;backdrop-filter:blur(10px)}
+.marca{display:flex;align-items:center;gap:12px;padding:18px 18px 14px}
+.orbe{width:44px;height:44px;border-radius:50%;flex:none;position:relative;background:radial-gradient(circle at 35% 30%,#fff,var(--cian) 35%,#0a4b66 75%,#02121b);box-shadow:0 0 24px #35e0ff88,inset 0 0 12px #fff6}
+.orbe:after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1px solid #35e0ff55;animation:giro 6s linear infinite;border-top-color:var(--oro)}
 .orbe.habla{animation:pulso 1s infinite}
-@keyframes pulso{0%,100%{box-shadow:0 0 18px rgba(212,175,55,.5)}50%{box-shadow:0 0 38px rgba(243,215,122,.95)}}
-.titulo{flex:1;min-width:0}
-.titulo h1{font-size:20px;letter-spacing:4px;color:var(--oro2)}
-.estado{font-size:13px;color:var(--suave);display:flex;align-items:center;gap:6px}
-.punto{width:8px;height:8px;border-radius:50%;background:var(--rojo)}
+@keyframes giro{to{transform:rotate(360deg)}}
+@keyframes pulso{0%,100%{box-shadow:0 0 18px #35e0ff88}50%{box-shadow:0 0 44px #9ff3ff}}
+.marca h1{font-size:19px;letter-spacing:6px;background:linear-gradient(90deg,var(--cian2),var(--oro2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.estado{font-size:12px;color:var(--s);display:flex;align-items:center;gap:6px;margin-top:2px}
+.punto{width:7px;height:7px;border-radius:50%;background:var(--rojo)}
 .punto.on{background:var(--verde);box-shadow:0 0 8px var(--verde)}
-.icono{background:var(--panel2);border:1px solid var(--borde);color:var(--texto);border-radius:12px;padding:10px 12px;font-size:18px;cursor:pointer;text-decoration:none}
-.icono.activo{border-color:var(--oro);color:var(--oro2)}
-#chat{flex:1;overflow-y:auto;padding:22px;display:flex;flex-direction:column;gap:12px;width:100%}
-.msg{max-width:min(860px,88%);padding:12px 16px;border-radius:16px;line-height:1.5;white-space:pre-wrap;word-wrap:break-word;font-size:16px}
-.msg.yarvis{background:var(--panel);border:1px solid var(--borde);align-self:flex-start;border-top-left-radius:4px}
-.msg.yo{background:linear-gradient(135deg,var(--oro),#b8922a);color:#17120a;align-self:flex-end;border-top-right-radius:4px;font-weight:500}
-.msg a{color:var(--oro2)}
-.msg.yo a{color:#17120a}
-.hora{font-size:11px;color:var(--suave);margin-top:6px}
-.msg.yo .hora{color:#3d3112}
-.botones{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.botones button,.botones a{background:var(--panel2);border:1px solid var(--oro);color:var(--oro2);border-radius:10px;padding:8px 12px;font-size:14px;cursor:pointer;text-decoration:none}
-.botones button:disabled{opacity:.4}
-#atajos{display:flex;gap:8px;overflow-x:auto;padding:10px 22px;border-top:1px solid var(--borde);width:100%;scrollbar-width:none}
-#atajos button{flex:none;background:var(--panel);border:1px solid var(--borde);color:var(--texto);border-radius:20px;padding:8px 14px;font-size:14px;cursor:pointer;white-space:nowrap}
-#atajos button:hover{border-color:var(--oro)}
-footer{display:flex;gap:10px;padding:12px 22px calc(12px + env(safe-area-inset-bottom));background:rgba(7,8,12,.9);width:100%;align-items:flex-end}
-#texto{flex:1;resize:none;background:var(--panel);border:1px solid var(--borde);color:var(--texto);border-radius:16px;padding:14px 16px;font-size:16px;max-height:140px;font-family:inherit}
-#texto:focus{outline:none;border-color:var(--oro)}
-.redondo{width:54px;height:54px;border-radius:50%;border:none;font-size:22px;cursor:pointer;flex:none}
-#mic{background:var(--panel2);color:var(--oro2);border:1px solid var(--oro)}
-#mic.grabando{background:var(--rojo);color:#fff;border-color:var(--rojo);animation:pulso 1s infinite}
-#enviar{background:linear-gradient(135deg,var(--oro2),var(--oro));color:#17120a}
-#entrada{position:fixed;inset:0;background:var(--fondo);display:flex;align-items:center;justify-content:center;z-index:10;padding:24px}
-.caja{width:100%;max-width:440px;text-align:center;display:flex;flex-direction:column;gap:16px;align-items:center}
-.caja .orbe{width:96px;height:96px;font-size:44px}
-.caja h2{letter-spacing:6px;color:var(--oro2)}
-.caja p{color:var(--suave)}
-.caja input{width:100%;background:var(--panel);border:1px solid var(--borde);color:var(--texto);border-radius:14px;padding:14px;font-size:17px;text-align:center}
-.caja button{width:100%;background:linear-gradient(135deg,var(--oro2),var(--oro));border:none;border-radius:14px;padding:14px;font-size:17px;font-weight:700;color:#17120a;cursor:pointer}
-#aviso{color:var(--rojo);min-height:20px}
+.menu{flex:1;overflow-y:auto;padding:6px 10px 14px;scrollbar-width:thin}
+.grupo{font-size:11px;letter-spacing:2px;color:var(--s);margin:16px 10px 6px;text-transform:uppercase;display:flex;justify-content:space-between}
+.item{display:flex;align-items:center;gap:10px;width:100%;background:none;border:1px solid transparent;color:var(--t);padding:10px 12px;border-radius:12px;cursor:pointer;font-size:15px;text-align:left}
+.item:hover{background:#ffffff08}
+.item.on{background:linear-gradient(90deg,#35e0ff22,#35e0ff05);border-color:#35e0ff44;color:var(--cian2)}
+.item .ico{width:22px;text-align:center;flex:none}
+.item .nom{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.badge{background:var(--oro);color:#1a1405;font-size:11px;font-weight:800;border-radius:20px;padding:1px 7px}
+.dot{width:8px;height:8px;border-radius:50%;flex:none;background:var(--s)}
+.dot.v{background:var(--verde);box-shadow:0 0 6px var(--verde)}.dot.r{background:var(--rojo);box-shadow:0 0 6px var(--rojo)}
+.pie{border-top:1px solid var(--b);padding:10px;display:flex;gap:8px}
+.pie button,.pie a{flex:1;background:var(--c2);border:1px solid var(--b);color:var(--t);border-radius:10px;padding:9px;cursor:pointer;font-size:15px;text-align:center;text-decoration:none}
+.pie .on{border-color:var(--cian);color:var(--cian2)}
+/* principal */
+main{min-width:0;min-height:0;display:flex;flex-direction:column}
+.cab{display:flex;align-items:center;gap:12px;padding:14px 26px;border-bottom:1px solid var(--b);background:#04060bcc;backdrop-filter:blur(10px)}
+.cab h2{font-size:20px;font-weight:700;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cab small{display:block;font-size:12px;color:var(--s);font-weight:400}
+.hamb{display:none;background:var(--c2);border:1px solid var(--b);color:var(--t);border-radius:10px;padding:8px 11px;font-size:18px;cursor:pointer}
+.acc{display:flex;gap:8px;flex-wrap:wrap}
+.acc button,.acc a{background:var(--c2);border:1px solid var(--b);color:var(--t);border-radius:10px;padding:8px 12px;font-size:14px;cursor:pointer;text-decoration:none;white-space:nowrap}
+.acc button:hover,.acc a:hover{border-color:var(--cian);color:var(--cian2)}
+.vista{flex:1;overflow-y:auto;padding:22px 26px;min-height:0}
 .oculto{display:none!important}
-.vacio{margin:auto;text-align:center;color:var(--suave);max-width:520px;line-height:1.6}
+/* tarjetas */
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.tarj{background:var(--c);border:1px solid var(--b);border-radius:18px;padding:16px;position:relative;overflow:hidden;backdrop-filter:blur(8px)}
+.tarj:before{content:"";position:absolute;inset:0;border-radius:18px;padding:1px;background:linear-gradient(135deg,#35e0ff55,transparent 40%,#e2b84a44);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.tarj h3{font-size:12px;letter-spacing:1.5px;color:var(--s);text-transform:uppercase;font-weight:600;margin-bottom:8px}
+.cifra{font-size:28px;font-weight:800}
+.cifra.oro{color:var(--oro2)}.cifra.cian{color:var(--cian2)}.cifra.verde{color:var(--verde)}
+.sub{font-size:13px;color:var(--s);margin-top:4px}
+.bloque{margin-top:18px}
+.bloque>h3{font-size:13px;letter-spacing:2px;color:var(--s);text-transform:uppercase;margin:0 0 10px 2px}
+/* mundo */
+.mundo{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px}
+.globo{position:relative;min-height:420px;padding:0}
+#lienzo{width:100%;height:100%;display:block;min-height:420px}
+.globo .txt{position:absolute;left:20px;top:18px;right:20px;pointer-events:none}
+.globo .txt b{font-size:13px;letter-spacing:3px;color:var(--cian2)}
+.meta{position:absolute;left:20px;right:20px;bottom:18px}
+.barra{height:8px;border-radius:8px;background:#ffffff12;overflow:hidden;margin-top:8px}
+.barra i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cian),var(--oro));box-shadow:0 0 12px var(--cian)}
+.relojes{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.reloj{background:var(--c2);border:1px solid var(--b);border-radius:14px;padding:10px 12px}
+.reloj b{font-size:22px;color:var(--cian2);font-variant-numeric:tabular-nums}
+.reloj span{display:block;font-size:12px;color:var(--s)}
+.feed{display:flex;flex-direction:column;gap:8px;max-height:330px;overflow-y:auto}
+.ev{display:flex;gap:10px;align-items:flex-start;font-size:14px;padding:9px 10px;border-radius:12px;background:#ffffff05;border:1px solid #ffffff08}
+.ev .q{font-size:11px;color:var(--s);white-space:nowrap;margin-top:2px}
+.web{cursor:pointer;transition:.15s}
+.web:hover{transform:translateY(-2px);border-color:var(--cian)}
+.web .n{font-weight:700;display:flex;align-items:center;gap:8px}
+.web .d{font-size:13px;color:var(--s);margin-top:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.web .v{font-size:13px;margin-top:8px;color:var(--cian2)}
+/* chat */
+.chatv{display:flex;flex-direction:column;padding:0}
+#chat{flex:1;overflow-y:auto;padding:22px 26px;display:flex;flex-direction:column;gap:12px}
+.msg{max-width:min(900px,86%);padding:12px 16px;border-radius:16px;line-height:1.5;white-space:pre-wrap;word-wrap:break-word;font-size:15.5px}
+.msg.yarvis{background:var(--c);border:1px solid var(--b);align-self:flex-start;border-top-left-radius:4px}
+.msg.yo{background:linear-gradient(135deg,#1c6f86,#0f4d63);border:1px solid #35e0ff55;align-self:flex-end;border-top-right-radius:4px}
+.hora{font-size:11px;color:var(--s);margin-top:6px}
+.botones{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.botones button,.botones a{background:var(--c2);border:1px solid var(--oro);color:var(--oro2);border-radius:10px;padding:8px 12px;font-size:14px;cursor:pointer;text-decoration:none}
+.botones button:disabled{opacity:.4}
+.vacio{margin:auto;text-align:center;color:var(--s);max-width:560px;line-height:1.6}
+.vacio b{color:var(--t);font-size:18px}
+#atajos{display:flex;gap:8px;overflow-x:auto;padding:10px 26px;border-top:1px solid var(--b);scrollbar-width:none}
+#atajos button{flex:none;background:var(--c2);border:1px solid var(--b);color:var(--t);border-radius:20px;padding:8px 14px;font-size:14px;cursor:pointer;white-space:nowrap}
+#atajos button:hover{border-color:var(--cian)}
+.escribir{display:flex;gap:10px;padding:12px 26px calc(12px + env(safe-area-inset-bottom));align-items:flex-end;background:#04060be6}
+#texto{flex:1;resize:none;background:var(--c2);border:1px solid var(--b);color:var(--t);border-radius:16px;padding:14px 16px;font-size:16px;max-height:140px;font-family:inherit}
+#texto:focus{outline:none;border-color:var(--cian)}
+.red{width:52px;height:52px;border-radius:50%;border:none;font-size:21px;cursor:pointer;flex:none}
+#mic{background:var(--c2);color:var(--cian2);border:1px solid var(--cian)}
+#mic.grabando{background:var(--rojo);color:#fff;border-color:var(--rojo);animation:pulso 1s infinite}
+#enviar{background:linear-gradient(135deg,var(--cian2),var(--cian));color:#032029}
+/* listas */
+.fila{display:flex;gap:12px;justify-content:space-between;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--b)}
+.fila:last-child{border-bottom:none}
+.etq{display:inline-block;font-size:11px;padding:2px 8px;border-radius:20px;background:var(--c2);color:var(--cian2);margin-bottom:4px}
+.si{background:#3ddc8422!important;border-color:var(--verde)!important;color:var(--verde)!important}
+.no{background:#ff5d6c18!important;border-color:var(--rojo)!important;color:var(--rojo)!important}
+.mini{display:flex;gap:6px;flex:none}
+.mini button{border:1px solid var(--b);border-radius:10px;padding:7px 11px;cursor:pointer;font-size:14px;background:var(--c2);color:var(--t)}
+.barras{display:flex;align-items:flex-end;gap:8px;height:170px;padding-top:10px}
+.barras div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end;font-size:11px;color:var(--s)}
+.barras i{display:block;width:100%;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--cian),#0b5a70);min-height:3px;box-shadow:0 0 10px #35e0ff55}
+.buscar{width:100%;background:var(--c2);border:1px solid var(--b);color:var(--t);border-radius:14px;padding:13px 16px;font-size:16px}
+.buscar:focus{outline:none;border-color:var(--cian)}
+.herr{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.herr a{display:flex;gap:10px;align-items:center;background:var(--c2);border:1px solid var(--b);border-radius:12px;padding:11px 12px;text-decoration:none;color:var(--t);font-size:14px}
+.herr a:hover{border-color:var(--cian);color:var(--cian2)}
+.herr a small{display:block;color:var(--s);font-size:11.5px}
+/* mundo digital */
+.mundov{position:relative;padding:0;overflow:hidden}
+#esc{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:crosshair}
+.subs{position:absolute;left:50%;transform:translateX(-50%);bottom:120px;width:min(900px,92%);text-align:center;pointer-events:none}
+.subs .tu{color:var(--s);font-size:14px;margin-bottom:8px;min-height:18px}
+.subs .el{font-size:19px;line-height:1.5;color:var(--t);text-shadow:0 0 18px #35e0ffaa;max-height:34vh;overflow:hidden;white-space:pre-wrap}
+.subs .el a{pointer-events:auto}
+.mbar{position:absolute;left:50%;transform:translateX(-50%);bottom:26px;width:min(820px,94%);display:flex;gap:10px;align-items:center;background:#060b14cc;border:1px solid #35e0ff55;border-radius:40px;padding:8px 8px 8px 20px;backdrop-filter:blur(12px);box-shadow:0 0 30px #35e0ff22}
+.mbar input{flex:1;background:none;border:none;color:var(--t);font-size:16px;min-width:0}
+.mbar input:focus{outline:none}
+.mbar .red{width:48px;height:48px}
+.mest{position:absolute;left:22px;top:18px;font-size:12px;letter-spacing:3px;color:var(--cian2);pointer-events:none}
+.mest span{display:block;color:var(--s);letter-spacing:1px;margin-top:4px}
+.mayuda{position:absolute;right:22px;top:18px;font-size:12px;color:var(--s);text-align:right;pointer-events:none}
+@media (max-width:820px){.subs{bottom:104px}.subs .el{font-size:16px}.mayuda{display:none}}
+/* entrada */
+#entrada{position:fixed;inset:0;background:var(--f);display:flex;align-items:center;justify-content:center;z-index:50;padding:24px}
+.caja{width:100%;max-width:440px;text-align:center;display:flex;flex-direction:column;gap:16px;align-items:center}
+.caja .orbe{width:96px;height:96px}
+.caja h2{letter-spacing:8px;color:var(--cian2)}
+.caja p{color:var(--s)}
+.caja input{width:100%;background:var(--c2);border:1px solid var(--b);color:var(--t);border-radius:14px;padding:14px;font-size:17px;text-align:center}
+.caja button{width:100%;background:linear-gradient(135deg,var(--cian2),var(--cian));border:none;border-radius:14px;padding:14px;font-size:17px;font-weight:700;color:#032029;cursor:pointer}
+#aviso{color:var(--rojo);min-height:20px}
+.velo{display:none}
+@media (max-width:980px){.mundo{grid-template-columns:1fr}}
+@media (max-width:820px){
+ .app{grid-template-columns:1fr}
+ aside{position:fixed;left:0;top:0;bottom:0;width:84%;max-width:320px;z-index:30;transform:translateX(-102%);transition:.25s}
+ aside.abierto{transform:none}
+ .velo.on{display:block;position:fixed;inset:0;background:#0008;z-index:25}
+ .hamb{display:block}
+ .cab,.vista,#chat,#atajos,.escribir{padding-left:14px;padding-right:14px}
+ .cab .acc{display:none}
+ .msg{max-width:92%}
+ .globo,#lienzo{min-height:330px}
+}
 </style>
 </head>
 <body>
 <div id="entrada">
   <div class="caja">
-    <div class="orbe">Y</div>
+    <div class="orbe"></div>
     <h2>YARVIS</h2>
-    <p>Mi zona. Escribe la contraseña de tu panel para hablar conmigo.</p>
+    <p>Centro de mando de Community16. Escribe la contraseña de tu panel.</p>
     <input id="clave" type="password" placeholder="Contraseña" autocomplete="current-password">
     <button id="botonEntrar">Entrar</button>
     <div id="aviso"></div>
   </div>
 </div>
 
-<header>
-  <div class="orbe" id="orbe">Y</div>
-  <div class="titulo">
-    <h1>YARVIS</h1>
-    <div class="estado"><span class="punto" id="punto"></span><span id="estadoTxt">Conectando…</span></div>
-  </div>
-  <button class="icono" id="botonVoz" title="Que te hable en voz alta">🔇</button>
-  <a class="icono" href="/mi-panel/" title="Tu panel">📊</a>
-</header>
+<div class="app">
+  <aside id="lado">
+    <div class="marca">
+      <div class="orbe" id="orbe"></div>
+      <div><h1>YARVIS</h1><div class="estado"><span class="punto" id="punto"></span><span id="estadoTxt">Conectando…</span></div></div>
+    </div>
+    <div class="menu" id="menu"></div>
+    <div class="pie">
+      <button id="botonVoz" title="Que te hable en voz alta">🔇</button>
+      <a href="/mi-panel/" title="Panel clásico">📊</a>
+      <button id="botonDatos" title="Actualizar datos">🔄</button>
+    </div>
+  </aside>
+  <div class="velo" id="velo"></div>
 
-<main id="chat"></main>
+  <main>
+    <div class="cab">
+      <button class="hamb" id="hamb">☰</button>
+      <h2 id="titulo">Centro de mando</h2>
+      <div class="acc" id="acciones"></div>
+    </div>
 
-<div id="atajos">
-  <button data-t="/estado">📊 Cómo van mis negocios</button>
-  <button data-t="/pendientes">📋 Ideas pendientes</button>
-  <button data-t="/ideas">💡 Ideas nuevas</button>
-  <button data-t="/vigia">🛡️ Revisa todo</button>
-  <button data-t="/cuentas">💶 Cuentas</button>
-  <button data-t="/mejora">🧬 Aprende algo nuevo</button>
-  <button data-t="/habilidades">🧠 Tus habilidades</button>
-  <button data-t="/mantenimiento">🔧 Arreglos</button>
-  <button data-t="/mejorawebs">🚀 Mejoras webs</button>
-  <button data-t="/memoria">📝 Lo que recuerdas</button>
-  <button data-t="/ayuda">❓ Ayuda</button>
+    <section class="vista mundov oculto" id="v-mundo">
+      <canvas id="esc"></canvas>
+      <div class="mest">MUNDO YARVIS<span id="mestado">Núcleo en línea</span></div>
+      <div class="mayuda">Pulsa un planeta para entrar en esa web<br>Habla con el 🎤 o escribe abajo</div>
+      <div class="subs"><div class="tu" id="stu"></div><div class="el" id="sel">Hola. Estoy aquí. Pregúntame lo que quieras o dame una orden.</div></div>
+      <div class="mbar"><input id="mtexto" placeholder="Háblame…" autocomplete="off"><button class="red" id="mmic" style="background:var(--c2);color:var(--cian2);border:1px solid var(--cian)">🎤</button><button class="red" id="menviar" style="background:linear-gradient(135deg,var(--cian2),var(--cian));color:#032029">➤</button></div>
+    </section>
+    <section class="vista" id="v-centro"></section>
+    <section class="vista" id="v-ideas"></section>
+    <section class="vista" id="v-dinero"></section>
+    <section class="vista" id="v-herramientas"></section>
+    <section class="vista" id="v-evolucion"></section>
+
+    <section class="vista chatv oculto" id="v-chat">
+      <div id="chat"></div>
+      <div id="atajos"></div>
+      <div class="escribir">
+        <textarea id="texto" rows="1" placeholder="Escríbeme o pulsa el micrófono…"></textarea>
+        <button class="red" id="mic" title="Hablar">🎤</button>
+        <button class="red" id="enviar" title="Enviar">➤</button>
+      </div>
+    </section>
+  </main>
 </div>
-
-<footer>
-  <textarea id="texto" rows="1" placeholder="Escríbeme o pulsa el micrófono…"></textarea>
-  <button class="redondo" id="mic" title="Hablar">🎤</button>
-  <button class="redondo" id="enviar" title="Enviar">➤</button>
-</footer>
 
 <script>
 const $ = s => document.querySelector(s);
 const NTFY = "https://ntfy.sh/";
-let CLAVE = null, ENTRADA = null, SALIDA = null, fuente = null;
-let historial = [], vistos = new Set(), trozos = {}, voz = false;
+let CLAVE = null, ENTRADA = null, SALIDA = null, fuente = null, CLAVE_TXT = "";
+let D = {}, historial = [], vistos = new Set(), trozos = {}, voz = false;
+let vista = "centro", canal = "general", esperando = null, noLeidos = {};
 
 function guardar(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
 function leer(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 const a64 = u => { let s = ""; u.forEach(x => s += String.fromCharCode(x)); return btoa(s); };
 const hex = buf => [...new Uint8Array(buf)].map(x => x.toString(16).padStart(2, "0")).join("");
+const esc = t => String(t ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const enlaces = t => esc(t).replace(/https?:\/\/[^\s<]+/g, u => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
+const eur = n => (Number(n) || 0).toLocaleString("es-ES", { style: "currency", currency: "EUR" });
+const bonito = r => String(r || "").replace(/[-_]+/g, " ");
 
-async function comprobarClave(clave) {
+// ---------- datos del panel (cifrados) ----------
+async function abrirDatos(clave) {
   const r = await fetch("/mi-panel/datos.json?t=" + Date.now(), { cache: "no-store" });
   const p = await r.json();
   const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(clave), "PBKDF2", false, ["deriveKey"]);
   const k = await crypto.subtle.deriveKey({ name: "PBKDF2", salt: b64(p.sal), iterations: 200000, hash: "SHA-256" }, base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
-  await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(p.iv) }, k, b64(p.datos));
+  const d = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(p.iv) }, k, b64(p.datos));
+  return JSON.parse(new TextDecoder().decode(d));
 }
-
 async function prepararClave(clave) {
   const sal = new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode("yarvis-zona-sal"))).slice(0, 16);
   const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(clave), "PBKDF2", false, ["deriveKey"]);
@@ -128,7 +257,6 @@ async function prepararClave(clave) {
   const h = hex(await crypto.subtle.digest("SHA-256", new TextEncoder().encode("yarvis-zona:" + clave))).slice(0, 24);
   ENTRADA = "yv" + h + "e"; SALIDA = "yv" + h + "s";
 }
-
 async function cifrar(obj) {
   const iv = crypto.getRandomValues(new Uint8Array(12));
   const d = await crypto.subtle.encrypt({ name: "AES-GCM", iv }, CLAVE, new TextEncoder().encode(JSON.stringify(obj)));
@@ -139,31 +267,364 @@ async function descifrar(txt) {
   const p = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(iv) }, CLAVE, b64(d));
   return JSON.parse(new TextDecoder().decode(p));
 }
+async function refrescarDatos() {
+  try { D = await abrirDatos(CLAVE_TXT); guardar("zona_datos_f", D.actualizado || ""); } catch (e) {}
+  pintarMenu(); if (vista !== "chat") mostrar(vista);
+}
 
-function escapar(t) { return t.replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c])); }
-function enlaces(t) { return escapar(t).replace(/https?:\/\/[^\s<]+/g, u => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`); }
+// ---------- menú ----------
+const webs = () => (D.webs || []).slice().sort((a, b) => a.repo.localeCompare(b.repo));
+const infoWeb = r => ((D.informe || {}).por_web || {})[r] || null;
+function pintarMenu() {
+  const pend = (D.pendientes || []).length;
+  const it = (id, ico, nom, extra = "") => `<button class="item ${vista === id || (vista === "chat" && canal === id) ? "on" : ""}" data-ir="${esc(id)}"><span class="ico">${ico}</span><span class="nom">${esc(nom)}</span>${extra}</button>`;
+  const nl = c => noLeidos[c] ? `<span class="badge">${noLeidos[c]}</span>` : "";
+  let h = it("mundo", "🌌", "Mundo Yarvis") + it("centro", "🌍", "Centro de mando") + it("general", "💬", "Hablar con Yarvis", nl("general"));
+  h += `<div class="grupo"><span>Tus webs</span><span>${webs().length}</span></div>`;
+  webs().forEach(w => {
+    const i = infoWeb(w.repo);
+    const dot = i ? `<span class="dot ${i.viva ? "v" : "r"}"></span>` : `<span class="dot"></span>`;
+    h += `<button class="item ${vista === "chat" && canal === w.repo ? "on" : ""}" data-ir="${esc(w.repo)}">${dot}<span class="nom">${esc(bonito(w.repo))}</span>${nl(w.repo)}</button>`;
+  });
+  h += `<div class="grupo"><span>Negocio</span></div>` + it("ideas", "💡", "Ideas y aprobaciones", pend ? `<span class="badge">${pend}</span>` : "") +
+    it("dinero", "💶", "Dinero y ventas") + it("herramientas", "🧰", "Herramientas del mundo") + it("evolucion", "🧬", "Evolución de Yarvis");
+  $("#menu").innerHTML = h;
+  document.querySelectorAll("[data-ir]").forEach(b => b.onclick = () => ir(b.dataset.ir));
+}
+function ir(id) {
+  $("#lado").classList.remove("abierto"); $("#velo").classList.remove("on");
+  if (["mundo", "centro", "ideas", "dinero", "herramientas", "evolucion"].includes(id)) mostrar(id);
+  else abrirCanal(id);
+}
+function mostrar(id) {
+  vista = id;
+  document.querySelectorAll(".vista").forEach(v => v.classList.add("oculto"));
+  $("#v-" + id).classList.remove("oculto");
+  if (id !== "mundo") cancelAnimationFrame(animMundo);
+  const titulos = { mundo: "Mundo Yarvis", centro: "Centro de mando", ideas: "Ideas y aprobaciones", dinero: "Dinero y ventas", herramientas: "Herramientas del mundo", evolucion: "Evolución de Yarvis" };
+  $("#titulo").innerHTML = esc(titulos[id]) + (D.actualizado ? `<small>Datos de ${esc(D.actualizado)}</small>` : "");
+  $("#acciones").innerHTML = `<button data-orden="/estado">📊 Informe ahora</button><button data-orden="/vigia">🛡️ Revisa todo</button>`;
+  enganchar($("#acciones"));
+  ({ mundo: pintarMundo, centro: pintarCentro, ideas: pintarIdeas, dinero: pintarDinero, herramientas: pintarHerramientas, evolucion: pintarEvolucion })[id]();
+  pintarMenu();
+}
+function enganchar(caja) {
+  caja.querySelectorAll("[data-orden]").forEach(b => b.onclick = () => { const c = b.dataset.canal || "general"; abrirCanal(c); mandar({ t: b.dataset.orden }, b.textContent, c); });
+}
 
-function pintar(m, guardarlo = true) {
-  const chat = $("#chat");
-  const v = chat.querySelector(".vacio"); if (v) v.remove();
+// ---------- centro de mando ----------
+const CIUDADES = [["Madrid", 40.4, -3.7, "Europe/Madrid"], ["Albuquerque · sede", 35.08, -106.65, "America/Denver"], ["Nueva York", 40.7, -74, "America/New_York"],
+  ["Londres", 51.5, -0.12, "Europe/London"], ["Dubái", 25.2, 55.27, "Asia/Dubai"], ["Tokio", 35.68, 139.7, "Asia/Tokyo"], ["Sídney", -33.87, 151.2, "Australia/Sydney"],
+  ["São Paulo", -23.55, -46.63, "America/Sao_Paulo"], ["Ciudad de México", 19.43, -99.13, "America/Mexico_City"], ["Singapur", 1.35, 103.8, "Asia/Singapore"]];
+function pintarCentro() {
+  const ft = D.facturado_total || {}, mes = new Date().toISOString().slice(0, 7);
+  const total = Number(ft.total || 0), esteMes = Number((ft.por_mes || {})[mes] || 0);
+  const inf = D.informe || {}; inf.caidas = inf.caidas && inf.caidas.length ? inf.caidas : Object.entries(inf.por_web || {}).filter(x => !x[1].viva).map(x => x[0]); const caidas = inf.caidas.length;
+  const pct = total / 144e9 * 100;
+  const kpi = (t, v, s, cl = "") => `<div class="tarj"><h3>${t}</h3><div class="cifra ${cl}">${v}</div><div class="sub">${s}</div></div>`;
+  const eventos = [];
+  (D.hecho || []).forEach(x => eventos.push([x.fecha, "✅", `${x.repo ? bonito(x.repo) + ": " : ""}${x.resumen}`]));
+  (D.mejora_webs || []).forEach(x => eventos.push([x.fecha, "🚀", `${bonito(x.repo)}: ${x.mejora}`]));
+  (D.mantenimiento || []).forEach(x => eventos.push([x.fecha, "🔧", `${bonito(x.repo)}: ${x.causa}`]));
+  (D.mejoras_yarvis || []).forEach(x => eventos.push([x.fecha, "🧬", `Yarvis aprendió: ${x.descripcion}`]));
+  eventos.sort((a, b) => String(b[0]).localeCompare(String(a[0])));
+  $("#v-centro").innerHTML = `
+  <div class="mundo">
+    <div class="tarj globo"><canvas id="lienzo"></canvas>
+      <div class="txt"><b>COMMUNITY16 · RED MUNDIAL</b><div class="sub">${webs().length} webs conectadas · ${CIUDADES.length} mercados vigilados</div></div>
+      <div class="meta"><div class="sub">Objetivo 144.000.000.000 € · llevamos ${eur(total)} (${pct.toFixed(pct < 0.001 ? 7 : 3)} %)</div><div class="barra"><i style="width:${Math.max(0.6, Math.min(100, pct))}%"></i></div></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:14px;min-width:0">
+      <div class="rejilla" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+        ${kpi("Facturado total", eur(total), `${ft.cobros || 0} cobros en Stripe`, "oro")}
+        ${kpi("Este mes", eur(esteMes), "cobrado en Stripe", "verde")}
+        ${kpi("Visitas 14 días", (inf.visitas || 0).toLocaleString("es-ES"), `en ${inf.webs || webs().length} webs`, "cian")}
+        ${kpi("Webs en línea", `${Math.max(0, webs().length - caidas)}/${webs().length}`, caidas ? "🔴 " + inf.caidas.join(", ") : "Todas abren bien", caidas ? "" : "verde")}
+        ${kpi("Ideas esperando", (D.pendientes || []).length, "tu ✅ las pone en marcha", "oro")}
+        ${kpi("Mejoras hechas", (D.mejora_webs || []).length + (D.hecho || []).length, "en webs y negocios", "cian")}
+      </div>
+    </div>
+  </div>
+  <div class="bloque"><h3>🕐 El mundo ahora</h3><div class="relojes" id="relojes"></div></div>
+  <div class="bloque mundo">
+    <div class="tarj"><h3>⚡ Actividad en directo</h3><div class="feed">${eventos.slice(0, 40).map(e => `<div class="ev"><span>${e[1]}</span><div style="flex:1">${esc(e[2])}</div><span class="q">${esc(String(e[0]).slice(5, 16).replace("T", " "))}</span></div>`).join("") || '<div class="sub">Aquí verás todo lo que Yarvis hace, al momento.</div>'}</div></div>
+    <div class="tarj"><h3>🎯 Órdenes rápidas</h3><div class="botones" id="ordenes">
+      <button data-orden="/estado">📊 Cómo van mis negocios</button><button data-orden="/ideas">💡 Ideas para ganar más</button>
+      <button data-orden="/mejorawebs ya">🚀 Mejora mis webs ya</button><button data-orden="/vigia">🛡️ Revisa todo</button>
+      <button data-orden="/parte">🗞️ Parte semanal</button><button data-orden="/mejora">🧬 Aprende algo nuevo</button>
+      <button data-orden="/cuentas">💶 Cuentas</button><button data-orden="/recordatorios">⏰ Avisos</button></div></div>
+  </div>
+  <div class="bloque"><h3>🌐 Tus webs · pulsa una para hablar de ella</h3><div class="rejilla">${webs().map(w => { const i = infoWeb(w.repo); return `<div class="tarj web" data-ir="${esc(w.repo)}"><div class="n"><span class="dot ${i ? (i.viva ? "v" : "r") : ""}"></span>${esc(bonito(w.repo))}</div><div class="d">${esc(w.descripcion || w.url)}</div><div class="v">${i ? `👀 ${i.visitas} visitas · ${i.personas} personas` : "👀 visitas en el próximo informe"}${noLeidos[w.repo] ? ` · 💬 ${noLeidos[w.repo]}` : ""}</div></div>`; }).join("")}</div></div>`;
+  enganchar($("#v-centro"));
+  $("#v-centro").querySelectorAll(".web").forEach(b => b.onclick = () => ir(b.dataset.ir));
+  relojes(); iniciarGlobo();
+}
+function relojes() {
+  const caja = $("#relojes"); if (!caja) return;
+  caja.innerHTML = CIUDADES.map(c => { const d = new Date(); return `<div class="reloj"><b>${d.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: c[3] })}</b><span>${c[0]}</span></div>`; }).join("");
+}
+setInterval(() => { if (vista === "centro") relojes(); }, 20000);
+
+// Globo holográfico en 3D (sin librerías)
+let animGlobo = null;
+function iniciarGlobo() {
+  const cv = $("#lienzo"); if (!cv) return;
+  cancelAnimationFrame(animGlobo);
+  const ctx = cv.getContext("2d");
+  const puntos = [];
+  for (let lat = -80; lat <= 80; lat += 6) for (let lon = -180; lon < 180; lon += 6 / Math.max(.25, Math.cos(lat * Math.PI / 180))) puntos.push([lat, lon]);
+  const sede = CIUDADES[1];
+  let rot = 0;
+  function proy(lat, lon, R, cx, cy) {
+    const f = lat * Math.PI / 180, l = (lon + rot) * Math.PI / 180, inc = 0.35;
+    let x = Math.cos(f) * Math.sin(l), y = Math.sin(f), z = Math.cos(f) * Math.cos(l);
+    const y2 = y * Math.cos(inc) - z * Math.sin(inc), z2 = y * Math.sin(inc) + z * Math.cos(inc);
+    return [cx + x * R, cy - y2 * R, z2];
+  }
+  function dibujar() {
+    if (!document.body.contains(cv)) return;
+    const dpr = window.devicePixelRatio || 1, w = cv.clientWidth, h = cv.clientHeight;
+    if (cv.width !== w * dpr) { cv.width = w * dpr; cv.height = h * dpr; }
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, w, h);
+    const R = Math.min(w, h) * 0.36, cx = w / 2, cy = h / 2 + 6;
+    const g = ctx.createRadialGradient(cx - R * .3, cy - R * .3, R * .1, cx, cy, R * 1.25);
+    g.addColorStop(0, "#0f3346"); g.addColorStop(.7, "#06131d"); g.addColorStop(1, "#04060b00");
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(cx, cy, R * 1.25, 0, 7); ctx.fill();
+    ctx.strokeStyle = "#35e0ff55"; ctx.lineWidth = 1; ctx.beginPath(); ctx.arc(cx, cy, R, 0, 7); ctx.stroke();
+    for (const [la, lo] of puntos) { const [x, y, z] = proy(la, lo, R, cx, cy); if (z > 0) { ctx.fillStyle = `rgba(53,224,255,${0.12 + z * 0.45})`; ctx.fillRect(x, y, 1.6, 1.6); } }
+    const [sx, sy, sz] = proy(sede[1], sede[2], R, cx, cy);
+    CIUDADES.forEach((c, i) => {
+      const [x, y, z] = proy(c[1], c[2], R, cx, cy);
+      if (i !== 1 && z > 0 && sz > -0.2) {
+        const mx = (x + sx) / 2, my = (y + sy) / 2 - R * 0.35;
+        ctx.strokeStyle = "rgba(226,184,74,.55)"; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(sx, sy); ctx.quadraticCurveTo(mx, my, x, y); ctx.stroke();
+        const t = (Date.now() / 1600 + i * .17) % 1, px = (1 - t) * (1 - t) * sx + 2 * (1 - t) * t * mx + t * t * x, py = (1 - t) * (1 - t) * sy + 2 * (1 - t) * t * my + t * t * y;
+        ctx.fillStyle = "#ffe08a"; ctx.beginPath(); ctx.arc(px, py, 2.2, 0, 7); ctx.fill();
+      }
+      if (z > 0) {
+        ctx.fillStyle = i === 1 ? "#ffe08a" : "#9ff3ff"; ctx.shadowColor = ctx.fillStyle; ctx.shadowBlur = 12;
+        ctx.beginPath(); ctx.arc(x, y, i === 1 ? 4.5 : 3.2, 0, 7); ctx.fill(); ctx.shadowBlur = 0;
+        ctx.font = "11px system-ui"; ctx.fillStyle = "#cfe9f5"; ctx.fillText(c[0], x + 7, y - 6);
+      }
+    });
+    rot += 0.12; animGlobo = requestAnimationFrame(dibujar);
+  }
+  dibujar();
+}
+
+// ---------- mundo digital ----------
+let animMundo = null, estadoMundo = "calma", planetas = [];
+function decir(t) {
+  estadoMundo = "habla"; setTimeout(() => { if (estadoMundo === "habla" && !speechSynthesis.speaking) estadoMundo = "calma"; }, 4000);
+  const el = $("#sel"); if (!el) return;
+  const limpio = String(t); let i = 0; el.innerHTML = "";
+  const paso = Math.max(1, Math.round(limpio.length / 160));
+  clearInterval(decir.t);
+  decir.t = setInterval(() => { i += paso; el.innerHTML = enlaces(limpio.slice(0, i)); if (i >= limpio.length) clearInterval(decir.t); }, 18);
+  $("#mestado").textContent = "Respondiendo";
+}
+async function hablarMundo() {
+  const t = $("#mtexto").value.trim(); if (!t) return;
+  $("#mtexto").value = ""; $("#stu").textContent = "Tú: " + t; $("#sel").textContent = "…";
+  estadoMundo = "piensa"; $("#mestado").textContent = "Pensando con " + ((D.ias || ["Gemini"]).join(" · "));
+  await mandar({ t }, t, "general");
+}
+function pintarMundo() {
+  const cv = $("#esc"); if (!cv) return;
+  cancelAnimationFrame(animMundo);
+  const ctx = cv.getContext("2d");
+  const N = 900, nucleo = [];
+  for (let i = 0; i < N; i++) { const y = 1 - (i / (N - 1)) * 2, r = Math.sqrt(1 - y * y), th = Math.PI * (3 - Math.sqrt(5)) * i; nucleo.push([Math.cos(th) * r, y, Math.sin(th) * r]); }
+  const estrellas = Array.from({ length: 260 }, () => [Math.random(), Math.random(), Math.random() * 1.6 + .2, Math.random()]);
+  const ias = (D.ias && D.ias.length ? D.ias : ["Gemini"]);
+  const ws = webs();
+  let t0 = performance.now(), energia = 0;
+  function frame(now) {
+    if (vista !== "mundo") return;
+    const t = (now - t0) / 1000, dpr = window.devicePixelRatio || 1, w = cv.clientWidth, h = cv.clientHeight;
+    if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(h * dpr)) { cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); }
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const meta = { calma: .15, piensa: .7, habla: 1, escucha: .85 }[estadoMundo] || .15;
+    energia += (meta - energia) * 0.06;
+    const fondo = ctx.createRadialGradient(w / 2, h * .42, 10, w / 2, h * .42, Math.max(w, h) * .8);
+    fondo.addColorStop(0, "#0b1e2c"); fondo.addColorStop(.5, "#050a12"); fondo.addColorStop(1, "#020306");
+    ctx.fillStyle = fondo; ctx.fillRect(0, 0, w, h);
+    for (const e of estrellas) { const x = ((e[0] * w + t * 6 * e[2]) % w), y = e[1] * h; ctx.fillStyle = `rgba(190,235,255,${.25 + .5 * Math.abs(Math.sin(t * .8 + e[3] * 9))})`; ctx.fillRect(x, y, e[2], e[2]); }
+    // suelo holográfico
+    const cx = w / 2, cy = h * .42, R = Math.min(w, h) * (w < 700 ? .2 : .17);
+    ctx.save(); ctx.strokeStyle = "rgba(53,224,255,.10)"; ctx.lineWidth = 1;
+    for (let i = 1; i <= 9; i++) { ctx.beginPath(); ctx.ellipse(cx, h * .86, i * w * .07, i * h * .012, 0, 0, 7); ctx.stroke(); }
+    for (let i = -10; i <= 10; i++) { ctx.beginPath(); ctx.moveTo(cx + i * w * .01, h * .86); ctx.lineTo(cx + i * w * .09, h); ctx.stroke(); }
+    ctx.restore();
+    // haz de luz
+    const haz = ctx.createLinearGradient(0, cy, 0, h * .86); haz.addColorStop(0, `rgba(53,224,255,${.10 + energia * .15})`); haz.addColorStop(1, "rgba(53,224,255,0)");
+    ctx.fillStyle = haz; ctx.beginPath(); ctx.moveTo(cx - R * .5, cy); ctx.lineTo(cx + R * .5, cy); ctx.lineTo(cx + R * 1.4, h * .86); ctx.lineTo(cx - R * 1.4, h * .86); ctx.fill();
+    // órbitas
+    planetas = [];
+    const orb = (rx, ry, items, vel, col, tam, tipo) => {
+      ctx.strokeStyle = col.replace("1)", ".18)"); ctx.beginPath(); ctx.ellipse(cx, cy, rx, ry, 0, 0, 7); ctx.stroke();
+      items.forEach((it, i) => {
+        const a = t * vel + i / items.length * Math.PI * 2, x = cx + Math.cos(a) * rx, y = cy + Math.sin(a) * ry, z = Math.sin(a);
+        const s = tam * (0.75 + 0.35 * (z + 1) / 2);
+        ctx.shadowColor = col; ctx.shadowBlur = 14; ctx.fillStyle = col; ctx.beginPath(); ctx.arc(x, y, s, 0, 7); ctx.fill(); ctx.shadowBlur = 0;
+        ctx.font = (tipo === "web" ? "12px" : "11px") + " system-ui"; ctx.fillStyle = `rgba(234,242,255,${.55 + .45 * (z + 1) / 2})`; ctx.textAlign = "center";
+        ctx.fillText(tipo === "web" ? bonito(it.repo) : it, x, y - s - 6);
+        if (tipo === "web") planetas.push({ x, y, r: s + 10, repo: it.repo });
+      });
+    };
+    orb(R * 1.55, R * .5, ias, .35, "rgba(255,224,138,1)", 5, "ia");
+    orb(Math.min(w * (w < 700 ? .36 : .44), R * 3.1), R * 1.05, ws, .08, "rgba(53,224,255,1)", 7, "web");
+    // núcleo de Yarvis
+    const giro = t * (.25 + energia * .9), puls = 1 + Math.sin(t * (2 + energia * 8)) * .04 * (1 + energia * 3);
+    const halo = ctx.createRadialGradient(cx, cy, R * .2, cx, cy, R * 1.9);
+    halo.addColorStop(0, `rgba(159,243,255,${.25 + energia * .35})`); halo.addColorStop(1, "rgba(53,224,255,0)");
+    ctx.fillStyle = halo; ctx.beginPath(); ctx.arc(cx, cy, R * 1.9, 0, 7); ctx.fill();
+    const cg = Math.cos(giro), sg = Math.sin(giro), inc = .35 + Math.sin(t * .3) * .1;
+    for (const [px, py, pz] of nucleo) {
+      const ruido = 1 + energia * .12 * Math.sin(px * 9 + t * 6) * Math.cos(py * 7 + t * 5);
+      let x = px * cg - pz * sg, z = px * sg + pz * cg, y = py;
+      const y2 = y * Math.cos(inc) - z * Math.sin(inc), z2 = y * Math.sin(inc) + z * Math.cos(inc);
+      const k = R * puls * ruido, a = .25 + .75 * (z2 + 1) / 2;
+      ctx.fillStyle = z2 > .55 && energia > .5 ? `rgba(255,224,138,${a})` : `rgba(159,243,255,${a})`;
+      ctx.fillRect(cx + x * k, cy - y2 * k, 1.8, 1.8);
+    }
+    ctx.strokeStyle = `rgba(226,184,74,${.35 + energia * .4})`; ctx.lineWidth = 1.4;
+    ctx.beginPath(); ctx.ellipse(cx, cy, R * 1.18, R * .32, Math.sin(t * .4) * .2, 0, 7); ctx.stroke();
+    ctx.font = "600 13px system-ui"; ctx.textAlign = "center"; ctx.fillStyle = "#9ff3ff"; ctx.fillText("Y A R V I S", cx, cy + R * 1.35);
+    // ondas de voz
+    if (energia > .3) { for (let i = 0; i < 3; i++) { const rr = R * (1.25 + ((t * .8 + i / 3) % 1) * 1.2); ctx.strokeStyle = `rgba(159,243,255,${(1 - ((t * .8 + i / 3) % 1)) * .35 * energia})`; ctx.beginPath(); ctx.arc(cx, cy, rr, 0, 7); ctx.stroke(); } }
+    animMundo = requestAnimationFrame(frame);
+  }
+  animMundo = requestAnimationFrame(frame);
+  cv.onclick = e => { const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; const p = planetas.find(p => Math.hypot(p.x - x, p.y - y) < p.r); if (p) ir(p.repo); };
+  $("#mestado").textContent = "Núcleo en línea · " + (D.ias || ["Gemini"]).length + " IAs conectadas";
+}
+
+// ---------- ideas ----------
+function pintarIdeas() {
+  const p = D.pendientes || [];
+  const tipo = t => ({ crear_web: "🆕 Web nueva", mejorar_motor: "🧬 Mejora de Yarvis" }[t] || "🔧 Mejora");
+  $("#v-ideas").innerHTML = `<div class="tarj"><h3>💡 Esperando tu respuesta (${p.length})</h3>${p.map(x => `<div class="fila"><div><span class="etq">${tipo(x.tipo)}${x.repo ? " · " + esc(bonito(x.repo)) : ""}</span><div>${esc(x.resumen)}</div></div>${x.id ? `<div class="mini"><button class="si" data-b="si:${esc(x.id)}">✅ Hazlo</button><button class="no" data-b="no:${esc(x.id)}">❌</button></div>` : ""}</div>`).join("") || '<div class="sub">No hay ideas esperando. Pide nuevas con el botón de abajo.</div>'}
+  <div class="botones"><button data-orden="/ideas">💡 Dame ideas nuevas</button><button data-orden="/pendientes">📋 Mándamelas al chat</button></div></div>
+  <div class="tarj bloque"><h3>✅ Hecho últimamente</h3>${(D.hecho || []).map(x => `<div class="fila"><div><span class="etq">${esc(String(x.fecha).slice(0, 10))}${x.repo ? " · " + esc(bonito(x.repo)) : ""}</span><div>${esc(x.resumen)}</div></div></div>`).join("") || '<div class="sub">Aún nada.</div>'}</div>`;
+  enganchar($("#v-ideas"));
+  $("#v-ideas").querySelectorAll("[data-b]").forEach(b => b.onclick = () => { b.parentElement.querySelectorAll("button").forEach(x => x.disabled = true); const si = b.dataset.b.startsWith("si"); abrirCanal("general"); mandar({ b: b.dataset.b }, si ? "✅ Hazlo" : "❌ Descartada", "general"); D.pendientes = (D.pendientes || []).filter(x => "si:" + x.id !== b.dataset.b && "no:" + x.id !== b.dataset.b); pintarMenu(); });
+}
+
+// ---------- dinero ----------
+function pintarDinero() {
+  const ft = D.facturado_total || {}, pm = ft.por_mes || {}, cu = D.cuentas || {};
+  const meses = Object.keys(pm).sort().slice(-12), max = Math.max(1, ...meses.map(m => pm[m]));
+  $("#v-dinero").innerHTML = `<div class="rejilla">
+    <div class="tarj"><h3>Facturado total</h3><div class="cifra oro">${eur(ft.total)}</div><div class="sub">${ft.cobros || 0} cobros · Stripe</div></div>
+    <div class="tarj"><h3>Este mes (Stripe)</h3><div class="cifra verde">${eur(pm[new Date().toISOString().slice(0, 7)] || 0)}</div><div class="sub">actualizado ${esc(String(ft.fecha || "").replace("T", " "))}</div></div>
+    <div class="tarj"><h3>Apuntes del mes</h3><div class="cifra cian">${eur(cu.beneficio ?? 0)}</div><div class="sub">ingresos ${eur(cu.ingresos)} · gastos ${eur(cu.gastos)}</div></div>
+  </div>
+  <div class="tarj bloque"><h3>📈 Ventas por mes</h3>${meses.length ? `<div class="barras">${meses.map(m => `<div><span>${eur(pm[m]).replace(/,00\s?€/, " €")}</span><i style="height:${Math.max(2, pm[m] / max * 100)}%"></i>${m.slice(5)}/${m.slice(2, 4)}</div>`).join("")}</div>` : '<div class="sub">En cuanto haya ventas, aquí verás la gráfica.</div>'}</div>
+  <div class="tarj bloque"><h3>🧾 Últimos apuntes</h3>${(D.apuntes || []).slice(0, 20).map(a => `<div class="fila"><div>${esc(a.concepto || "")}<div class="sub">${esc(String(a.fecha).slice(0, 10))}</div></div><b style="color:${a.clase === "gasto" ? "var(--rojo)" : "var(--verde)"}">${a.clase === "gasto" ? "−" : "+"}${eur(a.importe)}</b></div>`).join("") || '<div class="sub">Dile a Yarvis «he vendido 120 € en…» o «he pagado 15 € de…» y se apunta aquí.</div>'}
+  <div class="botones"><button data-orden="/cuentas">💶 Resumen en el chat</button><a href="https://dashboard.stripe.com/" target="_blank">Abrir Stripe (solo mirar)</a></div></div>`;
+  enganchar($("#v-dinero"));
+}
+
+// ---------- herramientas ----------
+const HERR = {
+  "🤖 Inteligencia artificial": [["Gemini", "gemini.google.com", "Tu cerebro gratis"], ["Claude", "claude.ai", "Construye y programa"], ["NotebookLM", "notebooklm.google.com", "Resume documentos"], ["Perplexity", "perplexity.ai", "Busca con fuentes"], ["Google AI Studio", "aistudio.google.com", "Llaves y pruebas de IA"], ["Hugging Face", "huggingface.co", "Miles de modelos gratis"]],
+  "🔎 Google y posicionamiento": [["Search Console", "search.google.com/search-console", "Cómo te ve Google"], ["Google Analytics", "analytics.google.com", "Visitas reales"], ["Google Trends", "trends.google.es", "Lo que busca el mundo"], ["PageSpeed", "pagespeed.web.dev", "Velocidad de tus webs"], ["Merchant Center", "merchants.google.com", "Productos en Google"], ["Google Business", "business.google.com", "Ficha de empresa"], ["Rich Results Test", "search.google.com/test/rich-results", "Datos para Google"], ["Ubersuggest", "neilpatel.com/ubersuggest", "Palabras clave"]],
+  "📣 Redes y anuncios": [["Meta Business Suite", "business.facebook.com", "Facebook e Instagram"], ["TikTok Studio", "www.tiktok.com/tiktokstudio", "Tus vídeos"], ["YouTube Studio", "studio.youtube.com", "Tu canal"], ["Pinterest Business", "business.pinterest.com", "Pines que venden"], ["Biblioteca de anuncios", "www.facebook.com/ads/library", "Espía a la competencia"], ["TikTok Creative Center", "ads.tiktok.com/business/creativecenter", "Tendencias de TikTok"], ["Threads", "www.threads.net", "Publicaciones"], ["LinkedIn", "www.linkedin.com", "Contactos de negocio"]],
+  "🎨 Diseño y contenido": [["Canva", "www.canva.com", "Diseños y vídeos"], ["Figma", "www.figma.com", "Diseño de pantallas"], ["Remove.bg", "www.remove.bg", "Quitar fondos"], ["Unsplash", "unsplash.com", "Fotos gratis"], ["Pexels", "www.pexels.com", "Fotos y vídeos gratis"], ["CapCut", "www.capcut.com", "Editar vídeos"], ["Photopea", "www.photopea.com", "Photoshop gratis"], ["Coolors", "coolors.co", "Paletas de colores"]],
+  "🛒 Ventas y tiendas": [["Stripe", "dashboard.stripe.com", "Cobros (solo mirar)"], ["AliExpress", "es.aliexpress.com", "Proveedores"], ["CJ Dropshipping", "cjdropshipping.com", "Envíos a cliente"], ["Shopify", "admin.shopify.com", "Tiendas actuales"], ["Amazon Afiliados", "afiliados.amazon.es", "Comisiones"], ["Awin", "ui.awin.com", "Afiliación"]],
+  "🏗️ Tus sistemas": [["GitHub", "github.com/ivanjalda", "Todas tus webs"], ["Cloudflare", "dash.cloudflare.com", "Dominios"], ["Brevo", "app.brevo.com", "Correos diarios"], ["Gmail", "mail.google.com", "Correo"], ["Google Drive", "drive.google.com", "Archivos"], ["Telegram Yarvis", "t.me/ivanjalda_motor_bot", "Yarvis en Telegram"]],
+  "🌍 Datos del mundo": [["Our World in Data", "ourworldindata.org", "Datos de todo el planeta"], ["Banco Mundial", "data.worldbank.org", "Economía por país"], ["Yahoo Finance", "es.finance.yahoo.com", "Bolsa"], ["TradingView", "es.tradingview.com", "Gráficos de mercado"], ["Statista", "es.statista.com", "Estadísticas"], ["Exploding Topics", "explodingtopics.com", "Tendencias que nacen"], ["Similarweb", "www.similarweb.com", "Tráfico de cualquier web"], ["Wayback Machine", "web.archive.org", "Webs del pasado"]],
+  "🧠 Productividad": [["Google Calendar", "calendar.google.com", "Agenda"], ["Traductor", "translate.google.com", "Traducir"], ["DeepL", "www.deepl.com", "Traducción fina"], ["Google Sheets", "sheets.google.com", "Hojas de cálculo"], ["Notion", "www.notion.so", "Notas y proyectos"], ["Trello", "trello.com", "Tareas"]]
+};
+function pintarHerramientas(filtro = "") {
+  const f = filtro.toLowerCase();
+  let h = `<div class="tarj"><h3>🌐 Pregúntale al mundo</h3><div style="display:flex;gap:10px;flex-wrap:wrap"><input class="buscar" id="q" placeholder="Busca una herramienta o pide a Yarvis que investigue en internet…" value="${esc(filtro)}" style="flex:1;min-width:220px"><button class="red" id="qbtn" style="width:auto;border-radius:14px;padding:0 18px;background:linear-gradient(135deg,var(--cian2),var(--cian));color:#032029;font-weight:700">Investigar</button></div><div class="sub" style="margin-top:8px">Yarvis busca en internet y te contesta en el chat. Debajo tienes las mejores herramientas gratis, ordenadas.</div></div>`;
+  for (const [cat, lista] of Object.entries(HERR)) {
+    const l = lista.filter(x => !f || (x[0] + x[2] + cat).toLowerCase().includes(f));
+    if (!l.length) continue;
+    h += `<div class="bloque"><h3>${cat}</h3><div class="herr">${l.map(x => `<a href="https://${x[1]}" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?sz=32&domain=${x[1].split("/")[0]}" width="20" height="20" alt="" loading="lazy"><div>${esc(x[0])}<small>${esc(x[2])}</small></div></a>`).join("")}</div></div>`;
+  }
+  $("#v-herramientas").innerHTML = h;
+  const q = $("#q");
+  q.oninput = () => { const v = q.value; pintarHerramientas(v); const n = $("#q"); n.focus(); n.setSelectionRange(v.length, v.length); };
+  const investigar = () => { const t = $("#q").value.trim(); if (!t) return; abrirCanal("general"); mandar({ t: "Busca en internet y explícame: " + t }, "🌐 Investiga: " + t, "general"); };
+  $("#qbtn").onclick = investigar; q.onkeydown = e => { if (e.key === "Enter") investigar(); };
+}
+
+// ---------- evolución ----------
+function pintarEvolucion() {
+  const lista = (arr, fn, vacio) => arr && arr.length ? arr.map(fn).join("") : `<div class="sub">${vacio}</div>`;
+  $("#v-evolucion").innerHTML = `<div class="rejilla">
+    <div class="tarj"><h3>Habilidades activas</h3><div class="cifra cian">${(D.habilidades || []).length}</div><div class="sub">aprende una nueva cada día a las 13:00</div></div>
+    <div class="tarj"><h3>Mejoras en webs</h3><div class="cifra oro">${(D.mejora_webs || []).length}</div><div class="sub">cada día a las 11:00</div></div>
+    <div class="tarj"><h3>Arreglos automáticos</h3><div class="cifra verde">${(D.mantenimiento || []).length}</div><div class="sub">vigila cada 30 minutos</div></div></div>
+  <div class="botones bloque"><button data-orden="/mejora">🧬 Aprende algo nuevo ya</button><button data-orden="/mejorawebs ya">🚀 Mejora mis webs ya</button><button data-orden="/vigia">🛡️ Revisa todo ya</button><button data-orden="/habilidades">🧠 Lista de habilidades</button></div>
+  <div class="mundo bloque">
+    <div class="tarj"><h3>🚀 Mejoras en tus webs</h3>${lista(D.mejora_webs, x => `<div class="fila"><div><span class="etq">${esc(x.fecha)} · ${esc(bonito(x.repo))}</span><div>${esc(x.mejora)}</div></div></div>`, "La primera ronda llega hoy o mañana a las 11:00.")}</div>
+    <div class="tarj"><h3>🧠 Lo que ha aprendido</h3>${lista(D.habilidades, x => `<div class="fila"><div><span class="etq">${esc(x.nombre)}</span><div>${esc(x.descripcion)}</div></div></div>`, "Su primera habilidad llega a las 13:00.")}</div>
+  </div>
+  <div class="tarj bloque"><h3>🔧 Arreglos que ha hecho solo</h3>${lista(D.mantenimiento, x => `<div class="fila"><div><span class="etq">${esc(String(x.fecha).slice(0, 16).replace("T", " "))} · ${esc(bonito(x.repo))}</span><div>${esc(x.causa)}</div></div></div>`, "Todo funciona: no ha hecho falta arreglar nada.")}</div>`;
+  enganchar($("#v-evolucion"));
+}
+
+// ---------- chat por canales ----------
+function webDe(texto) {
+  const t = " " + String(texto).toLowerCase().replace(/[-_]+/g, " ") + " ";
+  const hits = webs().filter(w => { const n = w.repo.toLowerCase().replace(/[-_]+/g, " "); return n.length > 3 && t.includes(n); });
+  return hits.length === 1 ? hits[0].repo : null;
+}
+function abrirCanal(c) {
+  cancelAnimationFrame(animMundo);
+  canal = c; vista = "chat"; noLeidos[c] = 0;
+  document.querySelectorAll(".vista").forEach(v => v.classList.add("oculto"));
+  $("#v-chat").classList.remove("oculto");
+  const w = webs().find(x => x.repo === c);
+  if (w) {
+    const i = infoWeb(w.repo);
+    $("#titulo").innerHTML = `🌐 ${esc(bonito(w.repo))}<small>${i ? (i.viva ? "🟢 en línea" : "🔴 no abre") + ` · ${i.visitas} visitas en 14 días` : esc(w.url)}</small>`;
+    $("#acciones").innerHTML = `<a href="${esc(w.url)}" target="_blank">👀 Abrir web</a>`;
+    $("#atajos").innerHTML = [["📊 Cómo va", `¿Cómo va mi web ${w.repo}? Dime visitas, estado y qué mejorarías.`], ["🚀 Mejórala", `Mejora la web ${w.repo} para que venda más.`], ["💡 Ideas", `Dame 3 ideas para ganar más dinero con la web ${w.repo}.`], ["🔎 Competencia", `Busca en internet a la competencia de mi web ${w.repo} y dime qué hacen mejor.`], ["📱 Publicación", `Prepara una publicación para redes que lleve visitas a ${w.repo}.`], ["🛡️ Revísala", `Revisa que la web ${w.repo} funcione bien y arregla lo que falle.`]]
+      .map(x => `<button data-t="${esc(x[1])}">${x[0]}</button>`).join("");
+  } else {
+    $("#titulo").innerHTML = "💬 Hablar con Yarvis<small>Todo lo general. Cada web tiene su propio chat en el menú.</small>";
+    $("#acciones").innerHTML = "";
+    $("#atajos").innerHTML = [["📊 Cómo van mis negocios", "/estado"], ["📋 Ideas pendientes", "/pendientes"], ["💡 Ideas nuevas", "/ideas"], ["🛡️ Revisa todo", "/vigia"], ["💶 Cuentas", "/cuentas"], ["🚀 Mejoras webs", "/mejorawebs"], ["🧬 Aprende", "/mejora"], ["🔧 Arreglos", "/mantenimiento"], ["📝 Memoria", "/memoria"], ["❓ Ayuda", "/ayuda"]]
+      .map(x => `<button data-t="${esc(x[1])}">${x[0]}</button>`).join("");
+  }
+  document.querySelectorAll("#atajos button").forEach(b => b.onclick = () => mandar({ t: b.dataset.t }, b.textContent, canal));
+  pintarChat(); pintarMenu();
+}
+function pintarChat() {
+  const chat = $("#chat"); chat.innerHTML = "";
+  const mios = historial.filter(m => (m.c || "general") === canal);
+  if (!mios.length) {
+    const w = webs().find(x => x.repo === canal);
+    chat.innerHTML = w ? `<div class="vacio"><b>Chat de ${esc(bonito(w.repo))}</b><br>Aquí solo hablamos de esta web. Lo que Yarvis haga en ella también aparecerá aquí.<br>Usa los botones de abajo o escríbeme.</div>`
+      : '<div class="vacio"><b>Hola, soy Yarvis.</b><br>Escríbeme o pulsa 🎤 y háblame. Te respondo aquí y también en Telegram.<br>Cada web tiene su propio chat en el menú de la izquierda.</div>';
+  }
+  mios.forEach(m => burbuja(m));
+}
+function burbuja(m) {
+  const chat = $("#chat"); const v = chat.querySelector(".vacio"); if (v) v.remove();
   const div = document.createElement("div");
   div.className = "msg " + (m.de === "yo" ? "yo" : "yarvis");
-  div.innerHTML = enlaces(m.t || "") + `<div class="hora">${m.f || ""}</div>`;
+  div.innerHTML = enlaces(m.t || "") + `<div class="hora">${esc(m.f || "")}</div>`;
   if (m.b && m.b.length) {
     const caja = document.createElement("div"); caja.className = "botones";
     m.b.flat().forEach(b => {
       if (b.u) { const a = document.createElement("a"); a.href = b.u; a.target = "_blank"; a.textContent = b.t; caja.appendChild(a); }
-      else if (b.d) {
-        const bt = document.createElement("button"); bt.textContent = b.t;
-        bt.onclick = async () => { caja.querySelectorAll("button").forEach(x => x.disabled = true); await mandar({ b: b.d }, "👉 " + b.t); };
-        caja.appendChild(bt);
-      }
+      else if (b.d) { const bt = document.createElement("button"); bt.textContent = b.t; bt.onclick = async () => { caja.querySelectorAll("button").forEach(x => x.disabled = true); await mandar({ b: b.d }, "👉 " + b.t, m.c || canal); }; caja.appendChild(bt); }
     });
     div.appendChild(caja);
   }
-  chat.appendChild(div);
-  chat.scrollTop = chat.scrollHeight;
-  if (guardarlo) { historial.push(m); historial = historial.slice(-250); guardar("zona_historial", JSON.stringify(historial)); }
+  chat.appendChild(div); chat.scrollTop = chat.scrollHeight;
+}
+function anotar(m) {
+  historial.push(m); historial = historial.slice(-600); guardar("zona_historial", JSON.stringify(historial));
+  if (vista === "mundo" && (m.c || "general") === "general") { if (m.de !== "yo") decir(m.t); }
+  else if (vista === "chat" && canal === (m.c || "general")) burbuja(m);
+  else if (m.de !== "yo") { noLeidos[m.c || "general"] = (noLeidos[m.c || "general"] || 0) + 1; pintarMenu(); }
 }
 
 function hablar(t) {
@@ -172,7 +633,7 @@ function hablar(t) {
   const u = new SpeechSynthesisUtterance(limpio); u.lang = "es-ES"; u.rate = 1.03;
   const vs = speechSynthesis.getVoices().filter(x => x.lang && x.lang.startsWith("es"));
   if (vs.length) u.voice = vs.find(x => /es-ES/i.test(x.lang)) || vs[0];
-  u.onstart = () => $("#orbe").classList.add("habla"); u.onend = () => $("#orbe").classList.remove("habla");
+  u.onstart = () => { $("#orbe").classList.add("habla"); estadoMundo = "habla"; }; u.onend = () => { $("#orbe").classList.remove("habla"); estadoMundo = "calma"; };
   speechSynthesis.speak(u);
 }
 
@@ -184,11 +645,13 @@ async function recibir(ev) {
   const g = trozos[d.i] || (trozos[d.i] = { partes: [], N: d.N });
   g.partes[d.n] = d.t; if (d.b) g.b = d.b;
   if (g.partes.filter(x => x !== undefined).length === d.N) {
-    const m = { de: "yarvis", t: g.partes.join(""), b: g.b, f: d.f };
-    delete trozos[d.i]; pintar(m); hablar(m.t);
+    const texto = g.partes.join(""); delete trozos[d.i];
+    let c = webDe(texto);
+    if (!c && esperando && Date.now() - esperando.t < 20 * 60000) c = esperando.c;
+    const m = { de: "yarvis", t: texto, b: g.b, f: d.f, c: c || "general" };
+    anotar(m); if ((vista === "chat" && canal === m.c) || (vista === "mundo" && m.c === "general")) hablar(m.t);
   }
 }
-
 function conectar() {
   if (fuente) fuente.close();
   const desde = leer("zona_ultimo") || "12h";
@@ -197,65 +660,71 @@ function conectar() {
   fuente.onerror = () => { $("#punto").classList.remove("on"); $("#estadoTxt").textContent = "Reconectando…"; };
   fuente.onmessage = recibir;
 }
-
-async function mandar(obj, mostrar) {
+async function mandar(obj, mostrarTxt, c = "general") {
   const ahora = new Date().toLocaleString("es-ES", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }).replace(",", "");
-  pintar({ de: "yo", t: mostrar, f: ahora });
+  esperando = { c, t: Date.now() };
+  anotar({ de: "yo", t: mostrarTxt, f: ahora, c });
+  const w = webs().find(x => x.repo === c);
+  if (w && obj.t && !obj.t.startsWith("/") && !obj.t.toLowerCase().includes(w.repo.toLowerCase())) obj = { ...obj, t: `Sobre mi web «${w.repo}» (${w.url}): ${obj.t}` };
   try {
     const r = await fetch(NTFY + ENTRADA, { method: "POST", body: await cifrar(obj) });
     if (!r.ok) throw new Error(r.status);
-  } catch (e) { pintar({ de: "yarvis", t: "⚠️ No he podido recibirlo. Revisa la conexión y vuelve a enviarlo.", f: "" }, false); }
+  } catch (e) { burbuja({ de: "yarvis", t: "⚠️ No ha llegado. Revisa la conexión y vuelve a enviarlo.", f: "" }); }
 }
-
 async function enviarTexto() {
   const t = $("#texto").value.trim(); if (!t) return;
   $("#texto").value = ""; ajustar();
-  await mandar({ t }, t);
+  await mandar({ t }, t, canal);
 }
 function ajustar() { const x = $("#texto"); x.style.height = "auto"; x.style.height = Math.min(x.scrollHeight, 140) + "px"; }
 
 async function entrar(clave) {
   $("#aviso").textContent = "Abriendo…";
   try {
-    await comprobarClave(clave);
+    D = await abrirDatos(clave);
+    CLAVE_TXT = clave;
     await prepararClave(clave);
     guardar("panel_clave", clave);
     $("#entrada").classList.add("oculto");
     try { historial = JSON.parse(leer("zona_historial") || "[]"); } catch (e) { historial = []; }
-    if (historial.length) historial.forEach(m => pintar(m, false));
-    else $("#chat").innerHTML = '<div class="vacio"><b>Hola, soy Yarvis.</b><br>Escríbeme o pulsa 🎤 y háblame. Te respondo aquí y también en Telegram.<br>Usa los botones de abajo para lo más habitual.</div>';
-    conectar();
+    historial.forEach(m => { if (!m.c) m.c = m.de === "yarvis" ? (webDe(m.t) || "general") : "general"; });
+    conectar(); mostrar("mundo");
+    setInterval(refrescarDatos, 5 * 60000);
   } catch (e) {
     $("#aviso").textContent = "La contraseña no es correcta. Es la misma de tu panel.";
   }
 }
 
-// Micrófono (dictado gratuito del propio móvil u ordenador)
+// micrófono
 const Reco = window.SpeechRecognition || window.webkitSpeechRecognition;
 let reco = null, grabando = false;
-$("#mic").onclick = () => {
-  if (!Reco) { pintar({ de: "yarvis", t: "Este navegador no permite dictar. Abre esta página con Chrome.", f: "" }, false); return; }
+function dictar(boton, caja, alTerminar) {
+  if (!Reco) { alert("Este navegador no permite dictar. Abre esta página con Chrome."); return; }
   if (grabando) { reco.stop(); return; }
   reco = new Reco(); reco.lang = "es-ES"; reco.interimResults = true; reco.continuous = false;
-  let final = "";
-  reco.onstart = () => { grabando = true; $("#mic").classList.add("grabando"); $("#texto").placeholder = "Te escucho…"; };
-  reco.onresult = e => { let t = ""; for (const r of e.results) t += r[0].transcript; final = t; $("#texto").value = t; ajustar(); };
-  reco.onend = () => { grabando = false; $("#mic").classList.remove("grabando"); $("#texto").placeholder = "Escríbeme o pulsa el micrófono…"; if (final.trim()) enviarTexto(); };
+  let final = ""; const ph = caja.placeholder;
+  reco.onstart = () => { grabando = true; boton.classList.add("grabando"); caja.placeholder = "Te escucho…"; if (vista === "mundo") { estadoMundo = "escucha"; $("#mestado").textContent = "Escuchando"; } };
+  reco.onresult = e => { let t = ""; for (const r of e.results) t += r[0].transcript; final = t; caja.value = t; if (caja === $("#texto")) ajustar(); };
+  reco.onend = () => { grabando = false; boton.classList.remove("grabando"); caja.placeholder = ph; if (estadoMundo === "escucha") estadoMundo = "calma"; if (final.trim()) alTerminar(); };
   reco.onerror = () => {};
   reco.start();
-};
-
+}
+$("#mic").onclick = () => dictar($("#mic"), $("#texto"), enviarTexto);
+$("#mmic").onclick = () => dictar($("#mmic"), $("#mtexto"), hablarMundo);
+$("#menviar").onclick = hablarMundo;
+$("#mtexto").addEventListener("keydown", e => { if (e.key === "Enter") hablarMundo(); });
 $("#botonVoz").onclick = () => {
   voz = !voz; guardar("zona_voz", voz ? "1" : "0");
-  $("#botonVoz").textContent = voz ? "🔊" : "🔇"; $("#botonVoz").classList.toggle("activo", voz);
+  $("#botonVoz").textContent = voz ? "🔊" : "🔇"; $("#botonVoz").classList.toggle("on", voz);
   if (voz) hablar("Te hablaré en voz alta.");
 };
-if (leer("zona_voz") === "1") { voz = true; $("#botonVoz").textContent = "🔊"; $("#botonVoz").classList.add("activo"); }
-
+if (leer("zona_voz") === "1") { voz = true; $("#botonVoz").textContent = "🔊"; $("#botonVoz").classList.add("on"); }
+$("#botonDatos").onclick = () => { refrescarDatos(); };
+$("#hamb").onclick = () => { $("#lado").classList.add("abierto"); $("#velo").classList.add("on"); };
+$("#velo").onclick = () => { $("#lado").classList.remove("abierto"); $("#velo").classList.remove("on"); };
 $("#enviar").onclick = enviarTexto;
 $("#texto").addEventListener("input", ajustar);
 $("#texto").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); enviarTexto(); } });
-document.querySelectorAll("#atajos button").forEach(b => b.onclick = () => mandar({ t: b.dataset.t }, b.textContent));
 $("#botonEntrar").onclick = () => entrar($("#clave").value);
 $("#clave").addEventListener("keydown", e => { if (e.key === "Enter") entrar($("#clave").value); });
 document.addEventListener("visibilitychange", () => { if (!document.hidden && SALIDA && (!fuente || fuente.readyState === 2)) conectar(); });

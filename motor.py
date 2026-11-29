@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-YARVIS  (versión 8 - Community16 LLC)
+YARVIS  (versión 9 - Community16 LLC)
 - Zona Yarvis: su propia app web (ivanjalda.github.io/YARVIS) para hablarle por escrito o con voz.
 - Motor de mantenimiento: detecta fallos y los arregla solo (con vuelta atrás si no funciona).
 - Motor de mejora diaria: cada día aprende una habilidad nueva, probada antes de activarla.
@@ -43,7 +43,7 @@ GH_TOKEN = os.environ.get("GH_TOKEN", "").strip()
 PANEL_CLAVE = os.environ.get("PANEL_CLAVE", "").strip()
 STRIPE_KEY = os.environ.get("STRIPE_KEY", "").strip()
 MOTOR_REPO = os.environ.get("GITHUB_REPOSITORY", "")
-NOMBRE_MEMORIA = "motor-memoria"
+NOMBRE_MEMORIA = "memoria-yarvis"   # antes se llamaba "motor-memoria"
 NOMBRE_PANEL = "mi-panel"
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -182,6 +182,9 @@ def memoria():
     repo = f"{dueno()}/{NOMBRE_MEMORIA}"
     s, _ = gh("GET", f"/repos/{repo}")
     if s == 404:
+        antiguo = f"{dueno()}/motor-memoria"
+        if gh("GET", f"/repos/{antiguo}")[0] == 200:
+            return antiguo
         gh("POST", "/user/repos", {"name": NOMBRE_MEMORIA, "private": True, "auto_init": True,
                                    "description": "Memoria privada del motor"})
         time.sleep(4)
@@ -264,6 +267,58 @@ def lista_modelos():
     return vistos
 
 
+# ---------------------------------------------------------------- RED DE IAs GRATIS
+# Cada una se activa sola en cuanto su llave gratuita está guardada en GitHub.
+OTRAS_IAS = [
+    ("Groq", "GROQ_API_KEY", "https://api.groq.com/openai/v1/chat/completions", "llama-3.3-70b-versatile"),
+    ("Cerebras", "CEREBRAS_API_KEY", "https://api.cerebras.ai/v1/chat/completions", "llama-3.3-70b"),
+    ("OpenRouter", "OPENROUTER_API_KEY", "https://openrouter.ai/api/v1/chat/completions", "deepseek/deepseek-chat-v3-0324:free"),
+    ("Mistral", "MISTRAL_API_KEY", "https://api.mistral.ai/v1/chat/completions", "mistral-small-latest"),
+    ("Hugging Face", "HF_TOKEN", "https://router.huggingface.co/v1/chat/completions", "meta-llama/Llama-3.3-70B-Instruct"),
+]
+_IAS_CAIDAS = {}
+
+
+def ias_activas():
+    return ["Gemini"] + [n for n, k, _, _ in OTRAS_IAS if os.environ.get(k, "").strip()]
+
+
+def otras_ias(texto, solo_json=False):
+    """Si Gemini está saturado, pregunta a las demás IAs gratis conectadas."""
+    pedido = texto + ("\n\nResponde SOLO con JSON válido, sin texto alrededor." if solo_json else "")
+    for nombre, clave, url, modelo in OTRAS_IAS:
+        llave = os.environ.get(clave, "").strip()
+        if not llave or time.time() < _IAS_CAIDAS.get(nombre, 0):
+            continue
+        datos = {"model": modelo, "messages": [{"role": "user", "content": pedido[:120000]}], "temperature": 0.7}
+        if solo_json and nombre in ("Groq", "Mistral", "Cerebras"):
+            datos["response_format"] = {"type": "json_object"}
+        try:
+            s, d = http("POST", url, datos, {"Authorization": "Bearer " + llave}, espera=180)
+        except Exception as e:
+            s, d = 0, str(e)
+        if s == 200:
+            try:
+                r = d["choices"][0]["message"]["content"] or ""
+            except Exception:
+                r = ""
+            if r.strip():
+                print("Respondió:", nombre)
+                return r
+        print("Aviso de", nombre, s, str(d)[:150])
+        _IAS_CAIDAS[nombre] = time.time() + (3600 if s in (401, 403) else 300)
+    return None
+
+
+def ver_ias():
+    filas = []
+    for n, k, _, _ in [("Gemini", "GEMINI_API_KEY", "", "")] + OTRAS_IAS:
+        filas.append(("🟢 " if os.environ.get(k, "").strip() else "⚪ ") + n)
+    return ("🧠 MI RED DE INTELIGENCIAS (todas gratis)\n\n" + "\n".join(filas) +
+            "\n\nLas 🟢 están conectadas. Si una se satura, contesto con la siguiente."
+            "\nPara conectar una ⚪ basta crear su llave gratis y guardarla en GitHub con su nombre.")
+
+
 def gemini(texto, solo_json=False, rondas=3, extra=None, herramientas=None):
     """Prueba varios modelos gratis de Gemini (cada uno tiene su propio cupo diario)."""
     global _MODELO, _BUSCADO
@@ -294,6 +349,10 @@ def gemini(texto, solo_json=False, rondas=3, extra=None, herramientas=None):
                 if not _BUSCADO:
                     _BUSCADO = True
                     _MODELO = buscar_modelo()
+        if not extra and not herramientas:
+            r = otras_ias(texto, solo_json)
+            if r:
+                return r
         time.sleep(30 * (ronda + 1))
     raise Ocupado("Gemini está saturado ahora mismo.")
 
@@ -1586,7 +1645,7 @@ def web_viva(url):
 def informe(est):
     """Cómo están todas tus webs y tiendas, sus visitas y lo que has facturado."""
     leer_stripe(est)
-    filas, visitas_total, caidas = [], 0, []
+    filas, visitas_total, caidas, por_web = [], 0, [], {}
     for w in mis_webs():
         repo = f"{dueno()}/{w['repo']}"
         s, t = gh("GET", f"/repos/{repo}/traffic/views")
@@ -1603,6 +1662,7 @@ def informe(est):
         if not viva:
             caidas.append(w["repo"])
         visitas_total += vistas
+        por_web[w["repo"]] = {"visitas": vistas, "personas": personas, "viva": viva, "origen": origen}
         filas.append((vistas, f"{'🟢' if viva else '🔴'} {w['repo']} — {vistas} visitas ({personas} personas)"
                               + (f" · llegan de {origen}" if origen else "")
                               + (f" · último cambio {cambio}" if cambio else "")))
@@ -1621,7 +1681,7 @@ def informe(est):
              + (f"🔴 No abren ahora: {', '.join(caidas)}\n" if caidas else "✅ Todas las webs abren bien\n")
              + "\n" + "\n".join(f for _, f in filas))
     est["informe"] = {"fecha": ahora().isoformat()[:16], "visitas": visitas_total, "caidas": caidas,
-                      "webs": len(filas)}
+                      "webs": len(filas), "por_web": por_web}
     return texto
 
 
@@ -1739,9 +1799,9 @@ def publicar_panel(est):
         datos = {
             "bot": bot,
             "webs": mis_webs(),
-            "pendientes": [{"tipo": p.get("tipo"), "repo": p.get("repo") or p.get("nombre_repo", ""),
+            "pendientes": [{"id": pid, "tipo": p.get("tipo"), "repo": p.get("repo") or p.get("nombre_repo", ""),
                             "resumen": p.get("resumen", ""), "fecha": p.get("fecha", "")}
-                           for p in est["pendientes"].values()],
+                           for pid, p in est["pendientes"].items()],
             "hecho": est["hecho"][-30:][::-1],
             "cuentas": resumen_mes(est),
             "apuntes": [a for a in est["apuntes"] if a["fecha"][:7] == mes][-50:][::-1],
@@ -1754,6 +1814,10 @@ def publicar_panel(est):
             "recordatorios": est.get("recordatorios", []),
             "mejoras_yarvis": est.get("mejoras_yarvis", [])[-20:][::-1],
             "mantenimiento": est.get("mantenimiento", {}).get("historial", [])[-20:][::-1],
+            "mejora_webs": est.get("mejora_webs", {}).get("historial", [])[-40:][::-1],
+            "ias": ias_activas(),
+            "habilidades": [{"nombre": n, "descripcion": h["info"].get("descripcion", "")}
+                            for n, h in HABILIDADES.items()],
         }
         texto = json.dumps(datos, ensure_ascii=False, sort_keys=True)
         huella = hashlib.sha256(texto.encode()).hexdigest()
@@ -1804,6 +1868,7 @@ Háblame normal, escribiendo o con notas de voz, por ejemplo:
 • Cada mañana: informe, ideas y lo que he aprendido
 • Cada domingo a las 21:00: parte semanal
 • Busco en internet cuando hace falta información actual
+/ias – las inteligencias artificiales gratis que uso
 /mejorawebs – lo que he mejorado en tus webs (ya = ahora, off/on = pausar)
 /deshacer – quito el último cambio
 /reiniciar – aplico al momento mis mejoras
@@ -2059,6 +2124,8 @@ def procesar_texto(est, texto):
         enviar(ver_habilidades(est))
     elif orden == "/mejora":
         en_cola(est, "🧬 Diseñando y probando una habilidad nueva… (2-4 minutos)", mejora_diaria, est)
+    elif orden == "/ias":
+        enviar(ver_ias())
     elif orden == "/mejorawebs":
         r = resto.strip().lower()
         if r in ("off", "pausa", "apagar"):
