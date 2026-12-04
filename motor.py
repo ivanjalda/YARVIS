@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-YARVIS  (versión 9 - Community16 LLC)
+YARVIS  (versión 10 - Community16 LLC)
 - Zona Yarvis: su propia app web (ivanjalda.github.io/YARVIS) para hablarle por escrito o con voz.
 - Motor de mantenimiento: detecta fallos y los arregla solo (con vuelta atrás si no funciona).
 - Motor de mejora diaria: cada día aprende una habilidad nueva, probada antes de activarla.
@@ -114,9 +114,30 @@ def repo_completo(nombre):
 
 def leer(repo, ruta):
     s, d = gh("GET", f"/repos/{repo}/contents/{urllib.parse.quote(ruta)}")
-    if s != 200 or isinstance(d, list) or not d.get("content"):
+    if s != 200 or isinstance(d, list) or not d.get("sha"):
         return None, None
-    return base64.b64decode(d["content"]).decode("utf-8", "replace"), d["sha"]
+    if not d.get("content") and d.get("size", 0) > 0:
+        # Más de 1 MB: GitHub no lo da por esta vía, se lee por su "blob" (hasta 100 MB).
+        txt = leer_blob(repo, d["sha"])
+        return (txt, d["sha"]) if txt is not None else (None, d["sha"])
+    return base64.b64decode(d.get("content") or "").decode("utf-8", "replace"), d["sha"]
+
+
+def leer_blob(repo, sha):
+    """Lee una versión concreta de un archivo guardada en el historial de GitHub."""
+    s, d = gh("GET", f"/repos/{repo}/git/blobs/{sha}")
+    if s != 200 or not isinstance(d, dict) or "content" not in d:
+        return None
+    return base64.b64decode(d["content"]).decode("utf-8", "replace")
+
+
+def copia_de(c):
+    """Recupera el contenido de una copia de seguridad (antigua: el texto; nueva: su huella en GitHub)."""
+    if c.get("contenido") is not None:
+        return c["contenido"]
+    if c.get("blob"):
+        return leer_blob(c["repo"], c["blob"])
+    return None
 
 
 def escribir(repo, ruta, contenido, mensaje):
@@ -192,7 +213,19 @@ def memoria():
 
 
 def cargar_estado():
-    txt, _ = leer(memoria(), "estado.json")
+    repo = memoria()
+    txt, sha = None, None
+    for intento in range(4):
+        txt, sha = leer(repo, "estado.json")
+        if txt or not sha:
+            break
+        time.sleep(10 * (intento + 1))
+    if sha and not txt:
+        # La memoria existe pero no se ha podido leer: mejor parar que empezar sin recuerdos.
+        print("No se pudo leer la memoria: turno cancelado para no perder nada.")
+        enviar("🩺 No he podido leer mi memoria y, para no perder nada, no arranco este turno. "
+               "Vuelvo a intentarlo yo solo en menos de una hora.")
+        sys.exit(0)
     est = json.loads(txt) if txt else {}
     for clave, valor in (("offset", 0), ("pendientes", {}), ("deshacer", []), ("charla", []),
                          ("hecho", []), ("apuntes", []), ("objetivo", 0), ("bienestar", []),
@@ -200,9 +233,27 @@ def cargar_estado():
                          ("aprendizaje_diario", []), ("estrategias_guerrilla", []), ("memoria", []),
                          ("recordatorios", []), ("vigia", {}), ("mantenimiento", {}), ("errores", []),
                          ("mejoras_yarvis", []), ("hab_datos", {}), ("hab_off", []),
-                         ("mejora_webs", {})):
+                         ("mejora_webs", {}), ("salud", {})):
         est.setdefault(clave, valor)
+    aligerar_copias(est)
     return est, (txt or "")
+
+
+def huella(texto):
+    """La huella con la que GitHub guarda un archivo (permite recuperarlo luego de su historial)."""
+    b = texto.encode("utf-8")
+    return hashlib.sha1(b"blob %d\0" % len(b) + b).hexdigest()
+
+
+def aligerar_copias(est):
+    """Las copias antiguas guardaban el archivo entero; ahora basta con su huella en GitHub."""
+    listas = list(est.get("deshacer", [])) + list(est.get("mejora_webs", {}).get("copias", {}).values())
+    for c in listas:
+        if isinstance(c, dict) and isinstance(c.get("contenido"), str):
+            c["blob"] = huella(c.pop("contenido"))
+    for a in est.get("mantenimiento", {}).get("arreglos", {}).values():
+        if isinstance(a, dict) and isinstance(a.get("backup"), str):
+            a["blob"] = huella(a.pop("backup"))
 
 
 def guardar_estado(est, original):
@@ -223,12 +274,50 @@ def guardar_estado(est, original):
     mw = est.get("mejora_webs", {})
     mw["historial"] = mw.get("historial", [])[-120:]
     copias = mw.get("copias", {})
-    for k in list(copias)[:-12]:
+    for k in list(copias)[:-30]:
         copias.pop(k, None)
-    nuevo = json.dumps(est, ensure_ascii=False, indent=1)
-    if nuevo != original:
+    aligerar_copias(est)
+    nuevo = json.dumps(est, ensure_ascii=False, separators=(",", ":"))
+    if len(nuevo) > LIMITE_MEMORIA:
+        nuevo = recortar_memoria(est)
+    if nuevo == original:
+        return nuevo
+    sa = est.setdefault("salud", {})
+    try:
         escribir(memoria(), "estado.json", nuevo, "memoria")
+    except Exception as e:
+        sa["fallos_guardar"] = sa.get("fallos_guardar", 0) + 1
+        if time.time() - sa.get("aviso_guardar", 0) > 3600:
+            sa["aviso_guardar"] = time.time()
+            enviar(f"🩺 No he podido guardar mi memoria ({str(e)[:120]}). Lo reintento solo; "
+                   "si sigue, te aviso otra vez dentro de una hora.")
+        return original
+    sa["fallos_guardar"] = 0
+    sa["tam_memoria"] = len(nuevo)
     return nuevo
+
+
+LIMITE_MEMORIA = 600_000   # muy por debajo del límite de 1 MB de GitHub
+
+
+def recortar_memoria(est):
+    """Si la memoria crece demasiado, quita primero lo más viejo y prescindible."""
+    for clave, deja in (("deshacer", 3), ("charla", 8), ("aprendizaje_diario", 15),
+                        ("estrategias_guerrilla", 10), ("pendientes", 25), ("hecho", 30),
+                        ("errores", 20), ("deshacer", 1), ("pendientes", 15)):
+        v = est.get(clave)
+        if isinstance(v, list):
+            est[clave] = v[-deja:]
+        elif isinstance(v, dict):
+            est[clave] = dict(list(v.items())[-deja:])
+        nuevo = json.dumps(est, ensure_ascii=False, separators=(",", ":"))
+        if len(nuevo) <= LIMITE_MEMORIA:
+            break
+    sa = est.setdefault("salud", {})
+    if time.time() - sa.get("aviso_tam", 0) > 86400:
+        sa["aviso_tam"] = time.time()
+        enviar("🩺 Mi memoria estaba creciendo mucho y la he ordenado yo solo (he quitado lo más antiguo). Todo sigue bien.")
+    return json.dumps(est, ensure_ascii=False, separators=(",", ":"))
 
 
 # ---------------------------------------------------------------- Gemini
@@ -680,6 +769,47 @@ def relanzar_proceso(repo, run):
     return s == 204
 
 
+# ================================================================ SALUD DE YARVIS
+def revisar_salud(est, avisar=True):
+    """Yarvis se vigila a sí mismo: memoria, guardado y sus propios turnos."""
+    sa = est.setdefault("salud", {})
+    sa["revisada"] = time.time()
+    turnos = []
+    if MOTOR_REPO:
+        s, d = gh("GET", f"/repos/{MOTOR_REPO}/actions/workflows/motor.yml/runs?per_page=8")
+        if s == 200:
+            yo = os.environ.get("GITHUB_RUN_ID", "")
+            turnos = [r for r in d.get("workflow_runs", [])
+                      if str(r.get("id")) != yo and r.get("status") == "completed"
+                      and r.get("conclusion") in ("success", "failure")]
+    seguidos = 0
+    for r in turnos:
+        if r["conclusion"] != "failure":
+            break
+        seguidos += 1
+    sa["turnos_fallidos"] = seguidos
+    if turnos and avisar and turnos[0]["conclusion"] == "failure" and sa.get("fallo_avisado") != turnos[0]["id"]:
+        sa["fallo_avisado"] = turnos[0]["id"]
+        enviar(f"🩺 Mi turno anterior terminó con un error ({seguidos} seguido(s)). "
+               "Ya estoy en marcha otra vez y lo estoy vigilando. Escribe /salud para ver mi estado.")
+    return sa
+
+
+def ver_salud(est):
+    sa = revisar_salud(est, avisar=False)
+    tam = sa.get("tam_memoria") or len(json.dumps(est, ensure_ascii=False, separators=(",", ":")))
+    hace = (datetime.now() - timedelta(hours=24)).isoformat()[:16]
+    err = [e for e in est.get("errores", []) if e.get("fecha", "") >= hace]
+    bien = "🟢" if not sa.get("fallos_guardar") and sa.get("turnos_fallidos", 0) == 0 else "🟡"
+    return (f"🩺 MI SALUD {bien}\n\n"
+            f"🧠 Memoria: {tam / 1000:.0f} KB de {LIMITE_MEMORIA // 1000} KB permitidos\n"
+            f"💾 Guardado: {'funciona' if not sa.get('fallos_guardar') else str(sa['fallos_guardar']) + ' intento(s) fallido(s), reintentando'}\n"
+            f"🔁 Turnos seguidos con error: {sa.get('turnos_fallidos', 0)}\n"
+            f"⚠️ Avisos internos en 24 h: {len(err)}\n"
+            f"🤖 IAs conectadas: {', '.join(ias_activas())}\n"
+            f"📋 Ideas esperando respuesta: {len(est.get('pendientes', {}))}")
+
+
 def registrar_error(est, texto):
     est.setdefault("errores", []).append({"fecha": ahora().isoformat()[:16], "texto": str(texto)[:400]})
 
@@ -695,8 +825,12 @@ def reparar_fallo(est, nombre, run):
     if reg.get("dia") != hoy():
         reg = {"dia": hoy(), "n": 0}
     previo = arreglos.pop(clave, None)
-    if previo and previo.get("backup") is not None:
-        escribir(repo, previo["archivo"], previo["backup"], "Mantenimiento de Yarvis: vuelvo atrás un arreglo")
+    atras = None
+    if previo:
+        atras = previo.get("backup") if isinstance(previo.get("backup"), str) else (
+            leer_blob(repo, previo["blob"]) if previo.get("blob") else None)
+    if atras is not None:
+        escribir(repo, previo["archivo"], atras, "Mantenimiento de Yarvis: vuelvo atrás un arreglo")
         enviar(f"↩️ Mi arreglo anterior en {nombre} no funcionó y lo he deshecho. Pruebo otra solución.")
     if reg["n"] >= 2:
         return (f"🔧 {nombre}: «{run.get('name', '')}» sigue fallando tras 2 intentos hoy. "
@@ -746,7 +880,7 @@ Diagnostica. Devuelve SOLO un JSON con:
         return f"🔎 {nombre}: {causa}\n👉 Lo que hace falta: {solucion}"
     if MOTOR_REPO and repo == MOTOR_REPO and archivo == "motor.py":
         return f"🔎 Fallo en mi propio código: {causa}. Para tocar mi cerebro te pido permiso: dime «mejórate: {solucion[:200]}»."
-    viejo, _ = leer(repo, archivo)
+    viejo, sha_viejo = leer(repo, archivo)
     if viejo is None or len(viejo) > 150000:
         return f"🔎 {nombre}: {causa}\n👉 Solución: {solucion}"
     pedido2 = f"""Eres el ingeniero de mantenimiento. Arregla este archivo para que el proceso deje de fallar.
@@ -771,8 +905,8 @@ Cambia lo mínimo imprescindible y no toques claves ni secretos."""
         escribir(repo, archivo, nuevo, f"Mantenimiento automático de Yarvis: {causa[:60]}")
     except Exception as e:
         return f"🔎 {nombre}: {causa}. No he podido guardar el arreglo ({str(e)[:120]})."
-    arreglos[clave] = {"t": time.time(), "archivo": archivo, "backup": viejo}
-    est["deshacer"].append({"repo": repo, "archivo": archivo, "contenido": viejo})
+    arreglos[clave] = {"t": time.time(), "archivo": archivo, "blob": sha_viejo}
+    est["deshacer"].append({"repo": repo, "archivo": archivo, "blob": sha_viejo})
     est["mantenimiento"].setdefault("historial", []).append(
         {"fecha": ahora().isoformat()[:16], "repo": nombre, "archivo": archivo, "causa": causa[:200]})
     est["mantenimiento"]["historial"] = est["mantenimiento"]["historial"][-50:]
@@ -1064,7 +1198,7 @@ def mejorar_una_web(est, web):
     archivo = archivo_principal(repo)
     if not archivo:
         return None
-    viejo, _ = leer(repo, archivo)
+    viejo, sha_viejo = leer(repo, archivo)
     if not viejo or len(viejo) > 160000:
         return None
     hechas = "\n".join(f"- {h['mejora']}" for h in mw.get("historial", [])
@@ -1120,7 +1254,7 @@ Devuelve SOLO el archivo completo ya cambiado, de principio a fin, sin explicaci
         registrar_error(est, f"Mejora diaria de {web['repo']} descartada: {fallo}")
         return None
     cid = f"{web['repo'][:20]}-{ahora().strftime('%m%d%H%M')}"
-    mw.setdefault("copias", {})[cid] = {"repo": repo, "archivo": archivo, "contenido": viejo}
+    mw.setdefault("copias", {})[cid] = {"repo": repo, "archivo": archivo, "blob": sha_viejo}
     escribir(repo, archivo, nuevo, f"Mejora diaria: {plan.get('mejora', '')[:60]}")
     mw.setdefault("historial", []).append({"fecha": hoy(), "repo": web["repo"],
                                            "mejora": plan.get("mejora", "")[:200]})
@@ -1139,8 +1273,8 @@ def comprobar_mejoras(est, hechas):
         if web_viva(url):
             continue
         c = est["mejora_webs"].get("copias", {}).pop(h["id"], None)
-        if c:
-            escribir(c["repo"], c["archivo"], c["contenido"], "Mejora diaria deshecha: la web no abría")
+        if c and copia_de(c) is not None:
+            escribir(c["repo"], c["archivo"], copia_de(c), "Mejora diaria deshecha: la web no abría")
             enviar(f"🛡️ La mejora de hoy en {h['web']['repo']} hizo que la web no abriera, "
                    "así que la he deshecho yo solo. Ya está como antes.")
 
@@ -1373,10 +1507,10 @@ def elegir_archivo(repo, instrucciones):
 def mejorar_web(p, est):
     repo = repo_completo(p.get("repo"))
     archivo = p.get("archivo") or elegir_archivo(repo, p.get("instrucciones", ""))
-    viejo, _ = leer(repo, archivo) if archivo else (None, None)
+    viejo, sha_viejo = leer(repo, archivo) if archivo else (None, None)
     if viejo is None:
         archivo = elegir_archivo(repo, p.get("instrucciones", ""))
-        viejo, _ = leer(repo, archivo) if archivo else (None, None)
+        viejo, sha_viejo = leer(repo, archivo) if archivo else (None, None)
     if viejo is None:
         raise RuntimeError(f"Dime el nombre del archivo que cambio en {repo} y lo hago.")
     if len(viejo) > 180000:
@@ -1398,7 +1532,7 @@ No quites nada que funcione y no tenga que ver con el cambio."""
     if len(nuevo) < len(viejo) * 0.6:
         raise RuntimeError("El resultado salió cortado y lo he guardado sin publicar para "
                            "proteger la web. Pídemelo otra vez o con un cambio más pequeño.")
-    est["deshacer"].append({"repo": repo, "archivo": archivo, "contenido": viejo})
+    est["deshacer"].append({"repo": repo, "archivo": archivo, "blob": sha_viejo})
     escribir(repo, archivo, nuevo, f"Mejora del motor: {(p.get('resumen') or '')[:60]}")
     return (f"✅ Mejorada tu web {repo} (archivo {archivo}).\n"
             "En 1-2 minutos se ve el cambio. Si no te gusta, escribe /deshacer")
@@ -1406,7 +1540,7 @@ No quites nada que funcione y no tenga que ver con el cambio."""
 
 def mejorar_motor(p, est):
     """Yarvis se mejora a sí mismo, con copia de seguridad y comprobación antes de guardar."""
-    viejo, _ = leer(MOTOR_REPO, "motor.py")
+    viejo, sha_viejo = leer(MOTOR_REPO, "motor.py")
     if not viejo:
         raise RuntimeError("No encuentro mi propio código. Pídemelo otra vez en un rato.")
     pedido = f"""Eres un programador experto en Python. Este es el programa completo de un asistente
@@ -1428,7 +1562,7 @@ Devuelve SOLO el archivo motor.py completo ya cambiado, de principio a fin, sin 
     except SyntaxError as e:
         raise RuntimeError(f"El cambio tenía un fallo (línea {e.lineno}) y no lo he aplicado. "
                            "Pídemelo otra vez y lo intento de nuevo.")
-    est["deshacer"].append({"repo": MOTOR_REPO, "archivo": "motor.py", "contenido": viejo})
+    est["deshacer"].append({"repo": MOTOR_REPO, "archivo": "motor.py", "blob": sha_viejo})
     escribir(MOTOR_REPO, "motor.py", nuevo, f"Yarvis se mejora: {(p.get('resumen') or '')[:60]}")
     return ("🧬 Me he mejorado. El cambio funcionará en mi próximo turno.\n"
             "Para aplicarlo ya escribe /reiniciar. Si algo no te gusta, escribe /deshacer.")
@@ -1438,7 +1572,10 @@ def deshacer(est):
     if not est["deshacer"]:
         return "No hay cambios recientes que deshacer."
     u = est["deshacer"].pop()
-    escribir(u["repo"], u["archivo"], u["contenido"], "Deshecho por el motor")
+    antes = copia_de(u)
+    if antes is None:
+        return "Esa copia ya no está disponible. Dime qué quieres recuperar y lo arreglo."
+    escribir(u["repo"], u["archivo"], antes, "Deshecho por el motor")
     return f"↩️ Listo: {u['repo']} ({u['archivo']}) vuelve a estar como antes."
 
 
@@ -1868,6 +2005,7 @@ Háblame normal, escribiendo o con notas de voz, por ejemplo:
 • Cada mañana: informe, ideas y lo que he aprendido
 • Cada domingo a las 21:00: parte semanal
 • Busco en internet cuando hace falta información actual
+/salud – cómo estoy yo (memoria, guardado y turnos)
 /ias – las inteligencias artificiales gratis que uso
 /mejorawebs – lo que he mejorado en tus webs (ya = ahora, off/on = pausar)
 /deshacer – quito el último cambio
@@ -2052,8 +2190,8 @@ def boton(est, c):
         enviar(deshacer(est))
     elif orden == "dw":
         c = est["mejora_webs"].get("copias", {}).pop(dato, None)
-        if c:
-            escribir(c["repo"], c["archivo"], c["contenido"], "Mejora diaria deshecha por el dueño")
+        if c and copia_de(c) is not None:
+            escribir(c["repo"], c["archivo"], copia_de(c), "Mejora diaria deshecha por el dueño")
             enviar(f"↩️ Listo: {c['repo'].split('/')[-1]} vuelve a estar como antes.")
         else:
             enviar("Esa mejora ya está deshecha o es antigua. Si quieres otro cambio, dímelo y lo hago.")
@@ -2124,6 +2262,8 @@ def procesar_texto(est, texto):
         enviar(ver_habilidades(est))
     elif orden == "/mejora":
         en_cola(est, "🧬 Diseñando y probando una habilidad nueva… (2-4 minutos)", mejora_diaria, est)
+    elif orden == "/salud":
+        enviar(ver_salud(est))
     elif orden == "/ias":
         enviar(ver_ias())
     elif orden == "/mejorawebs":
@@ -2385,6 +2525,10 @@ def main():
     ESTADO = est
     cargar_habilidades(est)
     arrancar_zona(est)
+    try:
+        revisar_salud(est)
+    except Exception as e:
+        print("Salud:", e)
     if accion in ("manana", "ideas"):
         est.setdefault("marcas", {})["manana"] = hoy()
         try:
@@ -2411,6 +2555,8 @@ def main():
                 vigilar_ventas(est)
                 if time.time() - est["vigia"].get("ultima", 0) >= 1800 and not COLA.unfinished_tasks:
                     en_cola(est, None, vigia, est)
+                if time.time() - est.get("salud", {}).get("revisada", 0) >= 1800:
+                    revisar_salud(est)
                 tareas_del_dia(est)
                 publicar_panel(est)
                 original = guardar_estado(est, original)
@@ -2425,9 +2571,13 @@ def main():
     finally:
         try:
             publicar_panel(est)
+        except Exception as e:
+            print("Panel:", e)
+        try:
             guardar_estado(est, original)
-        finally:
-            relanzar()
+        except Exception as e:
+            print("Memoria:", e)
+        relanzar()
     print("Turno terminado.")
 
 
