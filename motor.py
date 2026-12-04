@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-YARVIS  (versión 10 - Community16 LLC)
+YARVIS  (versión 13 - Community16 LLC)
 - Zona Yarvis: su propia app web (ivanjalda.github.io/YARVIS) para hablarle por escrito o con voz.
 - Motor de mantenimiento: detecta fallos y los arregla solo (con vuelta atrás si no funciona).
 - Motor de mejora diaria: cada día aprende una habilidad nueva, probada antes de activarla.
@@ -140,8 +140,22 @@ def copia_de(c):
     return None
 
 
+PATRONES_SECRETOS = [r"sk_live_[A-Za-z0-9]{10,}", r"rk_live_[A-Za-z0-9]{10,}", r"sk_test_[A-Za-z0-9]{10,}",
+                     r"ghp_[A-Za-z0-9]{20,}", r"github_pat_[A-Za-z0-9_]{20,}", r"gsk_[A-Za-z0-9]{20,}",
+                     r"AIza[0-9A-Za-z_\-]{30,}", r"xox[bp]-[A-Za-z0-9-]{10,}", r"\b\d{8,10}:AA[0-9A-Za-z_\-]{30,}"]
+
+
+def secretos_en(texto):
+    return set(m for pat in PATRONES_SECRETOS for m in re.findall(pat, texto or ""))
+
+
 def escribir(repo, ruta, contenido, mensaje):
-    _, sha = leer(repo, ruta)
+    viejo_txt, sha = leer(repo, ruta)
+    nombre_repo = repo.split("/")[-1]
+    if nombre_repo not in ("memoria-yarvis", "motor-memoria", "mi-panel"):
+        # Seguridad: nunca publicar una clave secreta nueva en una web.
+        if secretos_en(contenido) - secretos_en(viejo_txt):
+            raise RuntimeError(f"He frenado el cambio en {ruta}: llevaba una clave secreta y la web es pública.")
     datos = {"message": mensaje,
              "content": base64.b64encode(contenido.encode("utf-8")).decode()}
     if sha:
@@ -149,6 +163,8 @@ def escribir(repo, ruta, contenido, mensaje):
     s, d = gh("PUT", f"/repos/{repo}/contents/{urllib.parse.quote(ruta)}", datos)
     if s not in (200, 201):
         raise RuntimeError(f"No pude guardar {ruta} en {repo}: {str(d)[:200]}")
+    if nombre_repo not in ("memoria-yarvis", "motor-memoria", "mi-panel") and ruta != "latido.txt":
+        anotar_cambio(nombre_repo, ruta, mensaje)
 
 
 def lista_archivos(repo):
@@ -271,6 +287,9 @@ def guardar_estado(est, original):
     est["recordatorios"] = est["recordatorios"][-100:]
     est["errores"] = est["errores"][-40:]
     est["mejoras_yarvis"] = est["mejoras_yarvis"][-60:]
+    for k, n in (("registro", 400), ("experimentos", 200), ("archivadas", 150)):
+        if isinstance(est.get(k), list):
+            est[k] = est[k][-n:]
     mw = est.get("mejora_webs", {})
     mw["historial"] = mw.get("historial", [])[-120:]
     copias = mw.get("copias", {})
@@ -556,6 +575,11 @@ def fila(*pares):
 def pedir_permiso(est, propuesta):
     pid = uuid.uuid4().hex[:10]
     propuesta["fecha"] = hoy()
+    if propuesta.get("tipo") == "mejorar_web" and propuesta.get("repo") and permiso(propuesta["repo"], "cambios_grandes"):
+        enviar(f"🤖 {propuesta['repo']}: su ficha me permite hacerlo sin preguntar, así que lo hago.\n\n"
+               f"{propuesta.get('resumen', '')}")
+        poner_en_cola(ejecutar_aprobada, (pid, propuesta, est), 0, PRIORIDAD["aprobada"])
+        return
     est["pendientes"][pid] = propuesta
     tipo = {"crear_web": "🆕 WEB NUEVA", "mejorar_motor": "🧬 MEJORA DE YARVIS"}.get(propuesta["tipo"], "🔧 MEJORA")
     donde = f"\n📁 {propuesta.get('repo')}" if propuesta.get("repo") else ""
@@ -769,6 +793,768 @@ def relanzar_proceso(repo, run):
     return s == 204
 
 
+# ================================================================ MASTER CONTROL: NEGOCIOS Y FICHAS
+# Cada negocio guarda su ficha en SU repositorio (yarvis/negocio.json): identidad, productos,
+# precios, enlaces de pago, idiomas, países y permisos. Su memoria privada va aparte en
+# memoria-yarvis/negocios/<repo>.json. Así ningún negocio se mezcla con otro.
+FICHA_RUTA = "yarvis/negocio.json"
+_FICHAS = {}
+TIPOS_NEGOCIO = ("suscripcion", "tienda", "afiliacion", "contenido", "servicio", "otro")
+AUTONOMIA_BASE = {"mejora_diaria": True, "arreglos_automaticos": True,
+                  "cambios_grandes": "pedir_permiso", "publicar_redes": "pedir_permiso"}
+
+
+def ficha(nombre, fresca=False):
+    """La ficha de un negocio (None si aún no tiene)."""
+    nombre = nombre.split("/")[-1]
+    c = _FICHAS.get(nombre)
+    if c and not fresca and time.time() - c[0] < 1800:
+        return c[1]
+    txt, _ = leer(repo_completo(nombre), FICHA_RUTA)
+    f = None
+    if txt:
+        try:
+            f = json.loads(txt)
+        except Exception:
+            f = None
+    _FICHAS[nombre] = (time.time(), f)
+    return f
+
+
+def permiso(nombre, accion):
+    """Lo que la ficha del negocio permite hacer a Yarvis sin preguntar."""
+    f = ficha(nombre) or {}
+    valor = (f.get("autonomia") or {}).get(accion, AUTONOMIA_BASE.get(accion, "pedir_permiso"))
+    return valor is True or valor == "si"
+
+
+def enlaces_pago_de(html):
+    return sorted(set(u for u in re.findall(r"""https?://[^\s"'<>)]+""", html or "")
+                      if any(k in u.lower() for k in ("buy.stripe.com", "checkout.stripe.com", "paypal.com",
+                                                      "/checkout", "pay.", "gumroad.com", "lemonsqueezy"))))
+
+
+def borrador_ficha(web):
+    """Crea la ficha de un negocio leyendo su web (luego el dueño puede corregirla)."""
+    repo = repo_completo(web["repo"])
+    archivo = archivo_principal(repo) or "index.html"
+    html, _ = leer(repo, archivo)
+    html = html or ""
+    pagos = enlaces_pago_de(html)
+    pedido = f"""Analiza esta web de Community16 LLC y rellena su ficha de negocio con lo que VEAS en ella.
+No inventes nada: si un dato no aparece, déjalo vacío ("" o []).
+Web: {web['repo']} ({web.get('descripcion', '')}) {web['url']}
+Enlaces de pago encontrados: {pagos}
+=====
+{html[:60000]}
+=====
+Devuelve SOLO un JSON con:
+"nombre" (nombre comercial), "marca" {{"nombre","logo" (ruta o url del logo si aparece),"colores" (lista de colores hex principales)}},
+"tipo" (uno de {list(TIPOS_NEGOCIO)}), "descripcion" (1 frase: qué vende y a quién),
+"productos" (lista de {{"nombre","precio" (número o null),"moneda","periodo" ("mes","año","pago_unico" o ""),"enlace_pago"}}),
+"idiomas" (lista de códigos), "paises" (lista de países objetivo), "publico" (a quién va dirigido),
+"llamada_a_la_accion" (el botón principal que lleva a comprar o suscribirse, o "" si no hay)."""
+    datos = a_json(gemini(pedido, solo_json=True))
+    if isinstance(datos, list):
+        datos = datos[0] if datos else {}
+    tipo = datos.get("tipo") if datos.get("tipo") in TIPOS_NEGOCIO else "otro"
+    wf = [a.split("/")[-1] for a in lista_archivos(repo) if a.startswith(".github/workflows/")]
+    return {
+        "version": 1, "repo": web["repo"], "url": web["url"],
+        "nombre": datos.get("nombre") or web["repo"], "marca": datos.get("marca") or {},
+        "tipo": tipo, "descripcion": datos.get("descripcion", ""),
+        "productos": datos.get("productos") or [], "enlaces_pago": pagos,
+        "idiomas": datos.get("idiomas") or [], "paises": datos.get("paises") or [],
+        "publico": datos.get("publico", ""), "llamada_a_la_accion": datos.get("llamada_a_la_accion", ""),
+        "objetivo_mensual_eur": None,
+        "stripe": {"productos": [], "palabras": [web["repo"].lower()]},
+        "autonomia": dict(AUTONOMIA_BASE),
+        "motores_propios": wf,
+        "creada": hoy(), "revisada_por_dueno": False,
+    }
+
+
+def revisar_fichas(est, cuantas=2):
+    """Cada hora crea la ficha de 2 negocios que aún no tengan (para no gastar de golpe la IA gratis)."""
+    hechas = []
+    for w in mis_webs():
+        if len(hechas) >= cuantas:
+            break
+        if ficha(w["repo"]) is not None:
+            continue
+        f = borrador_ficha(w)
+        escribir(repo_completo(w["repo"]), FICHA_RUTA, json.dumps(f, ensure_ascii=False, indent=2),
+                 "Yarvis: ficha del negocio")
+        _FICHAS[w["repo"]] = (time.time(), f)
+        hechas.append(f)
+    m = est.setdefault("master", {})
+    faltan = [w["repo"] for w in mis_webs() if ficha(w["repo"]) is None]
+    m["fichas_faltan"] = len(faltan)
+    if hechas:
+        m["fichas_hechas"] = m.get("fichas_hechas", 0) + len(hechas)
+    if not faltan and not m.get("fichas_avisado"):
+        m["fichas_avisado"] = True
+        enviar("🗂️ Ya tienen ficha todos tus negocios. Escribe /negocios para verlos y "
+               "/ficha nombre para ver o corregir uno.")
+    return None
+
+
+def ver_negocios():
+    filas = []
+    for w in mis_webs():
+        f = ficha(w["repo"])
+        if not f:
+            filas.append(f"⏳ {w['repo']}: preparando su ficha")
+            continue
+        prods = f.get("productos") or []
+        precio = next((f"{p.get('precio')} {p.get('moneda') or ''}/{p.get('periodo') or 'pago'}".strip()
+                       for p in prods if p.get("precio")), "sin precio en la web")
+        pago = "💳" if f.get("enlaces_pago") else "⚠️ sin botón de pago"
+        filas.append(f"• {f.get('nombre') or w['repo']} [{f.get('tipo')}] {precio} {pago}")
+    return "🗂️ TUS NEGOCIOS\n\n" + "\n".join(filas) + "\n\nPara ver uno entero: /ficha nombre"
+
+
+def buscar_negocio(texto):
+    t = (texto or "").lower().replace("-", " ").replace("_", " ").strip()
+    if not t:
+        return None
+    for w in mis_webs():
+        n = w["repo"].lower().replace("-", " ").replace("_", " ")
+        if t in n or n in t:
+            return w
+    return None
+
+
+def ver_ficha(texto):
+    w = buscar_negocio(texto)
+    if not w:
+        return "No encuentro ese negocio. Escribe /negocios para ver los nombres."
+    f = ficha(w["repo"], fresca=True)
+    if not f:
+        return f"La ficha de {w['repo']} se está preparando. En menos de una hora está lista."
+    prods = "\n".join(f"   – {p.get('nombre')}: {p.get('precio')} {p.get('moneda') or ''} {p.get('periodo') or ''}".rstrip()
+                      for p in f.get("productos") or []) or "   (no he visto productos con precio)"
+    au = f.get("autonomia") or {}
+    return (f"🗂️ {f.get('nombre')}  ({f.get('tipo')})\n{f.get('descripcion', '')}\n\n"
+            f"🛒 Productos:\n{prods}\n💳 Enlaces de pago: {len(f.get('enlaces_pago') or [])}\n"
+            f"🌍 Idiomas: {', '.join(f.get('idiomas') or []) or '-'} · Países: {', '.join(f.get('paises') or []) or '-'}\n"
+            f"🎯 Objetivo al mes: {f.get('objetivo_mensual_eur') or 'sin poner'}\n"
+            f"🔐 Puedo solo: mejora diaria {'sí' if au.get('mejora_diaria') else 'no'}, "
+            f"arreglos {'sí' if au.get('arreglos_automaticos') else 'no'}; cambios grandes y redes: te pregunto.\n"
+            f"⚙️ Sus motores propios: {', '.join(f.get('motores_propios') or []) or 'ninguno'}\n\n"
+            "Para cambiar algo, dímelo normal: «en la ficha de X pon objetivo 500 euros» o «no toques X sin preguntarme».")
+
+
+def cambiar_ficha(est, texto):
+    """Cambia la ficha de un negocio a partir de lo que dice el dueño."""
+    nombres = [w["repo"] for w in mis_webs()]
+    pedido = f"""El dueño quiere cambiar la ficha de uno de sus negocios. Negocios: {nombres}
+Mensaje: {texto}
+Devuelve SOLO un JSON con: "repo" (uno de la lista), "cambios" (objeto con solo los campos a cambiar,
+usando estos nombres: nombre, tipo, descripcion, productos, idiomas, paises, publico, objetivo_mensual_eur,
+autonomia {{mejora_diaria true/false, arreglos_automaticos true/false}}, stripe {{palabras: [...]}})"""
+    r = a_json(gemini(pedido, solo_json=True))
+    repo = r.get("repo")
+    if repo not in nombres or not isinstance(r.get("cambios"), dict):
+        return "No he entendido qué negocio o qué cambio. Dímelo así: «en la ficha de NOMBRE cambia ...»."
+    f = ficha(repo, fresca=True) or borrador_ficha(next(w for w in mis_webs() if w["repo"] == repo))
+    for k, v in r["cambios"].items():
+        if k in ("autonomia", "stripe") and isinstance(v, dict):
+            f.setdefault(k, {}).update(v)
+        elif k in ("nombre", "tipo", "descripcion", "productos", "idiomas", "paises", "publico", "objetivo_mensual_eur"):
+            f[k] = v
+    f["revisada_por_dueno"] = True
+    escribir(repo_completo(repo), FICHA_RUTA, json.dumps(f, ensure_ascii=False, indent=2), "Yarvis: ficha corregida por el dueño")
+    _FICHAS[repo] = (time.time(), f)
+    return "✅ Ficha actualizada.\n\n" + ver_ficha(repo)
+
+
+# ================================================================ REVENUE INTELLIGENCE + SUSCRIPCIONES
+# Lee Stripe (solo lectura) y reparte cada cobro y cada suscripción a SU negocio:
+#  1) por el enlace de pago de la ficha (buy.stripe.com/...) → producto de Stripe;
+#  2) por el producto de la suscripción;  3) por palabras de la ficha en la descripción.
+def stripe_get(ruta, faltan):
+    s, d = http("GET", "https://api.stripe.com/v1/" + ruta, None, {"Authorization": "Bearer " + STRIPE_KEY})
+    if s in (401, 403):
+        faltan.add(ruta.split("?")[0].split("/")[0])
+        return None
+    return d if s == 200 else None
+
+
+def stripe_todo(ruta, faltan, maximo=1000):
+    datos, despues = [], None
+    while len(datos) < maximo:
+        sep = "&" if "?" in ruta else "?"
+        d = stripe_get(ruta + f"{sep}limit=100" + (f"&starting_after={despues}" if despues else ""), faltan)
+        if not d:
+            break
+        datos += d.get("data", [])
+        if not d.get("has_more") or not d.get("data"):
+            break
+        despues = d["data"][-1]["id"]
+    return datos
+
+
+def mensual(precio):
+    """Cuánto aporta al mes una suscripción (normaliza semanas y años)."""
+    if not precio:
+        return 0.0
+    rec = precio.get("recurring") or {}
+    imp = (precio.get("unit_amount") or 0) / 100.0
+    n = rec.get("interval_count") or 1
+    return {"day": imp * 30 / n, "week": imp * 4.33 / n, "month": imp / n, "year": imp / 12 / n}.get(rec.get("interval"), 0.0)
+
+
+def mapa_negocios_stripe(faltan):
+    """Producto de Stripe → negocio, usando los enlaces de pago de cada ficha."""
+    url_a_repo = {}
+    palabras = {}
+    for w in mis_webs():
+        f = ficha(w["repo"]) or {}
+        for u in f.get("enlaces_pago") or []:
+            url_a_repo[u.split("?")[0].rstrip("/")] = w["repo"]
+        for p in f.get("productos") or []:
+            if p.get("enlace_pago"):
+                url_a_repo[str(p["enlace_pago"]).split("?")[0].rstrip("/")] = w["repo"]
+        pal = set((f.get("stripe") or {}).get("palabras") or []) | {w["repo"].lower()}
+        if f.get("nombre"):
+            pal.add(str(f["nombre"]).lower())
+        palabras[w["repo"]] = [x.lower() for x in pal if x and len(x) > 3]
+    producto_a_repo, link_a_repo = {}, {}
+    for link in stripe_todo("payment_links", faltan, 300):
+        repo = url_a_repo.get((link.get("url") or "").rstrip("/"))
+        if not repo:
+            continue
+        link_a_repo[link["id"]] = repo
+        d = stripe_get(f"payment_links/{link['id']}/line_items?limit=20", faltan) or {}
+        for li in d.get("data", []):
+            prod = (li.get("price") or {}).get("product")
+            if prod:
+                producto_a_repo[prod] = repo
+    for w in mis_webs():
+        for prod in ((ficha(w["repo"]) or {}).get("stripe") or {}).get("productos") or []:
+            producto_a_repo[prod] = w["repo"]
+    return producto_a_repo, link_a_repo, palabras
+
+
+def por_palabras(texto, palabras):
+    t = (texto or "").lower()
+    for repo, pals in palabras.items():
+        if any(p in t for p in pals):
+            return repo
+    return None
+
+
+def analizar_ingresos(est):
+    """Ventas, suscripciones, altas, bajas e ingresos mensuales de CADA negocio por separado."""
+    if not STRIPE_KEY:
+        return "💳 Para ver las ventas de cada negocio necesito tu llave de Stripe de solo lectura."
+    faltan = set()
+    prod_repo, link_repo, palabras = mapa_negocios_stripe(faltan)
+    pi_repo = {}
+    for ses in stripe_todo("checkout/sessions?status=complete", faltan, 1000):
+        repo = link_repo.get(ses.get("payment_link") or "")
+        if repo and ses.get("payment_intent"):
+            pi_repo[ses["payment_intent"]] = repo
+        if repo and ses.get("subscription"):
+            pi_repo[ses["subscription"]] = repo
+    ahora_s, mes = time.time(), hoy()[:7]
+    N = {}
+
+    def neg(repo):
+        return N.setdefault(repo or "sin_asignar", {"ventas_total": 0.0, "ventas_30d": 0.0, "ventas_14d": 0.0,
+                                                    "ventas_mes": 0.0, "cobros": 0, "clientes": set(),
+                                                    "por_mes": {}, "subs_activas": 0, "mrr": 0.0,
+                                                    "altas_30d": 0, "bajas_30d": 0, "ultima_venta": None})
+    sub_repo = {}
+    for sb in stripe_todo("subscriptions?status=all", faltan, 1000):
+        items = (sb.get("items") or {}).get("data") or []
+        repo = pi_repo.get(sb["id"]) or next((prod_repo.get((it.get("price") or {}).get("product")) for it in items
+                                               if prod_repo.get((it.get("price") or {}).get("product"))), None) \
+            or por_palabras(json.dumps(sb.get("metadata") or {}) + (sb.get("description") or ""), palabras)
+        sub_repo[sb["id"]] = repo
+        n = neg(repo)
+        if sb.get("status") in ("active", "trialing", "past_due"):
+            n["subs_activas"] += 1
+            n["mrr"] += sum(mensual(it.get("price")) * (it.get("quantity") or 1) for it in items)
+        if sb.get("created", 0) > ahora_s - 30 * 86400:
+            n["altas_30d"] += 1
+        if (sb.get("canceled_at") or 0) > ahora_s - 30 * 86400:
+            n["bajas_30d"] += 1
+    for c in stripe_todo("charges", faltan, 2000):
+        if not (c.get("paid") and c.get("status") == "succeeded"):
+            continue
+        repo = pi_repo.get(c.get("payment_intent") or "") or \
+            por_palabras(" ".join([c.get("description") or "", json.dumps(c.get("metadata") or {}),
+                                   c.get("statement_descriptor") or "", c.get("calculated_statement_descriptor") or ""]), palabras)
+        n = neg(repo)
+        neto = (c.get("amount", 0) - c.get("amount_refunded", 0)) / 100.0
+        t = c.get("created", 0)
+        m = datetime.fromtimestamp(t, ZONA).strftime("%Y-%m")
+        n["ventas_total"] += neto
+        n["cobros"] += 1
+        n["por_mes"][m] = round(n["por_mes"].get(m, 0) + neto, 2)
+        if m == mes:
+            n["ventas_mes"] += neto
+        if t > ahora_s - 30 * 86400:
+            n["ventas_30d"] += neto
+        if t > ahora_s - 14 * 86400:
+            n["ventas_14d"] += neto
+        quien = (c.get("billing_details") or {}).get("email") or c.get("customer")
+        if quien:
+            n["clientes"].add(quien)
+        if not n["ultima_venta"] or t > n["ultima_venta"]:
+            n["ultima_venta"] = t
+    visitas = (est.get("informe") or {}).get("por_web") or {}
+    res = {}
+    for repo, n in N.items():
+        v = (visitas.get(repo) or {}).get("visitas")
+        bajas, activas = n["bajas_30d"], n["subs_activas"]
+        res[repo] = {
+            "ventas_total": round(n["ventas_total"], 2), "ventas_30d": round(n["ventas_30d"], 2),
+            "ventas_mes": round(n["ventas_mes"], 2), "cobros": n["cobros"], "clientes": len(n["clientes"]),
+            "por_mes": dict(sorted(n["por_mes"].items())[-12:]), "subs_activas": activas,
+            "mrr": round(n["mrr"], 2), "altas_30d": n["altas_30d"], "bajas_30d": bajas,
+            "bajas_pct": round(100 * bajas / (activas + bajas), 1) if activas + bajas else 0,
+            "ticket_medio": round(n["ventas_total"] / n["cobros"], 2) if n["cobros"] else 0,
+            "visitas_14d": v, "ventas_14d": round(n["ventas_14d"], 2),
+            "ultima_venta": datetime.fromtimestamp(n["ultima_venta"], ZONA).strftime("%Y-%m-%d") if n["ultima_venta"] else None,
+        }
+    est["revenue"] = {"fecha": ahora().isoformat()[:16], "negocios": res, "faltan_permisos": sorted(faltan),
+                      "mapa": {k: v for k, v in list(prod_repo.items())[:200]},
+                      "subs_vistas": est.get("revenue", {}).get("subs_vistas", [])}
+    return None
+
+
+def ver_ventas(est, texto=""):
+    if not STRIPE_KEY:
+        return "💳 Para ver las ventas necesito tu llave de Stripe de solo lectura."
+    analizar_ingresos(est)
+    rv = est.get("revenue") or {}
+    neg = rv.get("negocios") or {}
+    w = buscar_negocio(texto) if texto.strip() else None
+    aviso = ""
+    if rv.get("faltan_permisos"):
+        aviso = ("\n\n🔐 Mi llave de Stripe aún no me deja ver: " + ", ".join(rv["faltan_permisos"]) +
+                 ". Con una llave de solo lectura que incluya eso, lo veré todo.")
+    if w:
+        n = neg.get(w["repo"])
+        if not n:
+            return f"💳 {w['repo']}: aún no he encontrado ventas suyas en Stripe." + aviso
+        conv = f"{100 * n['cobros'] / n['visitas_14d']:.2f} %" if n.get("visitas_14d") else "sin datos de visitas"
+        return (f"💳 {w['repo']}\n\n💰 Total vendido: {euros(n['ventas_total'])} en {n['cobros']} cobros\n"
+                f"📅 Este mes: {euros(n['ventas_mes'])} · últimos 30 días: {euros(n['ventas_30d'])}\n"
+                f"🔁 Suscripciones activas: {n['subs_activas']} · ingresos fijos al mes: {euros(n['mrr'])}\n"
+                f"➕ Altas 30 días: {n['altas_30d']} · ➖ bajas: {n['bajas_30d']} ({n['bajas_pct']} %)\n"
+                f"🧾 Ticket medio: {euros(n['ticket_medio'])} · clientes: {n['clientes']}\n"
+                f"👀 Visitas 14 días: {n.get('visitas_14d') or '-'} · conversión aproximada: {conv}\n"
+                f"🕒 Última venta: {n.get('ultima_venta') or 'ninguna'}" + aviso)
+    filas = sorted(neg.items(), key=lambda kv: -kv[1]["ventas_total"])
+    total_mrr = sum(n["mrr"] for _, n in filas)
+    cuerpo = "\n".join(f"• {r if r != 'sin_asignar' else '❔ sin asignar'}: {euros(n['ventas_total'])} total · "
+                       f"{euros(n['ventas_30d'])} en 30 días · {n['subs_activas']} suscr." for r, n in filas) or "Aún no hay ventas."
+    return (f"💳 VENTAS POR NEGOCIO\n\n{cuerpo}\n\n🔁 Ingresos fijos al mes (todas las suscripciones): {euros(total_mrr)}\n"
+            "Para ver uno: /ventas nombre" + aviso)
+
+
+def vigilar_suscripciones(est):
+    """Te avisa al momento de cada suscripción nueva y de cada baja, diciendo de qué negocio es."""
+    rv = est.setdefault("revenue", {})
+    if not STRIPE_KEY or time.time() - rv.get("subs_mirado", 0) < 900:
+        return
+    rv["subs_mirado"] = time.time()
+    faltan = set()
+    d = stripe_get("subscriptions?status=all&limit=20", faltan)
+    if not d:
+        return
+    vistas = set(rv.get("subs_vistas", []))
+    primera = not vistas
+    mapa = rv.get("mapa", {})
+    for sb in d.get("data", []):
+        items = (sb.get("items") or {}).get("data") or []
+        prod = next(((it.get("price") or {}).get("product") for it in items), None)
+        repo = mapa.get(prod) or "uno de tus negocios"
+        mrr = sum(mensual(it.get("price")) for it in items)
+        if sb["id"] not in vistas:
+            vistas.add(sb["id"])
+            if not primera:
+                enviar(f"🎉 ¡NUEVA SUSCRIPCIÓN! {repo}\n💶 {euros(mrr)} al mes")
+        baja = f"baja:{sb['id']}"
+        if sb.get("canceled_at") and baja not in vistas:
+            vistas.add(baja)
+            if not primera and sb["canceled_at"] > time.time() - 86400:
+                enviar(f"👋 Baja de una suscripción en {repo} (−{euros(mrr)} al mes). "
+                       "Si quieres, te propongo cómo recuperarla: escribe /comercial " + str(repo))
+    rv["subs_vistas"] = list(vistas)[-400:]
+
+
+def revision_comercial(est, texto=""):
+    """Una vez por semana (o cuando lo pidas): qué frena las ventas de cada negocio y qué hacer en ESA web."""
+    analizar_ingresos(est)
+    neg = (est.get("revenue") or {}).get("negocios") or {}
+    visitas = (est.get("informe") or {}).get("por_web") or {}
+    w1 = buscar_negocio(texto) if texto.strip() else None
+    webs = [w1] if w1 else mis_webs()
+    hechos = 0
+    for w in webs:
+        f = ficha(w["repo"])
+        if not f:
+            continue
+        repo = repo_completo(w["repo"])
+        html, _ = leer(repo, archivo_principal(repo) or "index.html")
+        n = neg.get(w["repo"], {})
+        pedido = f"""{REGLAS}
+Eres el director comercial de Community16 LLC. Analiza SOLO este negocio, sin mezclarlo con otros.
+Ficha: {json.dumps(f, ensure_ascii=False)[:4000]}
+Ventas y suscripciones (Stripe): {json.dumps(n, ensure_ascii=False)}
+Visitas últimos 14 días: {(visitas.get(w['repo']) or {}).get('visitas', 'sin datos')}
+Página principal (resumen):
+=====
+{(html or '')[:15000]}
+=====
+Diagnostica por qué no vende más. Devuelve SOLO un JSON con:
+"problema" (uno de: trafico, oferta, precio, confianza, boton_pago, producto, seguimiento),
+"diagnostico" (2 frases sencillas en español),
+"acciones" (lista de 3 acciones concretas para ESTA web, ordenadas por impacto),
+"mejora_web" {{"resumen": "1 frase", "instrucciones": "cambio exacto en la web para vender más, sin tocar precios ni enlaces de pago"}}."""
+        try:
+            r = a_json(gemini(pedido, solo_json=True))
+        except Ocupado:
+            raise
+        except Exception as e:
+            registrar_error(est, f"Revisión comercial {w['repo']}: {e}")
+            continue
+        if isinstance(r, list):
+            r = r[0] if r else {}
+        est.setdefault("comercial", {})[w["repo"]] = {"fecha": hoy(), "problema": r.get("problema"),
+                                                      "diagnostico": r.get("diagnostico", "")[:300],
+                                                      "acciones": (r.get("acciones") or [])[:3]}
+        acciones = "\n".join(f"{i + 1}. {a}" for i, a in enumerate((r.get("acciones") or [])[:3]))
+        enviar(f"📊 REVISIÓN COMERCIAL · {w['repo']}\n\n💰 30 días: {euros(n.get('ventas_30d', 0))} · "
+               f"suscripciones: {n.get('subs_activas', 0)} · ingresos fijos/mes: {euros(n.get('mrr', 0))}\n"
+               f"🩺 {r.get('diagnostico', '')}\n\n🎯 Qué haría:\n{acciones}")
+        mw = r.get("mejora_web") or {}
+        if mw.get("instrucciones"):
+            pedir_permiso(est, {"tipo": "mejorar_web", "repo": w["repo"], "resumen": f"[{w['repo']}] {mw.get('resumen', '')}",
+                                "instrucciones": mw["instrucciones"]})
+        hechos += 1
+    return None if hechos else "📊 Aún no hay negocios con ficha para revisar. En unas horas estarán listas."
+
+
+# ================================================================ DATA & QUALITY INTELLIGENCE
+def pagina(url, espera=25):
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 Yarvis"})
+        with urllib.request.urlopen(req, timeout=espera) as r:
+            return r.status, r.read(600000).decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        return e.code, ""
+    except Exception:
+        return 0, ""
+
+
+def revisar_calidad(nombre):
+    """Revisión sin IA de una web: abre, Google, móvil, ancho completo, legal, pagos, enlaces e imágenes."""
+    w = next((x for x in mis_webs() if x["repo"] == nombre), None)
+    if not w:
+        return None
+    repo = repo_completo(nombre)
+    st, html = pagina(w["url"])
+    f = ficha(nombre) or {}
+    archivos = set(lista_archivos(repo))
+    fallos = []
+    if st >= 400 or st == 0:
+        fallos.append("la web no abre")
+    h = html.lower()
+    if html:
+        if "<title" not in h or re.search(r"<title>\s*</title>", h):
+            fallos.append("sin título para Google")
+        if 'name="description"' not in h and "name='description'" not in h:
+            fallos.append("sin descripción para Google")
+        if 'name="viewport"' not in h:
+            fallos.append("no está preparada para móvil")
+        if "<html" in h and "lang=" not in h.split(">", 1)[0] + h[:400]:
+            fallos.append("no indica el idioma")
+        if not re.search(r"(aviso[-_ ]legal|legal|privacidad|privacy|terms)", h):
+            fallos.append("no enlaza aviso legal y privacidad")
+        anchos = [int(x) for x in re.findall(r"(?:body|main|\.container|\.wrap|#app)[^{]*\{[^}]*max-width\s*:\s*(\d{3,4})px", h)]
+        if anchos and min(anchos) < 1100:
+            fallos.append(f"no ocupa todo el ancho (limitada a {min(anchos)} px)")
+        sin_alt = len(re.findall(r"<img(?![^>]*\balt=)[^>]*>", h))
+        if sin_alt:
+            fallos.append(f"{sin_alt} imagen(es) sin texto alternativo")
+        rotos = []
+        for ref in sorted(set(re.findall(r"""(?:href|src)=["']([^"'#?:]+\.(?:html|css|js|png|jpg|jpeg|webp|svg))["']""", html)))[:80]:
+            ruta = ref.lstrip("./").lstrip("/")
+            if ruta and ruta not in archivos and not ruta.startswith(nombre + "/"):
+                rotos.append(ruta)
+        if rotos:
+            fallos.append(f"{len(rotos)} enlace(s) a archivos que no existen ({', '.join(rotos[:3])})")
+    if f.get("tipo") in ("suscripcion", "tienda") and not f.get("enlaces_pago"):
+        fallos.append("es de venta pero no tiene botón de pago")
+    for u in (f.get("enlaces_pago") or [])[:6]:
+        if not web_viva(u):
+            fallos.append(f"enlace de pago que no abre: {u[:60]}")
+    nota = max(0, 100 - 12 * len(fallos))
+    return {"fecha": hoy(), "nota": nota, "fallos": fallos}
+
+
+def calidad_diaria(est, cuantas=4):
+    """Cada día revisa 4 webs (por turnos) y te avisa solo si algo está mal."""
+    webs = mis_webs()
+    if not webs:
+        return None
+    c = est.setdefault("calidad", {})
+    turno = c.get("_turno", 0)
+    for i in range(min(cuantas, len(webs))):
+        w = webs[(turno + i) % len(webs)]
+        r = revisar_calidad(w["repo"])
+        if not r:
+            continue
+        antes = set((c.get(w["repo"]) or {}).get("fallos", []))
+        c[w["repo"]] = r
+        nuevos = [x for x in r["fallos"] if x not in antes]
+        if nuevos:
+            enviar(f"🔍 CALIDAD · {w['repo']} ({r['nota']}/100)\n" + "\n".join(f"• {x}" for x in r["fallos"]) +
+                   "\n\nLo más importante lo corrige la mejora diaria; si quieres que lo arregle ya, dímelo.")
+    c["_turno"] = (turno + cuantas) % len(webs)
+    return None
+
+
+def ver_calidad(est, texto=""):
+    w = buscar_negocio(texto) if texto.strip() else None
+    if w:
+        r = revisar_calidad(w["repo"])
+        est.setdefault("calidad", {})[w["repo"]] = r
+        return (f"🔍 CALIDAD · {w['repo']}: {r['nota']}/100\n" +
+                ("\n".join(f"• {x}" for x in r["fallos"]) or "✅ Todo correcto"))
+    c = {k: v for k, v in est.get("calidad", {}).items() if not k.startswith("_")}
+    if not c:
+        return "🔍 Aún no he revisado ninguna web. Empiezo hoy; o escribe /calidad nombre."
+    filas = sorted(c.items(), key=lambda kv: kv[1].get("nota", 0))
+    return "🔍 CALIDAD DE TUS WEBS\n\n" + "\n".join(f"• {r}: {v.get('nota')}/100" + (f" – {v['fallos'][0]}" if v.get("fallos") else "")
+                                                for r, v in filas) + "\n\nPara ver una: /calidad nombre"
+
+
+# ================================================================ GLOBAL GROWTH
+def plan_crecimiento(est, texto=""):
+    """Busca en internet oportunidades reales de crecimiento para UN negocio (países, idiomas, búsquedas, canales gratis)."""
+    w = buscar_negocio(texto) if texto.strip() else None
+    if not w:
+        neg = (est.get("revenue") or {}).get("negocios") or {}
+        vis = (est.get("informe") or {}).get("por_web") or {}
+        candidatos = sorted(mis_webs(), key=lambda x: -((vis.get(x["repo"]) or {}).get("visitas") or 0)
+                            - 50 * ((neg.get(x["repo"]) or {}).get("ventas_30d") or 0))
+        hechos = est.setdefault("crecimiento", {})
+        w = next((x for x in candidatos if hechos.get(x["repo"], {}).get("fecha", "") < hoy()[:7]), None)
+        if not w:
+            return None
+    f = ficha(w["repo"]) or {"nombre": w["repo"]}
+    pedido = f"""{REGLAS}
+Eres el director de crecimiento internacional de Community16 LLC. Investiga en internet (datos actuales)
+oportunidades GRATUITAS para que crezca SOLO este negocio: {json.dumps(f, ensure_ascii=False)[:3000]}
+Responde en español sencillo, máximo 12 líneas:
+1) 2 países o idiomas donde tendría más demanda y por qué (con dato real).
+2) 5 búsquedas de Google con demanda que su web debería responder.
+3) 3 canales gratis concretos (comunidades, foros, directorios, redes) donde está su cliente.
+4) La acción de esta semana con más impacto."""
+    r = gemini(pedido, herramientas=[{"google_search": {}}])
+    est.setdefault("crecimiento", {})[w["repo"]] = {"fecha": hoy(), "plan": r[:1500]}
+    return f"🌍 CRECIMIENTO · {w['repo']}\n\n{r}"
+
+
+# ================================================================ CONTINUOUS IMPROVEMENT
+def anotar_experimento(est, repo, que):
+    """Apunta cada mejora con las cifras de antes, para medir en 14 días si sirvió."""
+    nombre = repo.split("/")[-1]
+    vis = ((est.get("informe") or {}).get("por_web") or {}).get(nombre) or {}
+    neg = ((est.get("revenue") or {}).get("negocios") or {}).get(nombre) or {}
+    est.setdefault("experimentos", []).append({"fecha": hoy(), "repo": nombre, "que": str(que)[:160],
+                                               "visitas_antes": vis.get("visitas"), "ventas_antes": neg.get("ventas_14d")})
+    est["experimentos"] = est["experimentos"][-200:]
+
+
+def evaluar_experimentos(est):
+    """A los 14 días compara visitas y ventas con las de antes y aprende qué funciona en cada negocio."""
+    limite = (ahora() - timedelta(days=14)).strftime("%Y-%m-%d")
+    vis = (est.get("informe") or {}).get("por_web") or {}
+    neg = (est.get("revenue") or {}).get("negocios") or {}
+    buenos = []
+    for x in est.get("experimentos", []):
+        if x.get("resultado") or x["fecha"] > limite:
+            continue
+        v_d = (vis.get(x["repo"]) or {}).get("visitas")
+        s_d = (neg.get(x["repo"]) or {}).get("ventas_14d")
+        dv = (v_d - x["visitas_antes"]) if isinstance(v_d, (int, float)) and isinstance(x.get("visitas_antes"), (int, float)) else None
+        ds = (s_d - x["ventas_antes"]) if isinstance(s_d, (int, float)) and isinstance(x.get("ventas_antes"), (int, float)) else None
+        x["visitas_despues"], x["ventas_despues"] = v_d, s_d
+        if (ds or 0) > 0 or (dv is not None and x["visitas_antes"] and dv > 0.15 * x["visitas_antes"]):
+            x["resultado"] = "funcionó"
+            buenos.append(x)
+        elif (ds or 0) < 0 or (dv is not None and x["visitas_antes"] and dv < -0.15 * x["visitas_antes"]):
+            x["resultado"] = "empeoró"
+        else:
+            x["resultado"] = "sin cambios"
+    if buenos:
+        enviar("🧪 MEJORAS QUE HAN FUNCIONADO\n\n" + "\n".join(
+            f"• {x['repo']}: {x['que']} (visitas {x.get('visitas_antes')}→{x.get('visitas_despues')}, "
+            f"ventas {euros(x.get('ventas_antes') or 0)}→{euros(x.get('ventas_despues') or 0)})" for x in buenos) +
+            "\n\nLas tendré en cuenta para las próximas mejoras de cada web.")
+    return None
+
+
+def aprendido_de(est, repo):
+    ex = [x for x in est.get("experimentos", []) if x["repo"] == repo.split("/")[-1] and x.get("resultado")]
+    return "\n".join(f"- {x['que']}: {x['resultado']}" for x in ex[-12:]) or "(aún sin resultados medidos)"
+
+
+def ver_aprendido(est):
+    ex = [x for x in est.get("experimentos", []) if x.get("resultado")]
+    pend = len([x for x in est.get("experimentos", []) if not x.get("resultado")])
+    if not ex:
+        return f"🧪 Aún no hay mejoras con resultado (tardan 14 días en medirse). En espera: {pend}."
+    cuenta = {}
+    for x in ex:
+        cuenta[x["resultado"]] = cuenta.get(x["resultado"], 0) + 1
+    return ("🧪 LO QUE HE APRENDIDO MIDIENDO\n\n" + " · ".join(f"{k}: {v}" for k, v in cuenta.items()) + "\n\n" +
+            "\n".join(f"• {x['repo']}: {x['que']} → {x['resultado']}" for x in ex[-12:]) + f"\n\nEn medición: {pend}")
+
+
+# ================================================================ VISUAL & CATALOG INTELLIGENCE
+def revisar_catalogo(est, texto=""):
+    """Catálogo de una tienda o negocio: productos, precios, imágenes rotas o sin descripción, y su logo."""
+    w = buscar_negocio(texto)
+    if not w:
+        return "Dime de qué negocio: /catalogo nombre"
+    repo = repo_completo(w["repo"])
+    f = ficha(w["repo"]) or {}
+    st, html = pagina(w["url"])
+    archivos = lista_archivos(repo)
+    datos = [a for a in archivos if re.search(r"(product|catalog|productos|catalogo)[^/]*\.json$", a, re.I)]
+    productos = []
+    for a in datos[:3]:
+        txt, _ = leer(repo, a)
+        try:
+            d = json.loads(txt or "[]")
+            lista = d if isinstance(d, list) else next((v for v in d.values() if isinstance(v, list)), [])
+            productos += [p for p in lista if isinstance(p, dict)]
+        except Exception:
+            pass
+    imgs = re.findall(r"""<img[^>]+src=["']([^"']+)["']""", html or "")
+    rotas = []
+    for src in imgs[:30]:
+        url = src if src.startswith("http") else urllib.parse.urljoin(w["url"], src)
+        if not web_viva(url):
+            rotas.append(src)
+    sin_img = [p for p in productos if not any(k in p for k in ("image", "imagen", "img", "images", "imagenes", "foto"))]
+    sin_precio = [p for p in productos if not any(k in p for k in ("price", "precio"))]
+    logo = (f.get("marca") or {}).get("logo")
+    logo_ok = bool(logo) and (logo in (html or ""))
+    r = {"fecha": hoy(), "productos": len(productos) or len(f.get("productos") or []), "imagenes": len(imgs),
+         "rotas": rotas[:10], "sin_imagen": len(sin_img), "sin_precio": len(sin_precio), "logo": logo_ok}
+    est.setdefault("catalogo", {})[w["repo"]] = r
+    return (f"🖼️ CATÁLOGO · {w['repo']}\n\n📦 Productos: {r['productos']}\n🖼️ Imágenes en portada: {r['imagenes']}"
+            f" · rotas: {len(rotas)}\n📷 Productos sin imagen: {r['sin_imagen']} · sin precio: {r['sin_precio']}\n"
+            f"🏷️ Logo de la marca en la web: {'sí' if logo_ok else 'no lo encuentro'}" +
+            (f"\n\nImágenes que no cargan: {', '.join(rotas[:5])}" if rotas else ""))
+
+
+# ================================================================ AUTONOMOUS OPERATIONS + ORDEN
+def limpiar_pendientes(est):
+    """Las ideas sin respuesta más de 10 días se archivan (con un solo aviso), para no acumular."""
+    limite = (ahora() - timedelta(days=10)).strftime("%Y-%m-%d")
+    viejas = {k: v for k, v in est["pendientes"].items() if (v.get("fecha") or "") < limite}
+    if not viejas:
+        return None
+    for k in viejas:
+        est["pendientes"].pop(k, None)
+    est.setdefault("archivadas", []).extend({"fecha": v.get("fecha"), "repo": v.get("repo"), "resumen": v.get("resumen", "")[:150]}
+                                            for v in viejas.values())
+    est["archivadas"] = est["archivadas"][-150:]
+    enviar(f"🗃️ He archivado {len(viejas)} idea(s) que llevaban más de 10 días sin respuesta, para no acumular. "
+           "Si quieres recuperar alguna, dímelo.")
+    return None
+
+
+# ================================================================ SECURITY: REGISTRO DE CAMBIOS
+def anotar_cambio(repo, ruta, motivo):
+    """Todo lo que Yarvis cambia en tus webs queda apuntado (quién, qué, cuándo y por qué)."""
+    if not isinstance(ESTADO, dict):
+        return
+    ESTADO.setdefault("registro", []).append({"fecha": ahora().isoformat()[:16], "repo": repo,
+                                              "archivo": ruta, "motivo": str(motivo)[:120]})
+    ESTADO["registro"] = ESTADO["registro"][-400:]
+
+
+def ver_registro(est, texto=""):
+    w = buscar_negocio(texto) if texto.strip() else None
+    r = [x for x in est.get("registro", []) if not w or x["repo"] == w["repo"]][-15:]
+    if not r:
+        return "📒 Aún no hay cambios apuntados" + (f" en {w['repo']}." if w else ".")
+    return ("📒 ÚLTIMOS CAMBIOS" + (f" EN {w['repo']}" if w else "") + "\n\n" +
+            "\n".join(f"• {x['fecha'][5:].replace('T', ' ')} {x['repo']}/{x['archivo']}: {x['motivo']}" for x in reversed(r)))
+
+
+# ================================================================ BACKUP & CONTINUITY
+def diario_negocios(est):
+    """Cada noche guarda en la memoria privada de cada negocio lo que ha pasado con él."""
+    m = est.setdefault("master", {})
+    desde = m.get("diario_hasta", "")
+    nuevos = [x for x in est.get("registro", []) if x["fecha"] > desde]
+    por = {}
+    for x in nuevos:
+        por.setdefault(x["repo"], []).append(x)
+    for repo, cambios in por.items():
+        ruta = f"negocios/{repo}.json"
+        txt, _ = leer(memoria(), ruta)
+        try:
+            mem = json.loads(txt) if txt else {}
+        except Exception:
+            mem = {}
+        mem.setdefault("registro", []).extend(cambios)
+        mem["registro"] = mem["registro"][-500:]
+        escribir(memoria(), ruta, json.dumps(mem, ensure_ascii=False, indent=1), f"Diario de {repo}")
+    if nuevos:
+        m["diario_hasta"] = nuevos[-1]["fecha"]
+    return None
+
+
+def copia_diaria(est):
+    """Copia de seguridad diaria de la memoria (se guardan 14 días)."""
+    rep = memoria()
+    escribir(rep, f"copias/estado-{hoy()}.json", json.dumps(est, ensure_ascii=False, separators=(",", ":")),
+             "Copia diaria de la memoria")
+    s, d = gh("GET", f"/repos/{rep}/contents/copias")
+    if s == 200 and isinstance(d, list):
+        viejas = sorted((x for x in d if x.get("name", "").startswith("estado-")), key=lambda x: x["name"])[:-14]
+        for x in viejas:
+            gh("DELETE", f"/repos/{rep}/contents/{x['path']}",
+               {"message": "Copia antigua", "sha": x["sha"]})
+    est.setdefault("salud", {})["ultima_copia"] = hoy()
+    return None
+
+
+# ================================================================ TASK ORCHESTRATION
+PRIORIDAD = {"tuya": 0, "aprobada": 1, "rutina": 2}
+_TURNO_COLA = [0]
+
+
+def poner_en_cola(tarea, args, intento=0, prioridad=2):
+    _TURNO_COLA[0] += 1
+    COLA.put((prioridad, _TURNO_COLA[0], tarea, args, intento))
+
+
+def ver_cola():
+    lista = sorted(list(COLA.queue))
+    if not lista and not REINTENTOS:
+        return "🧭 No tengo tareas en espera. Todo al día."
+    nombre = {0: "tuya", 1: "aprobada", 2: "rutina"}
+    filas = [f"{i + 1}. {getattr(t[2], '__name__', 'tarea')} ({nombre.get(t[0], 'rutina')})" for i, t in enumerate(lista[:15])]
+    return (f"🧭 TAREAS EN ESPERA: {len(lista)}\n" + "\n".join(filas) +
+            (f"\n⏳ Para reintentar luego: {len(REINTENTOS)}" if REINTENTOS else "") +
+            "\n\nVoy primero con lo que tú me pides, luego lo que apruebas y después lo rutinario.")
+
+
 # ================================================================ SALUD DE YARVIS
 def revisar_salud(est, avisar=True):
     """Yarvis se vigila a sí mismo: memoria, guardado y sus propios turnos."""
@@ -878,6 +1664,9 @@ Diagnostica. Devuelve SOLO un JSON con:
         return f"🔁 {nombre}: fallo puntual ({causa}). Lo he vuelto a lanzar; te confirmo cuando vaya bien."
     if tipo != "codigo" or archivo not in archivos:
         return f"🔎 {nombre}: {causa}\n👉 Lo que hace falta: {solucion}"
+    if not permiso(nombre, "arreglos_automaticos"):
+        return (f"🔎 {nombre}: {causa}\n👉 Solución: {solucion}\n"
+                "🔐 Su ficha dice que no lo arregle solo: dime «arréglalo» si quieres que lo haga.")
     if MOTOR_REPO and repo == MOTOR_REPO and archivo == "motor.py":
         return f"🔎 Fallo en mi propio código: {causa}. Para tocar mi cerebro te pido permiso: dime «mejórate: {solucion[:200]}»."
     viejo, sha_viejo = leer(repo, archivo)
@@ -1212,6 +2001,8 @@ Tipos de mejora posibles:
 {TIPOS_MEJORA}
 Mejoras ya hechas en esta web (no las repitas):
 {hechas}
+Resultado medido de mejoras anteriores en esta web (repite lo que funcionó, evita lo que empeoró):
+{aprendido_de(est, web["repo"])}
 
 PROHIBIDO: tocar precios, enlaces de pago, botones de compra, Stripe o PayPal, claves o código de cobro;
 quitar secciones o contenido que funciona; inventar opiniones, cifras, premios o datos.
@@ -1256,6 +2047,7 @@ Devuelve SOLO el archivo completo ya cambiado, de principio a fin, sin explicaci
     cid = f"{web['repo'][:20]}-{ahora().strftime('%m%d%H%M')}"
     mw.setdefault("copias", {})[cid] = {"repo": repo, "archivo": archivo, "blob": sha_viejo}
     escribir(repo, archivo, nuevo, f"Mejora diaria: {plan.get('mejora', '')[:60]}")
+    anotar_experimento(est, web["repo"], plan.get("mejora", ""))
     mw.setdefault("historial", []).append({"fecha": hoy(), "repo": web["repo"],
                                            "mejora": plan.get("mejora", "")[:200]})
     return {"id": cid, "web": web, "archivo": archivo, "mejora": plan.get("mejora", ""),
@@ -1273,6 +2065,8 @@ def comprobar_mejoras(est, hechas):
         if web_viva(url):
             continue
         c = est["mejora_webs"].get("copias", {}).pop(h["id"], None)
+        if not c and h.get("blob_viejo"):
+            c = {"repo": h["repo_full"], "archivo": h["archivo"], "blob": h["blob_viejo"]}
         if c and copia_de(c) is not None:
             escribir(c["repo"], c["archivo"], copia_de(c), "Mejora diaria deshecha: la web no abría")
             enviar(f"🛡️ La mejora de hoy en {h['web']['repo']} hizo que la web no abriera, "
@@ -1289,6 +2083,11 @@ def mejora_webs_diaria(est, forzar=False):
     cuantas = min(int(CONFIG.get("webs_mejora_por_dia", 3)), len(webs))
     turno = int(mw.get("turno", 0))
     hechas = []
+    webs = [w for w in webs if permiso(w["repo"], "mejora_diaria")] or webs[:0]
+    if not webs:
+        return None
+    cuantas = min(cuantas, len(webs))
+    turno = turno % len(webs)
     for i in range(cuantas):
         web = webs[(turno + i) % len(webs)]
         try:
@@ -1534,6 +2333,11 @@ No quites nada que funcione y no tenga que ver con el cambio."""
                            "proteger la web. Pídemelo otra vez o con un cambio más pequeño.")
     est["deshacer"].append({"repo": repo, "archivo": archivo, "blob": sha_viejo})
     escribir(repo, archivo, nuevo, f"Mejora del motor: {(p.get('resumen') or '')[:60]}")
+    anotar_experimento(est, repo, p.get("resumen") or "mejora aprobada")
+    # Error recovery preventivo: si tras publicar la web no abre, se deshace sola.
+    threading.Thread(target=comprobar_mejoras, daemon=True,
+                     args=(est, [{"id": "ap-" + uuid.uuid4().hex[:6], "web": {"repo": repo.split("/")[-1]},
+                                  "archivo": archivo, "blob_viejo": sha_viejo, "repo_full": repo}])).start()
     return (f"✅ Mejorada tu web {repo} (archivo {archivo}).\n"
             "En 1-2 minutos se ve el cambio. Si no te gusta, escribe /deshacer")
 
@@ -1953,6 +2757,14 @@ def publicar_panel(est):
             "mantenimiento": est.get("mantenimiento", {}).get("historial", [])[-20:][::-1],
             "mejora_webs": est.get("mejora_webs", {}).get("historial", [])[-40:][::-1],
             "ias": ias_activas(),
+            "fichas": {n: {"nombre": f.get("nombre"), "tipo": f.get("tipo"),
+                           "productos": len(f.get("productos") or []), "pago": bool(f.get("enlaces_pago"))}
+                       for n, (_, f) in _FICHAS.items() if f},
+            "registro": est.get("registro", [])[-30:][::-1],
+            "revenue": {k: v for k, v in (est.get("revenue") or {}).items() if k in ("fecha", "negocios", "faltan_permisos")},
+            "comercial": est.get("comercial", {}),
+            "calidad": {k: v for k, v in est.get("calidad", {}).items() if not k.startswith("_")},
+            "experimentos": est.get("experimentos", [])[-30:][::-1],
             "habilidades": [{"nombre": n, "descripcion": h["info"].get("descripcion", "")}
                             for n, h in HABILIDADES.items()],
         }
@@ -2005,6 +2817,16 @@ Háblame normal, escribiendo o con notas de voz, por ejemplo:
 • Cada mañana: informe, ideas y lo que he aprendido
 • Cada domingo a las 21:00: parte semanal
 • Busco en internet cuando hace falta información actual
+/ventas – ventas y suscripciones de cada negocio (o /ventas nombre)
+/comercial – qué frena las ventas y qué hacer en cada web (o /comercial nombre)
+/calidad – nota de calidad de cada web (o /calidad nombre)
+/crecer nombre – oportunidades reales de crecimiento para un negocio
+/catalogo nombre – productos, imágenes y logo de una tienda
+/aprendido – qué mejoras han funcionado de verdad (medido)
+/negocios – todos tus negocios con su ficha
+/ficha nombre – la ficha de un negocio (para cambiarla, dímelo normal)
+/registro – los últimos cambios que he hecho (o /registro nombre)
+/cola – las tareas que tengo en espera
 /salud – cómo estoy yo (memoria, guardado y turnos)
 /ias – las inteligencias artificiales gratis que uso
 /mejorawebs – lo que he mejorado en tus webs (ya = ahora, off/on = pausar)
@@ -2060,6 +2882,7 @@ Decide qué hacer y devuelve SOLO un JSON con:
         "olvidar" (te pide que olvides algo que recordabas),
         "recordatorio" (te pide que le avises en un día y hora),
         "buscar" (pregunta algo que necesita información actual de internet: competencia, precios, noticias, tendencias, proveedores),
+        "ficha" (quiere cambiar los datos de un negocio en su ficha: precio, objetivo, tipo, países, idiomas, o qué puede hacer Yarvis solo en ese negocio),
 "respuesta": tu contestación en español sencillo y positivo (si tipo es respuesta),
 "repo": nombre exacto del repositorio de la lista (si es mejora),
 "archivo": archivo a cambiar si lo sabes (si no, vacío),
@@ -2081,6 +2904,8 @@ Decide qué hacer y devuelve SOLO un JSON con:
         return olvidar(est, plan.get("dato") or texto)
     if tipo == "recordatorio":
         return poner_recordatorio(est, plan.get("cuando"), plan.get("dato") or texto)
+    if tipo == "ficha":
+        return cambiar_ficha(est, texto)
     if tipo == "buscar":
         r = buscar_internet(texto)
         if r:
@@ -2097,7 +2922,7 @@ Decide qué hacer y devuelve SOLO un JSON con:
 
 
 # ---------------------------------------------------------------- trabajos largos en segundo plano
-COLA = queue.Queue()
+COLA = queue.PriorityQueue()
 REINICIAR = False
 
 
@@ -2106,22 +2931,22 @@ def en_cola(est, aviso, tarea, *args):
     pendientes = COLA.unfinished_tasks
     if aviso:
         enviar(aviso + (f"\n(Tengo {pendientes} tarea(s) delante, voy en orden)" if pendientes else ""))
-    COLA.put((tarea, args, 0))
+    poner_en_cola(tarea, args, 0, PRIORIDAD["tuya"] if aviso else PRIORIDAD["rutina"])
 
 
-REINTENTOS = []  # (cuándo, tarea, args, intento)
+REINTENTOS = []  # (cuándo, tarea, args, intento, prioridad)
 
 
 def obrero():
     while True:
-        tarea, args, n = COLA.get()
+        prio, _, tarea, args, n = COLA.get()
         try:
             r = tarea(*args)
             if isinstance(r, str) and r:
                 enviar(r)
         except Ocupado:
             if n < 8:
-                REINTENTOS.append((time.time() + 1200, tarea, args, n + 1))
+                REINTENTOS.append((time.time() + 1200, tarea, args, n + 1, prio))
                 if n == 0:
                     enviar("⏳ Gemini (el cerebro gratis) está saturado ahora mismo.\n"
                            "Lo tengo apuntado y lo reintento yo solo cada 20 minutos. "
@@ -2140,7 +2965,7 @@ def revisar_reintentos():
     for item in list(REINTENTOS):
         if item[0] <= ahora_s:
             REINTENTOS.remove(item)
-            COLA.put((item[1], item[2], item[3]))
+            poner_en_cola(item[1], item[2], item[3], item[4] if len(item) > 4 else 2)
 
 
 def responder(est, texto, voz=False):
@@ -2262,6 +3087,28 @@ def procesar_texto(est, texto):
         enviar(ver_habilidades(est))
     elif orden == "/mejora":
         en_cola(est, "🧬 Diseñando y probando una habilidad nueva… (2-4 minutos)", mejora_diaria, est)
+    elif orden == "/ventas":
+        en_cola(est, "💳 Miro las ventas de cada negocio en Stripe…", ver_ventas, est, resto)
+    elif orden in ("/comercial", "/suscripciones"):
+        en_cola(est, "📊 Analizo qué frena las ventas" + (f" de {resto}" if resto.strip() else " de cada negocio") +
+                "… (unos minutos)", revision_comercial, est, resto)
+    elif orden == "/calidad":
+        en_cola(est, "🔍 Reviso la calidad…", ver_calidad, est, resto)
+    elif orden == "/crecer":
+        en_cola(est, "🌍 Investigo en internet cómo hacer crecer " + (resto.strip() or "tu negocio con más potencial") + "…",
+                plan_crecimiento, est, resto)
+    elif orden == "/catalogo":
+        en_cola(est, "🖼️ Reviso el catálogo…", revisar_catalogo, est, resto)
+    elif orden == "/aprendido":
+        enviar(ver_aprendido(est))
+    elif orden == "/negocios":
+        en_cola(est, "🗂️ Miro tus negocios…", ver_negocios)
+    elif orden == "/ficha":
+        en_cola(est, "🗂️ Abro la ficha…", ver_ficha, resto)
+    elif orden == "/registro":
+        enviar(ver_registro(est, resto))
+    elif orden == "/cola":
+        enviar(ver_cola())
     elif orden == "/salud":
         enviar(ver_salud(est))
     elif orden == "/ias":
@@ -2488,6 +3335,25 @@ def tareas_del_dia(est):
     hora_k = h.strftime("%Y-%m-%d %H")
     if marcas.get("hora") != hora_k:
         marcas["hora"] = hora_k
+        if est.get("master", {}).get("fichas_faltan", 1):
+            en_cola(est, None, revisar_fichas, est)
+    if h.hour >= 9 and marcas.get("calidad") != dia:
+        marcas["calidad"] = dia
+        en_cola(est, None, calidad_diaria, est)
+        en_cola(est, None, evaluar_experimentos, est)
+        en_cola(est, None, limpiar_pendientes, est)
+    if h.weekday() == 2 and h.hour >= 10 and marcas.get("crecer") != dia:
+        marcas["crecer"] = dia
+        en_cola(est, None, plan_crecimiento, est)
+    if h.weekday() == 0 and h.hour >= 10 and marcas.get("comercial") != dia:
+        marcas["comercial"] = dia
+        en_cola(est, None, revision_comercial, est)
+    if h.hour >= 3 and marcas.get("copia") != dia:
+        marcas["copia"] = dia
+        en_cola(est, None, copia_diaria, est)
+    if (h.hour, h.minute) >= (23, 30) and marcas.get("diario") != dia:
+        marcas["diario"] = dia
+        en_cola(est, None, diario_negocios, est)
         if any(x["info"].get("cuando") == "cada_hora" for x in HABILIDADES.values()):
             en_cola(est, None, correr_habilidades, est, "cada_hora")
     if h.weekday() == 6 and h.hour >= 21 and marcas.get("parte") != dia:
@@ -2540,7 +3406,7 @@ def main():
     if aprobadas:
         enviar(f"♻️ Retomo {len(aprobadas)} tarea(s) que aprobaste y aún no estaban terminadas.")
         for pid, p in aprobadas.items():
-            COLA.put((ejecutar_aprobada, (pid, p, est), 0))
+            poner_en_cola(ejecutar_aprobada, (pid, p, est), 0, PRIORIDAD["aprobada"])
     inicio, webs_hora = time.time(), time.time()
     try:
         # Turno de unas 5 horas: escucha Telegram al momento y hace las tareas del día.
@@ -2553,6 +3419,7 @@ def main():
                 revisar_reintentos()
                 revisar_recordatorios(est)
                 vigilar_ventas(est)
+                vigilar_suscripciones(est)
                 if time.time() - est["vigia"].get("ultima", 0) >= 1800 and not COLA.unfinished_tasks:
                     en_cola(est, None, vigia, est)
                 if time.time() - est.get("salud", {}).get("revisada", 0) >= 1800:

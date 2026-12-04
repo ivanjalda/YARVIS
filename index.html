@@ -584,12 +584,12 @@ function abrirCanal(c) {
     const i = infoWeb(w.repo);
     $("#titulo").innerHTML = `🌐 ${esc(bonito(w.repo))}<small>${i ? (i.viva ? "🟢 en línea" : "🔴 no abre") + ` · ${i.visitas} visitas en 14 días` : esc(w.url)}</small>`;
     $("#acciones").innerHTML = `<a href="${esc(w.url)}" target="_blank">👀 Abrir web</a>`;
-    $("#atajos").innerHTML = [["📊 Cómo va", `¿Cómo va mi web ${w.repo}? Dime visitas, estado y qué mejorarías.`], ["🚀 Mejórala", `Mejora la web ${w.repo} para que venda más.`], ["💡 Ideas", `Dame 3 ideas para ganar más dinero con la web ${w.repo}.`], ["🔎 Competencia", `Busca en internet a la competencia de mi web ${w.repo} y dime qué hacen mejor.`], ["📱 Publicación", `Prepara una publicación para redes que lleve visitas a ${w.repo}.`], ["🛡️ Revísala", `Revisa que la web ${w.repo} funcione bien y arregla lo que falle.`]]
+    $("#atajos").innerHTML = [["💳 Ventas", `/ventas ${w.repo}`], ["📊 Comercial", `/comercial ${w.repo}`], ["🗂️ Ficha", `/ficha ${w.repo}`], ["🔍 Calidad", `/calidad ${w.repo}`], ["🌍 Crecer", `/crecer ${w.repo}`], ["📒 Cambios", `/registro ${w.repo}`], ["📊 Cómo va", `¿Cómo va mi web ${w.repo}? Dime visitas, estado y qué mejorarías.`], ["🚀 Mejórala", `Mejora la web ${w.repo} para que venda más.`], ["💡 Ideas", `Dame 3 ideas para ganar más dinero con la web ${w.repo}.`], ["🔎 Competencia", `Busca en internet a la competencia de mi web ${w.repo} y dime qué hacen mejor.`], ["📱 Publicación", `Prepara una publicación para redes que lleve visitas a ${w.repo}.`], ["🛡️ Revísala", `Revisa que la web ${w.repo} funcione bien y arregla lo que falle.`]]
       .map(x => `<button data-t="${esc(x[1])}">${x[0]}</button>`).join("");
   } else {
     $("#titulo").innerHTML = "💬 Hablar con Yarvis<small>Todo lo general. Cada web tiene su propio chat en el menú.</small>";
     $("#acciones").innerHTML = "";
-    $("#atajos").innerHTML = [["📊 Cómo van mis negocios", "/estado"], ["📋 Ideas pendientes", "/pendientes"], ["💡 Ideas nuevas", "/ideas"], ["🛡️ Revisa todo", "/vigia"], ["💶 Cuentas", "/cuentas"], ["🚀 Mejoras webs", "/mejorawebs"], ["🧬 Aprende", "/mejora"], ["🔧 Arreglos", "/mantenimiento"], ["📝 Memoria", "/memoria"], ["❓ Ayuda", "/ayuda"]]
+    $("#atajos").innerHTML = [["📊 Cómo van mis negocios", "/estado"], ["💳 Ventas", "/ventas"], ["🗂️ Negocios", "/negocios"], ["📈 Comercial", "/comercial"], ["🔍 Calidad", "/calidad"], ["🧪 Aprendido", "/aprendido"], ["🩺 Salud", "/salud"], ["🧭 Cola", "/cola"], ["📋 Ideas pendientes", "/pendientes"], ["💡 Ideas nuevas", "/ideas"], ["🛡️ Revisa todo", "/vigia"], ["💶 Cuentas", "/cuentas"], ["🚀 Mejoras webs", "/mejorawebs"], ["🧬 Aprende", "/mejora"], ["🔧 Arreglos", "/mantenimiento"], ["📝 Memoria", "/memoria"], ["❓ Ayuda", "/ayuda"]]
       .map(x => `<button data-t="${esc(x[1])}">${x[0]}</button>`).join("");
   }
   document.querySelectorAll("#atajos button").forEach(b => b.onclick = () => mandar({ t: b.dataset.t }, b.textContent, canal));
