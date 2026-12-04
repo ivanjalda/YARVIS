@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-YARVIS  (versión 13 - Community16 LLC)
+YARVIS  (versión 14 - Community16 LLC)
 - Zona Yarvis: su propia app web (ivanjalda.github.io/YARVIS) para hablarle por escrito o con voz.
 - Motor de mantenimiento: detecta fallos y los arregla solo (con vuelta atrás si no funciona).
 - Motor de mejora diaria: cada día aprende una habilidad nueva, probada antes de activarla.
@@ -321,6 +321,15 @@ LIMITE_MEMORIA = 600_000   # muy por debajo del límite de 1 MB de GitHub
 
 def recortar_memoria(est):
     """Si la memoria crece demasiado, quita primero lo más viejo y prescindible."""
+    m = est.get("mentor") or {}
+    if isinstance(m.get("charla"), list):
+        m["charla"] = m["charla"][-16:]
+    e = est.get("estudio") or {}
+    if isinstance(e.get("lecciones"), list):
+        e["lecciones"] = e["lecciones"][-5:]
+    n = est.get("noticias") or {}
+    if isinstance(n.get("items"), list):
+        n["items"] = n["items"][:80]
     for clave, deja in (("deshacer", 3), ("charla", 8), ("aprendizaje_diario", 15),
                         ("estrategias_guerrilla", 10), ("pendientes", 25), ("hecho", 30),
                         ("errores", 20), ("deshacer", 1), ("pendientes", 15)):
@@ -2765,6 +2774,8 @@ def publicar_panel(est):
             "comercial": est.get("comercial", {}),
             "calidad": {k: v for k, v in est.get("calidad", {}).items() if not k.startswith("_")},
             "experimentos": est.get("experimentos", [])[-30:][::-1],
+            "noticias": est.get("noticias", {}),
+            "estudio": {k: (v[-7:] if k == "lecciones" else v) for k, v in est.get("estudio", {}).items()},
             "habilidades": [{"nombre": n, "descripcion": h["info"].get("descripcion", "")}
                             for n, h in HABILIDADES.items()],
         }
@@ -2832,6 +2843,15 @@ Háblame normal, escribiendo o con notas de voz, por ejemplo:
 /mejorawebs – lo que he mejorado en tus webs (ya = ahora, off/on = pausar)
 /deshacer – quito el último cambio
 /reiniciar – aplico al momento mis mejoras
+
+🧭 PERSONAL (solo para ti)
+/mentor texto – tu psicólogo, profesor, amigo, asesor o coach (en la app tiene su propia sección)
+/noticias – lo importante de hoy (o /noticias economía, /noticias ia…)
+/clase – tu clase de hoy (cada día a las 7:30) · /clase nueva – otra ahora
+/nota 4 5 – apunto tu test (4 de 5)
+/libro Título | 300 | 15 – libro a leer, páginas y páginas al día
+/leido 20 – páginas que has leído hoy
+/estudio – cuánto falta para tus exámenes y cómo vas
 
 💶 CUENTAS
 /ingreso 120 venta tienda
@@ -3132,6 +3152,26 @@ def procesar_texto(est, texto):
         en_cola(est, "🧬 Un momento…", correr_habilidad, est, nombre_h, resto)
     elif orden == "/memoria":
         enviar(ver_memoria(est))
+    elif orden == "/mentor":
+        if resto.strip():
+            en_cola(est, None, mentor_responder, est, resto, "auto", False)
+        else:
+            enviar("🧭 Tu mentor personal está en tu app de Yarvis (🧭 Mentor). Aquí también: /mentor y lo que quieras contarme.")
+    elif orden == "/noticias":
+        en_cola(est, "📰 Miro las noticias…", ver_noticias, est, resto)
+    elif orden == "/clase":
+        if "nueva" in resto.lower():
+            en_cola(est, "📚 Preparo una clase nueva… (1-2 minutos)", clase_del_dia, est, True)
+        else:
+            enviar(ver_clase(est))
+    elif orden == "/nota":
+        enviar(anotar_nota(est, resto))
+    elif orden == "/libro":
+        enviar(poner_libro(est, resto))
+    elif orden == "/leido":
+        enviar(leido(est, resto))
+    elif orden == "/estudio":
+        enviar(ver_estudio(est))
     elif orden == "/recordatorios":
         enviar(ver_recordatorios(est))
     elif orden == "/vigia":
@@ -3187,6 +3227,338 @@ def escuchar(est, espera=0):
             enviar(f"⚠️ {e}")
 
 
+# ================================================================ MENTOR PERSONAL (solo para el dueño)
+FORMACION_MENTOR = (
+    "10 carreras: Psicología, Medicina, Derecho, Administración y Dirección de Empresas, Economía, Filosofía, "
+    "Magisterio y Pedagogía, Ingeniería Informática, Ciencias de la Actividad Física y del Deporte, Filología Inglesa. "
+    "20 másteres: Psicología General Sanitaria, Terapia Cognitivo-Conductual y de Aceptación y Compromiso, "
+    "Neurociencia y Hábitos, Inteligencia Emocional, Coaching Ejecutivo, Mindfulness y Gestión del Estrés, MBA, "
+    "Finanzas e Inversión, Marketing Digital y Ventas, Emprendimiento e Innovación, Derecho de Empresa y Fiscalidad "
+    "Internacional, Nutrición Deportiva, Entrenamiento y Rendimiento Deportivo, Medicina del Estilo de Vida, "
+    "Técnicas de Estudio y Preparación de Exámenes, Enseñanza de Inglés como Lengua Extranjera (C1-C2), "
+    "Comunicación y Oratoria, Inteligencia Artificial, Liderazgo y Gestión de Equipos, Filosofía Práctica y Ética.")
+
+ROLES_MENTOR = {
+    "auto": ("🧭", "Elige tú el papel que más le ayude ahora según lo que te cuente."),
+    "psicologo": ("🧠", "Psicólogo: escucha de verdad, valida lo que siente, ayúdale a entender lo que le pasa y dale "
+                         "herramientas prácticas basadas en evidencia (terapia cognitivo-conductual, aceptación y compromiso, "
+                         "regulación emocional). Haz preguntas que le ayuden a pensar."),
+    "profesor": ("🧑‍🏫", "Profesor: explica paso a paso, con ejemplos de la vida real, comprueba que lo ha entendido con una "
+                          "pregunta corta al final y adapta el nivel. Especialmente para el acceso a la universidad y el C1 de inglés."),
+    "amigo": ("🤝", "Amigo: habla cercano y natural, con humor cuando toque, pero sincero: si algo no le conviene, díselo con cariño."),
+    "asesor": ("💼", "Asesor de negocio y finanzas: directo, con números, riesgos y siguiente paso concreto. Piensa en facturar más."),
+    "coach": ("🎯", "Coach: ayúdale a fijar metas claras, planes semanales y hábitos; pide compromiso y revisa avances."),
+    "salud": ("🩺", "Especialista en salud, deporte y nutrición: orienta con criterio científico. No diagnostiques: si hay "
+                    "síntomas o dudas médicas serias, recomienda ir a su médico."),
+    "legal": ("⚖️", "Orientador legal y fiscal (España y EE. UU.): explica opciones y riesgos en sencillo. Para decisiones "
+                    "importantes recomienda confirmarlo con un abogado o gestor."),
+}
+
+_RIESGO = re.compile(r"suicid|quitarme la vida|matarme|no quiero vivir|acabar con todo|hacerme da[ñn]o|autolesi|"
+                     r"cortarme|desaparecer para siempre|no merece la pena vivir", re.I)
+AYUDA_URGENTE = ("💙 Si en algún momento sientes que no puedes más, no lo pases solo: llama gratis al 024 "
+                 "(atención a la conducta suicida, 24 horas, España) o al 112 si hay peligro inmediato. "
+                 "Hablar con alguien de confianza o con un profesional también ayuda mucho.")
+
+
+def mentor_responder(est, texto, rol="auto", por_zona=True):
+    """Tu mentor personal: psicólogo, profesor, amigo, asesor, coach… Solo para ti."""
+    m = est.setdefault("mentor", {})
+    charla = m.setdefault("charla", [])
+    rol = rol if rol in ROLES_MENTOR else "auto"
+    icono, papel = ROLES_MENTOR[rol]
+    historia = "\n".join(f"{'Él' if c['q'] == 'yo' else 'Tú'}: {c['t'][:600]}" for c in charla[-16:])
+    recuerdos = "\n".join("- " + x["texto"] for x in est.get("memoria", [])[-25:])
+    estudio = est.get("estudio", {})
+    metas = ", ".join(x["nombre"] for x in estudio.get("metas", []))
+    pedido = f"""Eres el mentor personal del dueño (un hombre adulto emprendedor, español, dueño de Community16 LLC).
+Tienes el conocimiento equivalente a {FORMACION_MENTOR}
+Eres una inteligencia artificial: no digas que tienes títulos reales; usa ese conocimiento para ayudarle.
+PAPEL AHORA: {papel}
+Si el papel es «elige tú», empieza con el icono del papel que eliges (🧠 psicólogo, 🧑‍🏫 profesor, 🤝 amigo, 💼 asesor, 🎯 coach, 🩺 salud, ⚖️ legal).
+
+Cómo hablas:
+- Español de España, sencillo, sin tecnicismos ni siglas. No empieces con su nombre. Tono positivo y de soluciones.
+- Sincero: no le des la razón por darla; si ves un error o un riesgo, díselo con respeto y propón algo mejor.
+- Concreto: termina con 1 paso pequeño que pueda hacer hoy, o con 1 sola pregunta.
+- Respuestas de 80 a 250 palabras salvo que pida más detalle.
+- Si notas sufrimiento fuerte, ideas de hacerse daño o de no querer vivir: responde con calma y cariño, toma en serio
+  lo que dice y anímale a llamar al 024 (gratis, 24 h) o al 112 si hay peligro, y a hablar con alguien de confianza.
+- En salud, ley y dinero orientas; para decisiones importantes recomiendas confirmar con un profesional.
+
+Lo que sabes de él:
+{recuerdos or '- (aún poco)'}
+- Metas de estudio: {metas or 'acceso a la universidad para mayores de 25 y C1 de inglés en 2027'}
+
+Conversación reciente:
+{historia or '(es el primer mensaje)'}
+
+Él dice ahora: {texto}"""
+    r = gemini(pedido).strip()
+    if _RIESGO.search(texto or "") and "024" not in r:
+        r = AYUDA_URGENTE + "\n\n" + r
+    if rol != "auto" and not r.startswith(icono):
+        r = f"{icono} {r}"
+    charla.append({"q": "yo", "t": (texto or "")[:1200], "f": ahora().strftime("%d/%m %H:%M")})
+    charla.append({"q": "mentor", "t": r[:2500], "f": ahora().strftime("%d/%m %H:%M")})
+    m["charla"] = charla[-30:]
+    if por_zona:
+        a_zona(r, canal="mentor")
+        return None
+    return r
+
+
+# ================================================================ NOTICIAS
+_GN = "hl=es&gl=ES&ceid=ES:es"
+FUENTES_NOTICIAS = [
+    ("España", f"https://news.google.com/rss?{_GN}"),
+    ("Mundo", f"https://news.google.com/rss/headlines/section/topic/WORLD?{_GN}"),
+    ("Economía", f"https://news.google.com/rss/headlines/section/topic/BUSINESS?{_GN}"),
+    ("Tecnología", f"https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?{_GN}"),
+    ("IA", f"https://news.google.com/rss/search?q=%22inteligencia+artificial%22&{_GN}"),
+    ("Emprender", f"https://news.google.com/rss/search?q=emprendedores+OR+%22comercio+electr%C3%B3nico%22+OR+startups&{_GN}"),
+    ("Ciencia", f"https://news.google.com/rss/headlines/section/topic/SCIENCE?{_GN}"),
+    ("Salud", f"https://news.google.com/rss/headlines/section/topic/HEALTH?{_GN}"),
+    ("Deportes", f"https://news.google.com/rss/headlines/section/topic/SPORTS?{_GN}"),
+    ("Educación", f"https://news.google.com/rss/search?q=UNED+OR+universidad+OR+%22escuela+oficial+de+idiomas%22&{_GN}"),
+]
+
+
+def leer_rss(url, maximo=12):
+    import xml.etree.ElementTree as ET
+    from email.utils import parsedate_to_datetime
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Yarvis lector de noticias)"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        raiz = ET.fromstring(r.read())
+    salida = []
+    for it in raiz.iter("item"):
+        titulo = (it.findtext("title") or "").strip()
+        fuente = (it.findtext("source") or "").strip()
+        if fuente and titulo.endswith(" - " + fuente):
+            titulo = titulo[: -len(" - " + fuente)]
+        try:
+            fecha = parsedate_to_datetime(it.findtext("pubDate") or "").astimezone(timezone.utc).isoformat()[:16]
+        except Exception:
+            fecha = ""
+        if titulo:
+            salida.append({"t": titulo[:220], "f": fuente[:60], "u": (it.findtext("link") or "")[:600], "d": fecha})
+        if len(salida) >= maximo:
+            break
+    return salida
+
+
+def actualizar_noticias(est, resumen=False):
+    vistos, items = set(), []
+    for cat, url in FUENTES_NOTICIAS:
+        try:
+            for x in leer_rss(url):
+                clave = x["t"].lower()[:70]
+                if clave in vistos:
+                    continue
+                vistos.add(clave)
+                x["c"] = cat
+                items.append(x)
+        except Exception as e:
+            print("Aviso de noticias:", cat, str(e)[:120])
+    if not items:
+        return None
+    n = est.setdefault("noticias", {})
+    n["items"] = items[:130]
+    n["fecha"] = ahora().strftime("%d/%m %H:%M")
+    if resumen or not n.get("resumen") or n.get("resumen_dia") != hoy():
+        try:
+            tit = "\n".join(f"- [{x['c']}] {x['t']}" for x in items[:45])
+            n["resumen"] = gemini(
+                "Con estos titulares de hoy, escribe en español sencillo «Lo importante hoy»: 5 puntos muy breves "
+                "(una línea cada uno) y al final 1 línea «Para tus negocios:» con la oportunidad o el riesgo más útil "
+                "para un emprendedor online. Sin introducción.\n" + tit).strip()[:1500]
+            n["resumen_dia"] = hoy()
+        except Exception as e:
+            print("Aviso del resumen de noticias:", str(e)[:120])
+    return None
+
+
+def ver_noticias(est, texto=""):
+    n = est.get("noticias") or {}
+    items = n.get("items") or []
+    if not items:
+        actualizar_noticias(est)
+        n = est.get("noticias") or {}
+        items = n.get("items") or []
+    t = (texto or "").strip().lower()
+    if t:
+        items = [x for x in items if t in x["c"].lower() or t in x["t"].lower()] or items
+    filas = "\n".join(f"• {x['t']} ({x['f']})" for x in items[:12])
+    return f"📰 NOTICIAS ({n.get('fecha', '')})\n\n{n.get('resumen', '')}\n\n{filas}"
+
+
+# ================================================================ APRENDIZAJE DIARIO
+ESTUDIO_BASE = {
+    "metas": [
+        {"id": "uned25", "nombre": "Acceso a la universidad +25 · UNED", "fecha": "2027-05-15",
+         "nota": "Prueba única entre mayo y junio. Confirma la fecha oficial al matricularte."},
+        {"id": "udima25", "nombre": "Acceso a la universidad +25 · UDIMA", "fecha": "2027-05-15",
+         "nota": "Mismo tipo de prueba. Confirma fechas y temario en udima.es."},
+        {"id": "eoi_c1", "nombre": "Inglés C1 · Escuela Oficial de Idiomas", "fecha": "2027-06-01",
+         "nota": "Certificación entre mayo y junio. Inscripción normalmente en primavera."},
+    ],
+    "rama": "D · Ciencias Sociales y Jurídicas (sin matemáticas)",
+    "materias": ["Administración y Dirección de Empresas", "Nociones Jurídicas Básicas"],
+    "libros": [], "lecciones": [], "notas": [], "racha": 0, "ultimo_dia": "",
+}
+
+# Qué toca cada día (lunes=0). Inglés va todos los días en su bloque propio.
+PLAN_SEMANA = [
+    ("Comentario de texto", "fase general"),
+    ("Lengua castellana", "fase general"),
+    ("{m0}", "fase específica"),
+    ("{m1}", "fase específica"),
+    ("Inglés (examen de idioma del acceso)", "fase general"),
+    ("Repaso y mini simulacro de la semana", "repaso"),
+    ("Lectura, mente y crecimiento personal", "crecimiento"),
+]
+PARTES_C1 = ["Comprensión de textos escritos (reading)", "Comprensión de textos orales (listening)",
+             "Producción y coproducción escrita (writing)", "Producción y coproducción oral (speaking)",
+             "Mediación escrita y oral"]
+
+
+def estudio_de(est):
+    e = est.setdefault("estudio", {})
+    for k, v in ESTUDIO_BASE.items():
+        e.setdefault(k, json.loads(json.dumps(v)))
+    return e
+
+
+def libro_actual(e):
+    for b in e.get("libros", []):
+        if b.get("pag", 0) < b.get("paginas", 0):
+            return b
+    return None
+
+
+def clase_del_dia(est, forzar=False):
+    e = estudio_de(est)
+    if not forzar and e["lecciones"] and e["lecciones"][-1].get("fecha") == hoy():
+        return None
+    d = ahora()
+    materia, fase = PLAN_SEMANA[d.weekday()]
+    materia = materia.format(m0=e["materias"][0], m1=e["materias"][1] if len(e["materias"]) > 1 else e["materias"][0])
+    parte_c1 = PARTES_C1[d.toordinal() % len(PARTES_C1)]
+    hechas = [x.get("titulo", "") for x in e["lecciones"][-20:] if x.get("materia") == materia]
+    libro = libro_actual(e)
+    lectura = (f"Hoy toca leer de la página {libro['pag'] + 1} a la {min(libro['paginas'], libro['pag'] + libro['por_dia'])} "
+               f"de «{libro['t']}».") if libro else "Aún no hay libro en marcha: añade uno en Aprendizaje."
+    pedido = f"""Eres un profesor experto que prepara a un adulto español (emprendedor, no programador) para:
+1) La prueba de acceso a la universidad para mayores de 25 años (UNED y UDIMA) en 2027, rama {e['rama']},
+   asignaturas de la fase específica: {', '.join(e['materias'])}. Fase general: comentario de texto, lengua castellana e inglés.
+2) El certificado C1 de inglés de la Escuela Oficial de Idiomas (5 partes: comprensión escrita, comprensión oral,
+   producción escrita, producción oral y mediación).
+Hoy es {d.strftime('%A %d/%m/%Y')}. Materia de hoy: {materia} ({fase}). Parte del C1 de hoy: {parte_c1}.
+Lecciones ya dadas de esta materia (no las repitas): {'; '.join(hechas) or 'ninguna'}.
+Sigue un orden lógico del temario oficial para que, poco a poco, se cubra todo antes del examen.
+Escribe en español de España, muy claro, con ejemplos de la vida real y de negocios. Sin siglas sin explicar.
+
+Devuelve SOLO este JSON:
+{{"titulo": "tema concreto de hoy",
+ "explicacion": "lección de 350 a 550 palabras, en párrafos cortos (usa saltos de línea)",
+ "claves": ["5 ideas clave para memorizar"],
+ "preguntas": [{{"p": "pregunta tipo examen", "o": ["a", "b", "c", "d"], "r": 0, "e": "por qué es la correcta"}}],
+ "ejercicio": "1 ejercicio de examen real para hacer a mano (con lo que se valora)",
+ "ingles": {{"parte": "{parte_c1}", "tarea": "tarea práctica de nivel C1 de unos 15 minutos, explicada en español y con el texto o enunciado en inglés",
+             "vocabulario": [{{"en": "expresión C1", "es": "significado"}}], "frase": "1 frase modelo C1 con su traducción"}},
+ "crecer": {{"idea": "1 idea breve de psicología, filosofía o hábitos para ser mejor persona y rendir más", "reto": "1 reto pequeño para hoy"}}}}
+Pon exactamente 5 preguntas con 4 opciones y 6 palabras de vocabulario."""
+    datos = a_json(gemini(pedido, solo_json=True))
+    if not isinstance(datos, dict) or not datos.get("explicacion"):
+        raise RuntimeError("No he podido preparar la clase de hoy. Lo intento de nuevo más tarde.")
+    datos.update({"fecha": hoy(), "materia": materia, "fase": fase, "lectura": lectura})
+    e["lecciones"] = (e["lecciones"] + [datos])[-10:]
+    enviar(f"📚 Tu clase de hoy está lista: {materia}\n«{datos.get('titulo', '')}»\n"
+           f"🇬🇧 Inglés C1: {parte_c1}\n📖 {lectura}\n\n"
+           "Ábrela en tu app de Yarvis (📚 Aprendizaje) para hacer el test, o escribe /clase.")
+    return None
+
+
+def ver_clase(est):
+    e = estudio_de(est)
+    if not e["lecciones"]:
+        return "📚 Aún no hay clase. Escribe /clase nueva y te la preparo ahora."
+    c = e["lecciones"][-1]
+    letras = "abcd"
+    preg = "\n".join(f"{i + 1}. {q['p']}\n   " + "  ".join(f"{letras[j]}) {o}" for j, o in enumerate(q.get('o', [])))
+                     for i, q in enumerate(c.get("preguntas", [])))
+    sol = " · ".join(f"{i + 1}{letras[q.get('r', 0)]}" for i, q in enumerate(c.get("preguntas", [])))
+    ing = c.get("ingles", {})
+    voc = "\n".join(f"• {v.get('en')} = {v.get('es')}" for v in ing.get("vocabulario", []))
+    return (f"📚 {c['materia']} · {c.get('titulo', '')}\n\n{c.get('explicacion', '')}\n\n🔑 CLAVES\n" +
+            "\n".join("• " + x for x in c.get("claves", [])) +
+            f"\n\n📝 TEST\n{preg}\n(Soluciones: {sol})\n\n✍️ EJERCICIO\n{c.get('ejercicio', '')}\n\n"
+            f"🇬🇧 INGLÉS C1 · {ing.get('parte', '')}\n{ing.get('tarea', '')}\n{voc}\n💬 {ing.get('frase', '')}\n\n"
+            f"🌱 CRECER\n{c.get('crecer', {}).get('idea', '')}\n🎯 Reto: {c.get('crecer', {}).get('reto', '')}\n\n📖 {c.get('lectura', '')}")
+
+
+def anotar_nota(est, texto):
+    e = estudio_de(est)
+    nums = re.findall(r"\d+", texto or "")
+    if len(nums) < 2:
+        return "Escríbelo así: /nota 4 5 (4 aciertos de 5)."
+    ac, tot = int(nums[-2]), max(1, int(nums[-1]))
+    materia = (e["lecciones"][-1]["materia"] if e["lecciones"] else "General")
+    e["notas"] = (e["notas"] + [{"fecha": hoy(), "materia": materia, "a": ac, "t": tot}])[-120:]
+    ayer = (ahora() - timedelta(days=1)).strftime("%Y-%m-%d")
+    if e.get("ultimo_dia") != hoy():
+        e["racha"] = e.get("racha", 0) + 1 if e.get("ultimo_dia") == ayer else 1
+        e["ultimo_dia"] = hoy()
+    pct = round(ac / tot * 100)
+    animo = "🔥 ¡Muy bien!" if pct >= 80 else ("👍 Vas bien." if pct >= 50 else "💪 Repasa las claves y mañana sale mejor.")
+    return f"🎯 {materia}: {ac}/{tot} ({pct} %). {animo}\nRacha de estudio: {e['racha']} día(s) seguidos."
+
+
+def poner_libro(est, texto):
+    e = estudio_de(est)
+    partes = [p.strip() for p in (texto or "").split("|")]
+    if len(partes) < 2 or not partes[0]:
+        return "Escríbelo así: /libro Título del libro | 320 | 15  (páginas totales y páginas al día)"
+    paginas = numero(partes[1]) or 200
+    por_dia = numero(partes[2]) if len(partes) > 2 else 15
+    e["libros"] = [b for b in e["libros"] if b["t"].lower() != partes[0].lower()]
+    e["libros"].append({"t": partes[0][:120], "paginas": int(paginas), "pag": 0, "por_dia": int(por_dia or 15),
+                        "inicio": hoy()})
+    dias = -(-int(paginas) // int(por_dia or 15))
+    return f"📖 Apuntado «{partes[0]}». Leyendo {int(por_dia or 15)} páginas al día lo terminas en {dias} días."
+
+
+def leido(est, texto):
+    e = estudio_de(est)
+    b = libro_actual(e)
+    if not b:
+        return "📖 No tienes libro en marcha. Añade uno: /libro Título | páginas | páginas al día"
+    n = numero(texto) or b["por_dia"]
+    b["pag"] = min(b["paginas"], b["pag"] + int(n))
+    if b["pag"] >= b["paginas"]:
+        b["fin"] = hoy()
+        sig = libro_actual(e)
+        return f"🏆 ¡Has terminado «{b['t']}»!" + (f" Sigues con «{sig['t']}»." if sig else " Añade el siguiente con /libro.")
+    return f"📖 «{b['t']}»: página {b['pag']} de {b['paginas']} ({round(b['pag'] / b['paginas'] * 100)} %)."
+
+
+def ver_estudio(est):
+    e = estudio_de(est)
+    dias = lambda f: (datetime.strptime(f, "%Y-%m-%d").date() - ahora().date()).days
+    metas = "\n".join(f"• {m['nombre']}: faltan unos {dias(m['fecha'])} días" for m in e["metas"])
+    por = {}
+    for n in e["notas"]:
+        a = por.setdefault(n["materia"], [0, 0])
+        a[0] += n["a"]
+        a[1] += n["t"]
+    medias = "\n".join(f"• {k}: {round(v[0] / v[1] * 100)} % de aciertos" for k, v in por.items()) or "• Aún sin tests hechos."
+    b = libro_actual(e)
+    return (f"📚 TU PLAN DE ESTUDIO\n{metas}\n\nRama: {e['rama']}\nAsignaturas: {', '.join(e['materias'])}\n"
+            f"Racha: {e.get('racha', 0)} día(s)\n\n📊 Cómo vas\n{medias}\n\n📖 Lectura: " +
+            (f"«{b['t']}» pág. {b['pag']}/{b['paginas']}" if b else "sin libro (usa /libro)") +
+            "\n\nÓrdenes: /clase · /clase nueva · /nota 4 5 · /libro Título | 300 | 15 · /leido 20")
+
+
 # ================================================================ ZONA YARVIS (su propia app)
 ZONA_SALIDA = queue.Queue()
 ZONA_ENTRADA = queue.Queue()
@@ -3219,9 +3591,9 @@ def descifrar_zona(texto):
     return json.loads(AESGCM(clave_zona()).decrypt(base64.b64decode(iv), base64.b64decode(d), None))
 
 
-def a_zona(texto, botones=None):
+def a_zona(texto, botones=None, canal=None):
     if PANEL_CLAVE:
-        ZONA_SALIDA.put((texto, botones))
+        ZONA_SALIDA.put((texto, botones, canal))
 
 
 def _trozos_bytes(texto, maximo=2300):
@@ -3238,7 +3610,7 @@ def _trozos_bytes(texto, maximo=2300):
 def emisor_zona():
     _, salida = temas_zona()
     while True:
-        texto, botones = ZONA_SALIDA.get()
+        texto, botones, canal = ZONA_SALIDA.get()
         try:
             teclas = []
             for filas in (botones or {}).get("inline_keyboard", []):
@@ -3248,6 +3620,8 @@ def emisor_zona():
             ident = uuid.uuid4().hex[:10]
             for n, trozo in enumerate(trozos):
                 obj = {"i": ident, "n": n, "N": len(trozos), "t": trozo, "f": ahora().strftime("%d/%m %H:%M")}
+                if canal:
+                    obj["c"] = canal
                 if n == len(trozos) - 1 and teclas:
                     obj["b"] = teclas
                 req = urllib.request.Request(f"https://ntfy.sh/{salida}", data=cifrar_zona(obj).encode(),
@@ -3287,7 +3661,9 @@ def procesar_zona(est):
         ident, d = ZONA_ENTRADA.get()
         est["zona_id"] = ident
         try:
-            if d.get("b"):
+            if d.get("m") == "mentor" and d.get("t"):
+                poner_en_cola(mentor_responder, (est, d["t"], d.get("r") or "auto"), 0, PRIORIDAD["tuya"])
+            elif d.get("b"):
                 boton(est, {"id": "", "data": d["b"], "message": {"message_id": 0, "text": ""}})
             elif d.get("t"):
                 procesar_texto(est, d["t"])
@@ -3326,6 +3702,13 @@ def tareas_del_dia(est):
     if h.hour >= 8 and marcas.get("manana") != dia:
         marcas["manana"] = dia
         en_cola(est, None, manana, est)
+    if (h.hour, h.minute) >= (7, 30) and marcas.get("clase") != dia:
+        marcas["clase"] = dia
+        en_cola(est, None, clase_del_dia, est)
+    bloque = f"{dia} {h.hour // 2}"
+    if marcas.get("noticias") != bloque:
+        marcas["noticias"] = bloque
+        en_cola(est, None, actualizar_noticias, est)
     if h.hour >= 11 and marcas.get("mejora_webs") != dia:
         marcas["mejora_webs"] = dia
         en_cola(est, None, mejora_webs_diaria, est)

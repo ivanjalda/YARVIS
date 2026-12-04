@@ -141,6 +141,40 @@ main{min-width:0;min-height:0;display:flex;flex-direction:column}
 .mest span{display:block;color:var(--s);letter-spacing:1px;margin-top:4px}
 .mayuda{position:absolute;right:22px;top:18px;font-size:12px;color:var(--s);text-align:right;pointer-events:none}
 @media (max-width:820px){.subs{bottom:104px}.subs .el{font-size:16px}.mayuda{display:none}}
+/* personal: noticias, aprendizaje, mentor */
+.ticker{position:absolute;left:0;right:0;top:64px;height:38px;overflow:hidden;border-top:1px solid #35e0ff22;border-bottom:1px solid #35e0ff22;background:#04060b99;backdrop-filter:blur(6px);cursor:pointer;z-index:2}
+.ticker .cinta{display:inline-flex;gap:46px;white-space:nowrap;padding-left:100%;animation:cinta 120s linear infinite;line-height:38px;font-size:14px}
+.ticker:hover .cinta{animation-play-state:paused}
+.ticker b{color:var(--oro2);font-weight:600;margin-right:8px;font-size:12px;letter-spacing:1px}
+@keyframes cinta{to{transform:translateX(-100%)}}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;scrollbar-width:none}
+.chips button{flex:none;background:var(--c2);border:1px solid var(--b);color:var(--t);border-radius:20px;padding:8px 14px;font-size:14px;cursor:pointer}
+.chips button.on,#atajos button.on{border-color:var(--cian);color:var(--cian2);background:#35e0ff18}
+.notis{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.noti{display:flex;flex-direction:column;gap:8px}
+.noti .tt{font-size:16px;font-weight:650;line-height:1.35;color:var(--t);text-decoration:none}
+.noti .tt:hover{color:var(--cian2)}
+.noti .mini{margin-top:auto}
+.texto{white-space:pre-wrap;line-height:1.65;font-size:15.5px}
+.dos{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px}
+@media (max-width:980px){.dos{grid-template-columns:1fr}}
+.preg{padding:12px 0;border-bottom:1px solid var(--b)}
+.preg:last-child{border-bottom:none}
+.preg p{font-weight:600;margin-bottom:8px}
+.opc{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
+.opc button{text-align:left;background:var(--c2);border:1px solid var(--b);color:var(--t);border-radius:12px;padding:10px 12px;font-size:14.5px;cursor:pointer}
+.opc button.ok{border-color:var(--verde);background:#3ddc8422;color:var(--verde)}
+.opc button.mal{border-color:var(--rojo);background:#ff5d6c18;color:var(--rojo)}
+.expl{font-size:13.5px;color:var(--s);margin-top:8px}
+.voc{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin-top:10px}
+.voc div{background:var(--c2);border:1px solid var(--b);border-radius:12px;padding:9px 11px;font-size:14px}
+.voc b{color:var(--cian2);display:block}
+.form{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.form input{flex:1;min-width:90px;background:var(--c2);border:1px solid var(--b);color:var(--t);border-radius:12px;padding:10px 12px;font-size:15px}
+.form button{background:linear-gradient(135deg,var(--cian2),var(--cian));border:none;color:#032029;font-weight:700;border-radius:12px;padding:10px 16px;cursor:pointer}
+details{background:#ffffff05;border:1px solid var(--b);border-radius:12px;padding:10px 12px;margin-top:8px}
+details summary{cursor:pointer;font-weight:600}
+@media (max-width:820px){.ticker{top:58px}.notis{grid-template-columns:1fr}}
 /* entrada */
 #entrada{position:fixed;inset:0;background:var(--f);display:flex;align-items:center;justify-content:center;z-index:50;padding:24px}
 .caja{width:100%;max-width:440px;text-align:center;display:flex;flex-direction:column;gap:16px;align-items:center}
@@ -203,6 +237,7 @@ main{min-width:0;min-height:0;display:flex;flex-direction:column}
       <canvas id="esc"></canvas>
       <div class="mest">MUNDO YARVIS<span id="mestado">Núcleo en línea</span></div>
       <div class="mayuda">Pulsa un planeta para entrar en esa web<br>Habla con el 🎤 o escribe abajo</div>
+      <div class="ticker oculto" id="ticker"></div>
       <div class="subs"><div class="tu" id="stu"></div><div class="el" id="sel">Hola. Estoy aquí. Pregúntame lo que quieras o dame una orden.</div></div>
       <div class="mbar"><input id="mtexto" placeholder="Háblame…" autocomplete="off"><button class="red" id="mmic" style="background:var(--c2);color:var(--cian2);border:1px solid var(--cian)">🎤</button><button class="red" id="menviar" style="background:linear-gradient(135deg,var(--cian2),var(--cian));color:#032029">➤</button></div>
     </section>
@@ -211,6 +246,8 @@ main{min-width:0;min-height:0;display:flex;flex-direction:column}
     <section class="vista" id="v-dinero"></section>
     <section class="vista" id="v-herramientas"></section>
     <section class="vista" id="v-evolucion"></section>
+    <section class="vista" id="v-noticias"></section>
+    <section class="vista" id="v-aprende"></section>
 
     <section class="vista chatv oculto" id="v-chat">
       <div id="chat"></div>
@@ -229,7 +266,7 @@ const $ = s => document.querySelector(s);
 const NTFY = "https://ntfy.sh/";
 let CLAVE = null, ENTRADA = null, SALIDA = null, fuente = null, CLAVE_TXT = "";
 let D = {}, historial = [], vistos = new Set(), trozos = {}, voz = false;
-let vista = "centro", canal = "general", esperando = null, noLeidos = {};
+let vista = "centro", canal = "general", esperando = null, noLeidos = {}, rolMentor = leer("zona_rol") || "auto", catNoticia = "Todas";
 
 function guardar(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
 function leer(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
@@ -280,6 +317,7 @@ function pintarMenu() {
   const it = (id, ico, nom, extra = "") => `<button class="item ${vista === id || (vista === "chat" && canal === id) ? "on" : ""}" data-ir="${esc(id)}"><span class="ico">${ico}</span><span class="nom">${esc(nom)}</span>${extra}</button>`;
   const nl = c => noLeidos[c] ? `<span class="badge">${noLeidos[c]}</span>` : "";
   let h = it("mundo", "🌌", "Mundo Yarvis") + it("centro", "🌍", "Centro de mando") + it("general", "💬", "Hablar con Yarvis", nl("general"));
+  h += `<div class="grupo"><span>Personal</span></div>` + it("mentor", "🧭", "Mi mentor", nl("mentor")) + it("noticias", "📰", "Noticias") + it("aprende", "📚", "Aprendizaje");
   h += `<div class="grupo"><span>Tus webs</span><span>${webs().length}</span></div>`;
   webs().forEach(w => {
     const i = infoWeb(w.repo);
@@ -293,7 +331,7 @@ function pintarMenu() {
 }
 function ir(id) {
   $("#lado").classList.remove("abierto"); $("#velo").classList.remove("on");
-  if (["mundo", "centro", "ideas", "dinero", "herramientas", "evolucion"].includes(id)) mostrar(id);
+  if (["mundo", "centro", "ideas", "dinero", "herramientas", "evolucion", "noticias", "aprende"].includes(id)) mostrar(id);
   else abrirCanal(id);
 }
 function mostrar(id) {
@@ -301,11 +339,11 @@ function mostrar(id) {
   document.querySelectorAll(".vista").forEach(v => v.classList.add("oculto"));
   $("#v-" + id).classList.remove("oculto");
   if (id !== "mundo") cancelAnimationFrame(animMundo);
-  const titulos = { mundo: "Mundo Yarvis", centro: "Centro de mando", ideas: "Ideas y aprobaciones", dinero: "Dinero y ventas", herramientas: "Herramientas del mundo", evolucion: "Evolución de Yarvis" };
+  const titulos = { mundo: "Mundo Yarvis", centro: "Centro de mando", ideas: "Ideas y aprobaciones", dinero: "Dinero y ventas", herramientas: "Herramientas del mundo", evolucion: "Evolución de Yarvis", noticias: "Noticias del mundo", aprende: "Aprendizaje diario" };
   $("#titulo").innerHTML = esc(titulos[id]) + (D.actualizado ? `<small>Datos de ${esc(D.actualizado)}</small>` : "");
   $("#acciones").innerHTML = `<button data-orden="/estado">📊 Informe ahora</button><button data-orden="/vigia">🛡️ Revisa todo</button>`;
   enganchar($("#acciones"));
-  ({ mundo: pintarMundo, centro: pintarCentro, ideas: pintarIdeas, dinero: pintarDinero, herramientas: pintarHerramientas, evolucion: pintarEvolucion })[id]();
+  ({ mundo: pintarMundo, centro: pintarCentro, ideas: pintarIdeas, dinero: pintarDinero, herramientas: pintarHerramientas, evolucion: pintarEvolucion, noticias: pintarNoticias, aprende: pintarAprende })[id]();
   pintarMenu();
 }
 function enganchar(caja) {
@@ -498,6 +536,10 @@ function pintarMundo() {
   animMundo = requestAnimationFrame(frame);
   cv.onclick = e => { const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; const p = planetas.find(p => Math.hypot(p.x - x, p.y - y) < p.r); if (p) ir(p.repo); };
   $("#mestado").textContent = "Núcleo en línea · " + (D.ias || ["Gemini"]).length + " IAs conectadas";
+  const tk = $("#ticker"), its = ((D.noticias || {}).items || []).slice(0, 30);
+  tk.classList.toggle("oculto", !its.length);
+  tk.innerHTML = `<div class="cinta">${its.map(x => `<span><b>${esc(x.c.toUpperCase())}</b>${esc(x.t)}</span>`).join("")}</div>`;
+  tk.onclick = () => ir("noticias");
 }
 
 // ---------- ideas ----------
@@ -568,6 +610,85 @@ function pintarEvolucion() {
   enganchar($("#v-evolucion"));
 }
 
+// ---------- personal: mentor, noticias y aprendizaje ----------
+const ROLES = [["auto", "🧭 Elige tú"], ["psicologo", "🧠 Psicólogo"], ["profesor", "🧑‍🏫 Profesor"], ["amigo", "🤝 Amigo"], ["asesor", "💼 Asesor"], ["coach", "🎯 Coach"], ["salud", "🩺 Salud"], ["legal", "⚖️ Legal"]];
+function hace(iso) {
+  if (!iso) return ""; const m = Math.round((Date.now() - new Date(iso + "Z").getTime()) / 60000);
+  return m < 60 ? `hace ${Math.max(1, m)} min` : m < 1440 ? `hace ${Math.round(m / 60)} h` : `hace ${Math.round(m / 1440)} d`;
+}
+function aMentor(rol, texto, mostrarTxt) { rolMentor = rol; guardar("zona_rol", rol); abrirCanal("mentor"); mandar({ t: texto }, mostrarTxt || texto, "mentor"); }
+function pintarNoticias() {
+  const n = D.noticias || {}, items = n.items || [];
+  const cats = ["Todas", ...new Set(items.map(x => x.c))];
+  if (!cats.includes(catNoticia)) catNoticia = "Todas";
+  const lista = items.filter(x => catNoticia === "Todas" || x.c === catNoticia);
+  $("#v-noticias").innerHTML = `<div class="tarj"><h3>🌍 Lo importante hoy${n.fecha ? " · " + esc(n.fecha) : ""}</h3><div class="texto">${enlaces(n.resumen || "Yarvis está preparando el resumen de hoy. Se actualiza cada 2 horas.")}</div>
+    <div class="botones"><button data-orden="/noticias">🔄 Actualizar en el chat</button><button id="nExpl">🧭 Coméntamelas con mi mentor</button></div></div>
+    <div class="chips bloque">${cats.map(c => `<button data-cat="${esc(c)}" class="${c === catNoticia ? "on" : ""}">${esc(c)}</button>`).join("")}</div>
+    <div class="notis">${lista.map((x, i) => `<div class="tarj noti"><span class="etq">${esc(x.c)} · ${esc(x.f)} · ${esc(hace(x.d))}</span><a class="tt" href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a>
+      <div class="mini"><button data-ex="${i}">🧭 Explícamela</button><a href="${esc(x.u)}" target="_blank" rel="noopener"><button>🔗 Leer</button></a></div></div>`).join("") || '<div class="sub">Las primeras noticias llegan en unos minutos, cuando Yarvis empiece su turno.</div>'}</div>`;
+  enganchar($("#v-noticias"));
+  $("#v-noticias").querySelectorAll("[data-cat]").forEach(b => b.onclick = () => { catNoticia = b.dataset.cat; pintarNoticias(); });
+  $("#v-noticias").querySelectorAll("[data-ex]").forEach(b => b.onclick = () => { const x = lista[+b.dataset.ex]; aMentor("profesor", `Explícame esta noticia de forma sencilla, qué significa y si me afecta a mí, a mis estudios o a mis negocios: «${x.t}» (${x.f}) ${x.u}`, "🧭 Explícame: " + x.t); });
+  $("#nExpl").onclick = () => aMentor("asesor", "Coméntame las noticias más importantes de hoy y qué oportunidades o riesgos ves para mí y mis negocios:\n" + (n.resumen || items.slice(0, 10).map(x => "- " + x.t).join("\n")), "🧭 Coméntame las noticias de hoy");
+}
+function pintarAprende() {
+  const e = D.estudio || {}, metas = e.metas || [], lecs = e.lecciones || [], notas = e.notas || [], libros = e.libros || [];
+  const c = lecs[lecs.length - 1];
+  const dias = f => Math.max(0, Math.round((new Date(f) - new Date()) / 864e5));
+  const libro = libros.find(b => (b.pag || 0) < (b.paginas || 0));
+  const por = {}; notas.forEach(n => { const a = por[n.materia] || (por[n.materia] = [0, 0]); a[0] += n.a; a[1] += n.t; });
+  const hechoHoy = c && leer("zona_test_" + c.fecha + c.materia);
+  let h = `<div class="rejilla">${metas.map(m => `<div class="tarj"><h3>${esc(m.nombre)}</h3><div class="cifra cian">${dias(m.fecha)} días</div><div class="sub">${esc(m.nota || "")}</div></div>`).join("")}
+    <div class="tarj"><h3>Racha de estudio</h3><div class="cifra oro">🔥 ${e.racha || 0}</div><div class="sub">días seguidos haciendo el test</div></div></div>
+    <div class="sub bloque">Rama: <b>${esc(e.rama || "")}</b> · Asignaturas: <b>${esc((e.materias || []).join(" y "))}</b> · Fase general: comentario de texto, lengua castellana e inglés.</div>
+    <div class="botones"><button data-orden="/clase nueva">📚 Clase nueva ahora</button><button id="aProfe">🧑‍🏫 Pregunta al profesor</button><button data-orden="/estudio">📊 Mi progreso</button></div>`;
+  if (!c) h += `<div class="tarj bloque"><h3>📚 Clase de hoy</h3><div class="sub">Cada día a las 7:30 Yarvis te prepara una clase con test, inglés C1, lectura y un reto para crecer. Pulsa «Clase nueva ahora» para tener la primera ya.</div></div>`;
+  else {
+    const ing = c.ingles || {}, cr = c.crecer || {};
+    h += `<div class="dos bloque"><div class="tarj"><span class="etq">${esc(c.fecha)} · ${esc(c.materia)} · ${esc(c.fase || "")}</span><h2 style="margin:6px 0 12px;font-size:21px">${esc(c.titulo || "")}</h2><div class="texto">${esc(c.explicacion || "")}</div></div>
+      <div><div class="tarj"><h3>🔑 Para memorizar</h3>${(c.claves || []).map(x => `<div class="fila"><div>${esc(x)}</div></div>`).join("")}</div>
+      <div class="tarj bloque"><h3>✍️ Ejercicio de examen</h3><div class="texto">${esc(c.ejercicio || "")}</div><div class="botones"><button id="aCorr">🧑‍🏫 Corregir mi respuesta</button></div></div></div></div>
+      <div class="tarj bloque"><h3>📝 Test de hoy ${hechoHoy ? "· hecho ✅ " + esc(hechoHoy) : ""}</h3><div id="test">${(c.preguntas || []).map((q, i) => `<div class="preg" data-i="${i}"><p>${i + 1}. ${esc(q.p)}</p><div class="opc">${(q.o || []).map((o, j) => `<button data-j="${j}">${"abcd"[j]}) ${esc(o)}</button>`).join("")}</div><div class="expl oculto">${esc(q.e || "")}</div></div>`).join("")}</div><div id="testRes" class="sub"></div></div>
+      <div class="dos bloque"><div class="tarj"><h3>🇬🇧 Inglés C1 · ${esc(ing.parte || "")}</h3><div class="texto">${esc(ing.tarea || "")}</div>
+        <div class="voc">${(ing.vocabulario || []).map(v => `<div><b>${esc(v.en)}</b>${esc(v.es)}</div>`).join("")}</div>
+        ${ing.frase ? `<div class="sub bloque">💬 ${esc(ing.frase)}</div>` : ""}<div class="botones"><button id="aIng">🧑‍🏫 Practicar esto con el profesor</button></div></div>
+      <div class="tarj"><h3>🌱 Crecer como persona</h3><div class="texto">${esc(cr.idea || "")}</div><div class="sub bloque">🎯 Reto de hoy: <b style="color:var(--t)">${esc(cr.reto || "")}</b></div><div class="botones"><button id="aCrecer">🧠 Hablarlo con mi mentor</button></div></div></div>`;
+  }
+  h += `<div class="dos bloque"><div class="tarj"><h3>📖 Lectura programada</h3>${libro ? `<div style="font-weight:700;font-size:17px">${esc(libro.t)}</div><div class="sub">Página ${libro.pag} de ${libro.paginas} · ${libro.por_dia} páginas al día · ${c && c.lectura ? esc(c.lectura) : ""}</div><div class="barra"><i style="width:${Math.round(libro.pag / libro.paginas * 100)}%"></i></div>
+      <div class="form"><input id="lPag" type="number" min="1" value="${libro.por_dia}" placeholder="Páginas"><button id="lOk">✅ He leído hoy</button></div>` : '<div class="sub">Añade el libro que quieras leer y Yarvis te marca las páginas de cada día.</div>'}
+      <div class="form"><input id="lTit" placeholder="Título del libro"><input id="lTot" type="number" min="1" placeholder="Páginas" style="max-width:110px"><input id="lDia" type="number" min="1" placeholder="Al día" style="max-width:100px"><button id="lAdd">➕ Añadir</button></div>
+      ${libros.filter(b => b.fin).map(b => `<div class="sub">🏆 ${esc(b.t)} · terminado ${esc(b.fin)}</div>`).join("")}</div>
+    <div class="tarj"><h3>📊 Cómo vas</h3>${Object.keys(por).length ? Object.entries(por).map(([m, v]) => `<div style="margin:8px 0"><div class="sub" style="color:var(--t)">${esc(m)} · ${Math.round(v[0] / v[1] * 100)} %</div><div class="barra"><i style="width:${Math.round(v[0] / v[1] * 100)}%"></i></div></div>`).join("") : '<div class="sub">Haz el test de cada día y aquí verás tu nota por asignatura.</div>'}
+      <div class="sub bloque">Semana: lunes comentario de texto · martes lengua · miércoles y jueves tus 2 asignaturas · viernes inglés · sábado repaso · domingo lectura y crecimiento. Inglés C1 todos los días.</div></div></div>`;
+  if (lecs.length > 1) h += `<div class="tarj bloque"><h3>🗂️ Clases anteriores</h3>${lecs.slice(0, -1).reverse().map(l => `<details><summary>${esc(l.fecha)} · ${esc(l.materia)} · ${esc(l.titulo || "")}</summary><div class="texto" style="margin-top:8px">${esc(l.explicacion || "")}</div></details>`).join("")}</div>`;
+  $("#v-aprende").innerHTML = h;
+  enganchar($("#v-aprende"));
+  const v = $("#v-aprende");
+  v.querySelector("#aProfe").onclick = () => { rolMentor = "profesor"; guardar("zona_rol", "profesor"); abrirCanal("mentor"); };
+  if (c) {
+    v.querySelector("#aCorr").onclick = () => { const r = prompt("Escribe aquí tu respuesta al ejercicio:"); if (r) aMentor("profesor", `Corrígeme este ejercicio de ${c.materia} como lo haría el tribunal del examen, con nota de 0 a 10 y cómo mejorarlo.\nEjercicio: ${c.ejercicio}\nMi respuesta: ${r}`, "✍️ Corrige mi ejercicio"); };
+    v.querySelector("#aIng").onclick = () => aMentor("profesor", `Practiquemos inglés C1 (${(c.ingles || {}).parte}). Hazme la tarea paso a paso, corrígeme y explícamelo en español: ${(c.ingles || {}).tarea}`, "🇬🇧 Practicar inglés C1");
+    v.querySelector("#aCrecer").onclick = () => aMentor("psicologo", `Hoy he leído esta idea: «${(c.crecer || {}).idea}» y el reto: «${(c.crecer || {}).reto}». Ayúdame a aplicarlo a mi vida.`, "🌱 Hablemos del reto de hoy");
+    const qs = c.preguntas || []; let hechas = 0, bien = 0;
+    v.querySelectorAll(".preg").forEach(pq => {
+      const q = qs[+pq.dataset.i];
+      pq.querySelectorAll("button").forEach(b => b.onclick = () => {
+        if (pq.dataset.hecha) return; pq.dataset.hecha = 1; hechas++;
+        const j = +b.dataset.j; if (j === q.r) bien++;
+        pq.querySelectorAll("button").forEach(x => { if (+x.dataset.j === q.r) x.classList.add("ok"); else if (x === b) x.classList.add("mal"); });
+        pq.querySelector(".expl").classList.remove("oculto");
+        if (hechas === qs.length) {
+          $("#testRes").innerHTML = `<b style="color:var(--t);font-size:16px">Resultado: ${bien}/${qs.length}</b> · ${bien / qs.length >= .8 ? "🔥 ¡Muy bien!" : bien / qs.length >= .5 ? "👍 Vas bien" : "💪 Repasa las claves"}`;
+          if (!hechoHoy) { guardar("zona_test_" + c.fecha + c.materia, `${bien}/${qs.length}`); mandar({ t: `/nota ${bien} ${qs.length}` }, `📝 Test de ${c.materia}: ${bien}/${qs.length}`, "general"); }
+        }
+      });
+    });
+  }
+  const ok = v.querySelector("#lOk"); if (ok) ok.onclick = () => { const n = +v.querySelector("#lPag").value || 0; if (n > 0) { mandar({ t: `/leido ${n}` }, `📖 He leído ${n} páginas`, "general"); libro.pag = Math.min(libro.paginas, libro.pag + n); pintarAprende(); } };
+  v.querySelector("#lAdd").onclick = () => { const t = v.querySelector("#lTit").value.trim(), p = +v.querySelector("#lTot").value || 0, d = +v.querySelector("#lDia").value || 15; if (!t || !p) { alert("Pon el título y las páginas del libro."); return; } mandar({ t: `/libro ${t} | ${p} | ${d}` }, `📖 Nuevo libro: ${t}`, "general"); (D.estudio = D.estudio || {}).libros = [...libros.filter(b => b.t !== t), { t, paginas: p, pag: 0, por_dia: d }]; pintarAprende(); };
+}
+
 // ---------- chat por canales ----------
 function webDe(texto) {
   const t = " " + String(texto).toLowerCase().replace(/[-_]+/g, " ") + " ";
@@ -580,7 +701,14 @@ function abrirCanal(c) {
   document.querySelectorAll(".vista").forEach(v => v.classList.add("oculto"));
   $("#v-chat").classList.remove("oculto");
   const w = webs().find(x => x.repo === c);
-  if (w) {
+  if (c === "mentor") {
+    $("#titulo").innerHTML = "🧭 Mi mentor personal<small>Psicólogo, profesor, amigo, asesor, coach… Solo para ti. Elige el papel abajo.</small>";
+    $("#acciones").innerHTML = "";
+    $("#atajos").innerHTML = ROLES.map(r => `<button data-rol="${r[0]}" class="${rolMentor === r[0] ? "on" : ""}">${r[1]}</button>`).join("") +
+      [["🌅 ¿Cómo empiezo hoy?", "Ayúdame a organizar el día de hoy para avanzar en mis negocios y en mis estudios."], ["🌙 Repasemos mi día", "Quiero repasar cómo me ha ido el día y qué puedo mejorar mañana."]]
+        .map(x => `<button data-t="${esc(x[1])}">${x[0]}</button>`).join("");
+    $("#atajos").querySelectorAll("[data-rol]").forEach(b => b.onclick = () => { rolMentor = b.dataset.rol; guardar("zona_rol", rolMentor); $("#atajos").querySelectorAll("[data-rol]").forEach(x => x.classList.toggle("on", x === b)); $("#texto").placeholder = "Háblale a tu " + b.textContent.replace(/^\S+\s/, "").toLowerCase() + "…"; });
+  } else if (w) {
     const i = infoWeb(w.repo);
     $("#titulo").innerHTML = `🌐 ${esc(bonito(w.repo))}<small>${i ? (i.viva ? "🟢 en línea" : "🔴 no abre") + ` · ${i.visitas} visitas en 14 días` : esc(w.url)}</small>`;
     $("#acciones").innerHTML = `<a href="${esc(w.url)}" target="_blank">👀 Abrir web</a>`;
@@ -592,7 +720,7 @@ function abrirCanal(c) {
     $("#atajos").innerHTML = [["📊 Cómo van mis negocios", "/estado"], ["💳 Ventas", "/ventas"], ["🗂️ Negocios", "/negocios"], ["📈 Comercial", "/comercial"], ["🔍 Calidad", "/calidad"], ["🧪 Aprendido", "/aprendido"], ["🩺 Salud", "/salud"], ["🧭 Cola", "/cola"], ["📋 Ideas pendientes", "/pendientes"], ["💡 Ideas nuevas", "/ideas"], ["🛡️ Revisa todo", "/vigia"], ["💶 Cuentas", "/cuentas"], ["🚀 Mejoras webs", "/mejorawebs"], ["🧬 Aprende", "/mejora"], ["🔧 Arreglos", "/mantenimiento"], ["📝 Memoria", "/memoria"], ["❓ Ayuda", "/ayuda"]]
       .map(x => `<button data-t="${esc(x[1])}">${x[0]}</button>`).join("");
   }
-  document.querySelectorAll("#atajos button").forEach(b => b.onclick = () => mandar({ t: b.dataset.t }, b.textContent, canal));
+  document.querySelectorAll("#atajos button[data-t]").forEach(b => b.onclick = () => mandar({ t: b.dataset.t }, b.textContent, canal));
   pintarChat(); pintarMenu();
 }
 function pintarChat() {
@@ -600,7 +728,8 @@ function pintarChat() {
   const mios = historial.filter(m => (m.c || "general") === canal);
   if (!mios.length) {
     const w = webs().find(x => x.repo === canal);
-    chat.innerHTML = w ? `<div class="vacio"><b>Chat de ${esc(bonito(w.repo))}</b><br>Aquí solo hablamos de esta web. Lo que Yarvis haga en ella también aparecerá aquí.<br>Usa los botones de abajo o escríbeme.</div>`
+    chat.innerHTML = canal === "mentor" ? '<div class="vacio"><b>Tu mentor personal</b><br>Cuéntame lo que quieras: cómo te sientes, una duda de estudio, una decisión de negocio o algo que te preocupa.<br>Elige abajo si quieres que te hable como psicólogo, profesor, amigo, asesor, coach, especialista en salud o en temas legales. Con 🧭 elijo yo.<br><small>Esta conversación es solo tuya: no va a Telegram.</small></div>'
+      : w ? `<div class="vacio"><b>Chat de ${esc(bonito(w.repo))}</b><br>Aquí solo hablamos de esta web. Lo que Yarvis haga en ella también aparecerá aquí.<br>Usa los botones de abajo o escríbeme.</div>`
       : '<div class="vacio"><b>Hola, soy Yarvis.</b><br>Escríbeme o pulsa 🎤 y háblame. Te respondo aquí y también en Telegram.<br>Cada web tiene su propio chat en el menú de la izquierda.</div>';
   }
   mios.forEach(m => burbuja(m));
@@ -643,10 +772,10 @@ async function recibir(ev) {
   vistos.add(e.id); guardar("zona_ultimo", e.id);
   let d; try { d = await descifrar(e.message); } catch (x) { return; }
   const g = trozos[d.i] || (trozos[d.i] = { partes: [], N: d.N });
-  g.partes[d.n] = d.t; if (d.b) g.b = d.b;
+  g.partes[d.n] = d.t; if (d.b) g.b = d.b; if (d.c) g.c = d.c;
   if (g.partes.filter(x => x !== undefined).length === d.N) {
     const texto = g.partes.join(""); delete trozos[d.i];
-    let c = webDe(texto);
+    let c = g.c || webDe(texto);
     if (!c && esperando && Date.now() - esperando.t < 20 * 60000) c = esperando.c;
     const m = { de: "yarvis", t: texto, b: g.b, f: d.f, c: c || "general" };
     anotar(m); if ((vista === "chat" && canal === m.c) || (vista === "mundo" && m.c === "general")) hablar(m.t);
@@ -664,6 +793,7 @@ async function mandar(obj, mostrarTxt, c = "general") {
   const ahora = new Date().toLocaleString("es-ES", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }).replace(",", "");
   esperando = { c, t: Date.now() };
   anotar({ de: "yo", t: mostrarTxt, f: ahora, c });
+  if (c === "mentor" && obj.t && !obj.t.startsWith("/")) obj = { ...obj, m: "mentor", r: rolMentor };
   const w = webs().find(x => x.repo === c);
   if (w && obj.t && !obj.t.startsWith("/") && !obj.t.toLowerCase().includes(w.repo.toLowerCase())) obj = { ...obj, t: `Sobre mi web «${w.repo}» (${w.url}): ${obj.t}` };
   try {
