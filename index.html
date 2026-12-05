@@ -221,6 +221,7 @@ details summary{cursor:pointer;font-weight:600}
     <div class="menu" id="menu"></div>
     <div class="pie">
       <button id="botonVoz" title="Que te hable en voz alta">🔇</button>
+      <button id="botonOido" title="Modo «Oye Yarvis»: te escucho mientras la app está abierta">👂</button>
       <a href="/mi-panel/" title="Panel clásico">📊</a>
       <button id="botonDatos" title="Actualizar datos">🔄</button>
     </div>
@@ -696,6 +697,11 @@ function pintarAprende() {
       ${libros.filter(b => b.fin).map(b => `<div class="sub">🏆 ${esc(b.t)} · terminado ${esc(b.fin)}</div>`).join("")}</div>
     <div class="tarj"><h3>📊 Cómo vas</h3>${Object.keys(por).length ? Object.entries(por).map(([m, v]) => `<div style="margin:8px 0"><div class="sub" style="color:var(--t)">${esc(m)} · ${Math.round(v[0] / v[1] * 100)} %</div><div class="barra"><i style="width:${Math.round(v[0] / v[1] * 100)}%"></i></div></div>`).join("") : '<div class="sub">Haz el test de cada día y aquí verás tu nota por asignatura.</div>'}
       <div class="sub bloque">Semana: lunes comentario de texto · martes lengua · miércoles Historia del Mundo Contemporáneo · jueves Política y Sociedad · viernes portugués (idioma del examen) · sábado repaso · domingo lectura y crecimiento. Las clases siguen tus propios apuntes. Inglés C1 y tu idioma de la semana, todos los días.</div></div></div>`;
+  const bib = c && c.biblia, recs = e.recomendados || [];
+  h += `<div class="dos bloque"><div class="tarj"><h3>✝️ Biblia de hoy${bib && bib.ref ? " · " + esc(bib.ref) : ""}</h3>${bib && bib.ref ? `<div class="texto">${esc(bib.resumen || "")}</div><div class="botones"><a href="${esc(bib.url)}" target="_blank" rel="noopener"><button>📖 Leer ${esc(bib.ref)}</button></a><button id="bPreg">🧑‍🏫 Explícamelo</button></div>` : '<div class="sub">Cada día, con tu clase, un capítulo seguido desde donde lo dejaste (2 Reyes).</div>'}</div>
+    <div class="tarj"><h3>📚 Tu biblioteca recomendada${e.recomendados_fecha ? " · " + esc(e.recomendados_fecha) : ""}</h3><div class="sub">Elegida según los ${e.n_leidos || "libros"} que ya has leído: bolsa, psicología, Jesús y la Biblia, espiritualidad y más allá. Se renueva cada domingo.</div>
+      ${recs.map((x, i) => `<div class="fila" style="align-items:flex-start;gap:10px"><div style="flex:1"><b>${esc(x.t)}</b> <span class="sub">· ${esc(x.autor || "")} · ${esc(x.tema || "")}${x.en_biblioteca ? " · 📗 lo tienes" : ""}</span><div class="sub">${esc(x.porque || "")}</div></div><div class="mini"><button data-emp="${i}">▶ Empezar</button><button data-ter="${i}">✅ Leído</button></div></div>`).join("") || '<div class="sub bloque">Preparando tus primeras recomendaciones…</div>'}
+      <div class="botones"><button data-orden="/recomienda">🔄 Nuevas recomendaciones</button></div></div></div>`;
   if (lecs.length > 1) h += `<div class="tarj bloque"><h3>🗂️ Clases anteriores</h3>${lecs.slice(0, -1).reverse().map(l => `<details><summary>${esc(l.fecha)} · ${esc(l.materia)} · ${esc(l.titulo || "")}</summary><div class="texto" style="margin-top:8px">${esc(l.explicacion || "")}</div></details>`).join("")}</div>`;
   $("#v-aprende").innerHTML = h;
   enganchar($("#v-aprende"));
@@ -716,6 +722,9 @@ function pintarAprende() {
     }
   }
   v.querySelectorAll("[data-voz]").forEach(x => x.onclick = () => pronunciar(x.dataset.voz, x.dataset.lang));
+  v.querySelectorAll("[data-emp]").forEach(b => b.onclick = () => { const x = recs[+b.dataset.emp]; mandar({ t: `/libro ${x.t} | ${x.paginas || 250} | 15` }, `📖 Empiezo «${x.t}»`, "general"); (D.estudio = D.estudio || {}).libros = [...(e.libros || []), { t: x.t, paginas: x.paginas || 250, pag: 0, por_dia: 15 }]; pintarAprende(); });
+  v.querySelectorAll("[data-ter]").forEach(b => b.onclick = () => { const x = recs[+b.dataset.ter]; mandar({ t: `/terminado ${x.t}` }, `🏆 Ya leí «${x.t}»`, "general"); e.recomendados = recs.filter(r => r !== x); pintarAprende(); });
+  const bp = v.querySelector("#bPreg"); if (bp) bp.onclick = () => aMentor("profesor", `Explícame ${bib.ref} de la Biblia: qué pasa, su contexto histórico y qué enseñanza puedo aplicar hoy.`, `✝️ Explícame ${bib.ref}`);
   v.querySelectorAll("[data-idi]").forEach(b => b.onclick = () => { const n = b.dataset.idi; mandar({ t: `/idioma ${n}` }, n === "auto" ? "🌍 Idiomas por turnos" : `🌍 Quiero aprender ${n}`, "general"); (D.estudio = D.estudio || {}).idiomas = { ...(e.idiomas || {}), fijo: n === "auto" ? "" : n }; pintarAprende(); });
   const ok = v.querySelector("#lOk"); if (ok) ok.onclick = () => { const n = +v.querySelector("#lPag").value || 0; if (n > 0) { mandar({ t: `/leido ${n}` }, `📖 He leído ${n} páginas`, "general"); libro.pag = Math.min(libro.paginas, libro.pag + n); pintarAprende(); } };
   v.querySelector("#lAdd").onclick = () => { const t = v.querySelector("#lTit").value.trim(), p = +v.querySelector("#lTot").value || 0, d = +v.querySelector("#lDia").value || 15; if (!t || !p) { alert("Pon el título y las páginas del libro."); return; } mandar({ t: `/libro ${t} | ${p} | ${d}` }, `📖 Nuevo libro: ${t}`, "general"); (D.estudio = D.estudio || {}).libros = [...libros.filter(b => b.t !== t), { t, paginas: p, pag: 0, por_dia: d }]; pintarAprende(); };
@@ -851,6 +860,12 @@ async function entrar(clave) {
     try { historial = JSON.parse(leer("zona_historial") || "[]"); } catch (e) { historial = []; }
     historial.forEach(m => { if (!m.c) m.c = m.de === "yarvis" ? (webDe(m.t) || "general") : "general"; });
     conectar(); mostrar("mundo");
+    // Atajos de Siri / Google: ?t=lo que digas  ·  ?hablar=1 abre el micrófono
+    const q = new URLSearchParams(location.search), qt = q.get("t");
+    if (qt || q.get("hablar")) history.replaceState(null, "", location.pathname);
+    if (qt) setTimeout(() => { $("#mtexto").value = qt; hablarMundo(); }, 900);
+    else if (q.get("hablar")) setTimeout(() => $("#mmic").click(), 900);
+    if (leer("zona_escucha") === "1") setTimeout(() => ponerEscucha(true), 1200);
     setInterval(refrescarDatos, 5 * 60000);
   } catch (e) {
     $("#aviso").textContent = "La contraseña no es correcta. Es la misma de tu panel.";
@@ -867,10 +882,41 @@ function dictar(boton, caja, alTerminar) {
   let final = ""; const ph = caja.placeholder;
   reco.onstart = () => { grabando = true; boton.classList.add("grabando"); caja.placeholder = "Te escucho…"; if (vista === "mundo") { estadoMundo = "escucha"; $("#mestado").textContent = "Escuchando"; } };
   reco.onresult = e => { let t = ""; for (const r of e.results) t += r[0].transcript; final = t; caja.value = t; if (caja === $("#texto")) ajustar(); };
-  reco.onend = () => { grabando = false; boton.classList.remove("grabando"); caja.placeholder = ph; if (estadoMundo === "escucha") estadoMundo = "calma"; if (final.trim()) alTerminar(); };
+  reco.onend = () => { grabando = false; boton.classList.remove("grabando"); caja.placeholder = ph; if (estadoMundo === "escucha") estadoMundo = "calma"; if (final.trim()) alTerminar(); if (escucha) setTimeout(arrancarEscucha, 700); };
   reco.onerror = () => {};
   reco.start();
 }
+// «Oye Yarvis»: escucha continua mientras la app está abierta
+let escucha = false, recoEsc = null;
+function ordenVoz(orden) {
+  if (vista === "mundo") { $("#mtexto").value = orden; hablarMundo(); }
+  else { if (vista !== "chat") abrirCanal("general"); $("#texto").value = orden; enviarTexto(); }
+}
+function arrancarEscucha() {
+  if (!escucha || grabando || document.hidden) return;
+  try { if (recoEsc) { recoEsc.onend = null; recoEsc.abort(); } } catch (e) {}
+  recoEsc = new Reco(); recoEsc.lang = "es-ES"; recoEsc.continuous = true; recoEsc.interimResults = false;
+  recoEsc.onresult = ev => {
+    const t = ev.results[ev.results.length - 1][0].transcript.trim();
+    const m = t.match(/(?:^|\s)(?:oye\s+|hola\s+|ok\s+)?[yj]arvis\b[\s,.:]*(.*)$/i);
+    if (!m) return;
+    const orden = (m[1] || "").trim();
+    recoEsc.onend = null; try { recoEsc.stop(); } catch (e) {}
+    if (orden.length > 2) { ordenVoz(orden); setTimeout(arrancarEscucha, 900); }
+    else { if (voz) hablar("Dime."); setTimeout(() => vista === "mundo" ? dictar($("#mmic"), $("#mtexto"), hablarMundo) : dictar($("#mic"), $("#texto"), enviarTexto), voz ? 700 : 200); }
+  };
+  recoEsc.onend = () => { if (escucha) setTimeout(arrancarEscucha, 400); };
+  recoEsc.onerror = () => {};
+  try { recoEsc.start(); } catch (e) {}
+}
+function ponerEscucha(on) {
+  if (on && !Reco) { alert("Este navegador no permite escuchar. Abre Yarvis con Chrome."); on = false; }
+  escucha = on; guardar("zona_escucha", on ? "1" : "0"); $("#botonOido").classList.toggle("on", on);
+  if (on) { arrancarEscucha(); if (voz) hablar("Te escucho. Di Oye Yarvis y lo que quieras."); }
+  else if (recoEsc) { recoEsc.onend = null; try { recoEsc.stop(); } catch (e) {} }
+}
+$("#botonOido").onclick = () => ponerEscucha(!escucha);
+document.addEventListener("visibilitychange", () => { if (!document.hidden && escucha) setTimeout(arrancarEscucha, 500); });
 $("#mic").onclick = () => dictar($("#mic"), $("#texto"), enviarTexto);
 $("#mmic").onclick = () => dictar($("#mmic"), $("#mtexto"), hablarMundo);
 $("#menviar").onclick = hablarMundo;

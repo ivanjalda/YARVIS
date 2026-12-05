@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-YARVIS  (versión 15 - Community16 LLC)
+YARVIS  (versión 16 - Community16 LLC)
 - Zona Yarvis: su propia app web (ivanjalda.github.io/YARVIS) para hablarle por escrito o con voz.
 - Motor de mantenimiento: detecta fallos y los arregla solo (con vuelta atrás si no funciona).
 - Motor de mejora diaria: cada día aprende una habilidad nueva, probada antes de activarla.
@@ -2852,6 +2852,8 @@ Háblame normal, escribiendo o con notas de voz, por ejemplo:
 /libro Título | 300 | 15 – libro a leer, páginas y páginas al día
 /leido 20 – páginas que has leído hoy
 /estudio – cuánto falta para tus exámenes y cómo vas
+/biblioteca – libros recomendados para ti · /recomienda – nuevas recomendaciones
+/biblia – el capítulo de hoy · /terminado Título – libro acabado
 /idiomas – inglés cada día + un idioma extra cada semana (/idioma alemán para quedarte con uno)
 
 💶 CUENTAS
@@ -3173,6 +3175,14 @@ def procesar_texto(est, texto):
         enviar(leido(est, resto))
     elif orden == "/estudio":
         enviar(ver_estudio(est))
+    elif orden in ("/biblioteca", "/libros"):
+        enviar(ver_biblioteca(est))
+    elif orden == "/recomienda":
+        en_cola(est, "📚 Preparo tus recomendaciones de lectura…", recomendar_libros, est)
+    elif orden == "/biblia":
+        enviar(ver_biblia(est))
+    elif orden == "/terminado":
+        enviar(libro_terminado(est, resto))
     elif orden in ("/idioma", "/idiomas"):
         enviar(cambiar_idioma(est, resto))
     elif orden == "/recordatorios":
@@ -3228,6 +3238,98 @@ def escuchar(est, espera=0):
             procesar_texto(est, m["text"])
         except Exception as e:
             enviar(f"⚠️ {e}")
+
+
+# ================================================================ BIBLIOTECA PERSONAL Y BIBLIA
+# Tu perfil de lector vive en tu memoria privada (apuntes/lector.md), nunca en este repositorio público.
+BIBLIA = [("2 Reyes", 25), ("1 Crónicas", 29), ("2 Crónicas", 36), ("Esdras", 10), ("Nehemías", 13), ("Ester", 10),
+          ("Job", 42), ("Salmos", 150), ("Proverbios", 31), ("Eclesiastés", 12), ("Cantares", 8), ("Isaías", 66),
+          ("Jeremías", 52), ("Lamentaciones", 5), ("Ezequiel", 48), ("Daniel", 12), ("Oseas", 14), ("Joel", 3),
+          ("Amós", 9), ("Abdías", 1), ("Jonás", 4), ("Miqueas", 7), ("Nahúm", 3), ("Habacuc", 3), ("Sofonías", 3),
+          ("Hageo", 2), ("Zacarías", 14), ("Malaquías", 4), ("Mateo", 28), ("Marcos", 16), ("Lucas", 24), ("Juan", 21),
+          ("Hechos", 28), ("Romanos", 16), ("1 Corintios", 16), ("2 Corintios", 13), ("Gálatas", 6), ("Efesios", 6),
+          ("Filipenses", 4), ("Colosenses", 4), ("1 Tesalonicenses", 5), ("2 Tesalonicenses", 3), ("1 Timoteo", 6),
+          ("2 Timoteo", 4), ("Tito", 3), ("Filemón", 1), ("Hebreos", 13), ("Santiago", 5), ("1 Pedro", 5),
+          ("2 Pedro", 3), ("1 Juan", 5), ("2 Juan", 1), ("3 Juan", 1), ("Judas", 1), ("Apocalipsis", 22)]
+_LECTOR = {}
+
+
+def perfil_lector():
+    """Lee tu perfil de lector (libros leídos, biblioteca pendiente y temas) de la memoria privada."""
+    if "txt" not in _LECTOR:
+        txt, _ = leer(memoria(), "apuntes/lector.md")
+        _LECTOR["txt"] = txt or ""
+    txt, secc, out = _LECTOR["txt"], None, {"leidos": [], "biblioteca": [], "temas": []}
+    for linea in txt.splitlines():
+        l = linea.strip()
+        if l.startswith("## "):
+            k = l[3:].lower()
+            secc = "leidos" if "leíd" in k or "leid" in k else ("biblioteca" if "bibliotec" in k else ("temas" if "tema" in k else None))
+        elif l.startswith("- ") and secc:
+            out[secc].append(l[2:].strip())
+    return out
+
+
+def biblia_de_hoy(e):
+    b = e.setdefault("biblia", {"i": 0, "cap": 1, "fecha": ""})
+    if b.get("fecha") and b["fecha"] != hoy():
+        b["cap"] += 1
+        if b["cap"] > BIBLIA[b["i"] % len(BIBLIA)][1]:
+            b["i"], b["cap"] = (b["i"] + 1) % len(BIBLIA), 1
+    b["fecha"] = hoy()
+    libro = BIBLIA[b["i"] % len(BIBLIA)][0]
+    ref = f"{libro} {b['cap']}"
+    b["ref"] = ref
+    b["url"] = "https://www.biblegateway.com/passage/?search=" + urllib.parse.quote(ref) + "&version=RVR1960"
+    return ref
+
+
+def recomendar_libros(est, *_):
+    e = estudio_de(est)
+    p = perfil_lector()
+    pedido = f"""Eres un bibliotecario experto y mentor de lectura. Recomienda libros a este lector.
+Libros que YA ha leído (no los repitas, aprende de sus gustos): {'; '.join(p['leidos'][:220]) or 'sin datos'}.
+Libros que tiene en su biblioteca sin leer (dales prioridad si encajan): {'; '.join(p['biblioteca']) or 'ninguno'}.
+Quiere aprender: {'; '.join(p['temas']) or 'bolsa e inversión en valor; psicología humana, persuasión y manipulación (para entenderla y protegerse); Jesús y la Biblia; espiritualidad y más allá'}.
+Ya recomendados antes (no repitas): {'; '.join(x.get('t', '') for x in e.get('recomendados', [])[-30:])}.
+Elige 12 libros reales y publicados en español, variados entre sus temas, de mayor a menor prioridad para él.
+Devuelve SOLO JSON: [{{"t": "título", "autor": "autor", "tema": "Inversión|Psicología|Jesús y Biblia|Más allá|Filosofía|Clásicos|Liderazgo",
+"porque": "1 frase: por qué le va a gustar, conectado con lo que ya leyó", "paginas": 250, "en_biblioteca": false}}]"""
+    datos = a_json(gemini(pedido, solo_json=True))
+    if not isinstance(datos, list) or not datos:
+        raise RuntimeError("No he podido preparar tus recomendaciones de lectura. Lo intento más tarde.")
+    e["recomendados"] = [x for x in datos if isinstance(x, dict) and x.get("t")][:12]
+    e["recomendados_fecha"] = hoy()
+    e["n_leidos"] = len(p["leidos"])
+    return ver_biblioteca(est)
+
+
+def ver_biblioteca(est, *_):
+    e = estudio_de(est)
+    recs = e.get("recomendados", [])
+    if not recs:
+        return "📚 Aún no tengo tus recomendaciones. Escribe /recomienda y te las preparo."
+    filas = "\n".join(f"{i + 1}. «{x['t']}» – {x.get('autor', '')} ({x.get('tema', '')})\n   {x.get('porque', '')}"
+                      for i, x in enumerate(recs))
+    return (f"📚 TU BIBLIOTECA RECOMENDADA ({e.get('recomendados_fecha', '')})\n\n{filas}\n\n"
+            "Para empezar uno: /libro Título | páginas | páginas al día")
+
+
+def ver_biblia(est, *_):
+    e = estudio_de(est)
+    ref = (e.get("biblia") or {}).get("ref") or biblia_de_hoy(e)
+    return f"✝️ Biblia de hoy: {ref}\nLéela aquí (Reina-Valera 1960): {e['biblia']['url']}"
+
+
+def libro_terminado(est, texto):
+    t = (texto or "").strip()
+    if not t:
+        return "Escríbelo así: /terminado Título del libro"
+    e = estudio_de(est)
+    e.setdefault("terminados", []).append({"t": t[:120], "fecha": hoy()})
+    e["terminados"] = e["terminados"][-200:]
+    e["recomendados"] = [x for x in e.get("recomendados", []) if x.get("t", "").lower() != t.lower()]
+    return f"🏆 Apuntado: has terminado «{t}». Lo tendré en cuenta para recomendarte los siguientes."
 
 
 # ================================================================ MENTOR PERSONAL (solo para el dueño)
@@ -3521,6 +3623,7 @@ def clase_del_dia(est, forzar=False):
     parte_c1 = PARTES_C1[d.toordinal() % len(PARTES_C1)]
     hechas = [x.get("titulo", "") for x in e["lecciones"][-20:] if x.get("materia") == materia]
     apuntes = trozo_apuntes(e, materia)
+    biblia = biblia_de_hoy(e)
     idioma, nivel_id, dia_id = idioma_semana(e)
     hechos_id = e["idiomas"].setdefault("hechos", {}).get(idioma, [])[-10:]
     libro = libro_actual(e)
@@ -3539,6 +3642,7 @@ Sigue un orden lógico del temario oficial para que, poco a poco, se cubra todo 
    Progresión de la semana: día 1 sonidos y escritura, saludos; día 2 presentarse; día 3 números y tiempo; día 4 comida y compras;
    día 5 viajes y direcciones; día 6 trabajo y negocios; día 7 repaso. En vueltas siguientes, sube de nivel.
    Temas ya dados de {idioma}: {'; '.join(hechos_id) or 'ninguno'}.
+4) Hoy lee la Biblia: {biblia} (Reina-Valera). Explica en 2-3 frases qué ocurre en ese capítulo y qué enseñanza deja.
 Escribe en español de España, muy claro, con ejemplos de la vida real y de negocios. Sin siglas sin explicar.
 
 Devuelve SOLO este JSON:
@@ -3550,6 +3654,7 @@ Devuelve SOLO este JSON:
  "ingles": {{"parte": "{parte_c1}", "tarea": "tarea práctica de nivel C1 de unos 15 minutos, explicada en español y con el texto o enunciado en inglés",
              "vocabulario": [{{"en": "expresión C1", "es": "significado"}}], "frase": "1 frase modelo C1 con su traducción"}},
  "crecer": {{"idea": "1 idea breve de psicología, filosofía o hábitos para ser mejor persona y rendir más", "reto": "1 reto pequeño para hoy"}},
+ "biblia": {{"resumen": "2-3 frases sobre {biblia}"}},
  "idioma": {{"nombre": "{idioma}", "tema": "tema de hoy", "explicacion": "explicación breve en español (pronunciación, escritura o gramática)",
              "palabras": [{{"o": "en su escritura original", "p": "cómo se pronuncia, escrito a la española", "es": "significado"}}],
              "frase": {{"o": "frase útil", "p": "pronunciación", "es": "traducción"}},
@@ -3559,12 +3664,15 @@ Pon exactamente 5 preguntas con 4 opciones, 6 palabras de vocabulario de inglés
     if not isinstance(datos, dict) or not datos.get("explicacion"):
         raise RuntimeError("No he podido preparar la clase de hoy. Lo intento de nuevo más tarde.")
     datos.update({"fecha": hoy(), "materia": materia, "fase": fase, "lectura": lectura, "con_apuntes": bool(apuntes)})
+    bb = datos.get("biblia") if isinstance(datos.get("biblia"), dict) else {}
+    datos["biblia"] = {"ref": biblia, "url": e["biblia"]["url"], "resumen": bb.get("resumen", "")}
     if isinstance(datos.get("idioma"), dict):
         datos["idioma"].update({"nombre": idioma, "nivel": nivel_id, "dia": dia_id})
         e["idiomas"]["hechos"][idioma] = (hechos_id + [datos["idioma"].get("tema", "")])[-20:]
     e["lecciones"] = (e["lecciones"] + [datos])[-10:]
     enviar(f"📚 Tu clase de hoy está lista: {materia}\n«{datos.get('titulo', '')}»\n"
-           f"🇬🇧 Inglés C1: {parte_c1}\n🌍 {idioma}: {(datos.get('idioma') or {}).get('tema', '')}\n📖 {lectura}\n\n"
+           f"🇬🇧 Inglés C1: {parte_c1}\n🌍 {idioma}: {(datos.get('idioma') or {}).get('tema', '')}\n📖 {lectura}\n"
+           f"✝️ Biblia: {biblia}\n\n"
            "Ábrela en tu app de Yarvis (📚 Aprendizaje) para hacer el test, o escribe /clase.")
     return None
 
@@ -3817,6 +3925,9 @@ def tareas_del_dia(est):
         en_cola(est, None, calidad_diaria, est)
         en_cola(est, None, evaluar_experimentos, est)
         en_cola(est, None, limpiar_pendientes, est)
+    if ((h.weekday() == 6 and h.hour >= 9) or not est.get("estudio", {}).get("recomendados")) and marcas.get("biblioteca") != dia:
+        marcas["biblioteca"] = dia
+        en_cola(est, None, recomendar_libros, est)
     if h.weekday() == 2 and h.hour >= 10 and marcas.get("crecer") != dia:
         marcas["crecer"] = dia
         en_cola(est, None, plan_crecimiento, est)
