@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-YARVIS  (versión 16 - Community16 LLC)
+YARVIS  (versión 17 - Community16 LLC)
 - Zona Yarvis: su propia app web (ivanjalda.github.io/YARVIS) para hablarle por escrito o con voz.
 - Motor de mantenimiento: detecta fallos y los arregla solo (con vuelta atrás si no funciona).
 - Motor de mejora diaria: cada día aprende una habilidad nueva, probada antes de activarla.
@@ -327,6 +327,10 @@ def recortar_memoria(est):
     e = est.get("estudio") or {}
     if isinstance(e.get("lecciones"), list):
         e["lecciones"] = e["lecciones"][-5:]
+    if isinstance(e.get("tarjetas"), list):
+        e["tarjetas"] = e["tarjetas"][-150:]
+    if isinstance(e.get("laboratorio"), list):
+        e["laboratorio"] = e["laboratorio"][-3:]
     n = est.get("noticias") or {}
     if isinstance(n.get("items"), list):
         n["items"] = n["items"][:80]
@@ -2854,6 +2858,8 @@ Háblame normal, escribiendo o con notas de voz, por ejemplo:
 /estudio – cuánto falta para tus exámenes y cómo vas
 /biblioteca – libros recomendados para ti · /recomienda – nuevas recomendaciones
 /biblia – el capítulo de hoy · /terminado Título – libro acabado
+/repaso – tarjetas de repaso (cada noche a las 22:30 te llegan solas)
+/laboratorio – lo más nuevo para aprender más rápido · /laboratorio nuevo – investigar ahora
 /idiomas – inglés cada día + un idioma extra cada semana (/idioma alemán para quedarte con uno)
 
 💶 CUENTAS
@@ -3183,6 +3189,13 @@ def procesar_texto(est, texto):
         enviar(ver_biblia(est))
     elif orden == "/terminado":
         enviar(libro_terminado(est, resto))
+    elif orden == "/repaso":
+        enviar(repaso_noche(est))
+    elif orden == "/laboratorio":
+        if resto.strip().lower() in ("nuevo", "ya", "ahora") or not estudio_de(est).get("laboratorio"):
+            en_cola(est, "🧪 Investigo lo más nuevo para aprender más rápido…", laboratorio, est)
+        else:
+            enviar(ver_laboratorio(est))
     elif orden in ("/idioma", "/idiomas"):
         enviar(cambiar_idioma(est, resto))
     elif orden == "/recordatorios":
@@ -3655,11 +3668,13 @@ Devuelve SOLO este JSON:
              "vocabulario": [{{"en": "expresión C1", "es": "significado"}}], "frase": "1 frase modelo C1 con su traducción"}},
  "crecer": {{"idea": "1 idea breve de psicología, filosofía o hábitos para ser mejor persona y rendir más", "reto": "1 reto pequeño para hoy"}},
  "biblia": {{"resumen": "2-3 frases sobre {biblia}"}},
+ "tarjetas": [{{"p": "pregunta corta para repasar de memoria", "r": "respuesta corta"}}],
  "idioma": {{"nombre": "{idioma}", "tema": "tema de hoy", "explicacion": "explicación breve en español (pronunciación, escritura o gramática)",
              "palabras": [{{"o": "en su escritura original", "p": "cómo se pronuncia, escrito a la española", "es": "significado"}}],
              "frase": {{"o": "frase útil", "p": "pronunciación", "es": "traducción"}},
              "preguntas": [{{"p": "pregunta", "o": ["a", "b", "c", "d"], "r": 0}}]}}}}
-Pon exactamente 5 preguntas con 4 opciones, 6 palabras de vocabulario de inglés, 8 palabras de {idioma} y 3 preguntas de {idioma}."""
+Pon exactamente 5 preguntas con 4 opciones, 6 palabras de vocabulario de inglés, 8 palabras de {idioma}, 3 preguntas de {idioma}
+y 10 tarjetas de repaso (5 de la materia de hoy, 3 de inglés C1 y 2 de {idioma}; respuestas de menos de 25 palabras)."""
     datos = a_json(gemini(pedido, solo_json=True))
     if not isinstance(datos, dict) or not datos.get("explicacion"):
         raise RuntimeError("No he podido preparar la clase de hoy. Lo intento de nuevo más tarde.")
@@ -3669,12 +3684,94 @@ Pon exactamente 5 preguntas con 4 opciones, 6 palabras de vocabulario de inglés
     if isinstance(datos.get("idioma"), dict):
         datos["idioma"].update({"nombre": idioma, "nivel": nivel_id, "dia": dia_id})
         e["idiomas"]["hechos"][idioma] = (hechos_id + [datos["idioma"].get("tema", "")])[-20:]
+    guardar_tarjetas(e, datos, materia, idioma)
     e["lecciones"] = (e["lecciones"] + [datos])[-10:]
     enviar(f"📚 Tu clase de hoy está lista: {materia}\n«{datos.get('titulo', '')}»\n"
            f"🇬🇧 Inglés C1: {parte_c1}\n🌍 {idioma}: {(datos.get('idioma') or {}).get('tema', '')}\n📖 {lectura}\n"
            f"✝️ Biblia: {biblia}\n\n"
            "Ábrela en tu app de Yarvis (📚 Aprendizaje) para hacer el test, o escribe /clase.")
     return None
+
+
+def guardar_tarjetas(e, datos, materia, idioma):
+    """Guarda las tarjetas de repaso del día (la app las repasa a 1, 2, 4, 7, 15, 30 y 60 días)."""
+    lista = e.setdefault("tarjetas", [])
+    vistas = {t.get("p") for t in lista}
+    nuevas = []
+    for i, t in enumerate(datos.get("tarjetas") or []):
+        if not isinstance(t, dict) or not t.get("p") or not t.get("r") or t["p"] in vistas:
+            continue
+        nuevas.append({"id": f"{hoy()}-{i}", "p": str(t["p"])[:220], "r": str(t["r"])[:300],
+                       "m": materia, "f": hoy()})
+    for v in (datos.get("ingles") or {}).get("vocabulario", [])[:4]:
+        if isinstance(v, dict) and v.get("en") and v.get("es") and f"¿Qué significa «{v['en']}»?" not in vistas:
+            nuevas.append({"id": f"{hoy()}-en{len(nuevas)}", "p": f"¿Qué significa «{v['en']}»?", "r": v["es"], "m": "Inglés C1", "f": hoy()})
+    for w in (datos.get("idioma") or {}).get("palabras", [])[:3]:
+        if isinstance(w, dict) and w.get("o") and w.get("es"):
+            nuevas.append({"id": f"{hoy()}-id{len(nuevas)}", "p": f"{idioma}: ¿cómo se dice «{w['es']}»?",
+                           "r": f"{w['o']} ({w.get('p', '')})", "m": idioma, "f": hoy()})
+    e["tarjetas"] = (lista + nuevas)[-300:]
+    datos["tarjetas"] = nuevas
+
+
+def repaso_noche(est, *_):
+    """Antes de dormir: 5 preguntas del día para que el cerebro lo fije mientras duermes."""
+    e = estudio_de(est)
+    ts = [t for t in e.get("tarjetas", []) if t.get("f") == hoy()] or e.get("tarjetas", [])[-12:]
+    if not ts:
+        return "🌙 Aún no hay tarjetas de repaso. Llegan con tu primera clase (/clase nueva)."
+    import random as _r
+    elegidas = _r.sample(ts, min(5, len(ts)))
+    texto = ("🌙 Repaso antes de dormir (5 minutos)\n"
+             "Lee cada pregunta, intenta responderla de memoria y luego mira la respuesta. "
+             "Repasar justo antes de dormir ayuda a que el cerebro lo guarde durante la noche.\n\n" +
+             "\n\n".join(f"{i + 1}. {t['p']}\n   ➜ {t['r']}" for i, t in enumerate(elegidas)) +
+             "\n\n😴 Buenas noches. Mañana a las 7:30 tienes tu clase nueva.")
+    return texto
+
+
+def mandar_repaso(est, *_):
+    enviar(repaso_noche(est))
+
+
+def laboratorio(est, *_):
+    """Investiga cada semana, con búsqueda real, cómo aprender más rápido (ciencia y tecnología del cerebro)."""
+    e = estudio_de(est)
+    previos = "; ".join(x.get("titulo", "") for x in e.get("laboratorio", [])[-3:])
+    pedido = f"""Eres un investigador en neurociencia del aprendizaje. Busca en internet lo MÁS NUEVO y real
+(últimos 12 meses si puede ser) sobre cómo aprender más rápido y recordar más: repaso espaciado, sueño y memoria
+(reactivación de recuerdos mientras se duerme), interfaces cerebro-ordenador (Neuralink, Synchron, Precision, etc.),
+estimulación cerebral no invasiva, audio durante el sueño, técnicas de memoria, idiomas.
+El lector es un adulto que prepara el acceso a la universidad y el C1 de inglés y quiere, algún día,
+pasar conocimiento al cerebro lo más directo posible. Tono positivo: "esto es lo que ya se puede hacer y esto es lo que viene".
+Sé honesto con lo que está probado y lo que aún está en pruebas. No repitas: {previos or 'nada'}.
+Devuelve SOLO JSON:
+{{"titulo": "titular de la semana",
+ "hallazgos": [{{"que": "avance real", "estado": "ya se puede usar / en pruebas / futuro", "fuente": "quién lo publica"}}],
+ "probar": ["3 cosas concretas y gratis que puede probar esta semana"],
+ "camino": "2-3 frases: lo más cerca que hoy se puede estar de 'descargar' conocimiento al cerebro y cuándo podría llegar más"}}
+Pon 4 hallazgos. Español de España, sin siglas sin explicar."""
+    datos = a_json(gemini(pedido, solo_json=True, herramientas=[{"google_search": {}}]))
+    if not isinstance(datos, dict) or not datos.get("titulo"):
+        datos = a_json(gemini(pedido, solo_json=True))
+    if not isinstance(datos, dict) or not datos.get("titulo"):
+        raise RuntimeError("El laboratorio no ha podido investigar ahora; lo intento más tarde.")
+    datos["fecha"] = hoy()
+    e["laboratorio"] = (e.get("laboratorio", []) + [datos])[-3:]
+    enviar(ver_laboratorio(est))
+    publicar_panel(est)
+    return None
+
+
+def ver_laboratorio(est):
+    lab = estudio_de(est).get("laboratorio") or []
+    if not lab:
+        return "🧪 El laboratorio aún no ha investigado. Escribe /laboratorio y empiezo ahora."
+    d = lab[-1]
+    return (f"🧪 LABORATORIO · {d.get('titulo', '')} ({d.get('fecha', '')})\n\n" +
+            "\n".join(f"• {h.get('que', '')} — {h.get('estado', '')} ({h.get('fuente', '')})" for h in d.get("hallazgos", [])) +
+            "\n\n🧩 Para probar esta semana:\n" + "\n".join("✓ " + x for x in d.get("probar", [])) +
+            f"\n\n🚀 El camino: {d.get('camino', '')}")
 
 
 def ver_clase(est):
@@ -3928,6 +4025,12 @@ def tareas_del_dia(est):
     if ((h.weekday() == 6 and h.hour >= 9) or not est.get("estudio", {}).get("recomendados")) and marcas.get("biblioteca") != dia:
         marcas["biblioteca"] = dia
         en_cola(est, None, recomendar_libros, est)
+    if (h.hour, h.minute) >= (22, 30) and marcas.get("repaso") != dia:
+        marcas["repaso"] = dia
+        en_cola(est, None, mandar_repaso, est)
+    if ((h.weekday() == 5 and h.hour >= 10) or not est.get("estudio", {}).get("laboratorio")) and marcas.get("laboratorio") != dia:
+        marcas["laboratorio"] = dia
+        en_cola(est, None, laboratorio, est)
     if h.weekday() == 2 and h.hour >= 10 and marcas.get("crecer") != dia:
         marcas["crecer"] = dia
         en_cola(est, None, plan_crecimiento, est)

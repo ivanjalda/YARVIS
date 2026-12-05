@@ -198,6 +198,7 @@ details summary{cursor:pointer;font-weight:600}
  .msg{max-width:92%}
  .globo,#lienzo{min-height:330px}
 }
+.tarjeta-srs{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:22px;margin:10px 0;min-height:90px}
 </style>
 </head>
 <body>
@@ -655,6 +656,44 @@ function pintarNoticias() {
   $("#v-noticias").querySelectorAll("[data-ex]").forEach(b => b.onclick = () => { const x = lista[+b.dataset.ex]; aMentor("profesor", `Explícame esta noticia de forma sencilla, qué significa y si me afecta a mí, a mis estudios o a mis negocios: «${x.t}» (${x.f}) ${x.u}`, "🧭 Explícame: " + x.t); });
   $("#nExpl").onclick = () => aMentor("asesor", "Coméntame las noticias más importantes de hoy y qué oportunidades o riesgos ves para mí y mis negocios:\n" + (n.resumen || items.slice(0, 10).map(x => "- " + x.t).join("\n")), "🧭 Coméntame las noticias de hoy");
 }
+const INTERVALOS = [1, 2, 4, 7, 15, 30, 60];
+function srs() { try { return JSON.parse(leer("zona_srs") || "{}"); } catch (e) { return {}; } }
+function hoyISO() { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+function tarjetasPendientes() {
+  const m = srs(), hoyS = hoyISO();
+  return ((D.estudio || {}).tarjetas || []).filter(t => !m[t.id] || m[t.id].d <= hoyS);
+}
+function marcarTarjeta(id, sabia) {
+  const m = srs(), cur = m[id] || { n: -1 };
+  const n = sabia ? Math.min(INTERVALOS.length - 1, cur.n + 1) : 0;
+  const d = new Date(); d.setDate(d.getDate() + (sabia ? INTERVALOS[n] : 1));
+  m[id] = { n, d: d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0") };
+  guardar("zona_srs", JSON.stringify(m));
+}
+function pintarRepaso() {
+  const caja = $("#repaso"); if (!caja) return;
+  const pend = tarjetasPendientes(), total = ((D.estudio || {}).tarjetas || []).length;
+  if (!total) { caja.innerHTML = '<div class="sub">Tus tarjetas llegan con cada clase. Las que aciertas vuelven a los 1, 2, 4, 7, 15, 30 y 60 días; las que fallas, mañana. Así se queda para siempre.</div>'; return; }
+  if (!pend.length) { caja.innerHTML = `<div class="cifra oro">✅ Al día</div><div class="sub">Has repasado todo lo de hoy. Tienes ${total} tarjetas guardadas. Mañana vuelven las que tocan.</div>`; return; }
+  const t = pend[0];
+  caja.innerHTML = `<div class="sub">Quedan <b style="color:var(--t)">${pend.length}</b> para hoy · ${esc(t.m || "")}</div>
+    <div class="tarjeta-srs" id="srsCara"><div style="font-size:18px;font-weight:700">${esc(t.p)}</div><div id="srsResp" class="oculto texto" style="margin-top:12px;color:var(--cian)">➜ ${esc(t.r)}</div></div>
+    <div class="botones" id="srsBot"><button id="srsVer">👀 Ver respuesta</button><button id="srsOir">🔊 Oír</button></div>`;
+  caja.querySelector("#srsOir").onclick = () => pronunciar(t.p + ". " + t.r, "es-ES");
+  caja.querySelector("#srsVer").onclick = () => {
+    caja.querySelector("#srsResp").classList.remove("oculto");
+    caja.querySelector("#srsBot").innerHTML = '<button id="srsSi">✅ La sabía</button><button id="srsNo">🔁 No la sabía</button>';
+    caja.querySelector("#srsSi").onclick = () => { marcarTarjeta(t.id, true); pintarRepaso(); };
+    caja.querySelector("#srsNo").onclick = () => { marcarTarjeta(t.id, false); pintarRepaso(); };
+  };
+}
+function escucharClase(c) {
+  if (!("speechSynthesis" in window)) { alert("Tu navegador aún no lee en voz alta. Prueba con Chrome."); return; }
+  if (speechSynthesis.speaking) { speechSynthesis.cancel(); return; }
+  const trozos = [c.titulo, ...(c.explicacion || "").split(/\n+|(?<=\.)\s+/), "Ideas clave.", ...(c.claves || [])].filter(Boolean);
+  const voces = speechSynthesis.getVoices(), v = voces.find(x => x.lang && x.lang.toLowerCase().startsWith("es-es")) || voces.find(x => x.lang && x.lang.toLowerCase().startsWith("es"));
+  trozos.forEach(tx => { const u = new SpeechSynthesisUtterance(tx); u.lang = "es-ES"; u.rate = .95; if (v) u.voice = v; speechSynthesis.speak(u); });
+}
 function pintarAprende() {
   const e = D.estudio || {}, metas = e.metas || [], lecs = e.lecciones || [], notas = e.notas || [], libros = e.libros || [];
   const c = lecs[lecs.length - 1];
@@ -669,7 +708,7 @@ function pintarAprende() {
   if (!c) h += `<div class="tarj bloque"><h3>📚 Clase de hoy</h3><div class="sub">Cada día a las 7:30 Yarvis te prepara una clase con test, inglés C1, lectura y un reto para crecer. Pulsa «Clase nueva ahora» para tener la primera ya.</div></div>`;
   else {
     const ing = c.ingles || {}, cr = c.crecer || {};
-    h += `<div class="dos bloque"><div class="tarj"><span class="etq">${esc(c.fecha)} · ${esc(c.materia)} · ${esc(c.fase || "")}</span><h2 style="margin:6px 0 12px;font-size:21px">${esc(c.titulo || "")}</h2><div class="texto">${esc(c.explicacion || "")}</div></div>
+    h += `<div class="dos bloque"><div class="tarj"><span class="etq">${esc(c.fecha)} · ${esc(c.materia)} · ${esc(c.fase || "")}</span><h2 style="margin:6px 0 12px;font-size:21px">${esc(c.titulo || "")}</h2><div class="botones" style="margin:0 0 10px"><button id="aOir">🎧 Escuchar la clase</button></div><div class="texto">${esc(c.explicacion || "")}</div></div>
       <div><div class="tarj"><h3>🔑 Para memorizar</h3>${(c.claves || []).map(x => `<div class="fila"><div>${esc(x)}</div></div>`).join("")}</div>
       <div class="tarj bloque"><h3>✍️ Ejercicio de examen</h3><div class="texto">${esc(c.ejercicio || "")}</div><div class="botones"><button id="aCorr">🧑‍🏫 Corregir mi respuesta</button></div></div></div></div>
       <div class="tarj bloque"><h3>📝 Test de hoy ${hechoHoy ? "· hecho ✅ " + esc(hechoHoy) : ""}${c.con_apuntes ? " · basado en tus apuntes" : ""}</h3><div id="test">${htmlTest(c.preguntas)}</div><div id="testRes" class="sub"></div></div>
@@ -688,6 +727,7 @@ function pintarAprende() {
         <div class="botones"><button id="aIdi">🗣️ Practicar ${esc(idm.nombre)} con el profesor</button></div></div>`;
     }
   }
+  h += `<div class="tarj bloque"><h3>🔁 Repaso de hoy · tarjetas que vuelven justo antes de olvidarlas</h3><div id="repaso"></div></div>`;
   const fijo = ((e.idiomas || {}).fijo) || "";
   h += `<div class="tarj bloque"><h3>🌍 Tus idiomas · 🇬🇧 inglés todos los días + uno extra cada semana</h3><div class="sub">Pulsa uno para quedarte con él, o «Por turnos» para ir cambiando cada lunes. Al terminar la vuelta, empieza otra de nivel más alto.</div>
     <div class="chips" style="flex-wrap:wrap"><button data-idi="auto" class="${fijo ? "" : "on"}">🔄 Por turnos</button>${IDIOMAS.map(x => `<button data-idi="${esc(x[0])}" class="${fijo === x[0] ? "on" : ""}">${esc(x[0])}</button>`).join("")}</div></div>`;
@@ -702,6 +742,12 @@ function pintarAprende() {
     <div class="tarj"><h3>📚 Tu biblioteca recomendada${e.recomendados_fecha ? " · " + esc(e.recomendados_fecha) : ""}</h3><div class="sub">Elegida según los ${e.n_leidos || "libros"} que ya has leído: bolsa, psicología, Jesús y la Biblia, espiritualidad y más allá. Se renueva cada domingo.</div>
       ${recs.map((x, i) => `<div class="fila" style="align-items:flex-start;gap:10px"><div style="flex:1"><b>${esc(x.t)}</b> <span class="sub">· ${esc(x.autor || "")} · ${esc(x.tema || "")}${x.en_biblioteca ? " · 📗 lo tienes" : ""}</span><div class="sub">${esc(x.porque || "")}</div></div><div class="mini"><button data-emp="${i}">▶ Empezar</button><button data-ter="${i}">✅ Leído</button></div></div>`).join("") || '<div class="sub bloque">Preparando tus primeras recomendaciones…</div>'}
       <div class="botones"><button data-orden="/recomienda">🔄 Nuevas recomendaciones</button></div></div></div>`;
+  const lab = (e.laboratorio || [])[(e.laboratorio || []).length - 1];
+  h += `<div class="tarj bloque"><h3>🧪 Laboratorio · cómo aprender más rápido${lab ? " · " + esc(lab.fecha) : ""}</h3>${lab ? `<div style="font-weight:700;font-size:18px">${esc(lab.titulo)}</div>
+    ${(lab.hallazgos || []).map(x => `<div class="fila" style="align-items:flex-start"><div><b>${esc(x.que)}</b><div class="sub">${esc(x.estado || "")} · ${esc(x.fuente || "")}</div></div></div>`).join("")}
+    <div class="sub bloque" style="color:var(--t)">🧩 Para probar esta semana:</div>${(lab.probar || []).map(x => `<div class="sub">✓ ${esc(x)}</div>`).join("")}
+    <div class="texto bloque">🚀 ${esc(lab.camino || "")}</div>` : '<div class="sub">Cada sábado Yarvis investiga lo más nuevo en ciencia del cerebro: sueño y memoria, interfaces cerebro-ordenador, técnicas para aprender idiomas más rápido… y te dice qué puedes probar ya.</div>'}
+    <div class="botones"><button data-orden="/laboratorio nuevo">🔬 Investigar ahora</button><button id="labHabla">🧠 Hablarlo con mi mentor</button></div></div>`;
   if (lecs.length > 1) h += `<div class="tarj bloque"><h3>🗂️ Clases anteriores</h3>${lecs.slice(0, -1).reverse().map(l => `<details><summary>${esc(l.fecha)} · ${esc(l.materia)} · ${esc(l.titulo || "")}</summary><div class="texto" style="margin-top:8px">${esc(l.explicacion || "")}</div></details>`).join("")}</div>`;
   $("#v-aprende").innerHTML = h;
   enganchar($("#v-aprende"));
@@ -722,6 +768,9 @@ function pintarAprende() {
     }
   }
   v.querySelectorAll("[data-voz]").forEach(x => x.onclick = () => pronunciar(x.dataset.voz, x.dataset.lang));
+  pintarRepaso();
+  const oir = v.querySelector("#aOir"); if (oir) oir.onclick = () => { escucharClase(c); oir.textContent = (speechSynthesis.speaking || speechSynthesis.pending) ? "⏹️ Parar" : "🎧 Escuchar la clase"; };
+  v.querySelector("#labHabla").onclick = () => aMentor("profesor", "Quiero aprender mucho más rápido y algún día pasar conocimiento directo al cerebro. Con lo último que se sabe (sueño, repaso espaciado, interfaces cerebro-ordenador), diséñame un plan concreto para mí, paso a paso.", "🧪 Plan para aprender más rápido");
   v.querySelectorAll("[data-emp]").forEach(b => b.onclick = () => { const x = recs[+b.dataset.emp]; mandar({ t: `/libro ${x.t} | ${x.paginas || 250} | 15` }, `📖 Empiezo «${x.t}»`, "general"); (D.estudio = D.estudio || {}).libros = [...(e.libros || []), { t: x.t, paginas: x.paginas || 250, pag: 0, por_dia: 15 }]; pintarAprende(); });
   v.querySelectorAll("[data-ter]").forEach(b => b.onclick = () => { const x = recs[+b.dataset.ter]; mandar({ t: `/terminado ${x.t}` }, `🏆 Ya leí «${x.t}»`, "general"); e.recomendados = recs.filter(r => r !== x); pintarAprende(); });
   const bp = v.querySelector("#bPreg"); if (bp) bp.onclick = () => aMentor("profesor", `Explícame ${bib.ref} de la Biblia: qué pasa, su contexto histórico y qué enseñanza puedo aplicar hoy.`, `✝️ Explícame ${bib.ref}`);
