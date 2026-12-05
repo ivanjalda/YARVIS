@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-YARVIS  (versión 14 - Community16 LLC)
+YARVIS  (versión 15 - Community16 LLC)
 - Zona Yarvis: su propia app web (ivanjalda.github.io/YARVIS) para hablarle por escrito o con voz.
 - Motor de mantenimiento: detecta fallos y los arregla solo (con vuelta atrás si no funciona).
 - Motor de mejora diaria: cada día aprende una habilidad nueva, probada antes de activarla.
@@ -2852,6 +2852,7 @@ Háblame normal, escribiendo o con notas de voz, por ejemplo:
 /libro Título | 300 | 15 – libro a leer, páginas y páginas al día
 /leido 20 – páginas que has leído hoy
 /estudio – cuánto falta para tus exámenes y cómo vas
+/idiomas – inglés cada día + un idioma extra cada semana (/idioma alemán para quedarte con uno)
 
 💶 CUENTAS
 /ingreso 120 venta tienda
@@ -3172,6 +3173,8 @@ def procesar_texto(est, texto):
         enviar(leido(est, resto))
     elif orden == "/estudio":
         enviar(ver_estudio(est))
+    elif orden in ("/idioma", "/idiomas"):
+        enviar(cambiar_idioma(est, resto))
     elif orden == "/recordatorios":
         enviar(ver_recordatorios(est))
     elif orden == "/vigia":
@@ -3244,7 +3247,10 @@ ROLES_MENTOR = {
                          "herramientas prácticas basadas en evidencia (terapia cognitivo-conductual, aceptación y compromiso, "
                          "regulación emocional). Haz preguntas que le ayuden a pensar."),
     "profesor": ("🧑‍🏫", "Profesor: explica paso a paso, con ejemplos de la vida real, comprueba que lo ha entendido con una "
-                          "pregunta corta al final y adapta el nivel. Especialmente para el acceso a la universidad y el C1 de inglés."),
+                          "pregunta corta al final y adapta el nivel. Especialmente para el acceso a la universidad, el C1 de inglés "
+                          "y sus idiomas (alemán, francés, italiano, ruso, ucraniano, chino, japonés, hindi, urdu, árabe, turco, sueco, "
+                          "islandés, tailandés, vietnamita, coreano e indonesio). Si practica un idioma, corrígele con cariño y "
+                          "escribe siempre la pronunciación a la española."),
     "amigo": ("🤝", "Amigo: habla cercano y natural, con humor cuando toque, pero sincero: si algo no le conviene, díselo con cariño."),
     "asesor": ("💼", "Asesor de negocio y finanzas: directo, con números, riesgos y siguiente paso concreto. Piensa en facturar más."),
     "coach": ("🎯", "Coach: ayúdale a fijar metas claras, planes semanales y hábitos; pide compromiso y revisa avances."),
@@ -3403,9 +3409,75 @@ ESTUDIO_BASE = {
          "nota": "Certificación entre mayo y junio. Inscripción normalmente en primavera."},
     ],
     "rama": "D · Ciencias Sociales y Jurídicas (sin matemáticas)",
-    "materias": ["Administración y Dirección de Empresas", "Nociones Jurídicas Básicas"],
+    "materias": ["Historia del Mundo Contemporáneo", "Política y Sociedad"],
+    "idioma_acceso": "Portugués",
     "libros": [], "lecciones": [], "notas": [], "racha": 0, "ultimo_dia": "",
+    "puntero": {}, "idiomas": {"fijo": "", "hechos": {}},
+    "plan_version": 2,
 }
+
+# Tus apuntes (en tu memoria privada): se usan para que cada clase siga tu propio material.
+APUNTES = {"Comentario de texto": "comentario", "Lengua castellana": "lengua",
+           "Historia del Mundo Contemporáneo": "historia", "Política y Sociedad": "politica",
+           "Portugués": "portugues"}
+_APUNTES = {}
+
+IDIOMAS = ["Alemán", "Francés", "Italiano", "Ruso", "Ucraniano", "Chino mandarín", "Japonés", "Hindi", "Urdu",
+           "Árabe", "Turco", "Sueco", "Islandés", "Tailandés", "Vietnamita", "Coreano", "Indonesio"]
+INICIO_IDIOMAS = "2026-12-07"  # lunes: cada semana un idioma, por turnos; al acabar la vuelta, sube el nivel
+
+
+def apuntes_de(materia):
+    slug = next((v for k, v in APUNTES.items() if k.lower() in materia.lower()), None)
+    if not slug:
+        return ""
+    if slug not in _APUNTES:
+        txt, _ = leer(memoria(), f"apuntes/{slug}.md")
+        _APUNTES[slug] = txt or ""
+    return _APUNTES[slug]
+
+
+def trozo_apuntes(e, materia, tam=9000):
+    """Va recorriendo tus apuntes poco a poco: cada clase de esa materia sigue donde lo dejó la anterior."""
+    txt = apuntes_de(materia)
+    if not txt:
+        return ""
+    p = e.setdefault("puntero", {})
+    ini = p.get(materia, 0)
+    if ini >= len(txt):
+        ini = 0
+    fin = min(len(txt), ini + tam)
+    corte = txt.rfind("\n", ini + tam // 2, fin)
+    if fin < len(txt) and corte > 0:
+        fin = corte
+    p[materia] = fin
+    return txt[ini:fin]
+
+
+def idioma_semana(e):
+    i = e.setdefault("idiomas", {"fijo": "", "hechos": {}})
+    semanas = max(0, (ahora().date() - datetime.strptime(INICIO_IDIOMAS, "%Y-%m-%d").date()).days // 7)
+    nivel = semanas // len(IDIOMAS) + 1
+    nombre = i.get("fijo") or IDIOMAS[semanas % len(IDIOMAS)]
+    return nombre, nivel, ahora().weekday() + 1
+
+
+def cambiar_idioma(est, texto):
+    e = estudio_de(est)
+    t = (texto or "").strip().lower()
+    if not t:
+        nombre, nivel, dia = idioma_semana(e)
+        return ("🌍 IDIOMAS\n🇬🇧 Inglés: todos los días (objetivo C1).\n"
+                f"Idioma de esta semana: {nombre} (vuelta {nivel}, día {dia} de 7).\n"
+                "Turno: " + " → ".join(IDIOMAS) + "\n\nPara quedarte con uno: /idioma alemán · para volver al turno: /idioma auto")
+    if t in ("auto", "turno", "rotar"):
+        e["idiomas"]["fijo"] = ""
+        return "🌍 Vuelvo al turno: cada semana un idioma distinto."
+    elegido = next((x for x in IDIOMAS if x.lower().startswith(t[:4]) or t in x.lower()), None)
+    if not elegido:
+        return "No tengo ese idioma en la lista. Elige uno de estos: " + ", ".join(IDIOMAS)
+    e["idiomas"]["fijo"] = elegido
+    return f"🌍 Hecho: desde mañana tu idioma extra es {elegido} hasta que me digas /idioma auto."
 
 # Qué toca cada día (lunes=0). Inglés va todos los días en su bloque propio.
 PLAN_SEMANA = [
@@ -3413,7 +3485,7 @@ PLAN_SEMANA = [
     ("Lengua castellana", "fase general"),
     ("{m0}", "fase específica"),
     ("{m1}", "fase específica"),
-    ("Inglés (examen de idioma del acceso)", "fase general"),
+    ("Portugués (examen de idioma del acceso)", "fase general"),
     ("Repaso y mini simulacro de la semana", "repaso"),
     ("Lectura, mente y crecimiento personal", "crecimiento"),
 ]
@@ -3424,6 +3496,9 @@ PARTES_C1 = ["Comprensión de textos escritos (reading)", "Comprensión de texto
 
 def estudio_de(est):
     e = est.setdefault("estudio", {})
+    if e and e.get("plan_version", 1) < 2:  # se pasa a tus asignaturas de siempre (tus apuntes)
+        e["materias"] = ESTUDIO_BASE["materias"][:]
+        e["plan_version"] = 2
     for k, v in ESTUDIO_BASE.items():
         e.setdefault(k, json.loads(json.dumps(v)))
     return e
@@ -3445,17 +3520,25 @@ def clase_del_dia(est, forzar=False):
     materia = materia.format(m0=e["materias"][0], m1=e["materias"][1] if len(e["materias"]) > 1 else e["materias"][0])
     parte_c1 = PARTES_C1[d.toordinal() % len(PARTES_C1)]
     hechas = [x.get("titulo", "") for x in e["lecciones"][-20:] if x.get("materia") == materia]
+    apuntes = trozo_apuntes(e, materia)
+    idioma, nivel_id, dia_id = idioma_semana(e)
+    hechos_id = e["idiomas"].setdefault("hechos", {}).get(idioma, [])[-10:]
     libro = libro_actual(e)
     lectura = (f"Hoy toca leer de la página {libro['pag'] + 1} a la {min(libro['paginas'], libro['pag'] + libro['por_dia'])} "
                f"de «{libro['t']}».") if libro else "Aún no hay libro en marcha: añade uno en Aprendizaje."
     pedido = f"""Eres un profesor experto que prepara a un adulto español (emprendedor, no programador) para:
 1) La prueba de acceso a la universidad para mayores de 25 años (UNED y UDIMA) en 2027, rama {e['rama']},
-   asignaturas de la fase específica: {', '.join(e['materias'])}. Fase general: comentario de texto, lengua castellana e inglés.
+   asignaturas de la fase específica: {', '.join(e['materias'])}. Fase general: comentario de texto, lengua castellana e idioma ({e.get('idioma_acceso', 'Portugués')}; es gallego nativo).
 2) El certificado C1 de inglés de la Escuela Oficial de Idiomas (5 partes: comprensión escrita, comprensión oral,
    producción escrita, producción oral y mediación).
 Hoy es {d.strftime('%A %d/%m/%Y')}. Materia de hoy: {materia} ({fase}). Parte del C1 de hoy: {parte_c1}.
 Lecciones ya dadas de esta materia (no las repitas): {'; '.join(hechas) or 'ninguna'}.
 Sigue un orden lógico del temario oficial para que, poco a poco, se cubra todo antes del examen.
+{('APUNTES PROPIOS DEL ALUMNO (basa la lección de hoy en este fragmento, respeta sus criterios de examen y amplíalo si hace falta):' + chr(10) + apuntes) if apuntes else ''}
+3) Además aprende idiomas: inglés todos los días y esta semana {idioma} (vuelta {nivel_id}, día {dia_id} de 7).
+   Progresión de la semana: día 1 sonidos y escritura, saludos; día 2 presentarse; día 3 números y tiempo; día 4 comida y compras;
+   día 5 viajes y direcciones; día 6 trabajo y negocios; día 7 repaso. En vueltas siguientes, sube de nivel.
+   Temas ya dados de {idioma}: {'; '.join(hechos_id) or 'ninguno'}.
 Escribe en español de España, muy claro, con ejemplos de la vida real y de negocios. Sin siglas sin explicar.
 
 Devuelve SOLO este JSON:
@@ -3466,15 +3549,22 @@ Devuelve SOLO este JSON:
  "ejercicio": "1 ejercicio de examen real para hacer a mano (con lo que se valora)",
  "ingles": {{"parte": "{parte_c1}", "tarea": "tarea práctica de nivel C1 de unos 15 minutos, explicada en español y con el texto o enunciado en inglés",
              "vocabulario": [{{"en": "expresión C1", "es": "significado"}}], "frase": "1 frase modelo C1 con su traducción"}},
- "crecer": {{"idea": "1 idea breve de psicología, filosofía o hábitos para ser mejor persona y rendir más", "reto": "1 reto pequeño para hoy"}}}}
-Pon exactamente 5 preguntas con 4 opciones y 6 palabras de vocabulario."""
+ "crecer": {{"idea": "1 idea breve de psicología, filosofía o hábitos para ser mejor persona y rendir más", "reto": "1 reto pequeño para hoy"}},
+ "idioma": {{"nombre": "{idioma}", "tema": "tema de hoy", "explicacion": "explicación breve en español (pronunciación, escritura o gramática)",
+             "palabras": [{{"o": "en su escritura original", "p": "cómo se pronuncia, escrito a la española", "es": "significado"}}],
+             "frase": {{"o": "frase útil", "p": "pronunciación", "es": "traducción"}},
+             "preguntas": [{{"p": "pregunta", "o": ["a", "b", "c", "d"], "r": 0}}]}}}}
+Pon exactamente 5 preguntas con 4 opciones, 6 palabras de vocabulario de inglés, 8 palabras de {idioma} y 3 preguntas de {idioma}."""
     datos = a_json(gemini(pedido, solo_json=True))
     if not isinstance(datos, dict) or not datos.get("explicacion"):
         raise RuntimeError("No he podido preparar la clase de hoy. Lo intento de nuevo más tarde.")
-    datos.update({"fecha": hoy(), "materia": materia, "fase": fase, "lectura": lectura})
+    datos.update({"fecha": hoy(), "materia": materia, "fase": fase, "lectura": lectura, "con_apuntes": bool(apuntes)})
+    if isinstance(datos.get("idioma"), dict):
+        datos["idioma"].update({"nombre": idioma, "nivel": nivel_id, "dia": dia_id})
+        e["idiomas"]["hechos"][idioma] = (hechos_id + [datos["idioma"].get("tema", "")])[-20:]
     e["lecciones"] = (e["lecciones"] + [datos])[-10:]
     enviar(f"📚 Tu clase de hoy está lista: {materia}\n«{datos.get('titulo', '')}»\n"
-           f"🇬🇧 Inglés C1: {parte_c1}\n📖 {lectura}\n\n"
+           f"🇬🇧 Inglés C1: {parte_c1}\n🌍 {idioma}: {(datos.get('idioma') or {}).get('tema', '')}\n📖 {lectura}\n\n"
            "Ábrela en tu app de Yarvis (📚 Aprendizaje) para hacer el test, o escribe /clase.")
     return None
 
@@ -3493,7 +3583,9 @@ def ver_clase(est):
     return (f"📚 {c['materia']} · {c.get('titulo', '')}\n\n{c.get('explicacion', '')}\n\n🔑 CLAVES\n" +
             "\n".join("• " + x for x in c.get("claves", [])) +
             f"\n\n📝 TEST\n{preg}\n(Soluciones: {sol})\n\n✍️ EJERCICIO\n{c.get('ejercicio', '')}\n\n"
-            f"🇬🇧 INGLÉS C1 · {ing.get('parte', '')}\n{ing.get('tarea', '')}\n{voc}\n💬 {ing.get('frase', '')}\n\n"
+            f"🇬🇧 INGLÉS C1 · {ing.get('parte', '')}\n{ing.get('tarea', '')}\n{voc}\n💬 {ing.get('frase', '')}\n\n" +
+            (lambda i: f"🌍 {i.get('nombre', '')} · {i.get('tema', '')}\n{i.get('explicacion', '')}\n" +
+             "\n".join(f"• {w.get('o')} ({w.get('p')}) = {w.get('es')}" for w in i.get("palabras", [])) + "\n\n")(c.get("idioma") or {}) +
             f"🌱 CRECER\n{c.get('crecer', {}).get('idea', '')}\n🎯 Reto: {c.get('crecer', {}).get('reto', '')}\n\n📖 {c.get('lectura', '')}")
 
 
