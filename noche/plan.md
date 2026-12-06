@@ -69,7 +69,7 @@ El dueño puede pegar en la conversación de cada negocio un mensaje para que tr
 | 10 | Study Analytic | EXAM-ANALITICS | en curso (conversación) |
 | 11 | Promozia | Rastreador-de-Precios | pendiente |
 | 12 | NichoPro | Negocios-An-lisis-y-Predicci-n | pendiente |
-| 13 | LinguaTurbo | Aprende-Idiomas | pendiente |
+| 13 | LinguaTurbo | Aprende-Idiomas | en curso (conversación) |
 | 14 | VisaGlobo | Visados | pendiente |
 | 15 | LotoPulse | LotoLab | pendiente |
 | 16 | Aurora Alma (solo seguridad) | Psicologo-NO-TE-QUITES-LA-VIDA | pendiente |
