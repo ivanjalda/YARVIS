@@ -66,7 +66,7 @@ El dueño puede pegar en la conversación de cada negocio un mensaje para que tr
 | 7 | RealTribu | Quedarpara.com | en curso (conversación) |
 | 8 | SportEVLab | sports-edge | en curso (conversación) |
 | 9 | SingVoz | Talento-Vocal | en curso (conversación) |
-| 10 | Study Analytic | EXAM-ANALITICS | en curso (conversación) |
+| 10 | Study Analytic | EXAM-ANALITICS | hecho (conversación; quedan autorizaciones) |
 | 11 | Promozia | Rastreador-de-Precios | en curso (conversación) |
 | 12 | NichoPro | Negocios-An-lisis-y-Predicci-n | pendiente |
 | 13 | LinguaTurbo | Aprende-Idiomas | en curso (conversación) |
@@ -82,3 +82,4 @@ El dueño puede pegar en la conversación de cada negocio un mensaje para que tr
 - 22:20 · Promozia · PR de redes con veto fusionada (7 pruebas OK); nueva imagen para compartir (og.png) con la marca Promozia y revisión de salud que acepta «Promozia»; negocio.json → auto_con_veto · https://github.com/ivanjalda/Rastreador-de-Precios/pull/2 · https://github.com/ivanjalda/Rastreador-de-Precios/pull/3 · siguiente: punto 11 de la cola
 - 22:30 · DAZ Premium Fit · PR de redes con veto fusionada (6 pruebas OK); negocio.json → auto_con_veto · https://github.com/ivanjalda/dazpremiumfit-store/pull/2 · Pedidos en seco: arreglado el riesgo de pedir dos veces al taller y añadido correo de confirmación al cliente (3 pruebas OK) · https://github.com/ivanjalda/dazpremiumfit-store/pull/3 (abierta, espera tu sí porque empieza a escribir a clientes reales) · siguiente: 0c chat de atención
 - 22:30 · DAZMOND · sin hacer: el repositorio dazmond-store no está conectado a este turno automático · siguiente: conectarlo (autorizaciones) y repetir 0 (PR #4) y 0b
+- 22:45 · Study Analytic · Portada nueva orientada a la venta («Aprueba sabiendo qué va a caer», botón gratis + Premium 5 €/mes con el enlace de Stripe que ya existía, cifras reales: 94 pruebas, 919 exámenes, 35.667 preguntas); planes Gratis/Premium con lo que de verdad incluye; chat de atención ES/EN (Premium, cálculo del %, cancelar, pagos, devoluciones, privacidad → pasa a contacto@); cabecera sin desbordes de 390 a 1920 px en ES/EN; candado HTTPS forzado en GitHub Pages; datos para Google del producto Premium; botón «Conectar Telegram» en Mi espacio (muy pronto) y bot personal preparado en cloudflare/telegram-worker.js; negocio.json actualizado; kit en noche/kits/study-analytic.md; Panel maestro fila 13 actualizada · web fusionada directo a main (compila, sin enlaces rotos) · motores en https://github.com/ivanjalda/EXAM-ANALITICS/pull/2 (pruebas en seco OK; la fusión necesita tu sí) · siguiente: crear el bot y abrir redes (autorizaciones)
