@@ -50,3 +50,24 @@ Nombre de usuario propuesto en todas: **realtribu** (si está cogido: **realtrib
 - Cada día: imagen 1080x1350 + vídeo vertical del «plan de hoy» en ES y EN con el logo (ya se genera solo).
 - Lunes: plan de la semana · miércoles: seguridad y consejos para la primera quedada · viernes: planes de fin de semana · domingo: grupos de apoyo (sin promesas, con teléfonos de ayuda).
 - Con la regla del dueño: se publica solo tras los motores de revisión y llega aviso a Telegram con botón «no publicar».
+
+## Vuelta 2 (06/12/2026) — captación en EE. UU.
+- Páginas de búsqueda en la web (ya publicadas): https://realtribu.com/ciudades/en/ (inglés) y https://realtribu.com/ciudades/ (español), 21 ciudades de EE. UU. (Miami primero, Nueva York, Los Ángeles, Chicago, Houston, Dallas, Austin, San Antonio, Orlando, Tampa, Fort Lauderdale, Atlanta, Phoenix, San Diego, San Francisco, Seattle, Denver, Las Vegas, Boston, Washington DC, Philadelphia) y 6 de España. Responden a búsquedas como «make friends in Miami», «meet new people in Miami», «conocer gente en Miami».
+- Cada página lleva a la web con la ciudad ya puesta y el país EE. UU.
+
+### Plataformas donde está el cliente (fichas listas; las altas van en autorizaciones)
+| Plataforma | Para qué | Texto de la ficha |
+|---|---|---|
+| Product Hunt | Lanzamiento ante público tecnológico de EE. UU. | «RealTribu — Pick a plan, meet real people in your city. Running, dinner, nightlife, language exchange or dates in 51 countries. Free, Premium €5/mo.» |
+| AlternativeTo | Aparecer como alternativa a Meetup, Bumble BFF y Timeleft | Mismo texto + «Free plan with sports and support groups.» |
+| BetaList | Primeros usuarios curiosos | Mismo texto |
+| Eventbrite (eventos gratis) | Quedadas reales en Miami con enlace a la web | «RealTribu Miami: Coffee & make new friends (free)» |
+| Facebook: grupos de Miami (Miami Newcomers, Expats in Miami, Latinos en Miami) | Gente recién llegada | Ver respuestas abajo |
+| Nextdoor (página de empresa) | Vecinos que buscan planes | Mismo texto, en inglés y español |
+
+### Respuestas para foros (aportar valor primero; nunca el mismo texto dos veces)
+- r/Miami, r/MiamiSocialClub, r/AskNYC, r/LosAngeles, r/MeetNewPeople, r/socialskills:
+  EN: «What worked for me in a new city: pick one recurring activity (run club, padel, language exchange) and go 3 weeks in a row — people recognize you by the third time. Apps help to find the first group; I'm building RealTribu (realtribu.com) for exactly that, but the key is repeating the same plan.»
+- Grupos hispanos de Miami en Facebook:
+  ES: «Si acabas de llegar a Miami, lo que más ayuda es elegir un plan fijo (correr, pádel, intercambio de idiomas) e ir varias semanas seguidas. Si quieres encontrar gente que busque lo mismo, en realtribu.com eliges el plan y ves quién se apunta en tu ciudad. Es gratis.»
+- Ritmo: 3 respuestas útiles por semana, adaptadas a cada pregunta. Decir siempre que RealTribu es nuestro.
