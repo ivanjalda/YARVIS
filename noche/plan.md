@@ -73,7 +73,7 @@ El dueño puede pegar en la conversación de cada negocio un mensaje para que tr
 | 11 | Promozia | Rastreador-de-Precios | hecho (conversación) — falta solo lo de autorizaciones |
 | 12 | NichoPro | Negocios-An-lisis-y-Predicci-n | hecho (vuelta 1): faltan solo autorizaciones (claves de correo Premium, bot de Telegram, redes) |
 | 13 | LinguaTurbo | Aprende-Idiomas | hecho (conversación) — siguiente vuelta: modo examen tipo test y app instalable |
-| 14 | VisaGlobo | Visados | hecho |
+| 14 | VisaGlobo | Visados | en curso (conversación) — vuelta 2: captación y conversión EE. UU. |
 | 15 | LotoPulse | LotoLab | hecho (conversación; quedan autorizaciones) |
 | 16 | Aurora Alma (solo seguridad) | Psicologo-NO-TE-QUITES-LA-VIDA | hecho (conversación) — revisión de seguridad completa; falta tu sí a la PR #2 |
 | 17 | Agente-Tiendas — retirar lo de Shopify (sus tareas ya están pausadas) y convertirlo en el motor compartido de productos ganadores: mide demanda real, competencia, coste total, margen neto tras envío, Stripe y devoluciones, disponibilidad del proveedor y diferenciación; marca cada dato como «real» o «estimación» con su fuente; primero sirve a DAZMOND y DAZ Premium Fit (cada uno con sus datos por separado) y después alimenta a Promozia | agente-tiendas | hecho |
