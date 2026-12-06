@@ -1,0 +1,47 @@
+# Turno de noche Community16 — plan y estado
+
+Objetivo principal: **vender y cobrar**. Cada mejora de esta noche debe acercar a un negocio a su primera venta o suscripción cobrada.
+Dueño: no programador, habla español. Todo lo que se le escriba, en español sencillo y positivo.
+
+## Reglas fijas
+- Un negocio = su repositorio. No mezclar productos, imágenes, logos, textos, precios ni automatizaciones entre negocios.
+- PROHIBIDO sin autorización: precios, Stripe (crear/cambiar productos o enlaces de pago), pagos, credenciales, borrar datos o repositorios, comprar o contratar algo, abrir cuentas, publicar en nombre del dueño fuera de las automatizaciones ya aprobadas. Esto se apunta en `noche/autorizaciones.md` y se sigue con lo demás.
+- Se puede integrar directamente (fusionar a la rama principal) un cambio que solo toque la web pública (textos, diseño, SEO, accesibilidad, velocidad, páginas nuevas sin cobro), después de comprobar que el código compila, que no se rompe ningún enlace interno y que la web se ve a todo lo ancho, en inglés y en español.
+- Cambios en motores, automatizaciones o publicación: rama + PR, pruebas en seco, y fusionar solo si las pruebas pasan y no toca nada prohibido.
+- Nunca inventar datos, opiniones de clientes, cifras ni precios.
+- Aurora Alma (salud mental): solo revisión de seguridad (teléfonos de crisis visibles, derivación a ayuda humana, sin diagnósticos). Nada de recoger datos sin consentimiento. El asistente no se abre al público.
+- VisaGlobo: solo vías legales. Nada de matrimonios por papeles ni trucos para saltarse la ley.
+
+## Lista de comprobación por negocio (orientada a ventas)
+1. La web carga en su dominio, con candado, a todo lo ancho, en móvil y ordenador, en inglés y español.
+2. Arriba del todo se entiende en 5 segundos qué vende, para quién y cuánto cuesta.
+3. Botón de compra/suscripción visible usando SOLO enlaces de Stripe que ya existan. Si no hay cobro, apuntar en autorizaciones qué producto y precio proponer.
+4. Confianza: aviso legal, privacidad, contacto, empresa Community16 LLC, sin promesas falsas.
+5. SEO: título, descripción, datos para Google, mapa del sitio, sin enlaces rotos.
+6. Captación: textos y plan de publicaciones para sus redes (Meta, TikTok, YouTube, Pinterest) y plataformas externas (Bing, Pinterest, Amazon si aplica); las cuentas que falten van a autorizaciones.
+7. Anotar aquí el resultado en una línea y la siguiente acción.
+
+## Cola (en este orden; 2 negocios por turno)
+| # | Negocio | Repositorio | Estado |
+|---|---|---|---|
+| 0 | Revisar y fusionar las 5 PR «publicacion-automatica-veto» (DAZMOND, DAZ Premium Fit, DAZ Performance, Valmont, Promozia) | varios | pendiente |
+| 1 | DAZ Performance — ofrecer coaching personalizado de entrenamiento y nutrición | DAZ-Premium-Fit-Performance | pendiente |
+| 2 | DAZMOND — catálogos 1.631→1.190 conservando los 2 chalecos; aviso de Google Merchant | dazmond-store | pendiente |
+| 3 | DAZ Premium Fit | dazpremiumfit-store | pendiente |
+| 4 | Valmont & Co. | Vamont-Academy | pendiente |
+| 5 | Nexus Terminal | nexus-terminal (+ nexus-market-scanner) | pendiente |
+| 6 | Equity Intrinsic | equity-intelligence | pendiente |
+| 7 | RealTribu | Quedarpara.com | pendiente |
+| 8 | SportEVLab | sports-edge | pendiente |
+| 9 | SingVoz | Talento-Vocal | pendiente |
+| 10 | Study Analytic | EXAM-ANALITICS | pendiente |
+| 11 | Promozia | Rastreador-de-Precios | pendiente |
+| 12 | NichoPro | Negocios-An-lisis-y-Predicci-n | pendiente |
+| 13 | LinguaTurbo | Aprende-Idiomas | pendiente |
+| 14 | VisaGlobo | Visados | pendiente |
+| 15 | LotoPulse | LotoLab | pendiente |
+| 16 | Aurora Alma (solo seguridad) | Psicologo-NO-TE-QUITES-LA-VIDA | pendiente |
+| 17 | Agente-Tiendas — auditoría solo lectura; propuesta de motor de productos ganadores | agente-tiendas | pendiente |
+
+## Registro de la noche
+(cada turno añade aquí: hora · negocio · qué se hizo · enlaces de PR · siguiente acción)
