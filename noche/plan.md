@@ -31,8 +31,8 @@ El dueño quiere que todo funcione solo. Para esta noche:
 ## Cola (en este orden; 2 negocios por turno)
 | # | Negocio | Repositorio | Estado |
 |---|---|---|---|
-| 0 | Revisar y fusionar las 5 PR «publicacion-automatica-veto» (DAZMOND, DAZ Premium Fit, DAZ Performance, Valmont, Promozia). Valmont = PR #2 y DAZ Performance = PR #2 ya terminadas. OJO en DAZ Performance: el cambio hace que meta_publisher.py envíe a un chat de Telegram escrito en el código en vez de usar el secreto TELEGRAM_CHAT_ID; devolverlo al secreto antes de fusionar. Promozia = PR #2 terminada; tras fusionarla, rehacer también assets/og.png (imagen al compartir la web) con la marca Promozia | varios | pendiente |
-| 0b | Pedidos de principio a fin en DAZMOND y DAZ Premium Fit: prueba en seco y arreglos | dazmond-store, dazpremiumfit-store | pendiente |
+| 0 | Revisar y fusionar las 5 PR «publicacion-automatica-veto» (DAZMOND, DAZ Premium Fit, DAZ Performance, Valmont, Promozia). Valmont = PR #2 y DAZ Performance = PR #2 ya terminadas. OJO en DAZ Performance: el cambio hace que meta_publisher.py envíe a un chat de Telegram escrito en el código en vez de usar el secreto TELEGRAM_CHAT_ID; devolverlo al secreto antes de fusionar. Promozia = PR #2 terminada; tras fusionarla, rehacer también assets/og.png (imagen al compartir la web) con la marca Promozia | varios | en curso |
+| 0b | Pedidos de principio a fin en DAZMOND y DAZ Premium Fit: prueba en seco y arreglos | dazmond-store, dazpremiumfit-store | en curso |
 | 0c | Chat de atención al cliente (empezar por DAZMOND, DAZ Premium Fit, DAZ Performance, Valmont) | varios | pendiente |
 | 0d | Propuesta de precios con suelo de beneficio para DAZMOND y DAZ Premium Fit | dazmond-store, dazpremiumfit-store | pendiente |
 | 1 | DAZ Performance — ofrecer coaching personalizado de entrenamiento y nutrición | DAZ-Premium-Fit-Performance | pendiente |
