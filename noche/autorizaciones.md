@@ -36,6 +36,7 @@ Cada línea: negocio · qué hace falta · por qué ayuda a vender · qué tiene
 - DAZ Premium Fit · **Amazon**: dar de alta la marca y los primeros productos en tu cuenta gratuita de vendedor · más escaparate en EE. UU. · necesita tu sesión de Amazon Seller Central.
 - DAZ Premium Fit · **wish4**: añadir una tarjeta en wish4 → Billing · sin ella no se puede pedir un suplemento cuando alguien lo compra (solo se cobra al haber venta).
 
+<<<<<<< HEAD
 ## Promozia (promozia.com)
 - Promozia · dar el sí a la PR #4 (https://github.com/ivanjalda/Rastreador-de-Precios/pull/4) · activa las alertas personales en Telegram para cada suscriptor y que las dudas del chat de la web te lleguen a Telegram (5 pruebas OK) · entra en el enlace y pulsa «Squash and merge», o dile a Claude «fusiona la PR 4 de Promozia».
 - Promozia · crear el bot de Telegram con @BotFather (nombre «Promozia», usuario sugerido promozia_bot) · sin bot no hay alertas personales ni avisos · en Telegram abre @BotFather, escribe /newbot y sigue los pasos; luego dile a Claude «sube la llave del bot de Promozia» y lo montamos en Cloudflare (espacio privado de datos, webhook y cron) y se activa el botón de la web.
@@ -44,3 +45,12 @@ Cada línea: negocio · qué hace falta · por qué ayuda a vender · qué tiene
 - Promozia · abrir las redes con social@promozia.com: Instagram, página de Facebook, TikTok, YouTube, Pinterest y X (usuario sugerido @promozia) · las publicaciones diarias ya se preparan solas y saldrán con revisión y botón 🚫 · ábrelas tú (piden contraseña y código) y Claude conecta las claves en GitHub.
 - Promozia · añadir promozia.com en Google Search Console y Bing Webmaster Tools (las verificaciones ya están en la web) · para salir en Google y Bing con el dominio nuevo · Claude lo hace desde tu navegador con tu permiso.
 - Promozia · eBay: terminar las claves de desarrollador (EBAY_CLIENT_ID / EBAY_CLIENT_SECRET) · activa la comparación con la media real de 90 días · cuando eBay apruebe, Claude crea las claves y las guarda.
+=======
+### LotoPulse (lotopulse.com)
+- LotoPulse · Stripe: el producto «LotoPulse Premium» (3,00 $ USD al mes) YA está creado en Stripe (29/11/2026, una sola vez). Falta crear su ENLACE DE PAGO (Enlaces de pago → LotoPulse Premium → crear) · es lo que permite cobrar la primera suscripción · di «sí, crea el enlace de pago de LotoPulse» (la extensión de Chrome estaba desconectada) o créalo tú y pásale la dirección a Claude; después se pega en `const PAY` de premium.html y en yarvis/negocio.json. Precio nuevo (3 $ en vez de 2 €) ya puesto en la web por tu orden del 29/11.
+- LotoPulse · crear el bot de Telegram con @BotFather (nombre propuesto: LotoPulse, usuario @LotoPulseBot o parecido) · cada suscriptor recibe sus avisos en privado desde su cuenta · escribe a @BotFather, «/newbot», y pásale a Claude el token para guardarlo como secreto; después se despliega el bot (gratis, en tu Cloudflare) y los datos de usuarios van en almacenamiento privado (Firebase), nunca en el repositorio.
+- LotoPulse · abrir redes con redes@lotopulse.com: Instagram, Facebook, TikTok, YouTube, Pinterest y X (usuario @lotopulse; bios y plan en `noche/kits/lotopulse.md`) · traen visitas gratis que pasan a Premium · tú haces contraseña, teléfono y captcha de cada alta.
+- LotoPulse · Bing Webmaster Tools (importar desde Google en 1 clic) y reclamar lotopulse.com en Pinterest, con redes@ · Bing ya recibe avisos diarios, así se ve en sus resultados.
+- LotoPulse · reglas de Firebase (consola de Firebase): permitir que cada usuario guarde `favorites` y `waitlist` en su documento (si no, «No se pudo completar») · hace funcionar los favoritos Premium y la lista de espera · abre la consola de Firebase del proyecto lotopulse → Firestore → Reglas, y dile a Claude que te dé el texto exacto.
+- LotoPulse · México (Melate): falta una fuente de datos oficial gratuita; no se inventa nada hasta tenerla.
+>>>>>>> 736dc55 (LotoPulse: hecho (conversación), kit, autorizaciones y registro)
