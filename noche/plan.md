@@ -67,7 +67,7 @@ El dueño puede pegar en la conversación de cada negocio un mensaje para que tr
 | 8 | SportEVLab | sports-edge | pendiente |
 | 9 | SingVoz | Talento-Vocal | en curso (conversación) |
 | 10 | Study Analytic | EXAM-ANALITICS | en curso (conversación) |
-| 11 | Promozia | Rastreador-de-Precios | pendiente |
+| 11 | Promozia | Rastreador-de-Precios | en curso (conversación) |
 | 12 | NichoPro | Negocios-An-lisis-y-Predicci-n | pendiente |
 | 13 | LinguaTurbo | Aprende-Idiomas | en curso (conversación) |
 | 14 | VisaGlobo | Visados | pendiente |
