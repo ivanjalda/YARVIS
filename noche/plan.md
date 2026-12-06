@@ -58,7 +58,7 @@ El dueño puede pegar en la conversación de cada negocio un mensaje para que tr
 | 0c | Chat de atención al cliente (empezar por DAZMOND, DAZ Premium Fit, DAZ Performance, Valmont) | varios | pendiente |
 | 0d | Propuesta de precios con suelo de beneficio para DAZMOND y DAZ Premium Fit | dazmond-store, dazpremiumfit-store | pendiente |
 | 1 | DAZ Performance — ofrecer coaching personalizado de entrenamiento y nutrición | DAZ-Premium-Fit-Performance | pendiente |
-| 2 | DAZMOND — catálogos 1.631→1.190 conservando los 2 chalecos; aviso de Google Merchant | dazmond-store | pendiente |
+| 2 | DAZMOND — catálogos 1.631→1.190 conservando los 2 chalecos; aviso de Google Merchant | dazmond-store | en curso (conversación) — también las partes de DAZMOND de 0, 0b, 0c y 0d |
 | 3 | DAZ Premium Fit | dazpremiumfit-store | pendiente |
 | 4 | Valmont & Co. | Vamont-Academy | pendiente |
 | 5 | Nexus Terminal | nexus-terminal (+ nexus-market-scanner) | pendiente |
