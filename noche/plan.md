@@ -66,7 +66,7 @@ El dueño puede pegar en la conversación de cada negocio un mensaje para que tr
 | 7 | RealTribu | Quedarpara.com | pendiente |
 | 8 | SportEVLab | sports-edge | pendiente |
 | 9 | SingVoz | Talento-Vocal | pendiente |
-| 10 | Study Analytic | EXAM-ANALITICS | pendiente |
+| 10 | Study Analytic | EXAM-ANALITICS | en curso (conversación) |
 | 11 | Promozia | Rastreador-de-Precios | pendiente |
 | 12 | NichoPro | Negocios-An-lisis-y-Predicci-n | pendiente |
 | 13 | LinguaTurbo | Aprende-Idiomas | pendiente |
