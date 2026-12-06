@@ -21,11 +21,14 @@ El dueño quiere que todo funcione solo. Para esta noche:
 
 ## Órdenes del dueño (06/12/2026, 22:18)
 - **No inventar: leer antes de tocar.** Antes de cambiar un negocio, leer lo que ya existe en su repositorio (README, GUIA, LEEME, MEJORAS, yarvis/negocio.json, yarvis/estado.json, docs y scripts) y en memoria-yarvis. Usar esos datos; nada de inventar nombres, precios, cuentas ni funciones.
-- **Correo:** el principal es community16jalda@gmail.com. Todos los correos de marca reenvían ahí (reenvío de Cloudflare). Ya activos:
+- **Correo:** el principal es community16jalda@gmail.com. Las redes y correos que cada negocio YA tiene (ver los secretos y archivos de su repositorio) se mantienen tal cual; los social@ nuevos son solo para las redes que falten. Todos los correos de marca reenvían ahí (reenvío de Cloudflare). Ya activos:
   dazmond.com: support@, social@, orders@, info@, contact@ · dazperformance.com: social@ · dazpremiumfit.com: info@, social@ · equityintrinsic.com: redes@, contacto@ · lotopulse.com: redes@ · nexusterminalalerts.com: contacto@, social@ · realtribu.com: hola@, social@ · singvoz.com: hola@, social@ · sportevlab.com: pronosticos@, contacto@ · studyanalytic.com: redes@, contacto@ · valmontco.com: info@, social@ · promozia.com, nichopro.com, linguaturbo.com, visaglobo.com, auroraalma.com: info@, social@.
   Para abrir redes y plataformas de cada marca se usa su social@ (o redes@). En avisos legales y contacto de cada web, su info@/contacto@.
 - **Suscripción en todas las webs:** cada web tiene su sección de suscripción con parte GRATIS (registro con correo, contenido o alertas básicas) y parte DE PAGO (Premium). El botón de pago usa solo enlaces de Stripe que ya existan en ese repositorio; si no hay, se deja la sección lista con «Próximamente» y se apunta en autorizaciones.md el producto y precio propuestos.
 - **Telegram personal por usuario** (no solo canal colectivo) en los negocios que lo necesitan: SportEVLab, Nexus Terminal, Equity Intrinsic, LotoPulse, Study Analytic, LinguaTurbo, VisaGlobo, NichoPro, Promozia, DAZ Performance y Aurora Alma (este último solo tras la revisión de seguridad). Cada suscriptor abre el bot de su marca con un enlace personal (t.me/<bot>?start=<código>) y recibe sus avisos en privado según su plan gratis o de pago. Los datos de los usuarios (correo, chat de Telegram, plan) NUNCA se guardan en un repositorio público: van en almacenamiento privado (Firebase o Cloudflare, donde el negocio ya lo use). Si un negocio no tiene bot propio, apuntar en autorizaciones.md que hay que crearlo con @BotFather.
+
+## Conversaciones de Claude por negocio
+El dueño puede pegar en la conversación de cada negocio un mensaje para que trabaje en paralelo con el turno continuo. Para no pisarse: quien empiece un negocio lo marca en la cola como «en curso (turno)» o «en curso (conversación)», y nadie toca un negocio que otro tiene «en curso». Al acabar, se marca «hecho» y se anota en el registro.
 
 ## Panel maestro e informe final
 - Al terminar cada turno, actualizar el Panel maestro (hoja de Claude: https://claude.ai/artifact/Mi1sS9Tj2cuD2DA23ZKCis, pestañas «Negocios» y «Repositorios») con el estado real comprobado de cada negocio: dominio, cobro, suscripción gratis y de pago, Telegram personal, redes, Bing, Amazon, conexión con YARVIS, revisiones/reparaciones/crecimiento automático y siguiente acción. Si la herramienta de hojas no está disponible, dejar el mismo cuadro en `noche/panel.md`.
@@ -70,7 +73,7 @@ El dueño quiere que todo funcione solo. Para esta noche:
 | 14 | VisaGlobo | Visados | pendiente |
 | 15 | LotoPulse | LotoLab | pendiente |
 | 16 | Aurora Alma (solo seguridad) | Psicologo-NO-TE-QUITES-LA-VIDA | pendiente |
-| 17 | Agente-Tiendas — auditoría solo lectura; propuesta de motor de productos ganadores | agente-tiendas | pendiente |
+| 17 | Agente-Tiendas — retirar lo de Shopify (sus tareas ya están pausadas) y convertirlo en el motor compartido de productos ganadores: mide demanda real, competencia, coste total, margen neto tras envío, Stripe y devoluciones, disponibilidad del proveedor y diferenciación; marca cada dato como «real» o «estimación» con su fuente; primero sirve a DAZMOND y DAZ Premium Fit (cada uno con sus datos por separado) y después alimenta a Promozia | agente-tiendas | pendiente |
 
 ## Registro de la noche
 (cada turno añade aquí: hora · negocio · qué se hizo · enlaces de PR · siguiente acción)
