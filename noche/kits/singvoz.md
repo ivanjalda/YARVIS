@@ -43,3 +43,20 @@ Negocio: estudio vocal en el navegador (escáner de voz, 1000+ canciones origina
 - Singing Carrots: coach vocal con IA; desde 119,99 $/año.
 - Vanido: ejercicios diarios; 2,99 $/mes.
 - Qué copiamos y mejoramos: oferta y precio visibles arriba del todo, pasos claros para pagar, karaoke con letra, coach con plan diario. Ventaja de SingVoz: todo en el navegador sin instalar, canciones propias libres de derechos para redes y precio de 2,99 €.
+
+## Vuelta 2 (06/12/2026, noche) — captación en EE. UU.
+### Páginas de búsqueda (ya publicadas)
+16 guías en inglés (https://singvoz.com/guides/) y español (https://singvoz.com/guias/), con su pareja en el otro idioma, preguntas frecuentes con datos para Google y llamada a la herramienta gratis y a PRO:
+vocal range test · voice type test · royalty-free songs for TikTok · free online karaoke · free online autotune · how to sing better · how to send a demo to a record label (y sus versiones en español). Están en el mapa del sitio.
+
+### Respuestas listas para foros (publicar a mano, 1–2 por semana y sitio)
+- Reddit r/singing — «How do I find my vocal range?»: explicar el método (calentar, cantar de la nota cómoda más grave a la más aguda, no forzar, repetir cada semana) y la tabla de rangos; al final: «I built a free browser tool that measures it in 15 s: singvoz.com/guides/vocal-range-test.html».
+- Reddit r/TikTokCreators — «Songs I can sing without copyright strikes?»: explicar por qué se silencian versiones de canciones comerciales y ofrecer canciones originales con licencia para redes: singvoz.com/guides/royalty-free-songs-for-tiktok.html.
+- Quora EN — «What is my voice type?»: tesitura vs. nota más aguda + tabla; enlace a la guía de tipo de voz.
+- Quora ES — «¿Cómo puedo cantar mejor desde casa?»: la rutina de 12 minutos; enlace a singvoz.com/guias/como-cantar-mejor.html.
+- Hispasonic (voz) — «¿Cómo envío una maqueta a una discográfica?»: canales oficiales, correo breve, un solo recordatorio; enlace a la guía.
+
+### Plataformas donde busca un cliente de suscripciones (altas en autorizaciones)
+Product Hunt (lanzamiento), AlternativeTo (como alternativa a Smule y Vanido), SaaSHub. Texto de ficha:
+- EN: «SingVoz — free vocal range test, karaoke with lyrics and auto-tune in your browser. 1000+ original royalty-free songs to sing and post on TikTok. PRO €2.99/month.»
+- ES: «SingVoz — prueba de rango vocal, karaoke con letra y autoafinado gratis en el navegador. Más de 1000 canciones originales sin copyright para cantar y subir a TikTok. PRO 2,99 €/mes.»
