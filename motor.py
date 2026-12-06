@@ -943,6 +943,7 @@ def buscar_negocio(texto):
 # un solo mensaje (solo lo nuevo o lo resuelto) y puede dejar órdenes en yarvis/ordenes.json.
 # Los directores solo ejecutan solos «informe» y «auditoria»; todo lo demás espera tu permiso.
 ESTADO_DIRECTOR = "yarvis/estado.json"
+DIRECTORES_EXTRA = ("agente-tiendas",)   # proyectos con director pero sin web pública
 ORDENES_DIRECTOR = "yarvis/ordenes.json"
 RESULTADOS_DIRECTOR = "yarvis/resultados.json"
 CANALES_EMPRESA = (("meta", "Meta"), ("tiktok", "TikTok"), ("youtube", "YouTube"),
@@ -973,7 +974,10 @@ def coordinar_directores(est):
     previos = co.get("problemas", {})
     vistos_res = set(co.get("resultados_vistos", []))
     actuales, resumen, avisos, sin_director = {}, {}, [], []
-    for w in mis_webs():
+    webs = list(mis_webs())
+    nombres_webs = {w["repo"] for w in webs}
+    webs += [{"repo": r} for r in DIRECTORES_EXTRA if r not in nombres_webs]  # motores sin web (Agente-Tiendas)
+    for w in webs:
         repo = w["repo"]
         e = json_de_repo(repo, ESTADO_DIRECTOR)
         if not e:
@@ -1081,6 +1085,107 @@ def orden_a_directores(est, texto):
     return (f"📨 Orden «{accion}» dejada a {len(hechos)} director(es)."
             + ("" if segura else "\n🔐 No es una orden segura: el director no hará nada sin tu permiso."))
 
+
+
+# ================================================================ PRODUCTOS GANADORES (Agente-Tiendas)
+# Agente-Tiendas (repo privado) deja cada día sus propuestas revisadas en ganadores/cola.json, separadas
+# por tienda. Yarvis te manda cada una con el botón «🚫 No publicar» y apunta en ganadores/vetos.json
+# cuándo te avisó y si la cancelaste. A las 2 h sin «🚫», Agente-Tiendas la da por aprobada para su tienda.
+# Yarvis no cambia precios, no toca Stripe y no hace pedidos: solo avisa y guarda tu decisión.
+GANADORES_REPO = "agente-tiendas"
+GANADORES_COLA = "ganadores/cola.json"
+GANADORES_VETOS = "ganadores/vetos.json"
+GANADORES_POR_VUELTA = 10
+
+
+def _dinero(n):
+    try:
+        return f"{float(n):.2f}".replace(".", ",") + " $"
+    except Exception:
+        return "?"
+
+
+def texto_ganador(p):
+    tipo = {"destacar": "Destacar en la tienda", "hueco": "Hueco: hay demanda y no tienes nada visible"}.get(
+        p.get("tipo"), p.get("tipo", ""))
+    filas = [f"🏆 PRODUCTO GANADOR · {p.get('tienda_nombre')}", f"📍 {p.get('seccion_nombre')} · {tipo}", "",
+             "📈 Demanda real de hoy:"]
+    for s in (p.get("demanda") or [])[:3]:
+        d = s.get("detalle") or {}
+        extra = ""
+        if d.get("valoraciones"):
+            extra = f" ({d['valoraciones']:,} valoraciones)".replace(",", ".")
+        elif d.get("busquedas_aprox"):
+            extra = f" ({d['busquedas_aprox']:,}+ búsquedas)".replace(",", ".")
+        elif d.get("vendidos"):
+            extra = f" ({d['vendidos']:,} vendidos)".replace(",", ".")
+        filas.append(f"• {s.get('fuente')} · puesto {s.get('posicion')}: {str(s.get('titulo'))[:70]}{extra}")
+    prods = p.get("productos") or []
+    if prods:
+        filas += ["", "🛒 Productos (beneficio neto tras envío, Stripe y 5 % de devoluciones):"]
+        for x in prods:
+            filas.append(f"• {x.get('nombre')} — {_dinero((x.get('precio') or {}).get('valor'))} · coste "
+                         f"{_dinero((x.get('coste') or {}).get('valor'))} · envío {_dinero((x.get('envio') or {}).get('valor'))}"
+                         f" → +{_dinero(x.get('margen_neto_usd'))} ({x.get('margen_neto_pct')} %)")
+    else:
+        filas += ["", str(p.get("accion") or "")]
+    filas += ["", "✅ Ha pasado la revisión automática (datos reales con fuente, su tienda, sin marcas ajenas, beneficio mínimo).",
+              "⏰ Si no pulsas «🚫 No publicar», en 2 horas queda aprobada para su tienda.",
+              "No cambia precios, no toca Stripe y no hace pedidos."]
+    return "\n".join(filas)
+
+
+def avisar_ganadores(est):
+    """Manda a Telegram las propuestas revisadas que aún no te había enseñado (máx. 10 por vuelta)."""
+    repo = repo_completo(GANADORES_REPO)
+    cola = json_de_repo(GANADORES_REPO, GANADORES_COLA) or {}
+    vetos = json_de_repo(GANADORES_REPO, GANADORES_VETOS) or {}
+    av = vetos.setdefault("avisadas", {})
+    vetos.setdefault("canceladas", {})
+    nuevas = [p for p in cola.get("propuestas", []) if p.get("estado") == "revisada" and p.get("id")
+              and p["id"] not in av][:GANADORES_POR_VUELTA]
+    enviadas = 0
+    for p in nuevas:
+        r = tg("sendMessage", {"chat_id": TG_CHAT, "text": texto_ganador(p)[:3900], "disable_web_page_preview": True,
+                               "reply_markup": {"inline_keyboard": [fila(("🚫 No publicar", "gv:" + p["id"]))]}})
+        if r.get("ok"):
+            av[p["id"]] = time.time()
+            enviadas += 1
+        time.sleep(1.2)
+    if enviadas:
+        vetos["actualizado"] = ahora().isoformat(timespec="seconds")
+        escribir(repo, GANADORES_VETOS, json.dumps(vetos, ensure_ascii=False, indent=1),
+                 f"YARVIS: {enviadas} aviso(s) de productos ganadores")
+    est.setdefault("ganadores", {})["revisado"] = time.time()
+    return enviadas
+
+
+def vetar_ganador(pid):
+    """Botón «🚫 No publicar» de una propuesta de producto ganador."""
+    vetos = json_de_repo(GANADORES_REPO, GANADORES_VETOS) or {}
+    vetos.setdefault("avisadas", {})
+    can = vetos.setdefault("canceladas", {})
+    if pid not in can:
+        can[pid] = time.time()
+        vetos["actualizado"] = ahora().isoformat(timespec="seconds")
+        escribir(repo_completo(GANADORES_REPO), GANADORES_VETOS, json.dumps(vetos, ensure_ascii=False, indent=1),
+                 f"YARVIS: «No publicar» en {pid}")
+    return "🚫 Cancelada. Esta propuesta no pasará a la tienda."
+
+
+def ver_ganadores():
+    cola = json_de_repo(GANADORES_REPO, GANADORES_COLA) or {}
+    ps = cola.get("propuestas", [])
+    if not ps:
+        return "🏆 Agente-Tiendas aún no ha preparado propuestas de productos ganadores."
+    cuenta = {}
+    for p in ps:
+        k = (p.get("tienda_nombre") or p.get("tienda"), p.get("estado"))
+        cuenta[k] = cuenta.get(k, 0) + 1
+    tiendas = sorted({k[0] for k in cuenta})
+    filas = [f"• {t}: " + ", ".join(f"{cuenta[(t, e)]} {e}" for e in ("revisada", "aprobada", "cancelada", "parada")
+                                    if cuenta.get((t, e))) for t in tiendas]
+    return "🏆 PRODUCTOS GANADORES (Agente-Tiendas)\n\n" + "\n".join(filas)
 
 
 def ver_ficha(texto):
@@ -2985,6 +3090,7 @@ Háblame normal, escribiendo o con notas de voz, por ejemplo:
 /aprendido – qué mejoras han funcionado de verdad (medido)
 /negocios – todos tus negocios con su ficha
 /directores – cómo está cada negocio según su director
+/ganadores – propuestas de productos ganadores de Agente-Tiendas
 /orden nombre informe – pide algo a un director (o /orden todos informe)
 /ficha nombre – la ficha de un negocio (para cambiarla, dímelo normal)
 /registro – los últimos cambios que he hecho (o /registro nombre)
@@ -3217,6 +3323,14 @@ def boton(est, c):
     elif orden == "ro":
         est["redes_pend"].pop(dato, None)
         en_cola(est, "🔄 Preparando otra…", nueva_publicacion, est)
+    elif orden == "gv":
+        try:
+            r = vetar_ganador(dato)
+            tg("editMessageText", {"chat_id": TG_CHAT, "message_id": msg["message_id"],
+                                   "text": ("🚫 CANCELADA\n\n" + (msg.get("text") or ""))[:3900]})
+        except Exception as e:
+            r = f"⚠️ No pude guardar el «No publicar»: {str(e)[:150]}. Vuelve a pulsarlo en un momento."
+        enviar(r)
 
 
 def procesar_texto(est, texto):
@@ -3283,6 +3397,8 @@ def procesar_texto(est, texto):
         enviar(ver_directores(est))
         if not est.get("directores", {}).get("resumen"):
             en_cola(est, None, coordinar_directores, est)
+    elif orden == "/ganadores":
+        en_cola(est, None, lambda: enviar(ver_ganadores()))
     elif orden == "/orden":
         en_cola(est, None, lambda e, t: enviar(orden_a_directores(e, t)), est, resto)
     elif orden == "/ficha":
@@ -4172,6 +4288,7 @@ def tareas_del_dia(est):
     hora_k = h.strftime("%Y-%m-%d %H")
     if marcas.get("hora") != hora_k:
         marcas["hora"] = hora_k
+        en_cola(est, None, avisar_ganadores, est)
         if est.get("master", {}).get("fichas_faltan", 1):
             en_cola(est, None, revisar_fichas, est)
     if h.hour >= 9 and marcas.get("calidad") != dia:
