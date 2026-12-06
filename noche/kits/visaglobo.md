@@ -76,3 +76,42 @@ Regla: aportar respuestas útiles con la fuente oficial; enlazar a VisaGlobo sol
 
 Fuentes comprobadas el 2026-12-06. Algunos precios de la competencia salen de resultados de búsqueda y no de su página: tomarlos como orientación.
 
+
+## Vuelta 2 (06/12/2026) — captación en EE. UU.
+
+### Páginas para buscadores (ya publicadas)
+- Guías completas por país, con preguntas frecuentes marcadas para Google: `https://visaglobo.com/guias/en/move-to-united-states.html` y `guias/es/emigrar-a-estados-unidos.html` (y España, Australia, Canadá, Reino Unido, México, Alemania, Irlanda).
+- Páginas por sección y país: al llegar, derechos ante policía/inmigración y parejas.
+
+### Respuestas modelo para foros (aportar valor, sin spam)
+Usarlas solo donde respondan exactamente a la pregunta, respetando las normas del foro. Primero la fuente oficial; el enlace a VisaGlobo solo si el foro lo permite.
+
+**r/immigration · r/USCIS — «How do I get a Social Security number as a new immigrant?»**
+> You need it to work, file taxes and apply for loans or benefits. Some noncitizens (such as foreign workers and international students) can get one; the number and card are free. Official page: https://www.ssa.gov/number-card/request-number-first-time — if you're not eligible for an SSN but need to file taxes, the IRS ITIN is the route: https://www.irs.gov/individuals/individual-taxpayer-identification-number. I keep a free step-by-step checklist (official links only) here: https://visaglobo.com/guias/en/move-to-united-states.html
+
+**r/immigration — «What are my rights if ICE stops me?»**
+> You have the right to remain silent, whatever your immigration status. Say so out loud. In some states you must give your name if asked. You do not have to answer where you were born, whether you are a citizen or how you entered (different rules apply at borders, airports and for some visa holders). You can refuse consent to a search of yourself or your belongings; police may pat down your clothing if they suspect a weapon. Source: https://www.aclu.org/know-your-rights/immigrants-rights (general information, not legal advice; talk to a licensed lawyer).
+
+**r/immigration · r/USCIS — «Fiancé visa vs marrying first?»**
+> K-1 Fiancé(e) Visa — Foreign-citizen fiancé(e)s of U.S. citizens who will marry in the U.S. within 90 days of entry; the U.S. citizen first files Form I-129F with USCIS.; Spouse petition (Form I-130) for permanent residence — U.S. citizens or Green Card holders bringing their spouse to live in the U.S.; if married less than 2 years, residence is conditional and conditions are removed with Form I-751.. Official: https://travel.state.gov/content/travel/en/us-visas/immigrate/family-immigration/nonimmigrant-visa-for-a-fiance-k-1.html
+
+**r/GoingToSpain · r/MovedToSpain — «What paperwork do I do first after landing in Spain?»**
+> Get your NIE (foreigner ID number); Book an appointment for your TIE and other immigration steps; Register at your town hall (padrón); Get your Social Security number; Get your health card. Appointments: https://sede.administracionespublicas.gob.es/icpplus/index.html. Free checklist with official links: https://visaglobo.com/guias/en/move-to-spain.html
+
+**r/AusVisa — «First things to sort out after arriving in Australia?»**
+> Apply for your Tax File Number (TFN); Enrol in Medicare if eligible; Open a bank account; Use free interpreting if you need it; Read the official settlement guide. Start with: https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/foreign-passport-holders-permanent-migrants-and-temporary-visitors-tfn-application
+
+**Quora en español — «¿Qué hago al llegar a Estados Unidos?»**
+> Solicita tu número de Seguro Social (SSN); Pide un ITIN si no puedes tener SSN; Consigue licencia de conducir o ID estatal; Revisa tu seguro médico; Lee la guía oficial para nuevos inmigrantes. Si necesitas ayuda para dormir los primeros días: https://www.211.org/. Guía gratis con enlaces oficiales: https://visaglobo.com/guias/es/emigrar-a-estados-unidos.html
+
+**Grupos y foros en español — «¿Me puedo casar para conseguir los papeles?»**
+> No: los matrimonios por papeles son delito y pueden acabar en expulsión (https://www.law.cornell.edu/uscode/text/8/1325). Si sois pareja de verdad, hay vías oficiales: Visado de prometido/a K-1; Petición de cónyuge (Formulario I-130) para residencia permanente. Guía: https://visaglobo.com/?lang=es#parejas
+
+### Entrada en plataformas donde está el cliente (suscripción)
+Textos listos para cuando se abran las cuentas (las altas están en autorizaciones):
+- **Substack** (boletín «VisaGlobo Semanal», gratis + de pago): «Cada semana, en español e inglés: cambios de visados que importan, qué hacer al llegar a EE. UU., España y Australia, y tus derechos. Solo fuentes oficiales.» / «Every week, in English and Spanish: visa changes that matter, what to do when you arrive in the US, Spain and Australia, and your rights. Official sources only.»
+- **Product Hunt** (lanzamiento): nombre «VisaGlobo», lema «Your legal move abroad, step by step, with official links» / «Tu mudanza legal paso a paso, con enlaces oficiales»; 3 imágenes: portada, plan personal de llegada, ficha de derechos.
+- **LinkedIn (página de empresa)**: «VisaGlobo by Community16 LLC — bilingual guidance for legal immigration: official links, first steps on arrival, rights cards and genuine-couple routes.»
+- **Quora (Espacio «Emigrar legalmente a EE. UU. y España»)**: publicar las respuestas modelo de arriba.
+- **Directorios de Telegram** (cuando el bot esté encendido): ficha del bot «VisaGlobo · avisos personales de visados en ES/EN».
+
