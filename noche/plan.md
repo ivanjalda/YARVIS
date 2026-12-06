@@ -63,7 +63,7 @@ El dueño puede pegar en la conversación de cada negocio un mensaje para que tr
 | 4 | Valmont & Co. | Vamont-Academy | pendiente |
 | 5 | Nexus Terminal | nexus-terminal (+ nexus-market-scanner) | pendiente |
 | 6 | Equity Intrinsic | equity-intelligence | pendiente |
-| 7 | RealTribu | Quedarpara.com | pendiente |
+| 7 | RealTribu | Quedarpara.com | en curso (conversación) |
 | 8 | SportEVLab | sports-edge | pendiente |
 | 9 | SingVoz | Talento-Vocal | en curso (conversación) |
 | 10 | Study Analytic | EXAM-ANALITICS | en curso (conversación) |
