@@ -68,7 +68,7 @@ El dueño puede pegar en la conversación de cada negocio un mensaje para que tr
 | 9 | SingVoz | Talento-Vocal | en curso (conversación) |
 | 10 | Study Analytic | EXAM-ANALITICS | hecho (conversación; quedan autorizaciones) |
 | 11 | Promozia | Rastreador-de-Precios | en curso (conversación) |
-| 12 | NichoPro | Negocios-An-lisis-y-Predicci-n | pendiente |
+| 12 | NichoPro | Negocios-An-lisis-y-Predicci-n | en curso (conversación) |
 | 13 | LinguaTurbo | Aprende-Idiomas | en curso (conversación) |
 | 14 | VisaGlobo | Visados | en curso (conversación) |
 | 15 | LotoPulse | LotoLab | pendiente |
