@@ -62,7 +62,7 @@ El dueño puede pegar en la conversación de cada negocio un mensaje para que tr
 | 3 | DAZ Premium Fit | dazpremiumfit-store | hecho (conversación) — siguiente vuelta: aplicar precios y Club DPF en cuanto haya sí; conectar TikTok al aprobarse |
 | 4 | Valmont & Co. | Vamont-Academy | pendiente |
 | 5 | Nexus Terminal | nexus-terminal (+ nexus-market-scanner) | en curso (conversación) |
-| 6 | Equity Intrinsic | equity-intelligence | pendiente |
+| 6 | Equity Intrinsic | equity-intelligence | en curso (conversación) |
 | 7 | RealTribu | Quedarpara.com | hecho (conversación) — web lista para abrir; faltan clave del bot y redes (autorizaciones) |
 | 8 | SportEVLab | sports-edge | en curso (conversación) |
 | 9 | SingVoz | Talento-Vocal | hecho (conversación, 06/12 23:00) — vuelve a la cola para la siguiente vuelta |
