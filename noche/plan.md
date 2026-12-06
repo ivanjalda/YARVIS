@@ -71,7 +71,7 @@ El dueño puede pegar en la conversación de cada negocio un mensaje para que tr
 | 9 | SingVoz | Talento-Vocal | hecho (conversación, 06/12 23:00) — vuelve a la cola para la siguiente vuelta |
 | 10 | Study Analytic | EXAM-ANALITICS | hecho (conversación; quedan autorizaciones) |
 | 11 | Promozia | Rastreador-de-Precios | hecho (conversación) — falta solo lo de autorizaciones |
-| 12 | NichoPro | Negocios-An-lisis-y-Predicci-n | hecho (vuelta 1): faltan solo autorizaciones (claves de correo Premium, bot de Telegram, redes) |
+| 12 | NichoPro | Negocios-An-lisis-y-Predicci-n | en curso (conversación) — vuelta 2: captación EE. UU. y conversión |
 | 13 | LinguaTurbo | Aprende-Idiomas | hecho (conversación) — siguiente vuelta: modo examen tipo test y app instalable |
 | 14 | VisaGlobo | Visados | en curso (conversación) — vuelta 2: captación y conversión EE. UU. |
 | 15 | LotoPulse | LotoLab | hecho (conversación; quedan autorizaciones) |
