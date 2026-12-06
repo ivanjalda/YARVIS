@@ -26,9 +26,16 @@ El dueño quiere que todo funcione solo. Para esta noche:
 4. Confianza: aviso legal, privacidad, contacto, empresa Community16 LLC, sin promesas falsas.
 5. SEO: título, descripción, datos para Google, mapa del sitio, sin enlaces rotos.
 6. Captación: textos y plan de publicaciones para sus redes (Meta, TikTok, YouTube, Pinterest) y plataformas externas (Bing, Pinterest, Amazon si aplica); las cuentas que falten van a autorizaciones.
-7. Anotar aquí el resultado en una línea y la siguiente acción.
+7. **La mejor web del mundo en su sector:** compararla con las 3 mejores webs de la competencia en EE. UU. y España (diseño, velocidad, claridad de la oferta, confianza, facilidad de compra) y copiar lo que hacen mejor, mejorándolo. Diseño premium a todo lo ancho, rápido en móvil, fotos y textos impecables, y un llamado a la acción claro en cada pantalla.
+8. **Kit de empresa completa** (dejarlo preparado en `noche/kits/<negocio>.md`, sin abrir cuentas):
+   - Correo de marca propuesto (p. ej. hola@dominio), para crear gratis con el reenvío de correo de Cloudflare hacia el Gmail del dueño. Va a autorizaciones.md.
+   - Nombre de usuario comprobado y libre (si se puede ver) para Instagram, Facebook, TikTok, YouTube, Pinterest y X; biografía en inglés y español; foto de perfil y portada con el logo.
+   - Alta en buscadores y plataformas: Google Search Console, Bing Webmaster Tools, Bing Places o Google Business si aplica, Pinterest, y Amazon o marketplaces si el negocio vende productos o libros.
+   - Foros y comunidades donde está su cliente (Reddit, Quora, foros del sector), con un plan para aportar valor sin hacer spam.
+   - Todo lo que requiera abrir una cuenta a su nombre va a autorizaciones.md, agrupado por negocio.
+9. Anotar aquí el resultado en una línea y la siguiente acción.
 
-## Cola (en este orden; 2 negocios por turno)
+## Cola (en este orden; 2 negocios por turno; cada negocio se repite en vueltas sucesivas hasta ser el mejor de su sector)
 | # | Negocio | Repositorio | Estado |
 |---|---|---|---|
 | 0 | Revisar y fusionar las 5 PR «publicacion-automatica-veto» (DAZMOND, DAZ Premium Fit, DAZ Performance, Valmont, Promozia). Valmont = PR #2 y DAZ Performance = PR #2 ya terminadas. OJO en DAZ Performance: el cambio hace que meta_publisher.py envíe a un chat de Telegram escrito en el código en vez de usar el secreto TELEGRAM_CHAT_ID; devolverlo al secreto antes de fusionar. Promozia = PR #2 terminada; tras fusionarla, rehacer también assets/og.png (imagen al compartir la web) con la marca Promozia | varios | en curso |
