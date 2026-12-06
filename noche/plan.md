@@ -12,6 +12,13 @@ Dueño: no programador, habla español. Todo lo que se le escriba, en español s
 - Aurora Alma (salud mental): solo revisión de seguridad (teléfonos de crisis visibles, derivación a ayuda humana, sin diagnósticos). Nada de recoger datos sin consentimiento. El asistente no se abre al público.
 - VisaGlobo: solo vías legales. Nada de matrimonios por papeles ni trucos para saltarse la ley.
 
+## Órdenes del dueño (06/12/2026, 22:11)
+El dueño quiere que todo funcione solo. Para esta noche:
+- **Atención al cliente:** chat en cada web que vende, en inglés y español, que responde dudas, tallas, envíos, plazos y estado del pedido. Lo que no sepa resolver se pasa a Telegram. Reembolsos y devoluciones: solo se preparan y se apuntan en autorizaciones.md; no se ejecutan.
+- **Pedidos:** revisar y probar EN SECO (sin pedidos reales ni pagos) el camino pago → proveedor → envío → correo al cliente → aviso a Telegram en DAZMOND y DAZ Premium Fit, y arreglar el código que falle. Activar envíos reales a proveedores o cambiar cómo se paga a un proveedor queda en autorizaciones.md.
+- **Precios:** el dueño quiere precios bajos y competitivos. Calcular para cada tienda una propuesta con suelo (coste + envío + comisión de Stripe + 5 % devoluciones + al menos 10 % de beneficio) y dejarla en autorizaciones.md, lista para aplicar con un sí. No cambiar precios ni Stripe esta noche.
+- **Limpieza:** ocultar o archivar de forma reversible lo que no sirve y desactivar automatizaciones duplicadas o rotas. Nunca borrar datos de clientes, pedidos, productos o cobros.
+
 ## Lista de comprobación por negocio (orientada a ventas)
 1. La web carga en su dominio, con candado, a todo lo ancho, en móvil y ordenador, en inglés y español.
 2. Arriba del todo se entiende en 5 segundos qué vende, para quién y cuánto cuesta.
@@ -25,6 +32,9 @@ Dueño: no programador, habla español. Todo lo que se le escriba, en español s
 | # | Negocio | Repositorio | Estado |
 |---|---|---|---|
 | 0 | Revisar y fusionar las 5 PR «publicacion-automatica-veto» (DAZMOND, DAZ Premium Fit, DAZ Performance, Valmont, Promozia) | varios | pendiente |
+| 0b | Pedidos de principio a fin en DAZMOND y DAZ Premium Fit: prueba en seco y arreglos | dazmond-store, dazpremiumfit-store | pendiente |
+| 0c | Chat de atención al cliente (empezar por DAZMOND, DAZ Premium Fit, DAZ Performance, Valmont) | varios | pendiente |
+| 0d | Propuesta de precios con suelo de beneficio para DAZMOND y DAZ Premium Fit | dazmond-store, dazpremiumfit-store | pendiente |
 | 1 | DAZ Performance — ofrecer coaching personalizado de entrenamiento y nutrición | DAZ-Premium-Fit-Performance | pendiente |
 | 2 | DAZMOND — catálogos 1.631→1.190 conservando los 2 chalecos; aviso de Google Merchant | dazmond-store | pendiente |
 | 3 | DAZ Premium Fit | dazpremiumfit-store | pendiente |
