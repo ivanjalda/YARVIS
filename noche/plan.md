@@ -64,7 +64,7 @@ El dueño puede pegar en la conversación de cada negocio un mensaje para que tr
 | 5 | Nexus Terminal | nexus-terminal (+ nexus-market-scanner) | pendiente |
 | 6 | Equity Intrinsic | equity-intelligence | pendiente |
 | 7 | RealTribu | Quedarpara.com | en curso (conversación) |
-| 8 | SportEVLab | sports-edge | pendiente |
+| 8 | SportEVLab | sports-edge | en curso (conversación) |
 | 9 | SingVoz | Talento-Vocal | en curso (conversación) |
 | 10 | Study Analytic | EXAM-ANALITICS | en curso (conversación) |
 | 11 | Promozia | Rastreador-de-Precios | en curso (conversación) |
