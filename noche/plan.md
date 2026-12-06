@@ -72,7 +72,7 @@ El dueño puede pegar en la conversación de cada negocio un mensaje para que tr
 | 13 | LinguaTurbo | Aprende-Idiomas | en curso (conversación) |
 | 14 | VisaGlobo | Visados | pendiente |
 | 15 | LotoPulse | LotoLab | pendiente |
-| 16 | Aurora Alma (solo seguridad) | Psicologo-NO-TE-QUITES-LA-VIDA | pendiente |
+| 16 | Aurora Alma (solo seguridad) | Psicologo-NO-TE-QUITES-LA-VIDA | en curso (conversación) |
 | 17 | Agente-Tiendas — retirar lo de Shopify (sus tareas ya están pausadas) y convertirlo en el motor compartido de productos ganadores: mide demanda real, competencia, coste total, margen neto tras envío, Stripe y devoluciones, disponibilidad del proveedor y diferenciación; marca cada dato como «real» o «estimación» con su fuente; primero sirve a DAZMOND y DAZ Premium Fit (cada uno con sus datos por separado) y después alimenta a Promozia | agente-tiendas | pendiente |
 
 ## Registro de la noche
