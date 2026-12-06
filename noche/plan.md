@@ -61,7 +61,7 @@ El dueño puede pegar en la conversación de cada negocio un mensaje para que tr
 | 2 | DAZMOND — catálogos 1.631→1.190 conservando los 2 chalecos; aviso de Google Merchant | dazmond-store | en curso (conversación) — también las partes de DAZMOND de 0, 0b, 0c y 0d |
 | 3 | DAZ Premium Fit | dazpremiumfit-store | pendiente |
 | 4 | Valmont & Co. | Vamont-Academy | pendiente |
-| 5 | Nexus Terminal | nexus-terminal (+ nexus-market-scanner) | pendiente |
+| 5 | Nexus Terminal | nexus-terminal (+ nexus-market-scanner) | en curso (conversación) |
 | 6 | Equity Intrinsic | equity-intelligence | pendiente |
 | 7 | RealTribu | Quedarpara.com | en curso (conversación) |
 | 8 | SportEVLab | sports-edge | en curso (conversación) |
