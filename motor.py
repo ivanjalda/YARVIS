@@ -937,6 +937,151 @@ def buscar_negocio(texto):
             return w
     return None
 
+# ================================================================ COORDINADOR DE DIRECTORES
+# Cada negocio tiene su director (yarvis/director.py o el propio de DAZMOND) que cada pocas horas
+# deja su informe en SU repositorio (yarvis/estado.json). Yarvis los lee todos, junta los avisos en
+# un solo mensaje (solo lo nuevo o lo resuelto) y puede dejar órdenes en yarvis/ordenes.json.
+# Los directores solo ejecutan solos «informe» y «auditoria»; todo lo demás espera tu permiso.
+ESTADO_DIRECTOR = "yarvis/estado.json"
+ORDENES_DIRECTOR = "yarvis/ordenes.json"
+RESULTADOS_DIRECTOR = "yarvis/resultados.json"
+CANALES_EMPRESA = (("meta", "Meta"), ("tiktok", "TikTok"), ("youtube", "YouTube"),
+                   ("pinterest", "Pinterest"), ("bing", "Bing"), ("amazon", "Amazon"))
+
+
+def json_de_repo(repo, ruta):
+    txt, _ = leer(repo_completo(repo), ruta)
+    if not txt:
+        return None
+    try:
+        return json.loads(txt)
+    except Exception:
+        return None
+
+
+def horas_desde_iso(iso):
+    try:
+        return round((datetime.now(timezone.utc) - datetime.fromisoformat(str(iso).replace("Z", "+00:00")))
+                     .total_seconds() / 3600, 1)
+    except Exception:
+        return None
+
+
+def coordinar_directores(est):
+    """Lee el informe de cada director y avisa solo de lo nuevo o lo resuelto."""
+    co = est.setdefault("directores", {})
+    previos = co.get("problemas", {})
+    vistos_res = set(co.get("resultados_vistos", []))
+    actuales, resumen, avisos, sin_director = {}, {}, [], []
+    for w in mis_webs():
+        repo = w["repo"]
+        e = json_de_repo(repo, ESTADO_DIRECTOR)
+        if not e:
+            sin_director.append(repo)
+            continue
+        nombre = e.get("negocio") or repo
+        horas = horas_desde_iso(e.get("actualizado"))
+        probs = {p.get("codigo"): p.get("texto", "") for p in (e.get("problemas") or []) if p.get("codigo")}
+        if horas is not None and horas > 26:
+            probs["director_callado"] = f"Su director no informa desde hace {int(horas)} h"
+        actuales[repo] = sorted(probs)
+        for c, t in probs.items():
+            if c not in previos.get(repo, []):
+                avisos.append(f"⚠️ {nombre}: {t}")
+        for c in previos.get(repo, []):
+            if c not in probs:
+                avisos.append(f"✅ {nombre}: resuelto ({c})")
+        res = json_de_repo(repo, RESULTADOS_DIRECTOR) or {}
+        for r in res.get("resultados", [])[-20:]:
+            clave = f"{repo}:{r.get('id')}"
+            if clave in vistos_res:
+                continue
+            vistos_res.add(clave)
+            if r.get("estado") == "requiere_autorizacion":
+                avisos.append(f"🔐 {nombre}: la orden «{r.get('accion')}» espera tu permiso")
+        canales = e.get("canales") or {}
+        resumen[repo] = {
+            "nombre": nombre,
+            "actualizado": e.get("actualizado"),
+            "dominio": e.get("dominio"),
+            "problemas": len(probs),
+            "pendientes": [p.get("codigo") for p in (e.get("pendientes") or [])],
+            "faltan_canales": [n for k, n in CANALES_EMPRESA if canales and not canales.get(k)],
+        }
+    co.update({"problemas": actuales, "resumen": resumen, "sin_director": sin_director,
+               "resultados_vistos": sorted(vistos_res)[-800:], "revisado": time.time()})
+    try:
+        nuevo = json.dumps({"negocios": resumen, "sin_director": sin_director}, ensure_ascii=False,
+                           indent=1, sort_keys=True)
+        viejo, _ = leer(memoria(), "directores/estado-maestro.json")
+        if (viejo or "") != nuevo:
+            escribir(memoria(), "directores/estado-maestro.json", nuevo, "Estado maestro de los negocios")
+    except Exception as ex:
+        print("Estado maestro:", ex)
+    if avisos:
+        enviar("🧭 YARVIS · tus negocios\n\n" + "\n".join(avisos[:30])
+               + ("\n…" if len(avisos) > 30 else "") + "\n\nResumen completo: /directores")
+
+
+def ver_directores(est):
+    co = est.get("directores", {})
+    resumen = co.get("resumen", {})
+    if not resumen:
+        return "🧭 Todavía no he leído a los directores. Lo hago ahora; vuelve a escribir /directores en unos minutos."
+    filas = []
+    for repo, r in sorted(resumen.items(), key=lambda x: (-x[1]["problemas"], x[1]["nombre"])):
+        ico = "✅" if not r["problemas"] else "⚠️"
+        extra = []
+        if r["problemas"]:
+            extra.append(f"{r['problemas']} problema(s)")
+        if not r.get("dominio"):
+            extra.append("sin dominio")
+        if r.get("faltan_canales"):
+            extra.append("falta " + ", ".join(r["faltan_canales"]))
+        filas.append(f"{ico} {r['nombre']}" + (": " + " · ".join(extra) if extra else ""))
+    if co.get("sin_director"):
+        filas.append("\n⏳ Aún sin director: " + ", ".join(co["sin_director"]))
+    return ("🧭 TUS NEGOCIOS (según sus directores)\n\n" + "\n".join(filas)
+            + "\n\nPara pedir algo a un director: /orden nombre informe")
+
+
+def dar_orden(repo, accion, detalle=""):
+    """Deja una orden en yarvis/ordenes.json del negocio. Su director decide si es segura."""
+    actual = json_de_repo(repo, ORDENES_DIRECTOR) or {"negocio": repo, "ordenes": []}
+    oid = uuid.uuid4().hex[:10]
+    actual.setdefault("ordenes", []).append({"id": oid, "accion": accion, "detalle": (detalle or "")[:500],
+                                              "fecha": ahora().isoformat(timespec="seconds"), "de": "YARVIS"})
+    actual["ordenes"] = actual["ordenes"][-100:]
+    escribir(repo_completo(repo), ORDENES_DIRECTOR, json.dumps(actual, ensure_ascii=False, indent=1),
+             f"YARVIS: orden «{accion}»")
+    return oid
+
+
+def orden_a_directores(est, texto):
+    partes = (texto or "").split(maxsplit=2)
+    if len(partes) < 2:
+        return "Escribe así: /orden nombre-del-negocio informe  (o /orden todos informe)"
+    quien, accion = partes[0], partes[1].lower()
+    detalle = partes[2] if len(partes) > 2 else ""
+    if quien.lower() in ("todos", "todas"):
+        repos = [w["repo"] for w in mis_webs() if json_de_repo(w["repo"], ESTADO_DIRECTOR)]
+    else:
+        w = buscar_negocio(quien)
+        if not w:
+            return "No encuentro ese negocio. Escribe /directores para ver los nombres."
+        repos = [w["repo"]]
+    hechos = []
+    for repo in repos:
+        try:
+            dar_orden(repo, accion, detalle)
+            hechos.append(repo)
+        except Exception as ex:
+            print("Orden:", repo, ex)
+    segura = accion in ("informe", "auditoria")
+    return (f"📨 Orden «{accion}» dejada a {len(hechos)} director(es)."
+            + ("" if segura else "\n🔐 No es una orden segura: el director no hará nada sin tu permiso."))
+
+
 
 def ver_ficha(texto):
     w = buscar_negocio(texto)
@@ -2839,6 +2984,8 @@ Háblame normal, escribiendo o con notas de voz, por ejemplo:
 /catalogo nombre – productos, imágenes y logo de una tienda
 /aprendido – qué mejoras han funcionado de verdad (medido)
 /negocios – todos tus negocios con su ficha
+/directores – cómo está cada negocio según su director
+/orden nombre informe – pide algo a un director (o /orden todos informe)
 /ficha nombre – la ficha de un negocio (para cambiarla, dímelo normal)
 /registro – los últimos cambios que he hecho (o /registro nombre)
 /cola – las tareas que tengo en espera
@@ -3132,6 +3279,12 @@ def procesar_texto(est, texto):
         enviar(ver_aprendido(est))
     elif orden == "/negocios":
         en_cola(est, "🗂️ Miro tus negocios…", ver_negocios)
+    elif orden == "/directores":
+        enviar(ver_directores(est))
+        if not est.get("directores", {}).get("resumen"):
+            en_cola(est, None, coordinar_directores, est)
+    elif orden == "/orden":
+        en_cola(est, None, lambda e, t: enviar(orden_a_directores(e, t)), est, resto)
     elif orden == "/ficha":
         en_cola(est, "🗂️ Abro la ficha…", ver_ficha, resto)
     elif orden == "/registro":
@@ -4012,6 +4165,10 @@ def tareas_del_dia(est):
     if h.hour >= 13 and marcas.get("mejora") != dia:
         marcas["mejora"] = dia
         en_cola(est, None, mejora_diaria, est)
+    bloque3 = f"{dia} {h.hour // 3}"
+    if marcas.get("directores") != bloque3:
+        marcas["directores"] = bloque3
+        en_cola(est, None, coordinar_directores, est)
     hora_k = h.strftime("%Y-%m-%d %H")
     if marcas.get("hora") != hora_k:
         marcas["hora"] = hora_k
