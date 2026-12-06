@@ -57,3 +57,33 @@ Plan: 2 respuestas útiles por semana y plataforma, desde la cuenta de la marca 
 - `yarvis/director.py` (director común) cada 3 horas → `yarvis/estado.json`.
 - `yarvis/negocio.json` actualizado: dominio dazperformance.com, tipo suscripción, los 5 planes con sus enlaces, Telegram personal y correo.
 - Publicación en redes: `auto_con_veto`.
+
+## Vuelta 2 (06/12 noche) — captación en EE. UU.
+### Páginas de búsqueda (ya publicadas, en el mapa del sitio)
+| Búsqueda en EE. UU. | Página |
+|---|---|
+| online personal trainer / affordable online personal trainer | https://dazperformance.com/online-personal-trainer.html |
+| online nutrition coach / macro meal plan | https://dazperformance.com/online-nutrition-coach.html |
+| custom workout and meal plan | https://dazperformance.com/workout-and-meal-plan.html |
+| entrenador personal online (hispanos en EE. UU.) | https://dazperformance.com/entrenador-personal-online.html |
+| nutricionista deportivo online / dieta y macros | https://dazperformance.com/nutricionista-deportivo-online.html |
+| plan de entrenamiento y dieta personalizado | https://dazperformance.com/plan-de-entrenamiento-y-dieta.html |
+
+Prueba gratis sin crear cuenta: https://dazperformance.com/start.html (inglés por defecto fuera de España, libras o kilos).
+
+### Plataformas donde está el cliente de coaching (fichas listas; altas en autorizaciones)
+Texto corto (EN): Certified personal trainer with a Master's in Sports Nutrition. Personalized workout + meal plan in grams + supplements, delivered every morning on Telegram, with weekly check-ins. 7-day free trial, then from €1.99/mo. dazperformance.com/start.html
+Texto corto (ES): Entrenador personal certificado con máster en nutrición deportiva. Rutina + menú en gramos + suplementos cada mañana por Telegram, con revisión semanal. 7 días gratis y después desde 1,99 €/mes. dazperformance.com/start.html
+
+| Plataforma | Por qué | Ficha |
+|---|---|---|
+| Thumbtack (EE. UU.) | la gente busca «online personal trainer» y pide presupuestos | categoría Personal Training · Online; servicio: plan personalizado + revisión semanal; precio: desde 1,99 €/mes |
+| Bark.com (EE. UU.) | clientes que piden entrenador o nutricionista online | categorías Personal Trainers y Nutritionists · remoto |
+| Fiverr | búsquedas «custom workout plan», «meal plan» | gig «I will create your personalized workout and meal plan», con 3 niveles que llevan a los packs |
+| Google Business Profile (negocio online, sin dirección pública) | aparece en Google como servicio online | categoría Personal Trainer, zona: Estados Unidos |
+
+### Foros (respuestas útiles, sin spam)
+- r/Fitness, r/loseit, r/naturalbodybuilding (EN): responder dudas de proteína y calorías con la fórmula; enlace a la calculadora gratis solo si lo piden.
+- r/Miami y grupos de fitness de Miami en Facebook: ofrecer la prueba de 7 días cuando alguien pide recomendaciones de entrenador online.
+- Quora EN/ES: «¿Cuántas proteínas necesito para ganar músculo?» → respuesta de la Guía DAZ + calculadora.
+Cuenta a usar: social@dazperformance.com (Reddit y Quora van en autorizaciones).
