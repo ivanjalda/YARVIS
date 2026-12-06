@@ -19,6 +19,9 @@ El dueño quiere que todo funcione solo. Para esta noche:
 - **Precios:** el dueño quiere precios bajos y competitivos. Calcular para cada tienda una propuesta con suelo (coste + envío + comisión de Stripe + 5 % devoluciones + al menos 10 % de beneficio) y dejarla en autorizaciones.md, lista para aplicar con un sí. No cambiar precios ni Stripe esta noche.
 - **Limpieza:** ocultar o archivar de forma reversible lo que no sirve y desactivar automatizaciones duplicadas o rotas. Nunca borrar datos de clientes, pedidos, productos o cobros.
 
+## Órdenes del dueño (06/12/2026, 22:49)
+- País principal: EE. UU. La empresa es americana y el objetivo es facturar lo suficiente para que el dueño vuelva a vivir en Miami en enero. Prioridad: vender en EE. UU. y entrar en las grandes tiendas (Walmart, Target, Whole Foods, Amazon y más): punto 18 de la cola.
+
 ## Órdenes del dueño (06/12/2026, 22:18)
 - **No inventar: leer antes de tocar.** Antes de cambiar un negocio, leer lo que ya existe en su repositorio (README, GUIA, LEEME, MEJORAS, yarvis/negocio.json, yarvis/estado.json, docs y scripts) y en memoria-yarvis. Usar esos datos; nada de inventar nombres, precios, cuentas ni funciones.
 - **Correo:** el principal es community16jalda@gmail.com. Las redes y correos que cada negocio YA tiene (ver los secretos y archivos de su repositorio) se mantienen tal cual; los social@ nuevos son solo para las redes que falten. Todos los correos de marca reenvían ahí (reenvío de Cloudflare). Ya activos:
@@ -74,6 +77,7 @@ El dueño puede pegar en la conversación de cada negocio un mensaje para que tr
 | 15 | LotoPulse | LotoLab | pendiente |
 | 16 | Aurora Alma (solo seguridad) | Psicologo-NO-TE-QUITES-LA-VIDA | en curso (conversación) |
 | 17 | Agente-Tiendas — retirar lo de Shopify (sus tareas ya están pausadas) y convertirlo en el motor compartido de productos ganadores: mide demanda real, competencia, coste total, margen neto tras envío, Stripe y devoluciones, disponibilidad del proveedor y diferenciación; marca cada dato como «real» o «estimación» con su fuente; primero sirve a DAZMOND y DAZ Premium Fit (cada uno con sus datos por separado) y después alimenta a Promozia | agente-tiendas | en curso (conversación) |
+| 18 | Grandes tiendas de EE. UU. — preparar la entrada de los productos físicos (DAZMOND, DAZ Premium Fit y los que encajen) en Walmart Marketplace, Target Plus, Amazon y otras (Whole Foods solo para suplementos/alimentación, vía su programa de proveedores locales o distribuidor): requisitos reales de cada una con su fuente (empresa de EE. UU., EIN, códigos UPC/GS1, seguro de responsabilidad, envío y devoluciones en EE. UU.), qué cumple ya Community16 LLC y qué falta; fichas y catálogo de cada marca por separado listos para subir; todo alta, pago o contrato va a autorizaciones.md | (YARVIS) | pendiente |
 
 ## Registro de la noche
 (cada turno añade aquí: hora · negocio · qué se hizo · enlaces de PR · siguiente acción)
