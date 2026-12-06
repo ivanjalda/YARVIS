@@ -32,3 +32,11 @@ Usuario propuesto: **@lotopulse** (si está cogido: @lotopulse_es / @lotopulseap
 - EE. UU.: Reddit r/lottery y r/Powerball (solo aportar datos y recordar que es azar), Quora (probabilidades de loterías).
 - España: Reddit r/spain y r/Loteria si lo permiten, foros de lotería, Quora en español.
 - Regla: 1 respuesta útil al día con un dato real del sitio; enlazar solo si ayuda; respetar las normas de cada foro (muchos prohíben promoción).
+
+## Punto 18 (grandes tiendas): no aplica a LotoPulse
+LotoPulse vende una suscripción digital (información estadística), no productos físicos: no entra en Walmart, Target ni Whole Foods. Su entrada en plataformas es por donde está el cliente:
+- **Buscadores (la fuente principal de clientes):** 6 páginas fijas en inglés y español («Powerball statistics», «Mega Millions statistics», «Millionaire for Life statistics» y sus versiones en español), actualizadas cada día, con datos reales, preguntas frecuentes para Google y aviso diario a Bing. Ya publicadas.
+- **Comunidades y foros** (ver arriba): aportar un dato real; cada respuesta enlaza a la página de estadísticas de esa lotería, no a la venta.
+- **Product Hunt / directorios de herramientas:** ficha «LotoPulse – real lottery statistics, no false promises» (alta con redes@; ver autorizaciones).
+- **Aviso importante sobre anuncios de pago:** Google, Meta y TikTok limitan mucho los anuncios de juego y loterías (hace falta certificación o aprobación según el país). Por eso el plan es SOLO orgánico (buscadores + publicaciones diarias + foros); no se compra publicidad (además todo tiene que ser gratis).
+- **Apple App Store / Google Play:** las apps de información de loterías tienen reglas de juego estrictas; no se prepara ahora. Alternativa gratis ya posible: web instalable en el móvil (PWA).
