@@ -42,6 +42,7 @@ El motor ya genera cada día los textos listos para Instagram, Facebook, TikTok,
 
 ## Comparación con la competencia (qué hacen mejor y qué hemos copiado mejorándolo)
 - EE. UU.: Duolingo, Babbel, Busuu → rachas, metas diarias, empezar gratis sin registro y oferta clara arriba. **Aplicado:** rachas con fuego, meta diaria (10/20/40 XP), calendario de 28 días, logros, reto del día y bloque «Gratis / Premium» arriba del todo.
+- Babbel y Busuu abren con una prueba de nivel. **Aplicado (07/12):** test con reloj en los 15 idiomas (15 preguntas en 6 min), con nota, repaso de fallos con audio, XP, botón para compartir la nota y paso a Premium.
 - España: ABA English, academias de EOI/Cambridge → foco en exámenes oficiales y certificado. **Aplicado:** resúmenes oficiales de 15 exámenes con peso de cada parte, consejos, errores y plan de 4 semanas, y guías PDF descargables.
 - Lo que ellos no tienen y nosotros sí: 15 idiomas en un sitio, método para pensar en el idioma y aprender varios a la vez, audios propios y Telegram personal.
 - Siguiente mejora: modo examen (preguntas tipo test cronometradas) y app instalable en el móvil.
