@@ -178,3 +178,5 @@ Turno de las 16:15 (Equity Intrinsic y Valmont, publicados): **sin autorizacione
 
 
 Turno de las 17:15 (DAZ Premium Fit y Promozia, publicados): **sin autorizaciones nuevas**. DAZ Premium Fit: al elegir talla, la ficha y el carrito dicen qué talla marcar en la página de pago de Stripe (antes la pedía otra vez sin avisar). Promozia: el primer botón de la portada ya no promete alertas de Telegram que aún no existen; lleva al alta gratis. El resumen de arriba sigue siendo el orden para la mañana; lo que más ayuda a Promozia sigue siendo crear su bot (@BotFather) y darse de alta en afiliados de Amazon.
+
+Turno de las 18:15 (LotoPulse y RealTribu, publicados): **sin autorizaciones nuevas**. LotoPulse: la página de aciertos ya invita a crear cuenta y a ver Premium. RealTribu: las páginas de planes Premium ya tienen botón «Hazte Premium» que abre el pago; en cuanto digas «sí a los precios en dólares» (punto 5) ese botón cobrará en dólares. El resumen de arriba sigue siendo el orden para la mañana.
