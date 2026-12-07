@@ -86,7 +86,7 @@ Revisada el 07/12/2026 a las 04:30.
 
 ## 7. Tiendas y plataformas externas
 
-34. **Amazon** · DAZMOND: mira si hay cuenta de vendedor y dime el resultado. DAZ Premium Fit: dar de alta marca y primeros productos con tu sesión de Seller Central. Requisitos reales en noche/grandes-tiendas.md.
+34. **Amazon** · DAZMOND: mira si hay cuenta de vendedor y dime el resultado. DAZ Premium Fit: dar de alta marca y primeros productos con tu sesión de Seller Central. Requisitos reales en noche/grandes-tiendas.md. Fichas y requisitos ya listos en noche/kits/dazmond-grandes-tiendas/ (42 piezas): para DAZMOND la mejor primera puerta es Amazon (plan Individual 0,99 $ por venta o Profesional 39,99 $/mes, que es el que pide la conexión con Printful), Brand Registry y muestras con etiqueta DAZMOND para fotos reales. Walmart y Target piden envío en 1 día o 24 h: hoy no encajan.
 35. **Amazon KDP** (libros Kindle y papel) · Valmont y LinguaTurbo · alta de Community16 LLC con sus datos fiscales y tu sesión de Amazon; tú apruebas el precio de cada libro.
 36. **Bing Shopping de DAZMOND** · decide si usa la cuenta de Microsoft Advertising de DAZ Premium Fit (empresa Community16 LLC) o una propia con social@dazmond.com.
 37. **Plataformas donde está el cliente** (fichas listas en noche/kits/):
