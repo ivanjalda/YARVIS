@@ -22,7 +22,7 @@ Este documento es solo para DAZ Premium Fit. Los textos están listos para copia
 | Reddit | r/Miami, r/florida (hilos de regalos o de tiendas locales) | EN | Regalos de gym por menos de 50 $ |
 | Facebook | Grupos de gimnasios y CrossFit de Miami y del sur de Florida; grupos de fitness latino en EE. UU. | ES/EN | Una novedad a la semana, siguiendo las normas de cada grupo |
 | Quora | «Best gym clothes for bodybuilding», «what to wear to CrossFit», «gift ideas for gym lovers» | EN/ES | Respuesta útil con un enlace a la página de búsqueda que corresponda |
-| Pinterest | Tableros por tema, enlazados a las páginas /shop/… | EN | Pines automáticos con veto 🚫 (ya funcionan) |
+| Pinterest | Tableros por tema, enlazados a las páginas /shop/… | EN | Pines del catálogo cuando Pinterest lo apruebe; pines diarios con veto 🚫 al crear la app de Pinterest (autorizaciones, punto 52) |
 
 ## Enlaces para compartir (páginas de búsqueda, se rehacen solas cada día)
 
@@ -70,7 +70,7 @@ Este documento es solo para DAZ Premium Fit. Los textos están listos para copia
 
 ## Ritmo sugerido
 
-- Todos los días: redes y Pinterest se publican solas con veto 🚫.
+- Todos los días: Instagram, Facebook y Threads se publican solas con veto 🚫 (Pinterest, cuando esté su app).
 - Martes: 1 respuesta útil en Reddit.
 - Jueves: 1 respuesta en Quora.
 - Sábado: 1 novedad en un grupo de Facebook de Miami.

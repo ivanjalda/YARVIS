@@ -113,6 +113,8 @@ Revisada el 07/12/2026 a las 04:30.
 47. SingVoz · apps en Google Play (25 $ una vez) y App Store (99 $/año): solo si decides pagarlas.
 48. SportEVLab · IVA de la Unión Europea en la suscripción: consúltalo con tu gestor.
 49. LotoPulse · México (Melate): no hay fuente oficial gratuita; queda fuera hasta tenerla (no se inventa nada).
+51. DAZ Premium Fit · la foto de perfil de Instagram es el logo antiguo «DAZ» y en Pinterest y la web es el hexágono DPF. ¿La cambio en Instagram y Facebook por el hexágono DPF? («cámbiala»).
+52. DAZ Premium Fit · Pinterest tiene el perfil perfecto pero 0 pines: los del catálogo salen cuando Pinterest lo apruebe. Para pines diarios automáticos con veto hace falta crear gratis una app en developers.pinterest.com con la cuenta de DPF («crea la app de Pinterest de DPF»).
 
 ## 9. Limpieza y seguridad
 
