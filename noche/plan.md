@@ -66,8 +66,8 @@ El dueño puede pegar en la conversación de cada negocio un mensaje para que tr
 | 2 | DAZMOND — catálogos 1.631→1.190 conservando los 2 chalecos; aviso de Google Merchant | dazmond-store | hecho (conversación): catálogos en 1.190 comprobado en vivo (PR #5 y #8), chalecos incluidos; web corregida para Google; aviso de Merchant en autorizaciones |
 | 3 | DAZ Premium Fit | dazpremiumfit-store | hecho vuelta 3 (conversación, 07/12 05:00) — siguiente: comprobar en Merchant Center que los 245 productos pasan a aprobados tras el arreglo de robots.txt |
 | 4 | Valmont & Co. | Vamont-Academy | hecho (conversación) |
-| 5 | Nexus Terminal | nexus-terminal (+ nexus-market-scanner) | hecho salvo el motor intradía (conversación; quedan autorizaciones) · vuelta 3 hecha (turno 07/12): aviso de idioma, datos para Google, confianza en el pago, escáner a 768 px (PR #2) |
-| 6 | Equity Intrinsic | equity-intelligence | hecho (conversación, 06/12 23:50): web con planes visibles; faltan Stripe, bot y redes (autorizaciones) |
+| 5 | Nexus Terminal | nexus-terminal (+ nexus-market-scanner) | hecho salvo el motor intradía (conversación; quedan autorizaciones) · vuelta 3 hecha (turno 07/12): aviso de idioma, datos para Google, confianza en el pago, escáner a 768 px (PR #2) · vuelta 4 en curso (turno 07/12 06:15): aviso diario a Bing |
+| 6 | Equity Intrinsic | equity-intelligence | hecho (conversación, 06/12 23:50): web con planes visibles; faltan Stripe, bot y redes (autorizaciones) · vuelta 3 en curso (turno 07/12 06:15): cliente de Miami y Bing |
 | 7 | RealTribu | Quedarpara.com | hecho (conversación) — web lista para abrir; faltan clave del bot y redes (autorizaciones) |
 | 8 | SportEVLab | sports-edge | hecho (conversación) — faltan solo las autorizaciones de SportEVLab (PR #2 urgente, PR #3, Meta, redes nuevas, Bing) |
 | 9 | SingVoz | Talento-Vocal | hecho vuelta 2 (conversación, 06/12 23:40) — siguiente: llevar visitas de las guías al escáner y a PRO |
