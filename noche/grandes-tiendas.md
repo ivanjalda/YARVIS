@@ -16,7 +16,7 @@ Revisado el 07/12/2026 en las páginas oficiales (enlaces al final de cada apart
 - Se vende con cuenta de vendedor. El plan Individual cuesta 0,99 $ por artículo vendido y no tiene cuota; el Profesional cuesta 39,99 $ al mes, más la comisión por venta de cada categoría. Fuente: https://sell.amazon.com/pricing y https://sellercentral.amazon.com/gp/help/external/200336920
 - Brand Registry (proteger la marca y mejores fichas) pide una marca registrada o en trámite, y la solicitud la hace el dueño de la marca. DAZMOND & CO. y DAZ Premium Fit ya son marcas registradas en EE. UU. Fuente: https://sell.amazon.com/brand-registry y https://brandservices.amazon.com/brandregistry/eligibility
 - Ropa, joyas y suplementos son categorías que piden aprobación de Amazon y plan Profesional. Para suplementos (DAZ Premium Fit) Amazon exige además certificado de buenas prácticas de fabricación (cGMP) y registro del fabricante en la FDA. Fuente: https://sell.amazon.com/blog/how-to-sell-health-personal-care y https://sell.amazon.com/learn/faq
-- Siguiente paso: comprobar tu cuenta de vendedor gratuita (autorizaciones, punto 35) y empezar con el plan Individual para no pagar cuota hasta tener ventas.
+- Siguiente paso: comprobar tu cuenta de vendedor gratuita (autorizaciones, punto 34) y empezar con el plan Individual para no pagar cuota hasta tener ventas.
 
 ## Walmart Marketplace
 
