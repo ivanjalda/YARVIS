@@ -36,6 +36,20 @@ ok(vistos.count("Gemini") == 1 and q.startswith("Groq"), "llave mala salta al si
 os.environ.pop("CLOUDFLARE_ACCOUNT_ID")
 ok("Cloudflare Workers AI" not in enrutador.disponibles(), "Cloudflare sin cuenta no se usa")
 
+# 4b. Modelos fijos retirados (404): pregunta al servicio cuáles tiene hoy y usa uno bueno
+os.environ.update(GEMINI_API_KEY="x")
+for k in ("CLOUDFLARE_AI_TOKEN", "GROQ_API_KEY"):
+    os.environ.pop(k, None)
+vistos = []
+def falso404(p, m):
+    vistos.append(m)
+    return (200, {"choices": [{"message": {"content": "ok"}}]}) if m == "gemini-3-flash" else (404, "no existe")
+r, q = enrutador.preguntar("hola", falso=falso404, falso_modelos=lambda p: [
+    "models/gemini-3-flash", "models/gemini-3-flash-lite", "models/gemini-3-flash-image", "models/text-embedding-005"])
+ok(q == "Gemini/gemini-3-flash" and "gemini-3-flash-lite" not in vistos, "si retiran los modelos, encuentra el de hoy (sin lite/imagen)")
+ok(enrutador.elegir_modelos("OpenRouter", ["a/b", "a/c:free"], set()) == ["a/c:free"], "OpenRouter solo modelos gratis")
+os.environ.update(CLOUDFLARE_AI_TOKEN="y", GROQ_API_KEY="w")
+
 # 5. Prueba en seco completa: archivo creado, llave oculta, precio marcado
 with tempfile.TemporaryDirectory() as d:
     negocios = json.load(open(os.path.join(os.path.dirname(turno.__file__), "negocios.json")))["negocios"]
