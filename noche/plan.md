@@ -68,9 +68,9 @@ El dueño puede pegar en la conversación de cada negocio un mensaje para que tr
 | 4 | Valmont & Co. | Vamont-Academy | hecho (conversación) |
 | 5 | Nexus Terminal | nexus-terminal (+ nexus-market-scanner) | hecho salvo el motor intradía (conversación; quedan autorizaciones) · vuelta 3 hecha (turno 07/12): aviso de idioma, datos para Google, confianza en el pago, escáner a 768 px (PR #2) · vuelta 4 hecha (turno 07/12): aviso diario a Bing (IndexNow, PR #3) |
 | 6 | Equity Intrinsic | equity-intelligence | hecho (conversación, 06/12 23:50): web con planes visibles; faltan Stripe, bot y redes (autorizaciones) · vuelta 3 hecha (turno 07/12): portada en inglés sin frases en español en los planes y el chat (PR #2) |
-| 7 | RealTribu | Quedarpara.com | hecho (conversación) — web lista para abrir; faltan clave del bot y redes (autorizaciones) |
+| 7 | RealTribu | Quedarpara.com | hecho (conversación) — web lista para abrir; faltan clave del bot y redes (autorizaciones) · vuelta 3 en curso (turno 07/12) |
 | 8 | SportEVLab | sports-edge | hecho (conversación) — faltan solo las autorizaciones de SportEVLab (PR #2 urgente, PR #3, Meta, redes nuevas, Bing) |
-| 9 | SingVoz | Talento-Vocal | hecho vuelta 2 (conversación, 06/12 23:40) — siguiente: llevar visitas de las guías al escáner y a PRO |
+| 9 | SingVoz | Talento-Vocal | hecho vuelta 2 (conversación, 06/12 23:40) — siguiente: llevar visitas de las guías al escáner y a PRO · vuelta 3 en curso (turno 07/12) |
 | 10 | Study Analytic | EXAM-ANALITICS | hecho (conversación; quedan autorizaciones) |
 | 11 | Promozia | Rastreador-de-Precios | hecho (conversación) — falta solo lo de autorizaciones |
 | 12 | NichoPro | Negocios-An-lisis-y-Predicci-n | hecho (vuelta 3): ejemplo del informe Premium en inglés; faltan solo autorizaciones |
