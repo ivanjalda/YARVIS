@@ -50,3 +50,34 @@ Nombre propuesto en todas: **@studyanalytic** (si está cogido: @studyanalytic_e
 ## Telegram personal por usuario
 - Preparado en el repositorio: `cloudflare/telegram-worker.js` (guarda los usuarios en Cloudflare KV, privado) y botón «Conectar Telegram» en Mi espacio (sale «Muy pronto» hasta que exista el bot).
 - Falta crear el bot y desplegarlo (ver autorizaciones).
+
+---
+## Vuelta EE. UU. (07/12/2026): primera venta en EE. UU.
+
+### Páginas de búsqueda ya publicadas (44, inglés y español)
+- Inglés: https://studyanalytic.com/us/index.html — USMLE most tested topics, U.S. citizenship test questions, LSAT question types, ACT, 10 AP, GRE, GRE Subject, TOEFL, IELTS, MPRE, UBE/MBE, MEE.
+- Español (hispanos de EE. UU.): https://studyanalytic.com/es-us/index.html — p. ej. «preguntas del examen de ciudadanía americana», «temas más preguntados del USMLE».
+- Cada página: tabla de temas con % real, conceptos que se repiten, preguntas frecuentes (FAQ para Google), botones a resumen gratis, práctica y Premium, y el aviso «se cobra en euros, tu tarjeta lo convierte a dólares».
+- Se regeneran solas cada día y entran en el sitemap en cuanto se fusione la PR #2.
+
+### Fichas para Google y Bing (ya hechas en el código, sin cuenta nueva)
+- Datos estructurados Article + FAQPage en cada página de EE. UU.; Product en la portada; hreflang inglés↔español; canonical.
+- Cuando Bing Webmaster esté dado de alta (ya apuntado), enviar `https://studyanalytic.com/sitemap.xml`; en Google Search Console reenviar el mismo sitemap tras fusionar la PR #2.
+- Consultas objetivo (EE. UU.): «usmle most tested topics», «high yield usmle topics», «us citizenship test questions», «100 civics questions» (2008) / «128 civics questions» (2025), «preguntas examen ciudadania americana en español», «lsat question types frequency», «ap biology frq topics», «mee most tested subjects».
+
+### Foros y comunidades de EE. UU. (respuestas listas; publicar desde la cuenta de la marca cuando exista, aportando el dato y el enlace solo si ayuda)
+- r/Step1, r/step2, r/medicalschool — «In the official NBME/FSMB sample tests we classified, the biggest blocks were surgery & emergency medicine (13.8%), GI (11.3%) and cardio (8.8%). Free breakdown by topic: https://studyanalytic.com/us/usmle-most-tested-topics.html»
+- r/USCIS, r/immigration, grupos de Facebook de ciudadanía, foros en español (Univision comunidad, r/inmigracion) — «Si estudias para la ciudadanía: en las preguntas oficiales de USCIS lo que más pesa es Principios de la democracia (20 %), el Congreso (13 %) y el federalismo (12 %). Tienes práctica gratis en español: https://studyanalytic.com/es-us/preguntas-examen-ciudadania-americana.html»
+- r/LSAT, r/lawschooladmissions — «In the released LSATs we analysed, inference/must-be-true questions were ~21% of everything, comparative passages 12.5% and flaw questions 11%. Free table: https://studyanalytic.com/us/lsat-question-types-frequency.html»
+- r/barexam — «In the 11 official MEE releases we classified, Contracts & Sales came up most (25%), then Wills/Trusts (16%) and Business Associations (15%): https://studyanalytic.com/us/mee-most-tested-subjects.html»
+- r/APStudents, r/APbio — «Across 4 years of official AP Bio FRQs: Chemistry of life 28%, Gene expression 16%, Experimental design 15%: https://studyanalytic.com/us/ap-biology-most-tested-topics.html»
+- r/ACT — «In the official ACT practice tests we analysed, English style & concision was the single biggest block (15%): https://studyanalytic.com/us/act-most-tested-topics.html»
+- Quora (EN y ES): mismas cifras en preguntas tipo «What is most tested on…?».
+- Regla: una respuesta útil por hilo, sin repetir el mismo texto en el mismo día, siempre con la cifra real.
+
+### Entrada en plataformas de cursos y material (preparado; las altas van en autorizaciones)
+- Gumroad o Payhip: vender el simulacro en PDF y la lista de probabilidades por examen (USMLE, ciudadanía, LSAT, MEE) como descarga suelta; sin cuota mensual, comisión por venta. Ficha: título «<Examen>: most likely questions from official exams (PDF)», portada con logo, descripción con las cifras de la página de EE. UU.
+- Teachers Pay Teachers: hojas de práctica de AP y de ciudadanía para profesores (público clave en EE. UU.).
+- Udemy (cuenta de instructor gratis): curso corto «U.S. Citizenship Test 2025: study by topic» con la práctica oficial; enlaza a la web.
+- Product Hunt: lanzamiento gratuito de Study Analytic como herramienta.
+- La web ya se instala como app (sin pagar tiendas).
