@@ -29,3 +29,10 @@ Instagram, Facebook (página), TikTok, YouTube, Pinterest (cuenta de empresa) y 
 
 ## Comparativa con la competencia (pendiente de la siguiente vuelta)
 Comparar con las 3 mejores webs de EE. UU. y España (diseño, velocidad, claridad de la oferta, confianza, facilidad de suscripción) y copiar lo mejor mejorándolo.
+
+## Comparación con la competencia (07/12/2026, vuelta 2)
+- Alpha Spread (alphaspread.com): centrado en valor intrínseco con 3 métodos, asistente de IA, buscador de acciones y llamadas de resultados resumidas. Plan gratis: solo 3 acciones por semana; ofrece devolución del 100 % en el plan de pago. Su fuerza: diseño y claridad; su límite: el gratis es muy corto.
+- Finbox y GuruFocus: valor justo y calculadora de flujo de caja con hipótesis propias; lo útil se reserva a los planes de pago y están pensados para usuarios avanzados.
+- Simply Wall St: muy visual, versión gratis con límites; mucho énfasis en gráficos.
+- Qué copiar y mejorar: (1) páginas por empresa que respondan «¿está X infravalorada?» (hecho: 102 páginas ES/EN); (2) gratis generoso que enseñe valor en cada empresa (ya es nuestro punto fuerte frente a las 3 acciones/semana de Alpha Spread); (3) mostrar la distancia entre métodos y los límites del modelo (ya está); (4) garantía de devolución cuando se abra Premium: decisión del dueño, apuntar al abrir el cobro; (5) mostrar precio en dólares para el cliente de EE. UU. (ya en autorizaciones: 5,99 $).
+- Mensaje de captación para foros (aportar valor, sin spam): «Mira el valor estimado de cualquier empresa del S&P con los métodos y sus límites, gratis y sin tarjeta».
