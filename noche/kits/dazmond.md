@@ -36,8 +36,10 @@ Foto de perfil: `assets/brand/logo-512.jpg`. Portada: `assets/brand/og-image.jpg
 | Microsoft Merchant Center (Bing) | falta: tienda DAZMOND. La cuenta de Microsoft Advertising que hay está entrada con el correo de DAZ Premium Fit y solo tiene verificado dazpremiumfit.com (autorizaciones) |
 | Amazon | sin comprobar: Seller Central no se puede abrir desde el navegador de Claude (autorizaciones) |
 | Google Business / Bing Places | no aplica (tienda solo online) |
+| Páginas de búsqueda | ✅ 33 en inglés (dazmond.com/shop/) y 33 en español (dazmond.com/tienda/), una por colección, en el mapa del sitio y regeneradas cada hora |
 
 ## Foros y comunidades (aportar valor, sin spam)
+Lista completa y mensajes listos: `noche/kits/dazmond-comunidades.md`.
 - Reddit: r/streetwear, r/femalefashionadvice, r/malefashionadvice — fotos reales de prendas, cómo elegir talla con la guía, enlace solo cuando lo piden o en hilos de recomendaciones.
 - Pinterest: tableros por estilo (mujer, hombre, calzado, decoración) alimentados por el catálogo.
 - Quora: respuestas sobre moda hecha por encargo, tallas y envíos internacionales.
