@@ -116,6 +116,7 @@ Revisada el 07/12/2026 a las 04:30.
 51. DAZ Premium Fit · la foto de perfil de Instagram es el logo antiguo «DAZ» y en Pinterest y la web es el hexágono DPF. ¿La cambio en Instagram y Facebook por el hexágono DPF? («cámbiala»).
 52. DAZ Premium Fit · Pinterest tiene el perfil perfecto pero 0 pines: los del catálogo salen cuando Pinterest lo apruebe. Para pines diarios automáticos con veto hace falta crear gratis una app en developers.pinterest.com con la cuenta de DPF («crea la app de Pinterest de DPF»).
 62. DAZ Premium Fit · presencia total (punto 32): (a) la biografía del TikTok @dazpremiumfit es antigua y dice «With all the quality certificates», que no podemos demostrar: ¿la cambio por la nueva del kit? («cámbiala en TikTok»); (b) abrir con social@dazpremiumfit.com: canal de YouTube de marca, X, página de LinkedIn, canal de Telegram «DPF Club», Reddit y Quora; (c) vendedor en eBay y TikTok Shop y tienda de Meta con el catálogo que ya existe. Textos y nombres libres en noche/kits/dazpremiumfit.md («sí a la presencia de DPF»).
+63. DAZ Premium Fit · mejoras de la comparativa con Gymshark, YoungLA y Alphalete que tocan pagos (noche/kits/dpf-competencia.md): (a) pagar todo el carrito en un solo paso y que la talla llegue sola al pago de Stripe; (b) reseñas reales de clientes en cada ficha con una app gratis de reseñas tras la primera venta (nunca inventadas); (c) puntos y recomienda a un amigo. Di «sí a la mejora a/b/c de DPF».
 
 ## 9. Limpieza y seguridad
 
