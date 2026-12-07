@@ -31,6 +31,32 @@ def _proveedores():
     ]
 
 
+# Cada IA en lo que mejor hace (TECHNOLOGY_RADAR del CEO, punto 28 de la cola).
+# La preferida va primero; si falla, se agota o no tiene llave, siguen las demás en el orden de siempre.
+PREFERIDA = {
+    "imagenes": "Gemini",                    # entiende y describe fotos
+    "rapidez": "Groq",                       # respuestas cortas y rápidas
+    "calculo": "OpenRouter",                 # razonamiento y números (DeepSeek gratis)
+    "traduccion": "Mistral",                 # traducción ES/EN/FR
+    "chat_web": "Cloudflare Workers AI",     # chats de las webs (misma cuenta que las webs)
+}
+# Qué tipo es cada tarea del turno de respaldo.
+TIPO_DE_TAREA = {"revision": "calculo", "publicaciones": "rapidez"}
+
+
+def orden(tarea=None):
+    """Lista de proveedores con la preferida de esa tarea primero. Tarea desconocida = orden de siempre."""
+    lista = _proveedores()
+    tipo = TIPO_DE_TAREA.get(tarea, tarea)
+    quien = PREFERIDA.get(tipo)
+    if not quien:
+        return lista
+    if tipo == "calculo":  # DeepSeek primero dentro de OpenRouter
+        lista = [(n, k, u, sorted(m, key=lambda x: "deepseek" not in x) if n == "OpenRouter" else m)
+                 for n, k, u, m in lista]
+    return [p for p in lista if p[0] == quien] + [p for p in lista if p[0] != quien]
+
+
 def _post(url, datos, llave, espera=120):
     req = urllib.request.Request(
         url, data=json.dumps(datos).encode(), method="POST",
@@ -94,14 +120,15 @@ def disponibles():
     return [n for n, k, url, _ in _proveedores() if os.environ.get(k, "").strip() and url]
 
 
-def preguntar(texto, sistema="", maximo=2500, falso=None, falso_modelos=None):
+def preguntar(texto, sistema="", maximo=2500, falso=None, falso_modelos=None, tarea=None):
     """Devuelve (respuesta, 'proveedor/modelo') o (None, motivo) si ninguna respondió.
     `falso` permite pruebas en seco: una función que recibe (proveedor, modelo) y devuelve (estado, datos).
-    Si los modelos fijos de un servicio ya no existen (404/400), pregunta al servicio cuáles tiene hoy."""
+    Si los modelos fijos de un servicio ya no existen (404/400), pregunta al servicio cuáles tiene hoy.
+    `tarea` (imagenes, rapidez, calculo, traduccion, chat_web, o revision/publicaciones) pone primero la IA que mejor la hace."""
     mensajes = ([{"role": "system", "content": sistema}] if sistema else []) + \
                [{"role": "user", "content": texto[:60000]}]
     fallos = []
-    for nombre, clave, url, modelos in _proveedores():
+    for nombre, clave, url, modelos in orden(tarea):
         llave = os.environ.get(clave, "").strip()
         if not llave or not url:
             fallos.append(f"{nombre}: sin llave")
