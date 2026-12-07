@@ -51,3 +51,25 @@ Ventaja de Promozia: EE. UU. + España en una web bilingüe, filtro de tiendas f
 - Quora (EN/ES): preguntas tipo «¿es real esta rebaja?», «mejores webs de cupones».
 - Chollometro y Slickdeals: participar como usuario aportando ofertas reales, sin enlaces a Promozia (sus normas lo prohíben).
 Todo lo que exige abrir una cuenta está en `noche/autorizaciones.md`.
+
+## Vuelta 2 (07/12/2026) — captación en EE. UU.
+### Páginas de búsqueda (ya publicadas y avisadas a Bing)
+EN: /us/amazon-deals-today/ · /us/walmart-deals-today/ · /us/target-deals-today/ · /us/macys-deals-today/ · /us/kohls-deals-today/ · /us/best-buy-deals-today/ · /us/coupon-codes-today/ · /us/free-samples-by-mail/ · /us/holiday-deals/
+ES (hispanos en EE. UU., Miami): /us/es/ofertas-amazon-hoy/ · /us/es/ofertas-walmart-hoy/ · /us/es/cupones-de-descuento/ · /us/es/muestras-gratis-por-correo/ · /us/es/ofertas-navidad/
+Cada una: ofertas reales del día que se refrescan solas, preguntas frecuentes, migas de pan y lista para Google; mapa `sitemap-us.xml`.
+
+### Pinterest (listo para cuando se abra la cuenta)
+9 pines verticales con la marca en `assets/pins/` (uno por página). Tableros propuestos: «Amazon Deals Today», «Coupon Codes», «Free Samples by Mail», «Ofertas en EE. UU.».
+
+### Publicaciones diarias
+El motor de marketing prepara cada día un texto EN (ofertas de EE. UU.) y otro ES, con la cuenta atrás de la próxima campaña; salen solas con revisión y botón 🚫 en cuanto haya claves de redes.
+
+### Foros y comunidades de EE. UU. (aportar valor, sin spam)
+- Reddit: r/coupons, r/frugal, r/deals, r/freebies, r/Miami (solo dudas de ahorro). Respuesta tipo: «Today there's a working code for X at Y (link to the store). I track these every 3h at promozia.com/us/coupon-codes-today if useful.» — solo cuando ayude.
+- Facebook: grupos de cupones de Miami y Florida (p. ej. «Miami Deals & Coupons»), en español e inglés.
+- Quora: «Where can I find real Amazon deals today?», «¿Dónde encuentro cupones en EE. UU.?».
+
+### Plataformas donde está el cliente (web instalable como app ya preparada)
+- Product Hunt y AlternativeTo (ficha gratuita «alternativa a Honey/RetailMeNot»).
+- Google Play y Microsoft Store: la web ya es instalable (manifest + service worker); se empaqueta con PWABuilder.
+- Ficha Google: no aplica Google Business (sin local físico); Search Console y Bing con el dominio están en autorizaciones.
