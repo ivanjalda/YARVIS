@@ -34,7 +34,7 @@ Revisada el 07/12/2026 a las 04:30.
 ## 2. Mejoras ya probadas que solo esperan tu sí (di «fusiona todas las PR pendientes»)
 
 10. SportEVLab PR #3 · Telegram personal (gratis 3 pronósticos, Premium todos) y lista privada de socios.
-11. Study Analytic PR #2 · cifra real de preguntas (35.667) y bot personal preparado.
+11. Study Analytic PR #2 · cifra real de preguntas (35.667) y bot personal preparado; ya puesta al día y su generador no deshace el arreglo del móvil ni el SAT (turno 10:35).
 12. RealTribu PR #2 · 54 páginas de ciudad renovadas cada día y Premium activo a los 10 minutos del pago.
 13. SingVoz PR #2 · 16 guías de búsqueda renovadas cada día y avisadas a Google y Bing.
 14. Aurora Alma PR #2 · revisión de seguridad diaria (si falta un teléfono de crisis, vuelve sola a la versión segura).
@@ -120,6 +120,7 @@ Revisada el 07/12/2026 a las 04:30.
 
 ## Hecho (se quita de la lista)
 
+- ✅ RealTribu · PR #4 (correo de marca hola@realtribu.com en aviso legal y chat) · fusionada el 07/12 a las 10:20.
 - ✅ Study Analytic · PR #3 (SAT y menú del móvil) y PR #4 (mapa del sitio de EE. UU.) · fusionadas el 07/12 a las 10:16.
 
 - ✅ DAZ Premium Fit · PR #3 (no pagar dos veces al taller y correo de pedido) · fusionada el 06/12 a las 22:45.
@@ -160,3 +161,5 @@ Turno de las 07:20 (RealTribu y SingVoz, publicados): sin autorizaciones nuevas.
 Turno de las 08:40 (Equity Intrinsic y Valmont, publicados): **sin autorizaciones nuevas**. El resumen de arriba sigue siendo el orden para la mañana. Las 10 guías nuevas de Valmont usan los botones de pago que ya existían, así que no hace falta nada tuyo para que vendan; lo único que las ayudaría es el alta de Bing y Search Console (puntos 31 y 32) para ver qué guías traen visitas.
 
 Turno de las 09:25 (Study Analytic y Promozia): **sin autorizaciones nuevas de cuentas o pagos**; 3 PR nuevas dentro de «fusiona todas las PR pendientes» (punto 6 del resumen): **Study Analytic PR #3 es la más urgente**, porque hoy un cliente que entra desde el móvil a cualquier página de exámenes de EE. UU. no ve nada más que el menú. Desde este turno el sistema no deja subir a main ni fusionar PR, por eso esperan tu sí (antes se fusionaba solo lo que era web). La PR #6 de Promozia empieza a dar dinero cuando hagas el alta de Amazon Associates EE. UU. (punto 9) y me pases la etiqueta.
+
+Turno de las 10:35 (RealTribu y Study Analytic): **sin autorizaciones nuevas**. Publicado: RealTribu ya enseña su correo de marca en vez de tu Gmail, y en Study Analytic están en vivo la página del SAT y el arreglo del móvil (ya no hace falta tu sí para las PR #3 y #4). La PR #2 de Study Analytic quedó lista y segura para fusionar con «fusiona todas las PR pendientes» (punto 6 del resumen). El orden del «Resumen para la mañana» sigue igual.
