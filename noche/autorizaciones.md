@@ -12,7 +12,7 @@ Revisada el 07/12/2026 a las 04:30.
 3. **DAZ Premium Fit · tarjeta en wish4 → Billing** · sin ella, cuando alguien compre un suplemento no se puede pedir al proveedor (solo se cobra cuando hay venta) · añádela tú en wish4 → Billing.
 4. **Crear los enlaces de pago que faltan en Stripe** (sin ellos esos planes no cobran) · di «sí a todos los enlaces de pago nuevos» o elige:
    - Equity Intrinsic Premium · 5 €/mes (hoy no hay ningún enlace real).
-   - LotoPulse Premium · 3 $/mes (el producto ya existe; falta el enlace).
+   - LotoPulse Premium · propuesta nueva del 07/12 (3 $/mes, que es lo que hoy tiene el producto de Stripe, transmite poco valor): **7,99 $/mes**, **anual 59,99 $** (casi 4 meses gratis) y nivel superior **«Pro» 14,99 $/mes (119,99 $/año)** con Telegram personal, todas las loterías (México cuando haya fuente) y descarga del historial. Referencias reales de la App Store (07/12): Powerball Statistics Generator Pro 7,99 $/mes; Lucky Picks Premium 4,99 $/mes o 39,99 $/año y Premium Plus 24,99 $/mes (199,99 $/año); Powerball Observer 2,99 $/mes; Lotto Craft 0,99 $/mes; Lotto Champ y Lottery Defeated, unos 197 $ de pago único. Si dices sí, se crean los precios nuevos en Stripe (el de 3 $ queda archivado, nada se borra) y se cambia la web; mientras tanto la web dice 3 $ «lista de espera», sin cobrar.
    - Valmont · «EL PULSO DE VALMONT» y «THE VALMONT INSIDER» · 9,99 $/mes (precio que ya está en sus datos).
    - VisaGlobo Premium · 5 €/mes.
    - Promozia Premium · 4,99 €/mes.
