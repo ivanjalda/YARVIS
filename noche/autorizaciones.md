@@ -197,3 +197,4 @@ Todo está ya programado y probado en seco. Nada se enciende sin tu sí.
 58. **Listas de Brevo de cada negocio** para contar suscriptores: Valmont, NichoPro y Promozia · dime cuál es la lista de cada uno o di «créalas».
 59. **Borrar dos ramas sobrantes** (no tienen nada útil): LotoLab «motores-viralidad-prediccion» y Visados «ivanjalda-patch-1» · di «borra las ramas sobrantes».
 60. **Aurora Alma · revisión de seguridad del kit nuevo** antes de instalarlo (solo visitas anónimas tras aceptar, teléfonos de crisis siempre visibles y nada que explote el sufrimiento) · di «sí a revisar Aurora».
+61. **Equity Intrinsic · enseñar la cartera de prueba en la web** (dinero ficticio, sin promesas): hoy el 83 % de sus compras va mejor que el S&P 500, pero son solo 6 semanas. Propuesta: mostrarla cuando haya 3 meses de datos, porque es un argumento honesto para vender Premium. Nexus Terminal NO (hoy pierde −17 % ficticio) · di «enséñala a los 3 meses» o «no».
