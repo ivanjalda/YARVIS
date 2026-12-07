@@ -17,7 +17,7 @@ Revisada el 07/12/2026 a las 04:30.
    - VisaGlobo Premium · 5 €/mes.
    - Promozia Premium · 4,99 €/mes.
    - LinguaTurbo Premium · 4,99 €/mes o 39 €/año.
-   - DAZMOND «Círculo Privé» · 4,99 $/mes (lanzamientos antes que nadie y 10 % en cada compra).
+   - DAZMOND «Círculo Privé» · propuesta nueva del 07/12 (sustituye a los 4,99 $/mes, que transmiten poco valor): **29,95 $/mes que se devuelven enteros como saldo para gastar en la tienda** + 15 % en cada compra + lanzamientos 48 h antes; **anual 299 $** (dos meses gratis); y nivel superior **«Maison» 79 $/mes** (79 $ de saldo + 20 %). Referencias reales: Mott & Bow, 40 $/mes devueltos como saldo + 15 %; JustFab VIP, 49,95 $/mes en saldo; Fabletics VIP, 59,95-69,95 $/mes con crédito. Si dices sí, se programa el saldo en la tienda y se crean los productos en Stripe solo con tu permiso.
 5. **Precios en dólares para EE. UU.** (el cliente de EE. UU. compra más si ve su moneda) · di «sí a los precios en dólares»: RealTribu 5,99 $, SingVoz 2,99 $, Equity Intrinsic 5,99 $, NichoPro 5 $ y VisaGlobo 5,99 $ al mes.
 6. **Nombres y páginas de vuelta en Stripe** (que el cliente vea la misma marca al pagar; sin tocar precios) · di «sí a los arreglos de nombre de Stripe»:
    - SingVoz: «Talento Vocal PRO» → «SingVoz PRO», con el logo nuevo.
