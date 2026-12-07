@@ -153,3 +153,5 @@ La cola está toda «hecha»: lo que falta para vender depende ya solo de ti. Or
 Sin autorizaciones nuevas en los turnos de las 05:30 y las 06:35.
 
 Turno de las 07:20 (RealTribu y SingVoz, publicados): sin autorizaciones nuevas. El resumen de arriba sigue siendo el orden para la mañana; recuerda que la PR #2 de SingVoz (motor de guías) está dentro de «fusiona todas las PR pendientes».
+
+Turno de las 08:40 (Equity Intrinsic y Valmont, publicados): **sin autorizaciones nuevas**. El resumen de arriba sigue siendo el orden para la mañana. Las 10 guías nuevas de Valmont usan los botones de pago que ya existían, así que no hace falta nada tuyo para que vendan; lo único que las ayudaría es el alta de Bing y Search Console (puntos 31 y 32) para ver qué guías traen visitas.
