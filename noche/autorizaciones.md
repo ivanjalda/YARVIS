@@ -38,6 +38,7 @@ Revisada el 07/12/2026 a las 04:30.
 12. RealTribu PR #2 · 54 páginas de ciudad renovadas cada día y Premium activo a los 10 minutos del pago.
 13. SingVoz PR #2 · 16 guías de búsqueda renovadas cada día y avisadas a Google y Bing.
 14. Aurora Alma PR #2 · revisión de seguridad diaria (si falta un teléfono de crisis, vuelve sola a la versión segura).
+- También Promozia PR #5 · 20 páginas de búsqueda de EE. UU. que se renuevan solas (11 pruebas OK).
 - También DAZMOND PR #1 · oculta, sin borrar, 38 piezas cuyo taller no recibe pedidos automáticos (las que sí se fabrican siguen a la venta).
 
 ## 3. Interruptores de un clic
