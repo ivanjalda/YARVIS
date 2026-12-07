@@ -71,8 +71,8 @@ El dueño puede pegar en la conversación de cada negocio un mensaje para que tr
 | 7 | RealTribu | Quedarpara.com | hecho (conversación) — web lista para abrir; faltan clave del bot y redes (autorizaciones) · vuelta 3 hecha (turno 07/12): ayuda 988/911 para EE. UU. en grupos de apoyo, aviso legal y chat (PR #3) |
 | 8 | SportEVLab | sports-edge | hecho (conversación) — faltan solo las autorizaciones de SportEVLab (PR #2 urgente, PR #3, Meta, redes nuevas, Bing) |
 | 9 | SingVoz | Talento-Vocal | hecho vuelta 2 (conversación, 06/12 23:40) — vuelta 3 hecha (turno 07/12): comprobado que las guías ya llevan al escáner y a PRO; portada sin «0 voces en el ranking» y correo de marca en aviso legal (PR #3) |
-| 10 | Study Analytic | EXAM-ANALITICS | hecho (conversación; quedan autorizaciones) |
-| 11 | Promozia | Rastreador-de-Precios | hecho (conversación) — falta solo lo de autorizaciones |
+| 10 | Study Analytic | EXAM-ANALITICS | hecho (conversación; quedan autorizaciones) · vuelta 3 en curso (turno 09:15) |
+| 11 | Promozia | Rastreador-de-Precios | hecho (conversación) — falta solo lo de autorizaciones · vuelta 4 en curso (turno 09:15) |
 | 12 | NichoPro | Negocios-An-lisis-y-Predicci-n | hecho (vuelta 3): ejemplo del informe Premium en inglés; faltan solo autorizaciones |
 | 13 | LinguaTurbo | Aprende-Idiomas | hecho (conversación, 3 vueltas; lista de comprobación 1-9 completa y comprobada en vivo; quedan solo autorizaciones) — siguiente vuelta: episodio diario de podcast |
 | 14 | VisaGlobo | Visados | hecho (3 vueltas) |
