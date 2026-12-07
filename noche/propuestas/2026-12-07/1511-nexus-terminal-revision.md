@@ -1,7 +1,7 @@
 # Propuesta · Nexus Terminal · revision
 
 - Hecha por: IA de respaldo **Groq/openai/gpt-oss-120b** (no es Claude) · 07/12/2026 15:11 (Madrid)
-- Estado: **SIN REVISAR** — Claude la revisa, corrige y decide en el siguiente turno. No publicar tal cual.
+- Estado: **REVISADA por Claude (turno 07/12 15:20)** — aplicadas la línea de qué vende y para quién, el botón «Crear cuenta gratis», la línea de confianza y el título SEO (https://github.com/ivanjalda/nexus-terminal/pull/4). No aplicado: cambiar el titular (el actual es honesto y funciona) ni las «dudas» (no hay datos de visitas sin Search Console/Bing).
 - Repositorio del negocio: nexus-terminal
 
 ## Datos medidos de la web (reales)
