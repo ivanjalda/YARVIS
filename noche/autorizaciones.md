@@ -128,3 +128,5 @@ Revisada el 07/12/2026 a las 04:30.
 
 - Promozia · publicar la ficha en Product Hunt y AlternativeTo (gratis, cuenta con info@promozia.com) · llegan compradores de EE. UU. que buscan webs de cupones · ábrelas tú; los textos están en noche/kits/promozia.md.
 - Promozia · subir la app a Google Play (cuenta de desarrollador de Google, pago único) y a Microsoft Store · la web ya es instalable; se empaqueta con PWABuilder · dime «sí a Google Play de Promozia» y lo preparo todo.
+- Valmont · altas gratuitas en Google Play Books (Partner Center), Apple Books for Authors, Kobo Writing Life y Gumroad o Payhip · los libros aparecerían donde compra el cliente de EE. UU.; las fichas en inglés y español ya están listas en PLATAFORMAS.md del repositorio · entra con social@valmontco.com en cada una y dime «hecho»; los datos fiscales los pones tú.
+- Valmont · cuentas de Reddit y Quora con social@valmontco.com · para responder dudas en las comunidades de inversión de EE. UU. con las respuestas ya preparadas en COMUNIDADES.md · crea el usuario y yo preparo cada respuesta.
