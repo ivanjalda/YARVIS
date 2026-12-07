@@ -87,3 +87,24 @@ Texto corto (ES): Entrenador personal certificado con máster en nutrición depo
 - r/Miami y grupos de fitness de Miami en Facebook: ofrecer la prueba de 7 días cuando alguien pide recomendaciones de entrenador online.
 - Quora EN/ES: «¿Cuántas proteínas necesito para ganar músculo?» → respuesta de la Guía DAZ + calculadora.
 Cuenta a usar: social@dazperformance.com (Reddit y Quora van en autorizaciones).
+
+## Vuelta 6 (07/12 tarde) — puntos 31 a 34
+### 31 · Motores (tabla de community16-registry)
+- 10 motores obligatorios presentes. Los 2 ⚠️:
+  - 5 Mejora con estudio de la competencia → PR #8 (scripts/competencia.py dentro de la Mejora diaria): lee Trainwell, Future y Caliber cada día y guarda data/competencia.json. Espera tu sí para fusionar.
+  - 8 Ventas y cobros → el motor existe en el bot de Cloudflare (worker.js, handleStripe): al pagar con el enlace del bot (lleva el número de chat) activa el pack, avisa al cliente y al dueño, y quita el pack si se da de baja. Lo que no puede hacer: unir un pago hecho desde la web (sin número de chat) con su Telegram; para eso hay que volver a subir el bot (punto ya apuntado) y un cambio pequeño que se hará en una vuelta siguiente.
+### 32 · Presencia total (tipo: cursos, libros y guías)
+| Plataforma | Producto propuesto | Ficha corta |
+|---|---|---|
+| Hotmart, Gumroad, Payhip | «Programa DAZ 12 semanas» (entreno + menús, EN/ES) | Ganar músculo o perder grasa en 12 semanas: rutina por días, menú en gramos y suplementos, del entrenador con máster en nutrición deportiva. Incluye 7 días del plan diario por Telegram. |
+| Udemy, Teachable | Curso «Nutrición deportiva práctica: macros y menús» | Calcula tus calorías y macros y monta tu menú semanal, con plantillas. |
+| Amazon KDP, Google Play Libros, Apple Books | Libro «Guía DAZ de entrenamiento y nutrición» | Versión libro de la Guía DAZ (120 temas), escrita con nuestras palabras. |
+Paquete común: Instagram ✅, Facebook ✅, Pinterest ✅, Telegram ✅ (canales ES/EN + bot), Google Search Console ✅; faltan Threads, TikTok, YouTube, X, LinkedIn, Bing, Google Business, Reddit y Quora (todo en autorizaciones).
+### 33 · Asistente virtual de la web (mejorado y publicado)
+- Nuevo botón «¿Qué plan me conviene?»: 1 pregunta y recomienda el pack con su enlace de pago y la prueba gratis.
+- Respuestas nuevas para el cliente de EE. UU.: dólares/euros, libras o kilos, entrenar en casa, no tengo Telegram, lesión o embarazo (deriva al médico).
+- La prueba gratis y la guía llevan a start.html; la cancelación dice lo mismo que la web (correo o Telegram, sin permanencia).
+- Lo que no sabe → Telegram del bot o correo social@dazperformance.com (reenvía al dueño).
+### 34 · Precios (solo propuesta, en autorizaciones)
+Competencia real: Trainwell 149 $/mes (trimestral, 14 días gratis), Future 199 $/mes o 149 $/mes anual, Aaptiv 14,99 $/mes (app sin coach).
+Propuesta: Suplementos 4,99 €, Entrenamiento 9,99 €, Nutrición 9,99 €, Completo 19,99 €/mes o 179 €/año, Elite 1:1 49 €/mes.
