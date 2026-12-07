@@ -1,0 +1,20 @@
+{
+  "_nota": "Webs que revisa el turno de respaldo. Aurora Alma queda fuera a propósito (solo revisión de seguridad hecha por Claude).",
+  "negocios": [
+    {"nombre": "DAZMOND", "dominio": "dazmond.com", "repo": "dazmond-store"},
+    {"nombre": "DAZ Premium Fit", "dominio": "dazpremiumfit.com", "repo": "dazpremiumfit-store"},
+    {"nombre": "DAZ Performance", "dominio": "dazperformance.com", "repo": "DAZ-Premium-Fit-Performance"},
+    {"nombre": "Valmont & Co.", "dominio": "valmontco.com", "repo": "Vamont-Academy"},
+    {"nombre": "Nexus Terminal", "dominio": "nexusterminalalerts.com", "repo": "nexus-terminal"},
+    {"nombre": "Equity Intrinsic", "dominio": "equityintrinsic.com", "repo": "equity-intelligence"},
+    {"nombre": "RealTribu", "dominio": "realtribu.com", "repo": "Quedarpara.com"},
+    {"nombre": "SportEVLab", "dominio": "sportevlab.com", "repo": "sports-edge"},
+    {"nombre": "SingVoz", "dominio": "singvoz.com", "repo": "Talento-Vocal"},
+    {"nombre": "Study Analytic", "dominio": "studyanalytic.com", "repo": "EXAM-ANALITICS"},
+    {"nombre": "Promozia", "dominio": "promozia.com", "repo": "Rastreador-de-Precios"},
+    {"nombre": "NichoPro", "dominio": "nichopro.com", "repo": "Negocios-An-lisis-y-Predicci-n"},
+    {"nombre": "LinguaTurbo", "dominio": "linguaturbo.com", "repo": "Aprende-Idiomas"},
+    {"nombre": "VisaGlobo", "dominio": "visaglobo.com", "repo": "Visados"},
+    {"nombre": "LotoPulse", "dominio": "lotopulse.com", "repo": "LotoLab"}
+  ]
+}
