@@ -48,14 +48,56 @@ def _post(url, datos, llave, espera=120):
         return 0, str(e)[:300]
 
 
+def _get(url, llave, espera=30):
+    req = urllib.request.Request(url, headers={"Authorization": "Bearer " + llave,
+                                                "User-Agent": "YARVIS-respaldo/1.0"})
+    try:
+        with urllib.request.urlopen(req, timeout=espera) as r:
+            return r.status, json.loads(r.read() or b"{}")
+    except urllib.error.HTTPError as e:
+        return e.code, {}
+    except Exception:
+        return 0, {}
+
+
+_MALOS = ("lite", "image", "tts", "audio", "live", "embed", "exp", "robotics", "whisper", "guard",
+          "vision", "nano", "learnlm", "gemma", "computer", "search", "transcribe", "moderation")
+
+
+def elegir_modelos(nombre, ids, ya, cuantos=3):
+    """De la lista real de modelos del servicio, los mejores para texto que aún no se probaron."""
+    ids = [i.split("/", 1)[1] if nombre == "Gemini" and i.startswith("models/") else i for i in ids]
+    buenos = [i for i in ids if i not in ya and not any(x in i.lower() for x in _MALOS)]
+    if nombre == "Gemini":
+        buenos = [i for i in buenos if "flash" in i]
+        buenos.sort(key=lambda n: ("preview" not in n, "latest" in n, n), reverse=True)
+    elif nombre == "OpenRouter":
+        buenos = [i for i in buenos if i.endswith(":free")]
+    else:
+        buenos.sort(key=lambda n: (any(x in n for x in ("70b", "versatile", "gpt-oss-120b", "large", "medium")), n),
+                    reverse=True)
+    return buenos[:cuantos]
+
+
+def descubrir(nombre, url, llave, ya, falso_modelos=None):
+    """Pregunta al servicio qué modelos tiene hoy (los fijos se retiran con el tiempo)."""
+    if falso_modelos is not None:
+        ids = falso_modelos(nombre)
+    else:
+        s, d = _get(url.rsplit("/chat/completions", 1)[0] + "/models", llave)
+        ids = [m.get("id", "") for m in (d.get("data") or [])] if s == 200 and isinstance(d, dict) else []
+    return elegir_modelos(nombre, [i for i in ids if i], set(ya))
+
+
 def disponibles():
     """Nombres de las IA que tienen llave guardada (sin mostrar la llave)."""
     return [n for n, k, url, _ in _proveedores() if os.environ.get(k, "").strip() and url]
 
 
-def preguntar(texto, sistema="", maximo=2500, falso=None):
+def preguntar(texto, sistema="", maximo=2500, falso=None, falso_modelos=None):
     """Devuelve (respuesta, 'proveedor/modelo') o (None, motivo) si ninguna respondió.
-    `falso` permite pruebas en seco: una función que recibe (proveedor, modelo) y devuelve (estado, datos)."""
+    `falso` permite pruebas en seco: una función que recibe (proveedor, modelo) y devuelve (estado, datos).
+    Si los modelos fijos de un servicio ya no existen (404/400), pregunta al servicio cuáles tiene hoy."""
     mensajes = ([{"role": "system", "content": sistema}] if sistema else []) + \
                [{"role": "user", "content": texto[:60000]}]
     fallos = []
@@ -64,7 +106,10 @@ def preguntar(texto, sistema="", maximo=2500, falso=None):
         if not llave or not url:
             fallos.append(f"{nombre}: sin llave")
             continue
-        for modelo in modelos:
+        cola, probados, descubiertos, llave_mala = list(modelos), [], False, False
+        while cola:
+            modelo = cola.pop(0)
+            probados.append(modelo)
             datos = {"model": modelo, "messages": mensajes, "temperature": 0.6, "max_tokens": maximo}
             s, d = falso(nombre, modelo) if falso else _post(url, datos, llave)
             if s == 200:
@@ -76,8 +121,16 @@ def preguntar(texto, sistema="", maximo=2500, falso=None):
                     return r, f"{nombre}/{modelo}"
                 fallos.append(f"{nombre}/{modelo}: respuesta vacía")
                 continue
-            fallos.append(f"{nombre}/{modelo}: {s}")
+            motivo = f" ({str(d)[:60]})" if s == 0 and d else ""
+            fallos.append(f"{nombre}/{modelo}: {s}{motivo}")
             if s in (401, 403):
+                llave_mala = True
                 break  # llave mala: no probar más modelos de este servicio
             # 404/400 (modelo retirado) -> siguiente modelo; 429/5xx/0 -> siguiente modelo y luego servicio
+            if s in (400, 404) and not cola and not descubiertos and not llave_mala:
+                descubiertos = True
+                nuevos = descubrir(nombre, url, llave, probados, falso_modelos)
+                if nuevos:
+                    fallos.append(f"{nombre}: modelos de hoy {', '.join(nuevos)}")
+                cola.extend(nuevos)
     return None, "; ".join(fallos)
