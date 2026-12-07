@@ -109,7 +109,7 @@ Revisada el 07/12/2026 a las 04:30.
 43. DAZ Performance · ¿existe un 5.º plan en Stripe? En el repositorio solo hay 4.
 44. Valmont · ¿vuelven los anuncios de Nexus y Equity? Se quitaron por la regla de no mezclar negocios.
 45. VisaGlobo · abogados y representantes: ¿gratis al principio, se les cobra o se les paga?
-46. Aurora Alma · Premium a **9,99 $ al mes o 59,99 $ al año** (9,99 € / 59,99 € en España), con 7 días de prueba gratis y la ayuda en crisis siempre gratis. Sustituye a los 5 €: la competencia cobra 8–15 $ al mes (7 Cups, Wysa, Headspace, Calm; estudio en docs/ESTUDIO-PRECIOS-Y-COMPETENCIA.md) · di «sí a 9,99 $» o «déjalo en 5». Telegram personal y chat diario siguen cerrados hasta completar su revisión de seguridad.
+46. Aurora Alma · Premium a 5 €/mes con la ayuda en crisis siempre gratis. Telegram personal y chat diario siguen cerrados hasta completar su revisión de seguridad.
 47. SingVoz · apps en Google Play (25 $ una vez) y App Store (99 $/año): solo si decides pagarlas.
 48. SportEVLab · IVA de la Unión Europea en la suscripción: consúltalo con tu gestor.
 49. LotoPulse · México (Melate): no hay fuente oficial gratuita; queda fuera hasta tenerla (no se inventa nada).
@@ -138,6 +138,7 @@ Revisada el 07/12/2026 a las 04:30.
 - Promozia · subir la app a Google Play (cuenta de desarrollador de Google, pago único) y a Microsoft Store · la web ya es instalable; se empaqueta con PWABuilder · dime «sí a Google Play de Promozia» y lo preparo todo.
 - Valmont · altas gratuitas en Google Play Books (Partner Center), Apple Books for Authors, Kobo Writing Life y Gumroad o Payhip · los libros aparecerían donde compra el cliente de EE. UU.; las fichas en inglés y español ya están listas en PLATAFORMAS.md del repositorio · entra con social@valmontco.com en cada una y dime «hecho»; los datos fiscales los pones tú.
 - Valmont · cuentas de Reddit y Quora con social@valmontco.com · para responder dudas en las comunidades de inversión de EE. UU. con las respuestas ya preparadas en COMUNIDADES.md · crea el usuario y yo preparo cada respuesta.
+- Valmont · al abrir YouTube, Pinterest, TikTok y X con social@valmontco.com, usar el nombre @valmontco (si está libre) y subir la foto de perfil y la portada ya hechas (valmontco.com/assets/redes/) · todas las redes con la misma imagen de marca · lo hago yo en cuanto entres en cada cuenta.
 - YARVIS · llaves gratis para el turno de respaldo (punto 20; ya corre cada hora con Gemini) · con estas llaves no se para cuando Gemini agote su cupo gratis, y el trabajo de revisar webs y preparar publicaciones sigue aunque Claude esté parado · en YARVIS → Settings → Secrets → Actions guarda, sin fecha de caducidad: GROQ_API_KEY (console.groq.com → API Keys), OPENROUTER_API_KEY (openrouter.ai → Keys), MISTRAL_API_KEY (console.mistral.ai → API Keys, plan gratis) y, de Cloudflare, CLOUDFLARE_ACCOUNT_ID (el número de tu cuenta) y CLOUDFLARE_AI_TOKEN (My Profile → API Tokens → plantilla «Workers AI»). Si alguna ya la guardaste para el motor, no la repitas.  Di «guíame con las llaves del respaldo» y te llevo paso a paso.
 
 ## Resumen para la mañana (turnos 07/12, 05:30 y 06:35) — hazlo en este orden y todo queda listo de una vez
