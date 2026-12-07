@@ -14,11 +14,11 @@ Estado comprobado el 06/12/2026 por la noche en el repositorio `Rastreador-de-Pr
 ## Redes (comprobado: el repositorio no tiene ninguna clave guardada, así que ninguna red publica todavía)
 | Red | Usuario propuesto | Estado |
 |---|---|---|
-| Instagram | @promozia (alternativa @promozia.deals) | falta abrir con social@promozia.com |
+| Instagram | **@promozia.deals** (comprobado 07/12: @promozia y @promozia.oficial ya los usan otros negocios; @promozia.deals y @promoziadeals no aparecen, parecen libres) | falta abrir con social@promozia.com |
 | Facebook | página «Promozia» | falta abrir |
-| TikTok | @promozia | falta abrir |
-| YouTube | @promozia | falta abrir |
-| Pinterest | promozia (cuenta de empresa) | falta abrir y reclamar la web |
+| TikTok | @promozia (no se puede comprobar sin entrar; si está ocupado, @promozia.deals) | falta abrir |
+| YouTube | @promozia (comprobado 07/12: libre, la dirección da «no encontrado») | falta abrir |
+| Pinterest | promozia (cuenta de empresa; no se puede comprobar sin entrar, alternativa promoziadeals) | falta abrir y reclamar la web |
 | X | @promozia | falta abrir |
 | Telegram | bot @promozia_bot (alertas personales) + canales públicos ES/EN | falta crear el bot con @BotFather |
 
