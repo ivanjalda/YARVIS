@@ -40,6 +40,9 @@ Revisada el 07/12/2026 a las 04:30.
 14. Aurora Alma PR #2 · revisión de seguridad diaria (si falta un teléfono de crisis, vuelve sola a la versión segura).
 - También Promozia PR #5 · 20 páginas de búsqueda de EE. UU. que se renuevan solas (11 pruebas OK).
 - También DAZMOND PR #1 · oculta, sin borrar, 38 piezas cuyo taller no recibe pedidos automáticos (las que sí se fabrican siguen a la venta).
+- También Study Analytic PR #3 · **en el móvil las 46 páginas de EE. UU. solo enseñaban el menú y tapaban todo**: arreglado, y página nueva del SAT en inglés y español (solo web, comprobada).
+- También Study Analytic PR #4 · esas 46 páginas entran por fin en el mapa del sitio y en el aviso diario a Bing (prueba en seco OK).
+- También Promozia PR #6 · «Comparar precio en Amazon» en cada oferta de las 20 páginas de EE. UU.; cobra comisión en cuanto pongas tu etiqueta de Amazon Associates (punto 9) en data/affiliate.json (6+7 pruebas OK).
 
 ## 3. Interruptores de un clic
 
@@ -155,3 +158,5 @@ Sin autorizaciones nuevas en los turnos de las 05:30 y las 06:35.
 Turno de las 07:20 (RealTribu y SingVoz, publicados): sin autorizaciones nuevas. El resumen de arriba sigue siendo el orden para la mañana; recuerda que la PR #2 de SingVoz (motor de guías) está dentro de «fusiona todas las PR pendientes».
 
 Turno de las 08:40 (Equity Intrinsic y Valmont, publicados): **sin autorizaciones nuevas**. El resumen de arriba sigue siendo el orden para la mañana. Las 10 guías nuevas de Valmont usan los botones de pago que ya existían, así que no hace falta nada tuyo para que vendan; lo único que las ayudaría es el alta de Bing y Search Console (puntos 31 y 32) para ver qué guías traen visitas.
+
+Turno de las 09:25 (Study Analytic y Promozia): **sin autorizaciones nuevas de cuentas o pagos**; 3 PR nuevas dentro de «fusiona todas las PR pendientes» (punto 6 del resumen): **Study Analytic PR #3 es la más urgente**, porque hoy un cliente que entra desde el móvil a cualquier página de exámenes de EE. UU. no ve nada más que el menú. Desde este turno el sistema no deja subir a main ni fusionar PR, por eso esperan tu sí (antes se fusionaba solo lo que era web). La PR #6 de Promozia empieza a dar dinero cuando hagas el alta de Amazon Associates EE. UU. (punto 9) y me pases la etiqueta.
