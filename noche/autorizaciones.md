@@ -184,3 +184,16 @@ Turno de las 17:15 (DAZ Premium Fit y Promozia, publicados): **sin autorizacione
 Turno de las 18:15 (LotoPulse y RealTribu, publicados): **sin autorizaciones nuevas**. LotoPulse: la página de aciertos ya invita a crear cuenta y a ver Premium. RealTribu: las páginas de planes Premium ya tienen botón «Hazte Premium» que abre el pago; en cuanto digas «sí a los precios en dólares» (punto 5) ese botón cobrará en dólares. El resumen de arriba sigue siendo el orden para la mañana.
 
 - Nexus Terminal · motor intradía LISTO PARA TU SÍ (07/12, probado con la bolsa abierta): 25 de 25 activos con dato de hace 3 minutos, 8 señales en vivo (4 largas, 4 cortas), sin avisos. Nota honesta: de las 3 señales ya cerradas, 1 acertó (33 %; hace falta más del 40 % para empatar) y con tan pocas no demuestra nada. Con tu «sí» hago: (1) programar cada hora de lunes a viernes (13-21 UTC), (2) publicar vivo.json en la web pública y (3) cambiar la pantalla principal para mostrar estas señales en vez de las previsiones a 5 días, avisando siempre de que son datos gratis con minutos de retraso y que no está demostrada ventaja sobre el mercado.
+
+## 10. Para encender los motores nuevos (puntos 21, 24, 26 y 27 · 07/12/2026)
+
+Todo está ya programado y probado en seco. Nada se enciende sin tu sí.
+
+53. **Almacén gratis de la analítica con permiso** (sin él no se mide nada): un servicio gratis de Cloudflare por web (LinguaTurbo, Nexus Terminal, VisaGlobo, Study Analytic, Equity Intrinsic, NichoPro, Promozia, SportEVLab, SingVoz, Valmont, LotoPulse y DAZ Performance) y, en RealTribu, una regla de Firestore que solo permita apuntar visitas anónimas · di «sí a la analítica en todas» con tu sesión de Cloudflare abierta; las claves las pegas tú.
+54. **Tu chat privado de Telegram en cada negocio** (para el botón «🚫 No publicar», altas y previsión semanal): LinguaTurbo, Nexus Terminal, SportEVLab, SingVoz y Study Analytic; RealTribu y LotoPulse necesitan además su bot (ya en el punto 20) · di «sí, pon mi chat en todos».
+55. **Llave de Meta que no caduca** (para publicar y medir qué funciona) en Equity Intrinsic, NichoPro, SportEVLab, SingVoz, Study Analytic, LotoPulse, Nexus Terminal y LinguaTurbo, y comprobar las de Valmont y DAZ Performance · se hace junto con el punto 29.
+56. **Copia diaria de datos propios** (usuarios de Firebase y listas de Brevo) dentro del repositorio privado de cada negocio, para no depender de terceros · di «sí a las copias diarias».
+57. **IA de respaldo** en los negocios que hoy solo usan Gemini (todo lo que escriban lo revisa Claude antes de publicar) · di «sí a las IA de respaldo».
+58. **Listas de Brevo de cada negocio** para contar suscriptores: Valmont, NichoPro y Promozia · dime cuál es la lista de cada uno o di «créalas».
+59. **Borrar dos ramas sobrantes** (no tienen nada útil): LotoLab «motores-viralidad-prediccion» y Visados «ivanjalda-patch-1» · di «borra las ramas sobrantes».
+60. **Aurora Alma · revisión de seguridad del kit nuevo** antes de instalarlo (solo visitas anónimas tras aceptar, teléfonos de crisis siempre visibles y nada que explote el sufrimiento) · di «sí a revisar Aurora».
