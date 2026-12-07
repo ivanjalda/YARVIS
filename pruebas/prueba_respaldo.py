@@ -68,5 +68,21 @@ tareas = {turno.elegir(base + timedelta(hours=h), negocios)[0] for h in range(4)
 ok(len(vist) == len(negocios) and tareas == {"revision", "publicaciones"}, "rota por todos los negocios y tareas")
 ok(all("aurora" not in n["nombre"].lower() for n in negocios), "Aurora Alma fuera (solo seguridad)")
 
+# 7. Cada IA en lo que mejor hace (punto 28), y si la preferida falla, siguen las demás
+os.environ.update(GEMINI_API_KEY="x", CLOUDFLARE_AI_TOKEN="y", CLOUDFLARE_ACCOUNT_ID="z", GROQ_API_KEY="w",
+                  OPENROUTER_API_KEY="o", MISTRAL_API_KEY="m")
+primera = lambda t: enrutador.orden(t)[0][0]
+ok(primera("imagenes") == "Gemini" and primera("rapidez") == "Groq" and primera("calculo") == "OpenRouter"
+   and primera("traduccion") == "Mistral" and primera("chat_web") == "Cloudflare Workers AI", "cada tarea va primero a su IA")
+ok(primera(None) == "Gemini" and len(enrutador.orden("traduccion")) == 5, "sin tarea, orden de siempre y ninguna IA se pierde")
+ok("deepseek" in enrutador.orden("calculo")[0][3][0], "cálculo empieza por DeepSeek")
+ok(primera("revision") == "OpenRouter" and primera("publicaciones") == "Groq", "las tareas del turno usan su tipo")
+vistos = []
+def falso_tr(p, m):
+    vistos.append(p)
+    return (429, "agotado") if p == "Mistral" else (200, {"choices": [{"message": {"content": "ok"}}]})
+r, q = enrutador.preguntar("hola", falso=falso_tr, tarea="traduccion")
+ok(vistos[0] == "Mistral" and q.startswith("Gemini"), "si la preferida se agota, salta a la siguiente")
+
 print("\nFALLOS:", fallos)
 sys.exit(1 if fallos else 0)

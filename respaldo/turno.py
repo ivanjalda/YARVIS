@@ -129,7 +129,7 @@ def trabajar(tarea, negocio, salida, seco=False, ahora_utc=None):
     else:
         pedido = TAREAS[tarea].format(nombre=negocio["nombre"], dominio=negocio["dominio"],
                                       hechos=json.dumps(hechos, ensure_ascii=False, indent=1), texto=texto)
-        respuesta, quien = enrutador.preguntar(pedido, SISTEMA, falso=falso)
+        respuesta, quien = enrutador.preguntar(pedido, SISTEMA, falso=falso, tarea=tarea)
     local = ahora_utc.astimezone(MADRID)
     carpeta = os.path.join(salida, local.strftime("%Y-%m-%d"))
     os.makedirs(carpeta, exist_ok=True)
