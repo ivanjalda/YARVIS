@@ -115,3 +115,23 @@ Textos listos para cuando se abran las cuentas (las altas están en autorizacion
 - **Quora (Espacio «Emigrar legalmente a EE. UU. y España»)**: publicar las respuestas modelo de arriba.
 - **Directorios de Telegram** (cuando el bot esté encendido): ficha del bot «VisaGlobo · avisos personales de visados en ES/EN».
 
+
+## Vuelta 6 (07/12/2026) — puntos 31 a 34
+
+### Motores (punto 31)
+- **Motor 8 · ventas y cobros**: en marcha. Cada día `scripts/ventas_engine.py` comprueba botones de alta y Premium, enlace de pago y servidor del bot, y deja el estado en `data/ventas.json`. El servidor ya sabe recibir el aviso de Stripe (`/stripe`, firma comprobada): pago → Premium al momento y aviso a tu Telegram; baja → vuelve a gratis; pago fallido → aviso. Se enciende solo cuando existan el enlace de pago y la clave del aviso (autorizaciones).
+- **Motor 5 · competencia**: primera ejecución correcta el 07/12 (kit-motores). La mejora diaria ya usa lo aprendido: si la competencia habla de un país esta semana, sus rutas «De X a Y» se publican antes.
+
+### Presencia total: cursos, libros y guías (punto 32)
+Producto listo: **6 guías PDF «Tus primeros 30 días» / «Your first 30 days»** (EE. UU., España y Australia, ES/EN, con logo y solo enlaces oficiales). En la web son el regalo de alta gratis; en plataformas, una edición ampliada de pago.
+- **Gumroad y Payhip** (alta gratis, solo comisión al vender): «Emigrar a EE. UU. legalmente: tus primeros 30 días» / «Moving to the US legally: your first 30 days» · 9,99 $ · «Lista paso a paso con enlaces oficiales: SSN o ITIN, licencia, seguro médico, dónde dormir los primeros días y tus derechos ante la policía. Sin trucos: solo vías legales.»
+- **Hotmart** (fuerte en compradores hispanos): pack de las 3 guías en español · 19,99 $.
+- **Amazon KDP, Google Play Libros y Apple Books**: misma guía como libro electrónico por país e idioma · 4,99–6,99 $.
+- **Udemy y Teachable**: minicurso gratis «Primeros pasos legales al llegar a EE. UU.» (30–45 min) que lleva a visaglobo.com; de pago solo cuando haya reseñas.
+- Regla fija: ninguna ficha promete resultados de visado ni da asesoría legal; aviso visible «Información general con fuentes oficiales; no sustituye a un abogado».
+
+### Asistente virtual con personalidad (punto 33)
+- Nombre y tono: **«el asistente de VisaGlobo» 🌍** (así se presenta en la web), cercano, claro y prudente; saluda en el idioma del cliente y siempre da el enlace oficial.
+- Funciona en tres capas: respuestas tipo propias (sin coste) → IA gratis de Cloudflare (Llama 3.1 8B) cuando el servidor esté encendido → derivación a una persona (tu Telegram) si pide hablar con alguien.
+- Límites fijos: nada de matrimonios por papeles ni trucos; no da asesoría legal individual; en caso de detención o peligro, da los derechos de la ficha de bolsillo y el enlace oficial.
+- Claude revisa sus respuestas tipo en cada vuelta antes de publicarlas.
