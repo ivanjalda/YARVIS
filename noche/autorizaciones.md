@@ -151,3 +151,5 @@ La cola está toda «hecha»: lo que falta para vender depende ya solo de ti. Or
 13. Decisiones cortas (puntos 42–49) y limpieza de Shopify (punto 50).
 
 Sin autorizaciones nuevas en los turnos de las 05:30 y las 06:35.
+
+Turno de las 07:20 (RealTribu y SingVoz, publicados): sin autorizaciones nuevas. El resumen de arriba sigue siendo el orden para la mañana; recuerda que la PR #2 de SingVoz (motor de guías) está dentro de «fusiona todas las PR pendientes».
