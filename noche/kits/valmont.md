@@ -42,3 +42,14 @@ Repositorio: ivanjalda/Vamont-Academy · Web: https://valmontco.com (ES/EN, a to
 1. El dueño: nuevo token de Telegram (el actual da error 401) para que lleguen los avisos y el botón 🚫.
 2. Enlaces de suscripción de Stripe para los dos planes de 9,99 $/mes (solo con su «sí»).
 3. Abrir YouTube, Pinterest y KDP con social@valmontco.com y entrar en Search Console.
+
+## Comparación con la competencia (07/12/2026)
+- EE. UU.: Udemy (fichas con «qué aprenderás», nivel, horas y fecha de actualización), Coursera/Yale (prestigio y contenido gratis para empezar), Benzinga (comparativas y guías gratuitas que atraen visitas desde Google).
+- España/Latam: Rankia (cursos y webinars, «pago seguro» y foro), Javi Linares (contenido gratis enorme y aviso claro contra quien promete rentabilidades), Hotmart (cursos con guías descargables y sesiones de preguntas).
+- Copiado y mejorado en valmontco.com: guías gratis de búsqueda en inglés y español (/learn/ y /aprende/), ficha clara en cada producto (formato, idioma, entrega inmediata, pago seguro con Stripe, garantía de 14 días según la política de devoluciones, «sin promesas de rentabilidad»), franja de confianza en la portada y edición en el otro idioma enlazada.
+- Lo que aún tienen ellos: opiniones reales de alumnos y sesiones en directo. Cuando lleguen las primeras ventas, pedir opinión por correo (nunca inventarlas).
+
+## Imágenes para las redes (con el logo, listas para subir)
+- Perfil: https://valmontco.com/assets/redes/perfil-1080.jpg
+- Portadas: https://valmontco.com/assets/redes/cover-x-1500x500.jpg · cover-facebook-1640x624.jpg · cover-youtube-2560x1440.jpg · cover-pinterest-1600x900.jpg (misma carpeta)
+- Nombre propuesto en redes nuevas: @valmontco (igual que el dominio); comprobar que está libre al abrir cada cuenta. Instagram sigue siendo @valmont.investments.
