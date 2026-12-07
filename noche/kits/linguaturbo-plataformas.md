@@ -49,3 +49,20 @@ Cada respuesta usa solo datos reales de la web. Se publican a mano o por la cuen
 6. **Foro EOI / r/askspain · «¿Cómo es el examen de certificado de la EOI?»** — «Desde el RD 1/2019 son cinco partes que pesan lo mismo (20 % cada una): comprensión escrita, comprensión oral, producción escrita, producción oral y mediación. Necesitas al menos el 65 % en total y el 50 % en cada parte. Resumen con plan de 4 semanas: https://linguaturbo.com/guias/eoi-certificado.html»
 7. **r/spain / grupos Cambridge · «¿B2 First o C1 Advanced?»** — «Depende de lo que te pidan (oposición, máster, empresa). Los dos tienen 4 partes; Reading and Use of English pesa el 40 % y las otras tres el 20 % cada una. Guías: https://linguaturbo.com/guias/cambridge-b2-first.html y https://linguaturbo.com/guias/cambridge-c1-advanced.html»
 8. **Quora EN · «What is the easiest language for English speakers?»** — «By the official FSI estimates, Spanish, French, Italian, Portuguese and Dutch are among the fastest (around 600–750 class hours), while Arabic, Chinese, Japanese and Korean take the longest. Full ranking: https://linguaturbo.com/guides/easiest-languages-to-learn.html»
+
+## 8. Presencia total (punto 32 · 07/12) — fichas listas para lo que faltaba
+Ritmo: como mucho 3 altas nuevas por plataforma y día. Todas con social@linguaturbo.com, el logo (img/logo-512.png) y la portada (img/banner-1500x500.png, img/portada-1640x624.png). El dueño solo pone contraseña, teléfono o código.
+
+**Redes que faltaban en el paquete común** (además de Instagram, Facebook, TikTok, YouTube, Pinterest y X):
+- Threads: se abre desde el Instagram @linguaturbo con la misma biografía.
+- Página de LinkedIn «LinguaTurbo» (empresa: Community16 LLC · sector E-learning · Albuquerque, NM). Descripción EN: «LinguaTurbo helps adults learn any of 15 languages starting with what people actually use, and prepare official exams (TOEFL 2026, IELTS, Cambridge, DELE, Goethe, JLPT, HSK). Free to start at linguaturbo.com.» Ideal para TOEFL/IELTS de profesionales que emigran.
+- Canal de Telegram «LinguaTurbo · Daily Pill» (público, la píldora del día) además del bot personal.
+- Reddit (cuenta u/linguaturbo) y Quora (perfil de marca): las 8 respuestas del apartado 7, una al día como máximo por comunidad.
+
+**Cursos, libros y guías:**
+- Udemy · curso gratis primero (Udemy permite cursos gratis de hasta 2 h, ideal para llevar alumnos a la web): «Learn Any Language Fast: The 15 Verbs and 20 Phrases That Matter Most». Lecciones: 1) Por qué empezar por lo más usado; 2) Los 15 verbos clave (vídeo por idioma con el audio propio); 3) 20 frases de supervivencia; 4) Pensar en el idioma (metodo_cerebro.json); 5) Tu plan de 30 días; 6) Test con reloj en linguaturbo.com. Después, uno de pago por examen («TOEFL iBT 2026 in 4 Weeks», con examenes_resumen.json); precio lo aprueba el dueño.
+- Hotmart (fuerte en hispanos de EE. UU. y Latinoamérica): producto «Pack LinguaTurbo: 15 guías de idiomas en PDF (ES/EN)» y, aparte, «Prepara tu examen oficial en 4 semanas». Mismo texto que KDP.
+- Google Play Libros y Apple Books: los mismos ePub/PDF de la serie «LinguaTurbo Quick Guides» (apartado 1), autor y editorial Community16 LLC.
+- Teachable (escuela propia «LinguaTurbo Academy»): el curso de examen en vídeo; el plan gratis de Teachable cobra comisión por venta, así que solo cuando haya curso grabado.
+- Payhip / Gumroad y Teachers Pay Teachers: ya en el apartado 2 y 3.
+- Directorios de servicios (Product Hunt, AlternativeTo, SaaSHub): ya en el apartado 5; añadir G2 (categoría Language Learning) e Indie Hackers (historia del lanzamiento).
