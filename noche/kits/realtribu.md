@@ -71,3 +71,34 @@ Nombre de usuario propuesto en todas: **realtribu** (si está cogido: **realtrib
 - Grupos hispanos de Miami en Facebook:
   ES: «Si acabas de llegar a Miami, lo que más ayuda es elegir un plan fijo (correr, pádel, intercambio de idiomas) e ir varias semanas seguidas. Si quieres encontrar gente que busque lo mismo, en realtribu.com eliges el plan y ves quién se apunta en tu ciudad. Es gratis.»
 - Ritmo: 3 respuestas útiles por semana, adaptadas a cada pregunta. Decir siempre que RealTribu es nuestro.
+
+## Vuelta (07/12/2026, tarde) — presencia total (orden 32) y motores
+### Paquete común (fichas listas; usuario «realtribu», correo social@realtribu.com)
+| Plataforma | Estado | Texto |
+|---|---|---|
+| Instagram, Facebook (página), Threads, TikTok, X | por abrir | Biografía ES/EN de arriba |
+| YouTube | canal de marca dentro de la cuenta de Google existente (sin cuenta nueva) | «RealTribu · Real people. Real plans. Shorts diarios con el plan de hoy.» |
+| Pinterest de empresa | por abrir | Un pin por plan y por ciudad (308 páginas de planes + 54 de ciudades) |
+| LinkedIn (página de empresa de Community16 LLC → RealTribu) | por abrir | «RealTribu helps adults in 51 countries make friends and find activity partners in their city. Free plan; Premium €5/month.» |
+| Canal y bot de Telegram | bot @RealTribuBot creado; falta su clave | Canal «RealTribu · Plan de hoy» con la publicación diaria |
+| Google Search Console | ✅ hecho | — |
+| Google Business Profile | no aplica: es un servicio solo en internet, sin local ni zona de servicio física |
+| Bing Webmaster | importar desde Google (ya en autorizaciones) | — |
+| Reddit y Quora | cuenta de marca «RealTribu» | Respuestas de arriba, 3 por semana |
+
+### Paquete de servicios y suscripciones
+| Plataforma | Ficha |
+|---|---|
+| Product Hunt | Nombre: RealTribu · Tagline: «Pick a plan, meet real people in your city» · Descripción: «Running, dinner, nightlife, language exchange or dates in 51 countries. Free profile, private chat and Telegram alerts; Premium €5/month unlocks all 14 sections.» · Categorías: Social Network, Lifestyle |
+| AlternativeTo | Alternativa a Meetup, Bumble For Friends y Timeleft; etiquetas: make-friends, activity-partner, meetups |
+| SaaSHub | Misma descripción; categoría Social Discovery |
+| G2 y Capterra | Categoría Event / Community; solo cuando haya primeras opiniones reales (no se inventan reseñas) |
+| Indie Hackers | Producto + historia de construcción (sin cifras hasta tenerlas reales) |
+| Substack | Boletín «Real Plans» semanal: los 5 planes más buscados por ciudad (se puede alimentar de la publicación diaria) |
+| Medium | Artículos largos: «How to make friends as an adult in Miami», «Cómo conocer gente al mudarte a EE. UU.» (enlazando a las páginas de ciudad) |
+| BetaList, Eventbrite, Nextdoor | ya preparados arriba |
+
+### Motores (orden 31)
+- 3 Calidad antes de publicar: hecho en la PR #7 (revisor de portada, páginas y publicación del día; la mejora diaria no publica si falla).
+- 5 Mejora diaria con estudio de la competencia: hecho en la PR #7 (Meetup, Timeleft, Bumble For Friends cada día; ordena las pruebas A/B).
+- Medición anónima con consentimiento: activada en la web y regla de Firebase publicada (solo se puede añadir, sin datos personales).
