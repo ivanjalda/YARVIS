@@ -53,3 +53,20 @@ pago en Stripe → pedido al taller (Printify y Printful solos; InterestPrint po
 
 ## Conexión con YARVIS
 `yarvis/negocio.json` (redes: auto_con_veto), `yarvis/estado.json` y el director (`scripts/director.py`) con sus motores y módulos.
+
+## Presencia total (punto 32 · 07/12) — fichas listas, falta crear las cuentas
+Todas con social@dazmond.com (reenvía a tu Gmail), logo de la marca y enlace a https://dazmond.com. Máximo 3 altas por plataforma y día.
+
+**Biografía corta (EN):** DAZMOND & Co. — original fashion, footwear and décor, made to order for you. Free tracked shipping in the US · Prices in USD · dazmond.com
+**Biografía corta (ES):** DAZMOND & Co. — moda, calzado y decoración con diseños propios, hechos por encargo para ti. Envío gratis con seguimiento en EE. UU. · dazmond.com
+
+| Plataforma | Nombre propuesto | Qué se publica / cómo se conecta | Estado |
+|---|---|---|---|
+| Página de LinkedIn | DAZMOND & Co. (empresa de Community16 LLC) | presentación de marca y novedades semanales | falta crearla |
+| Canal de Telegram | @dazmondco | novedades y lanzamientos (el bot de pedidos y avisos ya existe) | falta crearlo |
+| Reddit | u/dazmondco | mensajes listos en `dazmond-comunidades.md` | falta crearlo |
+| Quora | DAZMOND & Co. | respuestas útiles sobre tallas y ropa por encargo | falta crearlo |
+| Meta Shops (Facebook e Instagram) | tienda de la página «Dazmond & Co.» | conectar el catálogo `feeds/catalogo-en.xml` en el Administrador de ventas de Meta | falta conectarlo |
+| TikTok Shop | DAZMOND & Co. | necesita la app de TikTok ya apuntada y alta de vendedor de EE. UU. | falta |
+| Etsy | DAZMONDCo | solo piezas con diseño propio; Etsy pide indicar que las hace un socio de producción (Printful/Printify) | falta |
+| eBay | dazmondco | fichas como las de Amazon (`dazmond-grandes-tiendas/amazon_fichas.csv`) | falta |
