@@ -74,3 +74,21 @@ Ficha (ES): **SportEVLab Premium — pronósticos deportivos con datos.** Todos 
 
 ### Publicaciones diarias con veto (PR #4)
 Imagen diaria 1080×1350 con el logo, los 3 favoritos más claros, el acierto en directo y el aviso 21+, texto EN/ES. Vista previa al Telegram personal del dueño con «🚫 No publicar»; sale sola en Facebook e Instagram a las 2 horas cuando estén la PR #3, la #4 y la llave de Meta.
+
+## Vuelta 4 (07/12 noche) · mejor web del sector (punto 7) y presencia total (punto 32)
+
+### Comparación con los 3 mejores de EE. UU. (precios con fuente, 07/12/2026)
+| | Action Network | Dimers | Lines.com | SportEVLab |
+|---|---|---|---|---|
+| Precio | PRO 24,99 $/mes o 119,99 $/año | Pro 29,99 $/mes | 29,95 $/mes (3 meses 69,95 $) | 5 €/mes |
+| Prueba gratis | — | 3 días | 7 días | gratis con cuenta (3 pronósticos) |
+| Lo que vende | porcentajes de apuestas, alertas de expertos | «cada apuesta, cada partido, cada día», modelo de datos | puntuación de confianza con IA | probabilidad de un modelo propio + historial público |
+| Prueba social | expertos con racha | cifras de rendimiento (25K+ apuestas/año, 15 años) y logos de medios | «menos de 1 $ al día» | 67,5 % de 3.067 resueltas, cada fallo publicado |
+Lo que copiamos y mejoramos: (1) cifras grandes y comprobables arriba (hecho: historial real en la portada y en cada página de liga); (2) prueba gratis y plan anual (propuesto en autorizaciones, precio nuevo); (3) «cada partido, cada día» en tu Telegram (hecho con el Telegram personal, PR #3); (4) mostrar la mejor cuota en formato americano (hecho en las páginas «picks today»). Lo que hacemos mejor que ellos: cada pronóstico y cada fallo publicados y sin borrar, y precio muy inferior.
+Fuentes: actionnetwork.com/subscribe · dimers.com/subscription · lines.com/premium · scoresandstats.com/es/preguntas-frecuentes · tips.gg/es/premium.
+
+### Fichas para plataformas de suscripciones (punto 32)
+- **Product Hunt / AlternativeTo / SaaSHub / Indie Hackers** — nombre: SportEVLab · lema (EN): «Sports predictions with real probabilities and a public record of every hit and miss» · categoría: Sports / Sports betting tools · alternativa a: Action Network, Dimers, Covers · etiquetas: sports-analytics, nfl, nba, predictions, telegram · imagen: img/og-image.jpg y una captura de /picks/nfl-picks-today.html · enlace: https://sportevlab.com/?utm_source=<plataforma>.
+- **Substack** «SportEVLab Weekly»: cada lunes el balance real de la semana (aciertos y fallos por liga) + 3 lecturas del modelo; gratis; invita a Premium.
+- **Medium**: 3 artículos de valor (EN/ES): «How we turn real results into win probabilities», «Why picking the favourite is not a betting strategy», «Our public record: 3,000+ settled predictions».
+- **Whop**: ficha EN/ES ya escrita arriba (vuelta 2); producto = el mismo Premium (precio según autorización de precios).
