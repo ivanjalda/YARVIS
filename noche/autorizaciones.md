@@ -40,8 +40,6 @@ Revisada el 07/12/2026 a las 04:30.
 14. Aurora Alma PR #2 · revisión de seguridad diaria (si falta un teléfono de crisis, vuelve sola a la versión segura).
 - También Promozia PR #5 · 20 páginas de búsqueda de EE. UU. que se renuevan solas (11 pruebas OK).
 - También DAZMOND PR #1 · oculta, sin borrar, 38 piezas cuyo taller no recibe pedidos automáticos (las que sí se fabrican siguen a la venta).
-- También Study Analytic PR #3 · **en el móvil las 46 páginas de EE. UU. solo enseñaban el menú y tapaban todo**: arreglado, y página nueva del SAT en inglés y español (solo web, comprobada).
-- También Study Analytic PR #4 · esas 46 páginas entran por fin en el mapa del sitio y en el aviso diario a Bing (prueba en seco OK).
 - También Promozia PR #6 · «Comparar precio en Amazon» en cada oferta de las 20 páginas de EE. UU.; cobra comisión en cuanto pongas tu etiqueta de Amazon Associates (punto 9) en data/affiliate.json (6+7 pruebas OK).
 
 ## 3. Interruptores de un clic
@@ -121,6 +119,8 @@ Revisada el 07/12/2026 a las 04:30.
 50. **Agente-Tiendas · borrar los secretos de Shopify** (SHOPIFY_STORE_DOMAIN, SHOPIFY_CLIENT_ID y SHOPIFY_CLIENT_SECRET) y desinstalar su app en Shopify · di «sí a la limpieza de Shopify».
 
 ## Hecho (se quita de la lista)
+
+- ✅ Study Analytic · PR #3 (SAT y menú del móvil) y PR #4 (mapa del sitio de EE. UU.) · fusionadas el 07/12 a las 10:16.
 
 - ✅ DAZ Premium Fit · PR #3 (no pagar dos veces al taller y correo de pedido) · fusionada el 06/12 a las 22:45.
 - ✅ Promozia · PR #4 (Telegram personal) · fusionada.
