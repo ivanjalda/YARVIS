@@ -60,3 +60,22 @@ vocal range test · voice type test · royalty-free songs for TikTok · free onl
 Product Hunt (lanzamiento), AlternativeTo (como alternativa a Smule y Vanido), SaaSHub. Texto de ficha:
 - EN: «SingVoz — free vocal range test, karaoke with lyrics and auto-tune in your browser. 1000+ original royalty-free songs to sing and post on TikTok. PRO €2.99/month.»
 - ES: «SingVoz — prueba de rango vocal, karaoke con letra y autoafinado gratis en el navegador. Más de 1000 canciones originales sin copyright para cantar y subir a TikTok. PRO 2,99 €/mes.»
+
+## Vuelta 5 (07/12/2026, conversación) — presencia total, asistente y precio
+
+### Plataformas de cursos, libros y guías (punto 32; altas en autorizaciones, sin abrir cuentas)
+Producto propuesto (precio pendiente del sí del dueño): **«SingVoz: Sing Better in 30 Days / Canta mejor en 30 días»**, guía digital EN/ES hecha con el contenido propio de las 7 guías de singvoz.com (rango vocal, tipo de voz, cómo cantar mejor, autotune, karaoke, canciones sin copyright para TikTok y cómo enviar una maqueta) + un plan de 30 días que remite al escáner y al coach gratis. Nada de clases en vídeo inventadas.
+- **Gumroad y Payhip** (primero: alta gratis, cobran comisión solo al vender). Título EN: «Sing Better in 30 Days — the SingVoz vocal plan». Descripción EN: «A 30-day plan to find your range, know your voice type and sing with more control, using the free SingVoz scanner and vocal coach. Includes how to record a clean demo and send it to a record label. By SingVoz (Community16 LLC).» Descripción ES: «Plan de 30 días para conocer tu rango y tu tipo de voz y cantar con más control, con el escáner y el coach gratis de SingVoz. Incluye cómo grabar una maqueta limpia y enviarla a una discográfica.»
+- **Amazon KDP, Google Play Libros y Apple Books**: la misma guía como libro digital (mismos textos); alta junto con la de Valmont y LinguaTurbo (punto 35 de autorizaciones).
+- **Hotmart, Udemy y Teachable**: cuando exista el curso en vídeo (grabado por el dueño o con voz sintética revisada). Hoy no se sube nada que no exista.
+- Imagen de portada: social/marca/avatar-1080.png con el logo (Gumroad pide 1280×720: usar youtube-banner recortado).
+
+### Asistente de la web (punto 33)
+Asistente de SingVoz ES/EN ya en la web (respuestas al momento, botón «Escribir al equipo» a hola@singvoz.com). Vuelta 5: añade «¿Qué plan me conviene?», «¿Cómo empiezo?», precio desde EE. UU. (cobro en euros que convierte el banco), qué es gratis y cobros o devoluciones (pasa siempre a una persona). La versión con IA (enrutador Cloudflare AI/Groq) y el puente a Telegram esperan el punto 24 de autorizaciones.
+
+### Competencia y precios (punto 34, comprobado el 07/12/2026)
+- Smule VIP: entre 5,99 $ y 12,99 $ al mes en la App Store de EE. UU. según la oferta; semanal 7,99 $.
+- Yousician Premium+ (incluye canto): 29,99 $/mes o 139,99 $/año, 7 días gratis.
+- Simply Sing Premium: 14,99 $/mes; anual 59,99–89,99 $.
+- Singing Carrots Pro: vitalicia 124,95 $ (precio sugerido; en ofertas 59,99 $).
+SingVoz PRO hoy: 2,99 €/mes, el más barato con diferencia.
