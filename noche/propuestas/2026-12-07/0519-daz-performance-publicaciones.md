@@ -4,6 +4,11 @@
 - Estado: **SIN REVISAR** — Claude la revisa, corrige y decide en el siguiente turno. No publicar tal cual.
 - Repositorio del negocio: DAZ-Premium-Fit-Performance
 
+## Revisión de Claude (turno 07/12 05:25)
+- Comprobado con la web real (index.html, start.html, premium.html): 7 días gratis sin tarjeta, sin permanencia, menú en gramos, Máster en Nutrición Deportiva y Entrenador Personal, revisión semanal con 7 preguntas → todo es cierto.
+- Corregir antes de usar: quitar «seguro/secure» al hablar del chat de Telegram (la web no lo dice así).
+- Apta como borrador para la publicación diaria con veto de DAZ Performance; no se ha publicado nada.
+
 ## Datos medidos de la web (reales)
 | Dato | Valor |
 |---|---|

@@ -132,3 +132,22 @@ Revisada el 07/12/2026 a las 04:30.
 - Valmont · altas gratuitas en Google Play Books (Partner Center), Apple Books for Authors, Kobo Writing Life y Gumroad o Payhip · los libros aparecerían donde compra el cliente de EE. UU.; las fichas en inglés y español ya están listas en PLATAFORMAS.md del repositorio · entra con social@valmontco.com en cada una y dime «hecho»; los datos fiscales los pones tú.
 - Valmont · cuentas de Reddit y Quora con social@valmontco.com · para responder dudas en las comunidades de inversión de EE. UU. con las respuestas ya preparadas en COMUNIDADES.md · crea el usuario y yo preparo cada respuesta.
 - YARVIS · llaves gratis para el turno de respaldo (punto 20; ya corre cada hora con Gemini) · con estas llaves no se para cuando Gemini agote su cupo gratis, y el trabajo de revisar webs y preparar publicaciones sigue aunque Claude esté parado · en YARVIS → Settings → Secrets → Actions guarda, sin fecha de caducidad: GROQ_API_KEY (console.groq.com → API Keys), OPENROUTER_API_KEY (openrouter.ai → Keys), MISTRAL_API_KEY (console.mistral.ai → API Keys, plan gratis) y, de Cloudflare, CLOUDFLARE_ACCOUNT_ID (el número de tu cuenta) y CLOUDFLARE_AI_TOKEN (My Profile → API Tokens → plantilla «Workers AI»). Si alguna ya la guardaste para el motor, no la repitas.  Di «guíame con las llaves del respaldo» y te llevo paso a paso.
+
+## Resumen para la mañana (turno 07/12, 05:30) — hazlo en este orden y todo queda listo de una vez
+
+La cola está toda «hecha»: lo que falta para vender depende ya solo de ti. Orden por dinero que entra antes:
+1. **Di «fusiona la PR 2 de SportEVLab»** (punto 1): los suscriptores reciben mensajes repetidos cada 10 minutos.
+2. **Di «arregla Merchant Center de DAZMOND»** (punto 2): Google no enseña ningún producto de la tienda.
+3. **Tarjeta en wish4 → Billing de DAZ Premium Fit** (punto 3): sin ella no se puede servir un pedido de suplementos.
+4. **Di «sí a todos los enlaces de pago nuevos»** (punto 4): 7 planes Premium que hoy no pueden cobrar.
+5. **Di «aplica los precios»** (punto 8) y **«sí a los precios en dólares»** (punto 5): precio competitivo y en la moneda del cliente de EE. UU.
+6. **Di «fusiona todas las PR pendientes»** (puntos 10–14, Promozia PR #5 y DAZMOND PR #1).
+7. **Una sola sesión con @BotFather** (puntos 20–23) y **di «sí a todos los servicios de Cloudflare»** (punto 24): avisos personales de cada suscriptor.
+8. **Promozia · altas de afiliados** (punto 9): su única forma de ganar dinero.
+9. **Interruptores de un clic** (puntos 15–19), empezando por la confirmación de pedidos de DAZMOND.
+10. **Di «sí a Bing Webmaster en todas» y «sí a Search Console en todas»** (puntos 31–32): DAZ Performance ya avisa a Bing cada día desde esta noche.
+11. **Redes que faltan** (puntos 26–30) y **plataformas** (puntos 34–41 y las «Nuevas desde las 04:30»).
+12. **Llaves gratis del turno de respaldo** (última línea de «Nuevas desde las 04:30»): esta noche ya funciona con la llave de Groq que tenías; con las demás no se para nunca.
+13. Decisiones cortas (puntos 42–49) y limpieza de Shopify (punto 50).
+
+Sin autorizaciones nuevas en este turno.
