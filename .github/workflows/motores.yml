@@ -3,6 +3,10 @@ name: Motores de YARVIS (cada hora)
 on:
   schedule:
     - cron: "41 * * * *"
+  workflow_run:
+    # Respaldo: el horario de GitHub se retrasa mucho en este repo; cada vez que termina el Motor, se pasa revista.
+    workflows: ["Motor"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       seco:
