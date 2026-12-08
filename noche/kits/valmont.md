@@ -53,3 +53,20 @@ Repositorio: ivanjalda/Vamont-Academy · Web: https://valmontco.com (ES/EN, a to
 - Perfil: https://valmontco.com/assets/redes/perfil-1080.jpg
 - Portadas: https://valmontco.com/assets/redes/cover-x-1500x500.jpg · cover-facebook-1640x624.jpg · cover-youtube-2560x1440.jpg · cover-pinterest-1600x900.jpg (misma carpeta)
 - Nombre propuesto en redes nuevas: @valmontco (igual que el dominio); comprobar que está libre al abrir cada cuenta. Instagram sigue siendo @valmont.investments.
+
+## Presencia total (punto 32) · fichas listas para copiar
+Paquete común (todas con @valmontco si está libre, foto y portada de valmontco.com/assets/redes/):
+- Threads, X, página de LinkedIn «Valmont & Co.», canal de Telegram «Valmont & Co. · Invertir con método», YouTube como canal de marca de la cuenta de Google ya existente.
+- Bio corta EN: «Investing books & courses in English and Spanish. Learn to invest calmly · Start free → valmontco.com»
+- Bio corta ES: «Libros y cursos de inversión en español e inglés. Aprende a invertir con calma · Empieza gratis → valmontco.com»
+- LinkedIn (sobre nosotros, EN): «Valmont & Co. is an investing education academy by Community16 LLC (Albuquerque, NM). We publish plain-language books, guides and video courses on the stock market, real estate investing through REITs, inflation protection and trading discipline, in English and Spanish. Educational content only — no profit promises.»
+
+Plataformas de cursos (además de KDP, Google Play Libros, Apple Books, Kobo, Gumroad y Payhip, ya en PLATAFORMAS.md del repositorio):
+- Hotmart (público hispano de EE. UU. y Latinoamérica): subir los 3 cursos en vídeo en español. Título: «Curso de bolsa desde cero · The Valmont Mastery»; «Trading para principiantes · La Ascendencia Valmont»; «Inmuebles desde la bolsa (REIT) · Valmont Realty Protocol». Descripción: la de cada ficha de valmontco.com/p/… en español + «Contenido educativo, no es asesoría financiera».
+- Udemy (público de EE. UU.): los mismos 3 cursos marcados como «Spanish» con subtítulos en inglés cuando estén listos (motor de subtítulos ya existe). Primeras lecciones de vista previa gratis.
+- Teachable: escuela propia «Valmont Academy» como copia de seguridad de los cursos (plan gratis), enlazada desde la web solo si el dueño lo decide.
+- Precio orientativo en plataformas: el mismo de la web; Udemy fija sus propios descuentos.
+
+## Precios de las suscripciones (punto 34 · solo propuesta, nada cambiado)
+Competencia real (precio de lista): Motley Fool Stock Advisor 199 $/año (99 $ el primer año); Morningstar Investor 249 $/año o 34,95 $/mes; Seeking Alpha Premium 299 $/año; Club Mr. Market (Economipedia) 19 €/mes o 149 €/año; OCU Inversiones 17 €/mes.
+Propuesta para «EL PULSO DE VALMONT» y «THE VALMONT INSIDER» (hoy 9,99 $/mes): 19 $/mes o 149 $/año (ahorro de 4 meses), y un nivel superior «Valmont Inner Circle» con las dos + todos los libros digitales: 39 $/mes o 299 $/año. Queda en autorizaciones: no se toca Stripe ni la web sin el sí del dueño.
