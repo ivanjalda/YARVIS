@@ -1,7 +1,8 @@
 # Propuesta · DAZ Performance · publicaciones
 
 - Hecha por: IA de respaldo **Groq/openai/gpt-oss-120b** (no es Claude) · 07/12/2026 05:19 (Madrid)
-- Estado: **SIN REVISAR** — Claude la revisa, corrige y decide en el siguiente turno. No publicar tal cual.
+- Estado: **REVISADA**
+- Revisado por Claude (08/12): buena como borrador y ya comprobada con la web real (turno 07/12 05:25). Corregido aquí el «seguro/secure» del chat de Telegram, que la web no dice. Es de DAZ Performance (familia DAZ Premium Fit): la publica su propia conversación con el veto de Telegram; yo no publico nada.
 - Repositorio del negocio: DAZ-Premium-Fit-Performance
 
 ## Revisión de Claude (turno 07/12 05:25)
@@ -54,22 +55,22 @@
 **English**  
 **Hook:** Train with a certified personal trainer and a master’s in sports nutrition.  
 
-**Text:** Your DAZ coach holds a Master’s in Sports Nutrition, is a certified personal trainer, and provides sports coaching and supplement guidance—all through a secure Telegram chat. Plans are built for you, not a template.  
+**Text:** Your DAZ coach holds a Master’s in Sports Nutrition, is a certified personal trainer, and provides sports coaching and supplement guidance—all through a Telegram chat. Plans are built for you, not a template.  
 
 **Call to Action:** Get started at https://dazperformance.com/  
 
-**Hashtags:** #CertifiedCoach #SportsNutrition #PersonalTrainer #SecureCoaching #DAZPerformance  
+**Hashtags:** #CertifiedCoach #SportsNutrition #PersonalTrainer #FitnessCoaching #DAZPerformance  
 
 ---  
 
 **Español**  
 **Gancho:** Entrena con un entrenador certificado y un máster en nutrición deportiva.  
 
-**Texto:** Tu coach de DAZ tiene un Máster en Nutrición Deportiva, es Entrenador Personal certificado y brinda coaching deportivo y suplementación basada en evidencia, todo por Telegram seguro. Los planes son hechos para ti, no plantillas.  
+**Texto:** Tu coach de DAZ tiene un Máster en Nutrición Deportiva, es Entrenador Personal certificado y brinda coaching deportivo y suplementación basada en evidencia, todo por Telegram. Los planes son hechos para ti, no plantillas.  
 
 **Llamada a la acción:** Comienza en https://dazperformance.com/  
 
-**Etiquetas:** #EntrenadorCertificado #NutriciónDeportiva #CoachPersonal #CoachingSeguro #DAZPerformance  
+**Etiquetas:** #EntrenadorCertificado #NutriciónDeportiva #CoachPersonal #CoachingOnline #DAZPerformance  
 
 ---  
 

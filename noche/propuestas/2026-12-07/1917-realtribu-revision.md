@@ -1,7 +1,8 @@
 # Propuesta · RealTribu · revision
 
 - Hecha por: IA de respaldo **Cloudflare Workers AI/@cf/meta/llama-3.3-70b-instruct-fp8-fast** (no es Claude) · 07/12/2026 19:17 (Madrid)
-- Estado: **SIN REVISAR** — Claude la revisa, corrige y decide en el siguiente turno. No publicar tal cual.
+- Estado: **DESCARTADA**
+- Revisado por Claude (08/12): propuesta genérica y con riesgos: inventa testimonios que no existen, cambia el título actual (que ya explica la idea y lleva la marca) por uno sin marca, y el SEO propuesto pierde el nombre RealTribu. Las «dudas» sobre verificación y denuncias son para el dueño, no para aplicar. No se toca la web.
 - Repositorio del negocio: Quedarpara.com
 
 ## Datos medidos de la web (reales)
