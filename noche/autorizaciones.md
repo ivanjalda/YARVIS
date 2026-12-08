@@ -41,7 +41,7 @@ Revisada el 07/12/2026 a las 04:30.
 11. Study Analytic PR #2 · cifra real de preguntas (35.667) y bot personal preparado; ya puesta al día y su generador no deshace el arreglo del móvil ni el SAT (turno 10:35).
 12. RealTribu PR #2 · 54 páginas de ciudad renovadas cada día y Premium activo a los 10 minutos del pago.
 13. SingVoz PR #2 · 16 guías de búsqueda renovadas cada día y avisadas a Google y Bing.
-14. Aurora Alma PR #2 · revisión de seguridad diaria (si falta un teléfono de crisis, vuelve sola a la versión segura).
+14. **Aurora Alma · fusionar la PR #3 (URGENTE, seguridad)** · sustituye a la PR #2. Hoy el bot de Telegram contesta al público cada 10 minutos y guarda la lista de personas en GitHub: con la PR #3 pasa a contestador seguro (da al momento 988, 024, 112, 911 y la web, sin guardar ningún dato), los textos de Gemini esperan la revisión de Claude y entran 28 motores de seguridad, crisis y recursos que bloquean cualquier cambio inseguro · di «fusiona la PR #3 de Aurora».
 - También Promozia PR #5 · 20 páginas de búsqueda de EE. UU. que se renuevan solas (11 pruebas OK).
 - También DAZMOND PR #1 · oculta, sin borrar, 38 piezas cuyo taller no recibe pedidos automáticos (las que sí se fabrican siguen a la venta).
 - También Promozia PR #6 · «Comparar precio en Amazon» en cada oferta de las 20 páginas de EE. UU.; cobra comisión en cuanto pongas tu etiqueta de Amazon Associates (punto 9) en data/affiliate.json (6+7 pruebas OK).
@@ -113,7 +113,7 @@ Revisada el 07/12/2026 a las 04:30.
 43. DAZ Performance · ¿existe un 5.º plan en Stripe? En el repositorio solo hay 4.
 44. Valmont · ¿vuelven los anuncios de Nexus y Equity? Se quitaron por la regla de no mezclar negocios.
 45. VisaGlobo · abogados y representantes: ¿gratis al principio, se les cobra o se les paga?
-46. Aurora Alma · Premium a **9,99 $ al mes o 59,99 $ al año** (9,99 € / 59,99 € en España), con 7 días de prueba gratis y la ayuda en crisis siempre gratis. Sustituye a los 5 €: la competencia cobra 8–15 $ al mes (7 Cups, Wysa, Headspace, Calm; estudio en docs/ESTUDIO-PRECIOS-Y-COMPETENCIA.md) · di «sí a 9,99 $» o «déjalo en 5». Telegram personal y chat diario siguen cerrados hasta completar su revisión de seguridad.
+46. Aurora Alma · Premium a **9,99 $ al mes o 59,99 $ al año** (9,99 € / 59,99 € en España), con 7 días de prueba gratis y la ayuda en crisis siempre gratis. Sustituye a los 5 €: la competencia cobra 8–15 $ al mes (7 Cups, Wysa, Headspace, Calm; estudio en docs/ESTUDIO-PRECIOS-Y-COMPETENCIA.md). Nivel superior: **Familia 99,99 $ al año para hasta 6 personas** (como Headspace y Calm) · di «sí a 9,99 $ y Familia» o «déjalo en 5». Telegram personal y chat diario siguen cerrados hasta completar su revisión de seguridad.
 47. SingVoz · apps en Google Play (25 $ una vez) y App Store (99 $/año): solo si decides pagarlas.
 48. SportEVLab · IVA de la Unión Europea en la suscripción: consúltalo con tu gestor.
 49. LotoPulse · México (Melate): no hay fuente oficial gratuita; queda fuera hasta tenerla (no se inventa nada).
