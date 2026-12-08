@@ -263,3 +263,5 @@ Todo está ya programado y probado en seco. Nada se enciende sin tu sí.
 ## CEO (08/12)
 - **Token de lectura para el CEO** · crea en GitHub (Settings → Developer settings → Fine-grained tokens) un token de solo lectura de contenido para tus repositorios, sin caducidad, y pégalo como secreto REGISTRO_TOKEN en ivanjalda/CEO-Community16 · sirve para que los motores del CEO lean el registro y Agente-Tiendas, que son privados.
 - **Negocio nuevo Plazo65** (propuesta en CEO-Community16/NEGOCIOS-NUEVOS/2026-12-08.md) · tu sí al nombre y a comprar el dominio (unos 10–12 $ al año). Ningún producto ni enlace de Stripe sin tu permiso expreso.
+
+- [ ] Nexus Terminal · MOTORES NUEVOS (08/12, punto 37): PR #7 en nexus-terminal con 3 motores (calidad de datos, aciertos por indicador, selector matinal de 40 activos con 40 de control al azar). Solo calculan con datos ya publicados, sin claves ni pagos; pruebas en seco OK. Necesita tu sí para fusionarla (el sistema no me dejó fusionar). Tras fusionar, se cuentan solo cuando corran en verde en Actions.
