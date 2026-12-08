@@ -81,3 +81,13 @@ Nombre propuesto en todas: **@studyanalytic** (si está cogido: @studyanalytic_e
 - Udemy (cuenta de instructor gratis): curso corto «U.S. Citizenship Test 2025: study by topic» con la práctica oficial; enlaza a la web.
 - Product Hunt: lanzamiento gratuito de Study Analytic como herramienta.
 - La web ya se instala como app (sin pagar tiendas).
+
+### Punto 32 · plataformas de cursos, libros y guías (08/12/2026)
+Producto base para todas: «<Examen>: the most likely questions, from official exams» (PDF con logo, EN; versión ES para ciudadanía y oposiciones). Portada 1600×2560 con logo y color de marca; descripción con las cifras reales de la página de EE. UU. del examen.
+- Hotmart: mismo PDF como producto digital; Hotmart es fuerte con hispanos de EE. UU. y Latinoamérica → priorizar «Examen de ciudadanía americana en español».
+- Amazon KDP (Kindle y papel): «U.S. Citizenship Test by Topic» (EN) y «Examen de ciudadanía americana por temas» (ES), con las preguntas oficiales de USCIS (dominio público) ordenadas por peso real.
+- Google Play Libros (Partner Center) y Apple Books for Authors: las mismas dos ediciones.
+- Udemy: curso corto gratis «U.S. Citizenship Interview: practice by topic» que enlaza al simulacro.
+- Teachers Pay Teachers: hojas de práctica AP (Biology, Calculus, US History) por tema.
+- Product Hunt: lanzamiento «Study Analytic — know what's on your exam before you sit it».
+Todo con redes@studyanalytic.com; cada alta en autorizaciones.md.
