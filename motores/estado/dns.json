@@ -1,0 +1,18 @@
+{
+ "cada_horas": 6,
+ "detalle": "16 de 16 dominios resuelven",
+ "funcion": "Comprueba que cada dominio resuelve en DNS y avisa si deja de resolver o vuelve",
+ "historial": [
+  {
+   "metrica": 16,
+   "ok": true,
+   "t": "2026-12-08T16:11:28Z"
+  }
+ ],
+ "metrica": 16,
+ "metrica_que_mide": "dominios que resuelven",
+ "nombre": "dns",
+ "ok": true,
+ "segundos": 0.0,
+ "ultima": "2026-12-08T16:11:28Z"
+}

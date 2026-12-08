@@ -1,0 +1,149 @@
+{
+ "errores_carga": [],
+ "fallan": [],
+ "fecha": "2026-12-08T16:13:42Z",
+ "funcionando": 20,
+ "motores": [
+  {
+   "funcion": "Detecta nombres de otros negocios en las páginas de cada web (regla de no mezclar marcas)",
+   "metrica": 3,
+   "nombre": "aislamiento_marcas",
+   "ok": true,
+   "ultima": "2026-12-08T16:11:23Z"
+  },
+  {
+   "funcion": "Cuenta los puntos de autorizaciones.md y avisa una vez al día de los puntos nuevos",
+   "metrica": 72,
+   "nombre": "autorizaciones",
+   "ok": true,
+   "ultima": "2026-12-08T16:11:23Z"
+  },
+  {
+   "funcion": "Comprueba que estado/INFORME.md del CEO se actualiza cada pocas horas y lee «N de M en verde»",
+   "metrica": 2,
+   "nombre": "ceo_sincronia",
+   "ok": true,
+   "ultima": "2026-12-08T16:11:23Z"
+  },
+  {
+   "funcion": "Mide los días que quedan de certificado HTTPS de cada dominio y avisa si quedan menos de 14",
+   "metrica": 60,
+   "nombre": "certificados",
+   "ok": true,
+   "ultima": "2026-12-08T16:11:24Z"
+  },
+  {
+   "funcion": "Cuenta pendiente, en curso y hecho de la cola y avisa de tareas en curso paradas más de 12 h",
+   "metrica": 9,
+   "nombre": "cola",
+   "ok": true,
+   "ultima": "2026-12-08T16:11:24Z"
+  },
+  {
+   "funcion": "Lista los repos cuyo director lleva más de 6 h sin actualizar yarvis/estado.json o no lo tiene",
+   "metrica": 17,
+   "nombre": "directores_frescos",
+   "ok": true,
+   "ultima": "2026-12-08T16:11:28Z"
+  },
+  {
+   "funcion": "Comprueba que cada dominio resuelve en DNS y avisa si deja de resolver o vuelve",
+   "metrica": 16,
+   "nombre": "dns",
+   "ok": true,
+   "ultima": "2026-12-08T16:11:28Z"
+  },
+  {
+   "funcion": "Comprueba que los enlaces de pago de Stripe puestos en cada portada siguen respondiendo (no paga ni cambia nada)",
+   "metrica": 0,
+   "nombre": "enlaces_pago",
+   "ok": true,
+   "ultima": "2026-12-08T16:11:28Z"
+  },
+  {
+   "funcion": "Revisa los enlaces internos de cada portada (máximo 60 por web) y detecta los que dan error 4xx/5xx",
+   "metrica": 0,
+   "nombre": "enlaces_rotos",
+   "ok": true,
+   "ultima": "2026-12-08T16:11:30Z"
+  },
+  {
+   "funcion": "Cuenta las PR abiertas de todos los repos y cuántas esperan más de 2 días; resume solo si cambia la lista",
+   "metrica": 0,
+   "nombre": "pr_abiertas",
+   "ok": true,
+   "ultima": "2026-12-08T16:11:35Z"
+  },
+  {
+   "funcion": "Cuenta ramas distintas de main sin commits en 7 días y sin PR abierta (solo informa)",
+   "metrica": 0,
+   "nombre": "ramas_viejas",
+   "ok": true,
+   "ultima": "2026-12-08T16:13:01Z"
+  },
+  {
+   "funcion": "Mira el registro de la noche y avisa si algún negocio lleva más de 24 h sin línea",
+   "metrica": 1,
+   "nombre": "registro_al_dia",
+   "ok": true,
+   "ultima": "2026-12-08T16:13:01Z"
+  },
+  {
+   "funcion": "Mantiene respaldo/pendiente_revision.json con lo de las IA de respaldo sin revisar y avisa si algo salió sin revisión",
+   "metrica": 5,
+   "nombre": "revision_respaldo",
+   "ok": true,
+   "ultima": "2026-12-08T16:13:01Z"
+  },
+  {
+   "funcion": "Mira la última ejecución de cada workflow de cada repo y avisa de fallos nuevos y de los que se arreglan",
+   "metrica": 5,
+   "nombre": "salud_workflows",
+   "ok": true,
+   "ultima": "2026-12-08T16:13:26Z"
+  },
+  {
+   "funcion": "Revisa en cada portada título, descripción, idiomas (hreflang), datos estructurados y canonical",
+   "metrica": 7,
+   "nombre": "seo_portada",
+   "ok": true,
+   "ultima": "2026-12-08T16:13:27Z"
+  },
+  {
+   "funcion": "Comprueba el sitemap.xml de cada web, cuenta sus URLs, guarda la serie y avisa si baja más de un 20 %",
+   "metrica": 4307,
+   "nombre": "sitemaps",
+   "ok": true,
+   "ultima": "2026-12-08T16:13:27Z"
+  },
+  {
+   "funcion": "Busca en cada portada textos de trabajo o errores visibles (TODO, lorem ipsum, undefined, NaN, avisos internos...)",
+   "metrica": 0,
+   "nombre": "textos_internos_visibles",
+   "ok": true,
+   "ultima": "2026-12-08T16:13:28Z"
+  },
+  {
+   "funcion": "Revisa ejecuciones fallidas recientes y detecta señales de llaves o tokens caducados",
+   "metrica": 0,
+   "nombre": "tokens_caducados",
+   "ok": true,
+   "ultima": "2026-12-08T16:13:41Z"
+  },
+  {
+   "funcion": "Mide cuánto tarda y pesa la portada de cada web; avisa si una se pone al menos el doble de lenta que su media",
+   "metrica": 0,
+   "nombre": "velocidad",
+   "ok": true,
+   "ultima": "2026-12-08T16:13:41Z"
+  },
+  {
+   "funcion": "Comprueba que cada dominio responde 200 por HTTPS, mide el tiempo y avisa si una web cae o vuelve",
+   "metrica": 16,
+   "nombre": "webs_vivas",
+   "ok": true,
+   "ultima": "2026-12-08T16:13:42Z"
+  }
+ ],
+ "total": 20
+}

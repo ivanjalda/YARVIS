@@ -1,0 +1,18 @@
+{
+ "cada_horas": 6,
+ "detalle": "16 portadas medidas, 0 lentas",
+ "funcion": "Mide cuánto tarda y pesa la portada de cada web; avisa si una se pone al menos el doble de lenta que su media",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-08T16:13:41Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs lentas (más de 3 segundos)",
+ "nombre": "velocidad",
+ "ok": true,
+ "segundos": 0.2,
+ "ultima": "2026-12-08T16:13:41Z"
+}

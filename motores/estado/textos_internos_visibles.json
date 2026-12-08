@@ -1,0 +1,18 @@
+{
+ "cada_horas": 12,
+ "detalle": "16 portadas revisadas, 0 con textos internos",
+ "funcion": "Busca en cada portada textos de trabajo o errores visibles (TODO, lorem ipsum, undefined, NaN, avisos internos...)",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-08T16:13:28Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con textos internos visibles",
+ "nombre": "textos_internos_visibles",
+ "ok": true,
+ "segundos": 0.2,
+ "ultima": "2026-12-08T16:13:28Z"
+}

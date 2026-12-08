@@ -1,0 +1,18 @@
+{
+ "cada_horas": 6,
+ "detalle": "0 repos con señales en 19 revisados",
+ "funcion": "Revisa ejecuciones fallidas recientes y detecta señales de llaves o tokens caducados",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-08T16:13:41Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "repos con señales de llave caducada",
+ "nombre": "tokens_caducados",
+ "ok": true,
+ "segundos": 13.6,
+ "ultima": "2026-12-08T16:13:41Z"
+}

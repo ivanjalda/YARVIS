@@ -1,0 +1,18 @@
+{
+ "cada_horas": 6,
+ "detalle": "27 enlaces de pago revisados, 0 rotos",
+ "funcion": "Comprueba que los enlaces de pago de Stripe puestos en cada portada siguen respondiendo (no paga ni cambia nada)",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-08T16:11:28Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "enlaces de pago rotos",
+ "nombre": "enlaces_pago",
+ "ok": true,
+ "segundos": 0.6,
+ "ultima": "2026-12-08T16:11:28Z"
+}

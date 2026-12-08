@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 portadas revisadas, 7 con fallos",
+ "funcion": "Revisa en cada portada título, descripción, idiomas (hreflang), datos estructurados y canonical",
+ "historial": [
+  {
+   "metrica": 7,
+   "ok": true,
+   "t": "2026-12-08T16:13:27Z"
+  }
+ ],
+ "metrica": 7,
+ "metrica_que_mide": "webs con algún fallo de SEO",
+ "nombre": "seo_portada",
+ "ok": true,
+ "segundos": 0.2,
+ "ultima": "2026-12-08T16:13:27Z"
+}
