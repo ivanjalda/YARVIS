@@ -1,0 +1,55 @@
+name: Motores de YARVIS (cada hora)
+
+on:
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
+    inputs:
+      seco:
+        description: "Modo seco (no avisa por Telegram)"
+        type: boolean
+        default: true
+      todos:
+        description: "Ejecutar todos ahora"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yarvis-motores
+  cancel-in-progress: false
+
+jobs:
+  motores:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pruebas de los motores
+        run: |
+          for f in pruebas/test_motores_*.py; do echo "== $f"; python "$f" || exit 1; done
+      - name: Ejecutar motores
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SECO: ${{ github.event_name == 'workflow_dispatch' && inputs.seco && '1' || '0' }}
+        run: |
+          ARGS=""
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.todos }}" = "true" ]; then ARGS="--todos"; fi
+          python motores/ejecutar.py $ARGS
+      - name: Guardar estado
+        run: |
+          git config user.name "yarvis-motores"
+          git config user.email "yarvis-motores@users.noreply.github.com"
+          git add motores/estado
+          if [ -f respaldo/pendiente_revision.json ]; then git add respaldo/pendiente_revision.json; fi
+          if git diff --cached --quiet; then echo "sin cambios"; exit 0; fi
+          git commit -m "Motores de YARVIS: estado $(date -u +%H:%M)"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; sleep 5; done
+          exit 1
