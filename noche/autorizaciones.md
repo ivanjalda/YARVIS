@@ -374,3 +374,5 @@ Sin autorizaciones nuevas. La PR #13 de LotoPulse se volvió a probar y está bi
 
 ## Turno de las 15:15 del 09/12 (NichoPro, publicado)
 Sin autorizaciones nuevas. NichoPro ya enseña en su portada «De la idea a abrir tu negocio en 4 pasos» (inglés y español) y sus 230 guías e informes llevan datos para Google; las dos PR (#13 y #15) están fusionadas y en vivo. Este turno sí pudo fusionar. Lo primero de la mañana sigue igual: di «fusiona la PR 13 de LotoPulse» (punto 93); el resto del orden del resumen de las 12:15 no cambia.
+
+- 09/12 · Direcciones C16: dar al token REGISTRO_TOKEN (fino, solo lectura) acceso a los 5 repos privados nuevos C16-Operaciones-Finanzas, C16-Producto-Contenido, C16-Ecommerce-Marca, C16-Clientes-Comunidad, C16-Tecnologia-Innovacion (y guardarlo como secreto REGISTRO_TOKEN en cada uno). Sin eso el CEO no puede leer sus informes diarios. Pendientes del dueño que señala Ecommerce: 101 propuestas de precio DAZMOND y 3 categorías DPF; permiso de Instagram DAZMOND caducado; revisar conexión de Facebook DAZMOND; aviso FDA de suplementos antes de vender.
