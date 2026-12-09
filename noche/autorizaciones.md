@@ -437,3 +437,19 @@ Sin autorizaciones nuevas. VisaGlobo ya solo enseña noticias de visados de verd
 Sin autorizaciones nuevas. RealTribu ya enseña hola@realtribu.com en vez de tu Gmail personal; Nexus Terminal ya une bien sus guías en inglés y español para Google. El resumen de la mañana del turno de las 18:45 sigue valiendo tal cual.
 
 - 09/12 · DPF: crear su propia lista y formularios de Brevo (no usar las listas 7 y 8 de DAZMOND); sin eso no se captan correos. Opcional: Firebase propio de DPF para contar vistas por producto.
+
+## Turno de las 20:15 del 09/12 (SingVoz y Promozia, publicados)
+SingVoz ya no promete el código PRO «en 15 minutos» (GitHub solo lo envía cada pocas horas): ahora dice «normalmente en unas horas, 24 h como mucho». Promozia ya no dice «cada 3 horas», sino «cada día», que es lo que se cumple. Una autorización nueva:
+
+96. **SingVoz · que el código PRO llegue en minutos de verdad** · GitHub retrasa la tarea que manda el código tras pagar (en 3 días corrió 8 veces, no cada 15 minutos), así que el primer cliente esperaría horas · por qué ayuda a vender: quien paga y recibe su PRO al momento no pide el reembolso y vuelve a recomendarlo · qué haces tú: crea en GitHub (Settings → Developer settings → Fine-grained tokens) un token solo para Talento-Vocal con permiso «Actions: read and write», y di «sí al aviso rápido de SingVoz»; con él, un servicio gratis de Cloudflare (ya tienes cuenta) lanzará el envío cada 15 minutos de verdad. Cuando funcione, la web volverá a decir «en minutos».
+
+### Resumen para la mañana (turno 09/12 20:15) — por orden de ventas
+1. **Promozia · altas de afiliados** (punto 9): sin etiqueta de Amazon Associates, sus miles de visitas no dejan ni un dólar.
+2. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos».
+3. **LotoPulse**: di «fusiona las PR 13 y 15 de LotoPulse» (puntos 93 y 95).
+4. **SingVoz · código PRO en minutos** (punto 96, nuevo).
+5. **Precios iguales en web y pago**: puntos 91, 5 y 89.
+6. **Seguridad urgente**: PR #3 de Aurora Alma (punto 14).
+7. **Una frase para lo ya probado**: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
+8. **Acceso del turno automático** a ivanjalda/CEO-Community16 y a dazmond-store (puntos 35, 36, 38 y 39).
+9. **Fiscal**: confirmar con el gestor el formulario IRS 5472 + 1120 de 2025.
