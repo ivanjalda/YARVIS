@@ -392,3 +392,5 @@ Sin autorizaciones nuevas. RealTribu ya tiene sus páginas legales propias (real
 6. **Acceso del turno automático** a ivanjalda/CEO-Community16 y a dazmond-store (puntos 35, 36, 38 y 39), y token REGISTRO_TOKEN en las 5 direcciones.
 7. **Fiscal**: confirmar con el gestor el formulario IRS 5472 + 1120 de 2025.
 
+
+- 09/12 · Equity Intrinsic: dar los enlaces reales de sus canales de Telegram (ES y EN, https://t.me/...) para ponerlos en su configuración. Confirmar si se quiere community16jalda@gmail.com como contacto legal en DAZMOND, DPF y Equity (ahora usan el correo de cada marca).
