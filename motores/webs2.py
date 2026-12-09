@@ -174,4 +174,19 @@ def correr(nombre, comprobar, ctx, contar=None, suma=False):
     detalle = f"{revisadas} webs revisadas, {metrica} " + ("fallos" if suma else "con fallos")
     if no_cargadas:
         detalle += f"; sin cargar: {len(no_cargadas)}"
+    detalle += resumen_problemas(problemas)
     return {"ok": True, "metrica": metrica, "detalle": detalle, "avisos": avisos}
+
+
+def resumen_problemas(problemas, maximo=380):
+    """' · dominio: codigo, codigo; dominio: codigo' para que el estado diga qué web falla y en qué."""
+    if not problemas:
+        return ""
+    por = {}
+    for k in sorted(problemas):
+        d, cod = k.split("|", 1)
+        por.setdefault(d, []).append(cod)
+    txt = "; ".join(f"{d}: {', '.join(c)}" for d, c in por.items())
+    if len(txt) > maximo:
+        txt = txt[:maximo - 1] + "…"
+    return " · " + txt

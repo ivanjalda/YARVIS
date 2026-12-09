@@ -15,6 +15,21 @@ CLAVES = {
 }
 EN_SCRIPT = re.compile(r"""["']([\w./-]*(?:aviso-legal|legal|privacidad|privacy|terms|terminos)[\w./-]*)["']""", re.I)
 ETIQ = {"legal": "aviso legal", "privacidad": "privacidad"}
+# Rutas habituales: muchas webs abren lo legal con un botón o con #, sin enlace normal en la portada.
+RUTAS = {
+    "legal": ("aviso-legal.html", "legal.html", "terminos.html", "terms.html", "en/legal.html", "en/terms.html"),
+    "privacidad": ("privacidad.html", "privacy.html", "politica-privacidad.html", "en/privacy.html", "en/privacidad.html"),
+}
+EN_PORTADA = {
+    "legal": re.compile(r"(?i)aviso[\s_-]*legal|legal[\s_-]*notice|t[eé]rminos|terms of (?:use|service)|condiciones de uso"),
+    "privacidad": re.compile(r"(?i)pol[ií]tica de privacidad|privacy policy|privacidad"),
+}
+
+
+def en_la_propia_portada(html, tipo):
+    """Lo legal está dentro de la portada (ventana que abre un botón): el texto existe y nombra a Community16."""
+    t = webs2.quitar_etiquetas(html)
+    return bool(EN_PORTADA[tipo].search(t)) and "community16" in t.lower()
 
 
 def candidatos(html, base, tipo):
@@ -67,6 +82,14 @@ def revisar(n):
     p = {}
     for tipo in ("legal", "privacidad"):
         cand = candidatos(r["texto"], base, tipo) or candidatos_de_scripts(r["texto"], base, n["dominio"], tipo)
+        if not cand and en_la_propia_portada(r["texto"], tipo):
+            continue
+        if not cand:
+            for ruta in RUTAS[tipo]:
+                u = base.rstrip("/") + "/" + ruta
+                if webs.cargada(webs.fetch(u)):
+                    cand = [u]
+                    break
         if not cand:
             p[tipo + "_enlace"] = f"La portada no enlaza la página de {ETIQ[tipo]}."
             continue
