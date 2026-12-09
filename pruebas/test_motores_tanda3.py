@@ -430,6 +430,25 @@ class Repos(Base):
         self.red.caida = True
         self.assertFalse(m.run({"seco": False, "repo": repo})["ok"])
 
+    def test_respaldo_ias_con_motivos(self):
+        m = motor("respaldo_ias")
+        repo = "ivanjalda/YARVIS"
+        runs = {"workflow_runs": [{"status": "completed", "conclusion": "success", "updated_at": (AHORA - dt.timedelta(minutes=30)).strftime("%Y-%m-%dT%H:%M:%SZ")}]}
+        self.red.paginas[API + "YARVIS/actions/workflows/respaldo.yml/runs?per_page=5"] = (200, runs)
+        self.red.paginas[API + "YARVIS/contents/noche/propuestas"] = (200, [{"name": "2026-12-09", "type": "dir"}])
+        self.red.paginas[API + "YARVIS/contents/noche/propuestas/2026-12-09"] = (200, [{"name": "0306-x-revision.md"}])
+        raw = RAW + repo + "/main/noche/propuestas/2026-12-09/0306-x-revision.md"
+        self.red.paginas[raw] = (200, "- Hecha por: IA de respaldo **Cloudflare Workers AI/@cf/meta/llama** (no es Claude)\n"
+                                      "- Antes no respondieron: OpenRouter/deepseek:free: 429; Gemini/gemini-flash-latest: 401\n")
+        r = m.run({"seco": False, "repo": repo})
+        self.assertEqual(r["metrica"], 2, r)
+        self.assertIn("Gemini (llave no válida)", r["detalle"])
+        self.assertIn("OpenRouter (cupo gratis agotado)", r["detalle"])
+        self.red.paginas[raw] = (200, "- Hecha por: IA de respaldo **Cloudflare Workers AI/@cf/x** (no es Claude)\n- Antes no respondieron: ninguna\n")
+        r2 = m.run({"seco": False, "repo": repo})
+        self.assertEqual(r2["metrica"], 0, r2)
+        self.assertTrue(any("arreglado" in a.lower() for a in r2["avisos"]))
+
     def test_autorizaciones_antiguas(self):
         m = motor("autorizaciones_antiguas")
         _raiz = comun.RAIZ

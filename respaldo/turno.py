@@ -139,6 +139,7 @@ def trabajar(tarea, negocio, salida, seco=False, ahora_utc=None):
     if respuesta:
         cuerpo = (f"# Propuesta · {negocio['nombre']} · {tarea}\n\n"
                   f"- Hecha por: IA de respaldo **{quien}** (no es Claude) · {local.strftime('%d/%m/%Y %H:%M')} (Madrid)\n"
+                  f"- Antes no respondieron: {'; '.join(getattr(enrutador, 'ULTIMOS_FALLOS', None) or []) or 'ninguna'}\n"
                   f"- Estado: **SIN REVISAR** — Claude la revisa, corrige y decide en el siguiente turno. No publicar tal cual.\n"
                   f"- Repositorio del negocio: {negocio['repo']}\n\n"
                   f"## Datos medidos de la web (reales)\n| Dato | Valor |\n|---|---|\n{tabla}\n\n"
