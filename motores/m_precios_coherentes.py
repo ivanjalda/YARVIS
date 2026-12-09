@@ -68,6 +68,8 @@ def analizar(n, html):
         return {}
     prob = {}
     for v, txt in sorted(en_portada.items()):
+        if v == 0:  # «$0» / «0 €» es el plan gratis: no es un precio que comparar
+            continue
         if v not in en_precios and len(prob) < 3:
             prob[f"precio_{int(round(v * 100))}"] = (f"La portada muestra {txt} junto a un plan o suscripción y esa cantidad "
                                                      f"no aparece en su página de precios ({destinos[0].split(n['dominio'], 1)[-1] or '/'}). Solo informo, no toco precios.")

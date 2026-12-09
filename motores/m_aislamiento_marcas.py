@@ -137,5 +137,13 @@ def run(ctx):
     detalle = f"{paginas} páginas revisadas, {len(problemas)} con mezcla de marcas"
     if no_cargadas:
         detalle += f"; portada sin cargar: {len(no_cargadas)}"
+    if problemas:
+        lista = []
+        for k in sorted(problemas):
+            dom, url, marcas = k.split("|", 2)
+            ruta = url.split(dom, 1)[-1] or "/"
+            lista.append(f"{dom}{ruta} ({marcas})")
+        txt = "; ".join(lista)
+        detalle += " · " + (txt if len(txt) <= 380 else txt[:379] + "…")
     return {"ok": len(no_cargadas) < len(negocios), "metrica": len(problemas), "detalle": detalle,
             "avisos": webs.avisos_por_web(nuevas, problemas, nombres)}

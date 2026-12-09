@@ -57,10 +57,15 @@ def scripts(html):
     return src, linea
 
 
+PLANTILLA = re.compile(r"\$\{|\{\{|<%|['\"]\s*\+|\+\s*['\"]")
+
+
 def absoluta(base, href):
     """URL completa http(s) sin fragmento, o None si no sirve (mailto, javascript, data, #...)."""
     h = (href or "").strip()
     if not h or h.startswith("#") or re.match(r"(?i)^(mailto|tel|javascript|data|sms|blob):", h):
+        return None
+    if PLANTILLA.search(h):  # trozo de código sin rellenar (${x}, {{x}}, ' + x + '): no es una dirección real
         return None
     try:
         u = urllib.parse.urljoin(base, h)
