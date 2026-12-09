@@ -1,6 +1,6 @@
 {
  "cada_horas": 1,
- "detalle": "7 workflows en fallo de 141 revisados en 19 repos",
+ "detalle": "4 workflows en fallo de 140 revisados en 19 repos",
  "funcion": "Mira la última ejecución de cada workflow de cada repo y avisa de fallos nuevos y de los que se arreglan",
  "historial": [
   {
@@ -47,12 +47,17 @@
    "metrica": 7,
    "ok": true,
    "t": "2026-12-09T07:02:57Z"
+  },
+  {
+   "metrica": 4,
+   "ok": true,
+   "t": "2026-12-09T12:19:41Z"
   }
  ],
- "metrica": 7,
+ "metrica": 4,
  "metrica_que_mide": "workflows en fallo",
  "nombre": "salud_workflows",
  "ok": true,
- "segundos": 27.5,
- "ultima": "2026-12-09T07:02:57Z"
+ "segundos": 24.7,
+ "ultima": "2026-12-09T12:19:41Z"
 }

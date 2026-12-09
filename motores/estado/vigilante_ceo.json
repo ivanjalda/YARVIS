@@ -7,12 +7,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T07:05:59Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T12:19:41Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "problemas del vigilante del CEO",
  "nombre": "vigilante_ceo",
  "ok": true,
- "segundos": 0.9,
- "ultima": "2026-12-09T07:05:59Z"
+ "segundos": 0.6,
+ "ultima": "2026-12-09T12:19:41Z"
 }

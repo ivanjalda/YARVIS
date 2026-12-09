@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T01:45:35Z",
+ "actualizado": "2026-12-09T12:19:16Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -7,7 +7,21 @@
    "negocio": "",
    "ruta": "noche/propuestas/2026-12-07/0515-lotopulse-revision.md",
    "tarea": ""
+  },
+  {
+   "fecha": "2026-12-09",
+   "ia": "Cloudflare Workers AI/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "negocio": "SportEVLab",
+   "ruta": "noche/propuestas/2026-12-09/0306-sportevlab-revision.md",
+   "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-09",
+   "ia": "Groq/openai/gpt-oss-120b",
+   "negocio": "Study Analytic",
+   "ruta": "noche/propuestas/2026-12-09/0852-study-analytic-publicaciones.md",
+   "tarea": "publicaciones"
   }
  ],
- "total": 1
+ "total": 3
 }
