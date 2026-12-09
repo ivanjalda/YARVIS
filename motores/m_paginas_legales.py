@@ -1,0 +1,90 @@
+"""Revisa que cada portada enlace el aviso legal y la privacidad."""
+import re
+
+from motores import webs, webs2
+
+NOMBRE = "paginas_legales"
+FUNCION = "Comprueba que la portada enlaza aviso legal y privacidad, que responden y que mencionan Community16 LLC"
+METRICA = "webs con problemas en sus páginas legales"
+CADA_HORAS = 24
+
+FUERTE = re.compile(r"(?i)aviso[\s_-]*legal|legal[\s_-]*(notice|disclaimer)|\bterms\b|terminos|términos|condiciones")
+CLAVES = {
+    "legal": re.compile(r"(?i)aviso[\s_-]*legal|legal[\s_-]*(notice|disclaimer)|\bterms\b|terminos|términos|condiciones|\blegal\b"),
+    "privacidad": re.compile(r"(?i)privacidad|privacy"),
+}
+EN_SCRIPT = re.compile(r"""["']([\w./-]*(?:aviso-legal|legal|privacidad|privacy|terms|terminos)[\w./-]*)["']""", re.I)
+ETIQ = {"legal": "aviso legal", "privacidad": "privacidad"}
+
+
+def candidatos(html, base, tipo):
+    """Direcciones de la portada que parecen la página legal o de privacidad.
+    Las rutas con # (webs de una sola página) se dan por buenas: devuelven la propia portada."""
+    vistos, sal = set(), []
+    for href, texto, _ in webs2.enlaces(html):
+        junto = href + " " + texto
+        if not CLAVES[tipo].search(junto):
+            continue
+        if tipo == "legal" and not FUERTE.search(junto) and CLAVES["privacidad"].search(junto):
+            continue
+        u = webs2.absoluta(base, href) or (base if href.startswith(("#/", "#!")) else None)
+        if u and u.split("?")[0] not in vistos:
+            vistos.add(u.split("?")[0])
+            sal.append(u)
+    return sal
+
+
+def candidatos_de_scripts(html, base, dominio, tipo):
+    """Webs que pintan el pie con JavaScript: busca las rutas en sus scripts propios."""
+    src, linea = webs2.scripts(html)
+    textos = list(linea)
+    for s in src[:8]:
+        u = webs2.absoluta(base, s)
+        if u and webs2.del_sitio(u, dominio):
+            t = webs.fetch(u)
+            if webs.cargada(t):
+                textos.append(t["texto"])
+    vistos, sal = set(), []
+    for t in textos:
+        for m in EN_SCRIPT.finditer(t):
+            ruta = m.group(1)
+            if not ruta.endswith((".html", ".htm", "/")) or not CLAVES[tipo].search(ruta):
+                continue
+            if tipo == "legal" and not FUERTE.search(ruta) and CLAVES["privacidad"].search(ruta):
+                continue
+            u = webs2.absoluta(base, ruta)
+            if u and u not in vistos and u != base:
+                vistos.add(u)
+                sal.append(u)
+    return sal
+
+
+def revisar(n):
+    base = webs.portada(n)
+    r = webs.fetch(base)
+    if not webs.cargada(r):
+        return {"cargo": False}
+    p = {}
+    for tipo in ("legal", "privacidad"):
+        cand = candidatos(r["texto"], base, tipo) or candidatos_de_scripts(r["texto"], base, n["dominio"], tipo)
+        if not cand:
+            p[tipo + "_enlace"] = f"La portada no enlaza la página de {ETIQ[tipo]}."
+            continue
+        responde, nombra, ultimo = False, False, 0
+        for u in cand[:3]:
+            pg = webs.fetch(u)
+            ultimo = pg["codigo"]
+            if webs.cargada(pg):
+                responde = True
+                if u.rstrip("/") == base.rstrip("/") or "community16" in webs2.quitar_etiquetas(pg["texto"]).lower():
+                    nombra = True
+                    break
+        if not responde:
+            p[tipo + "_pagina"] = f"La página de {ETIQ[tipo]} no responde (error {ultimo})."
+        elif not nombra:
+            p[tipo + "_nombre"] = f"La página de {ETIQ[tipo]} no menciona a Community16 LLC."
+    return {"cargo": True, "problemas": p}
+
+
+def run(ctx):
+    return webs2.correr(NOMBRE, revisar, ctx)
