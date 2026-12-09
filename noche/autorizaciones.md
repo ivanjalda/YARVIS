@@ -379,3 +379,16 @@ Sin autorizaciones nuevas. NichoPro ya enseña en su portada «De la idea a abri
 
 - 09/12 · IMPORTANTE fiscal: confirmar con el gestor si se presentó el formulario IRS 5472 + 1120 pro forma de 2025 de Community16 LLC (vencía el 15/04/2026; la multa por no presentarlo puede ser alta). Anotar en C16-Operaciones-Finanzas/datos/fiscal.json.
 - 09/12 · Minutos gratis de GitHub Actions para repos privados (2.000/mes): CEO + agente-tiendas ya gastan ~1.843; las 5 direcciones y ORION suman ~150-300 más. Decidir: bajar la frecuencia del CEO/agente-tiendas (recomendado) o hacer públicos los repos sin datos sensibles.
+
+## Turno de las 16:15 del 09/12 (RealTribu y Equity Intrinsic, publicados)
+Sin autorizaciones nuevas. RealTribu ya tiene sus páginas legales propias (realtribu.com/legal/ y /en/legal/), y en Equity Intrinsic el botón de Telegram de los clientes Premium ya no lleva a una página rota. Los «59 enlaces rotos» de SportEVLab eran un falso aviso del comprobador del CEO.
+
+### Resumen para la mañana (turno 09/12 16:15) — por orden de ventas
+1. **LotoPulse, portada rota**: di «fusiona la PR 13 de LotoPulse» (punto 93). Hoy la web no enseña ningún resultado.
+2. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos».
+3. **Precios iguales en web y pago**: puntos 91, 5 y 89.
+4. **Seguridad urgente**: PR #3 de Aurora Alma (punto 14).
+5. **Una frase para lo ya probado**: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
+6. **Acceso del turno automático** a ivanjalda/CEO-Community16 y a dazmond-store (puntos 35, 36, 38 y 39), y token REGISTRO_TOKEN en las 5 direcciones.
+7. **Fiscal**: confirmar con el gestor el formulario IRS 5472 + 1120 de 2025.
+
