@@ -304,6 +304,14 @@ class Tecnicos(Base):
         self.red.caida = True
         self.assertFalse(m.run({"seco": False})["ok"])
 
+    def test_cabeceras_github_pages_un_solo_aviso(self):
+        m = motor("cabeceras_seguridad")
+        self.red.cabeceras["https://web.com/"] = (200, {"server": "GitHub.com"})
+        r = m.run({"seco": False})
+        self.assertEqual(r["metrica"], 1)
+        self.assertEqual(len(r["avisos"]), 1)
+        self.assertIn("Cloudflare", r["avisos"][0])
+
     def test_404(self):
         m = motor("404_personalizada")
         url = f"https://web.com/{m.RUTA}"
