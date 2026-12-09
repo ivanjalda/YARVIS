@@ -432,6 +432,9 @@ class Repos(Base):
 
     def test_autorizaciones_antiguas(self):
         m = motor("autorizaciones_antiguas")
+        _raiz = comun.RAIZ
+        comun.RAIZ = tempfile.mkdtemp()  # sin noche/autorizaciones.md en disco: se lee la copia simulada
+        self.addCleanup(setattr, comun, "RAIZ", _raiz)
         url = RAW + "ivanjalda/YARVIS/main/noche/autorizaciones.md"
         self.red.paginas[url] = (200, "# Autorizaciones\n\n1. **Abrir cuenta X** · negocio A\n2. **Revisar Y** (2026-11-01)\n\n## Hecho\n- 3. Algo\n")
         r = m.run({"seco": False})
@@ -452,6 +455,9 @@ class Repos(Base):
 
     def test_autorizaciones_antiguas_seco(self):
         m = motor("autorizaciones_antiguas")
+        _raiz = comun.RAIZ
+        comun.RAIZ = tempfile.mkdtemp()  # sin noche/autorizaciones.md en disco: se lee la copia simulada
+        self.addCleanup(setattr, comun, "RAIZ", _raiz)
         self.red.paginas[RAW + "ivanjalda/YARVIS/main/noche/autorizaciones.md"] = (200, "1. **Algo** (2026-11-01)\n")
         r = m.run({"seco": True})
         self.assertTrue(r["avisos"])
