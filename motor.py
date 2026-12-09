@@ -37,7 +37,11 @@ try:
 except Exception:
     ZONA = timezone(timedelta(hours=1))
 
-GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+# Hasta tres llaves de Gemini: si una se agota (429) o falla (401/403), se pasa a la siguiente solas.
+GEMINI_KEYS = [k for k in (os.environ.get(n, "").strip()
+                           for n in ("GEMINI_API_KEY", "GEMINI_API_KEY_2", "GEMINI_API_KEY_3")) if k]
+GEMINI_KEY = GEMINI_KEYS[0] if GEMINI_KEYS else ""
+_GK = [0]  # posición de la llave que está funcionando
 TG_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
 GH_TOKEN = os.environ.get("GH_TOKEN", "").strip()
@@ -83,6 +87,22 @@ def http(metodo, url, datos=None, cabeceras=None, espera=120, formulario=False):
             return e.code, {"error": txt[:500]}
     except Exception as e:
         return 0, {"error": str(e)[:300]}
+
+
+def gemini_post(url, datos, espera=240):
+    """POST a Gemini rotando entre GEMINI_API_KEY, _2 y _3. Devuelve (estado, datos) de la última probada.
+    Una llave agotada (429) o rechazada (401/403, o 400 «API key») pasa a la siguiente; la que funciona se recuerda."""
+    n = len(GEMINI_KEYS) or 1
+    s, d = 0, {}
+    for i in range(n):
+        pos = (_GK[0] + i) % n
+        llave = GEMINI_KEYS[pos] if GEMINI_KEYS else ""
+        s, d = http("POST", url, datos, {"x-goog-api-key": llave}, espera=espera)
+        if s in (401, 403, 429) or (s == 400 and "API key" in str(d)):
+            continue
+        _GK[0] = pos
+        return s, d
+    return s, d
 
 
 # ---------------------------------------------------------------- GitHub
@@ -352,7 +372,7 @@ _BUSCADO = False
 
 def buscar_modelo():
     s, d = http("GET", "https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
-                None, {"x-goog-api-key": GEMINI_KEY})
+                None, {"x-goog-api-key": (GEMINI_KEYS[_GK[0] % len(GEMINI_KEYS)] if GEMINI_KEYS else "")})
     if s != 200:
         return None
     malos = ("lite", "image", "tts", "audio", "live", "embedding", "exp", "robotics")
@@ -438,7 +458,7 @@ def gemini(texto, solo_json=False, rondas=3, extra=None, herramientas=None):
                 datos["generationConfig"]["responseMimeType"] = "application/json"
             if herramientas:
                 datos["tools"] = herramientas
-            s, d = http("POST", url, datos, {"x-goog-api-key": GEMINI_KEY}, espera=240)
+            s, d = gemini_post(url, datos, espera=240)
             if s == 200:
                 try:
                     partes = d["candidates"][0]["content"]["parts"]
@@ -509,7 +529,7 @@ def hablar(texto):
         datos = {"contents": [{"parts": [{"text": "Lee en español de España, con voz cálida y segura: " + limpio}]}],
                  "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
                      "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": "Charon"}}}}}
-        s, d = http("POST", url, datos, {"x-goog-api-key": GEMINI_KEY}, espera=180)
+        s, d = gemini_post(url, datos, espera=180)
         if s != 200:
             continue
         try:

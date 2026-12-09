@@ -84,5 +84,33 @@ def falso_tr(p, m):
 r, q = enrutador.preguntar("hola", falso=falso_tr, tarea="traduccion")
 ok(vistos[0] == "Mistral" and q.startswith("Gemini"), "si la preferida se agota, salta a la siguiente")
 
+# Rotación de llaves de Gemini: si la 1 y la 2 se agotan, responde la 3 (sin saltar de servicio)
+for k in ("GROQ_API_KEY", "CLOUDFLARE_AI_TOKEN", "OPENROUTER_API_KEY", "MISTRAL_API_KEY"):
+    os.environ.pop(k, None)
+os.environ.update(GEMINI_API_KEY="k1", GEMINI_API_KEY_2="k2", GEMINI_API_KEY_3="k3")
+usadas = []
+def post_falso(url, datos, llave):
+    usadas.append(llave)
+    return (200, {"choices": [{"message": {"content": "ok"}}]}) if llave == "k3" else (429, "agotado")
+_orig_post = enrutador._post
+enrutador._post = post_falso
+r, q = enrutador.preguntar("hola")
+enrutador._post = _orig_post
+orden_usado = [x for i, x in enumerate(usadas) if x not in usadas[:i]]
+ok(r == "ok" and q.startswith("Gemini") and orden_usado == ["k1", "k2", "k3"], "rota GEMINI_API_KEY, _2 y _3 en orden")
+ok(enrutador.claves("GEMINI_API_KEY") == ["k1", "k2", "k3"] and enrutador.claves("GROQ_API_KEY") == [], "claves() lista solo las guardadas")
+for k in ("GEMINI_API_KEY", "GEMINI_API_KEY_2", "GEMINI_API_KEY_3"):
+    os.environ.pop(k, None)
+
+# Turnos perdidos: con una propuesta de hace 5 h se hacen 3 turnos; con una de hace 10 min, 1
+with tempfile.TemporaryDirectory() as tmp:
+    ahora = datetime(2026, 12, 9, 12, 0, tzinfo=timezone.utc)  # 13:00 Madrid
+    os.makedirs(os.path.join(tmp, "2026-12-09"))
+    ok(turno.turnos_perdidos(tmp, ahora) == 1, "sin propuestas recientes no inventa turnos")
+    open(os.path.join(tmp, "2026-12-09", "0800-x-revision.md"), "w").write("x")
+    ok(turno.turnos_perdidos(tmp, ahora) == 3, "5 h sin propuesta: recupera 2 turnos más (3 en total)")
+    open(os.path.join(tmp, "2026-12-09", "1250-y-publicaciones.md"), "w").write("y")
+    ok(turno.turnos_perdidos(tmp, ahora) == 1, "propuesta reciente: solo el turno de ahora")
+
 print("\nFALLOS:", fallos)
 sys.exit(1 if fallos else 0)

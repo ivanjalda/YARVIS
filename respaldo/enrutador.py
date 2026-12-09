@@ -3,7 +3,8 @@
 """
 Enrutador propio de IA gratis para el turno de respaldo (no depende de Claude).
 Prueba en orden: Gemini -> Cloudflare Workers AI -> Groq -> OpenRouter (modelos gratis) -> Mistral.
-Si una falla, se agota o no tiene llave, salta a la siguiente. Una sola cuenta por servicio.
+Si una falla, se agota o no tiene llave, salta a la siguiente. Gemini admite hasta tres llaves
+(GEMINI_API_KEY, GEMINI_API_KEY_2, GEMINI_API_KEY_3): si una se agota o falla, prueba la siguiente antes de saltar de servicio.
 Todas se llaman con el formato compatible con OpenAI (chat/completions).
 """
 import json
@@ -22,7 +23,7 @@ def _proveedores():
          f"https://api.cloudflare.com/client/v4/accounts/{cf_cuenta}/ai/v1/chat/completions" if cf_cuenta else "",
          ["@cf/meta/llama-3.3-70b-instruct-fp8-fast", "@cf/meta/llama-3.1-8b-instruct"]),
         ("Groq", "GROQ_API_KEY", "https://api.groq.com/openai/v1/chat/completions",
-         ["llama-3.3-70b-versatile", "llama-3.1-8b-instant"]),
+         ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "llama-3.3-70b-versatile", "llama-3.1-8b-instant"]),
         ("OpenRouter", "OPENROUTER_API_KEY", "https://openrouter.ai/api/v1/chat/completions",
          ["deepseek/deepseek-chat-v3-0324:free", "qwen/qwen3-235b-a22b:free",
           "meta-llama/llama-3.3-70b-instruct:free"]),
@@ -42,6 +43,20 @@ PREFERIDA = {
 }
 # Qué tipo es cada tarea del turno de respaldo.
 TIPO_DE_TAREA = {"revision": "calculo", "publicaciones": "rapidez"}
+
+
+# Llaves extra por servicio (solo Gemini tiene varias). Se prueban en este orden.
+CLAVES_EXTRA = {"GEMINI_API_KEY": ("GEMINI_API_KEY_2", "GEMINI_API_KEY_3")}
+
+
+def claves(clave):
+    """Llaves guardadas de un servicio, sin repetir y sin vacías: la principal y sus extras."""
+    out = []
+    for n in (clave,) + CLAVES_EXTRA.get(clave, ()):
+        v = os.environ.get(n, "").strip()
+        if v and v not in out:
+            out.append(v)
+    return out
 
 
 def orden(tarea=None):
@@ -117,7 +132,7 @@ def descubrir(nombre, url, llave, ya, falso_modelos=None):
 
 def disponibles():
     """Nombres de las IA que tienen llave guardada (sin mostrar la llave)."""
-    return [n for n, k, url, _ in _proveedores() if os.environ.get(k, "").strip() and url]
+    return [n for n, k, url, _ in _proveedores() if claves(k) and url]
 
 
 # Qué IA se probaron sin éxito en la última llamada (proveedor/modelo: código). Sin llaves.
@@ -134,35 +149,45 @@ def preguntar(texto, sistema="", maximo=2500, falso=None, falso_modelos=None, ta
     fallos = ULTIMOS_FALLOS
     fallos.clear()
     for nombre, clave, url, modelos in orden(tarea):
-        llave = os.environ.get(clave, "").strip()
-        if not llave or not url:
+        lista_llaves = claves(clave)
+        if not lista_llaves or not url:
             fallos.append(f"{nombre}: sin llave")
             continue
-        cola, probados, descubiertos, llave_mala = list(modelos), [], False, False
-        while cola:
-            modelo = cola.pop(0)
-            probados.append(modelo)
-            datos = {"model": modelo, "messages": mensajes, "temperature": 0.6, "max_tokens": maximo}
-            s, d = falso(nombre, modelo) if falso else _post(url, datos, llave)
-            if s == 200:
-                try:
-                    r = (d["choices"][0]["message"]["content"] or "").strip()
-                except Exception:
-                    r = ""
-                if r:
-                    return r, f"{nombre}/{modelo}"
-                fallos.append(f"{nombre}/{modelo}: respuesta vacía")
-                continue
-            motivo = f" ({str(d)[:60]})" if s == 0 and d else ""
-            fallos.append(f"{nombre}/{modelo}: {s}{motivo}")
-            if s in (401, 403):
-                llave_mala = True
-                break  # llave mala: no probar más modelos de este servicio
-            # 404/400 (modelo retirado) -> siguiente modelo; 429/5xx/0 -> siguiente modelo y luego servicio
-            if s in (400, 404) and not cola and not descubiertos and not llave_mala:
-                descubiertos = True
-                nuevos = descubrir(nombre, url, llave, probados, falso_modelos)
-                if nuevos:
-                    fallos.append(f"{nombre}: modelos de hoy {', '.join(nuevos)}")
-                cola.extend(nuevos)
+        for num_llave, llave in enumerate(lista_llaves, 1):
+            r = _probar(nombre, url, modelos, llave, mensajes, maximo, falso, falso_modelos, fallos,
+                        f" (llave {num_llave})" if len(lista_llaves) > 1 else "")
+            if r:
+                return r
     return None, "; ".join(fallos)
+
+
+def _probar(nombre, url, modelos, llave, mensajes, maximo, falso, falso_modelos, fallos, etiqueta=""):
+    """Prueba los modelos de un servicio con UNA llave. Devuelve (respuesta, 'servicio/modelo') o None."""
+    cola, probados, descubiertos, llave_mala = list(modelos), [], False, False
+    while cola:
+        modelo = cola.pop(0)
+        probados.append(modelo)
+        datos = {"model": modelo, "messages": mensajes, "temperature": 0.6, "max_tokens": maximo}
+        s, d = falso(nombre, modelo) if falso else _post(url, datos, llave)
+        if s == 200:
+            try:
+                r = (d["choices"][0]["message"]["content"] or "").strip()
+            except Exception:
+                r = ""
+            if r:
+                return r, f"{nombre}/{modelo}"
+            fallos.append(f"{nombre}/{modelo}{etiqueta}: respuesta vacía")
+            continue
+        motivo = f" ({str(d)[:60]})" if s == 0 and d else ""
+        fallos.append(f"{nombre}/{modelo}{etiqueta}: {s}{motivo}")
+        if s in (401, 403):
+            llave_mala = True
+            break  # llave mala: no probar más modelos con esta llave
+        # 404/400 (modelo retirado) -> siguiente modelo; 429/5xx/0 -> siguiente modelo y luego llave/servicio
+        if s in (400, 404) and not cola and not descubiertos and not llave_mala:
+            descubiertos = True
+            nuevos = descubrir(nombre, url, llave, probados, falso_modelos)
+            if nuevos:
+                fallos.append(f"{nombre}: modelos de hoy {', '.join(nuevos)}")
+            cola.extend(nuevos)
+    return None

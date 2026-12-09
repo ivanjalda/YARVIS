@@ -163,14 +163,41 @@ def main():
     a = ap.parse_args()
     with open(os.path.join(AQUI, "negocios.json"), encoding="utf-8") as f:
         negocios = json.load(f)["negocios"]
-    tarea, negocio = elegir(datetime.now(timezone.utc), negocios)
+    ahora = datetime.now(timezone.utc)
+    tarea, negocio = elegir(ahora, negocios)
     if a.tarea:
         tarea = a.tarea
     if a.negocio:
         negocio = next(n for n in negocios if n["nombre"].lower() == a.negocio.lower())
     print("IA con llave:", ", ".join(enrutador.disponibles()) or "ninguna")
+    n_turnos = turnos_perdidos(a.salida, ahora)  # se mide ANTES de escribir la propuesta de ahora
     trabajar(tarea, negocio, a.salida, seco=a.seco)
+    # GitHub se salta muchos horarios: si hace horas que no hay propuesta, recupera los turnos perdidos (máx. 3 por vuelta).
+    if not (a.tarea or a.negocio or a.seco):
+        for k in range(1, n_turnos):
+            t2, n2 = elegir(ahora - timedelta(hours=k), negocios)
+            trabajar(t2, n2, a.salida, ahora_utc=ahora + timedelta(minutes=k))
     return 0  # nunca rompe el workflow: si ninguna IA responde, queda anotado
+
+
+def turnos_perdidos(salida, ahora_utc, maximo=3):
+    """Cuántos turnos hacer en esta vuelta (1 = solo el de ahora): uno por cada 2 h sin propuesta, hasta `maximo`.
+    Mira la propuesta más reciente de las carpetas por día (nombre AAAA-MM-DD/HHMM-...) en hora de Madrid."""
+    ultima = None
+    try:
+        for dia in sorted(os.listdir(salida), reverse=True)[:2]:
+            for f in os.listdir(os.path.join(salida, dia)):
+                m = re.match(r"(\d{2})(\d{2})-", f)
+                if m and re.match(r"\d{4}-\d{2}-\d{2}$", dia):
+                    t = datetime.strptime(dia + f" {m.group(1)}:{m.group(2)}", "%Y-%m-%d %H:%M").replace(tzinfo=MADRID)
+                    if ultima is None or t > ultima:
+                        ultima = t
+    except OSError:
+        pass
+    if ultima is None:
+        return 1
+    horas = (ahora_utc - ultima).total_seconds() / 3600
+    return max(1, min(maximo, 1 + int(horas // 2)))
 
 
 if __name__ == "__main__":
