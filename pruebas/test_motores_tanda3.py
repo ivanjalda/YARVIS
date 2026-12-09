@@ -448,6 +448,9 @@ class Repos(Base):
         r2 = m.run({"seco": False, "repo": repo})
         self.assertEqual(r2["metrica"], 0, r2)
         self.assertTrue(any("arreglado" in a.lower() for a in r2["avisos"]))
+        self.red.paginas[raw] = (200, "- Hecha por: IA de respaldo **Groq/openai/gpt-oss-120b** (no es Claude)\n"
+                                      "- Antes no respondieron: Groq/llama-3.3-70b-versatile: 404; Groq: modelos de hoy openai/gpt-oss-120b\n")
+        self.assertEqual(m.run({"seco": False, "repo": repo})["metrica"], 0)
 
     def test_autorizaciones_antiguas(self):
         m = motor("autorizaciones_antiguas")
