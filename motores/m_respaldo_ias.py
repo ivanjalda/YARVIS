@@ -11,6 +11,10 @@ HORAS_SIN_EXITO = 4
 ORDEN = [("gemini", "Gemini"), ("cloudflare", "Cloudflare Workers AI"), ("groq", "Groq"),
          ("openrouter", "OpenRouter"), ("mistral", "Mistral")]
 HECHA_POR = re.compile(r"Hecha por:\s*IA de respaldo\s*\*\*([^*]+)\*\*")
+MOTIVO = re.compile(r" \([^)]*\)")
+ANTES = re.compile(r"Antes no respondieron:\s*([^\n]+)")
+CODIGOS = {"401": "llave no válida", "403": "llave sin permiso", "429": "cupo gratis agotado",
+           "404": "modelo retirado", "400": "modelo retirado", "0": "sin conexión"}
 
 
 def _ultima_propuesta(repo):
@@ -57,12 +61,26 @@ def run(ctx):
             quien = m.group(1).strip()
             idx = next((i for i, (k, _) in enumerate(ORDEN) if k in quien.lower()), None)
             partes.append("respondió " + quien.split("/")[0].strip())
-            if idx:
-                fallaron = ORDEN[:idx]
-            for k, n in fallaron:
-                problemas[f"respaldo|{k}"] = f"{n} no respondió en el último turno (revisa su llave o el modelo)."
+            antes = ANTES.search(texto)
+            if antes:  # el turno apunta qué IA probó antes y con qué código: es lo exacto
+                fallaron, motivos = [], {}
+                for trozo in antes.group(1).split(";"):
+                    k = next((k for k, _ in ORDEN if k in trozo.lower()), None)
+                    cod = re.search(r":\s*(\d{1,3})\b", trozo)
+                    if k and (k, dict(ORDEN)[k]) not in fallaron:
+                        fallaron.append((k, dict(ORDEN)[k]))
+                    if k and cod and k not in motivos:
+                        motivos[k] = CODIGOS.get(cod.group(1), "error " + cod.group(1))
+                for k, n in fallaron:
+                    porque = f" ({motivos[k]})" if k in motivos else ""
+                    problemas[f"respaldo|{k}"] = f"{n} no respondió en el último turno{porque}."
+            else:
+                if idx:
+                    fallaron = ORDEN[:idx]
+                for k, n in fallaron:
+                    problemas[f"respaldo|{k}"] = f"{n} no respondió en el último turno (revisa su llave o el modelo)."
     if fallaron:
-        partes.append("no respondieron: " + ", ".join(n for _, n in fallaron))
+        partes.append("no respondieron: " + ", ".join(n + "".join(MOTIVO.findall(problemas.get(f"respaldo|{k}", ""))[:1]) for k, n in fallaron))
     nuevas, arregladas, prev = util_t3.cambios(NOMBRE, problemas, (), ctx.get("seco", False))
     avisos = []
     if nuevas:
