@@ -41,6 +41,8 @@ def analizar(n, html):
         if not webs.cargada(r):
             return {}
         texto_html = r["texto"]
+        if not re.search(r"(?i)<html[^>]*\blang\s*=\s*[\"']?en", texto_html):
+            return {}  # el HTML que llega no está en inglés (la web cambia de idioma con JavaScript): no se puede juzgar
     t = webs.Pagina(texto_html).texto_visible(con_pie=True)
     if EUR.search(t) and not USD.search(t):
         return {"euros": "En la versión en inglés los precios salen en € y no hay ninguno en $ (solo informo)."}

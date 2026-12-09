@@ -16,7 +16,7 @@ ASESORIA_LEGAL = (r"no (?:es|constituye)\s+(?:un\s+)?(?:asesoramiento|asesor[ií
 REGLAS = [
     (("sportevlab.com",), "mas18", r"\+\s?18|18\s?\+|mayores de 18|solo adultos|over 18|18 years|\+\s?21|21\s?\+",
      "Falta el aviso +18 (solo mayores de edad).", True),
-    (("sportevlab.com",), "juego", r"juego responsable|jugar con responsabilidad|responsible gambl|gamble responsibly|ludopat|gambling problem",
+    (("sportevlab.com",), "juego", r"juego responsable|ju(?:eg|g)\w*\s+con\s+responsabilidad|juega responsable|play(?:ing)? responsibly|responsible (?:gambl|gaming)|gamble responsibly|ludopat|gambling problem",
      "Falta el aviso de juego responsable.", True),
     (("equityintrinsic.com", "nexusterminalalerts.com", "valmontco.com"), "no_asesoramiento", ASESORAMIENTO_FIN,
      "Falta el aviso «no es asesoramiento financiero».", False),

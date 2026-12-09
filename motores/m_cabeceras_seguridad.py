@@ -25,5 +25,9 @@ def run(ctx):
         c, cab, _ = util_t3.cabs(webs.portada(n), "GET")
         if c != 200:
             return {"cargo": False}
-        return {"cargo": True, "problemas": {k: v + " (solo informo)" for k, v in faltan(cab).items()}}
+        f = faltan(cab)
+        if f and cab.get("server", "").lower().startswith("github"):
+            # GitHub Pages no deja poner cabeceras: un solo aviso en vez de cuatro
+            f = {"gh_pages": "Faltan cabeceras de seguridad (" + ", ".join(sorted(f)) + "); GitHub Pages no deja ponerlas, hace falta Cloudflare delante."}
+        return {"cargo": True, "problemas": {k: v + " (solo informo)" for k, v in f.items()}}
     return webs2.correr(NOMBRE, comprobar, ctx)
