@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T05:24:09Z",
+ "actualizado": "2026-12-09T06:00:42Z",
  "en_curso": {
   "12": {
    "avisado": true,
@@ -10,11 +10,6 @@
    "avisado": true,
    "desde": "2026-12-08T16:11:24Z",
    "hash": "ef1c98ac11e2"
-  },
-  "42": {
-   "avisado": false,
-   "desde": "2026-12-09T05:24:09Z",
-   "hash": "ce646d73586f"
   }
  }
 }

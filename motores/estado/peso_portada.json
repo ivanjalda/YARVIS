@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Avisa si el HTML de la portada pesa más de 500 KB (se abre lento en el móvil)",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T06:01:21Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con la portada demasiado pesada",
+ "nombre": "peso_portada",
+ "ok": true,
+ "segundos": 0.1,
+ "ultima": "2026-12-09T06:01:21Z"
+}

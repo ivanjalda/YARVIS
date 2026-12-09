@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Comprueba que la imagen que se ve al compartir la portada en redes (og:image) existe y responde",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T06:01:19Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con la imagen de compartir rota",
+ "nombre": "og_imagen",
+ "ok": true,
+ "segundos": 0.3,
+ "ultima": "2026-12-09T06:01:19Z"
+}

@@ -1,0 +1,18 @@
+{
+ "cada_horas": 6,
+ "detalle": "20 repos leídos, 0 problemas",
+ "funcion": "Avisa de las PR abiertas hace más de 24 h hechas por una IA de respaldo (respaldo, gemini, cloudflare, ia-) sin revisar",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T06:01:26Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "PR de IA de respaldo sin revisar tras 24 h",
+ "nombre": "pr_respaldo_sin_revisar",
+ "ok": true,
+ "segundos": 0.9,
+ "ultima": "2026-12-09T06:01:26Z"
+}

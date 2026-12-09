@@ -1,0 +1,18 @@
+{
+ "cada_horas": 12,
+ "detalle": "8 repos de 20 leídos, 38 problemas en Aprende-Idiomas, DAZ-Premium-Fit-Performance, EXAM-ANALITICS, LotoLab, Negocios-An-lisis-y-Predicci-n, Psicologo-NO-TE-QUITES-LA-VIDA, Quedarpara.com",
+ "funcion": "Busca ramas con cambios por delante de main que no tienen PR abierta (8 repos por pasada, rotando)",
+ "historial": [
+  {
+   "metrica": 38,
+   "ok": true,
+   "t": "2026-12-09T06:02:04Z"
+  }
+ ],
+ "metrica": 38,
+ "metrica_que_mide": "ramas con cambios y sin PR abierta",
+ "nombre": "ramas_sin_pr",
+ "ok": true,
+ "segundos": 15.4,
+ "ultima": "2026-12-09T06:02:04Z"
+}

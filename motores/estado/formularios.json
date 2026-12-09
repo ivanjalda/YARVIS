@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "16 webs revisadas, 1 fallos",
+ "detalle": "16 webs revisadas, 1 fallos · equityintrinsic.com: form:https://equityintrinsic.com/${esc(EMAIL_FORM)}",
  "funcion": "Comprueba que el destino (action o endpoint) de los formularios de la portada existe",
  "historial": [
   {
@@ -17,12 +17,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-09T05:24:27Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-09T06:01:04Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "formularios rotos",
  "nombre": "formularios",
  "ok": true,
- "segundos": 0.3,
- "ultima": "2026-12-09T05:24:27Z"
+ "segundos": 0.5,
+ "ultima": "2026-12-09T06:01:04Z"
 }

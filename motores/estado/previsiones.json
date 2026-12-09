@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "1 negocios con previsión con datos reales; 0 con previsión vacía, vieja o de prueba",
+ "detalle": "1 negocios con previsión con datos reales; 0 con previsión vacía, vieja o de prueba; sin acceso a 1 repos",
  "funcion": "Reúne las previsiones semanales de los repos (data/prediccion*.json, kit/...) y cuenta las que tienen datos reales",
  "historial": [
   {
@@ -17,12 +17,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-09T05:24:57Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-09T06:01:41Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "negocios con previsión con datos reales",
  "nombre": "previsiones",
  "ok": true,
- "segundos": 12.1,
- "ultima": "2026-12-09T05:24:57Z"
+ "segundos": 13.8,
+ "ultima": "2026-12-09T06:01:41Z"
 }

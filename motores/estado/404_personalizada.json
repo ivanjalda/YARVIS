@@ -12,12 +12,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T05:23:47Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T06:00:12Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs sin página 404 propia",
  "nombre": "404_personalizada",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-09T05:23:47Z"
+ "segundos": 0.5,
+ "ultima": "2026-12-09T06:00:12Z"
 }

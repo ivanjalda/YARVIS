@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Comprueba que la portada y su versión en inglés (/en/) dicen a Google que son la misma web en dos idiomas (hreflang es y en)",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T06:01:04Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con las marcas de idioma incompletas",
+ "nombre": "hreflang",
+ "ok": true,
+ "segundos": 0.2,
+ "ultima": "2026-12-09T06:01:04Z"
+}

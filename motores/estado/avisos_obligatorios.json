@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "16 webs revisadas, 1 con fallos",
+ "detalle": "16 webs revisadas, 1 con fallos · equityintrinsic.com: no_asesoramiento",
  "funcion": "Comprueba los avisos obligatorios: +18 y juego responsable, «no es asesoramiento financiero/legal» y teléfonos de crisis",
  "historial": [
   {
@@ -12,12 +12,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-09T05:24:02Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-09T06:00:35Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "webs a las que les falta un aviso obligatorio",
  "nombre": "avisos_obligatorios",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-09T05:24:02Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-09T06:00:35Z"
 }

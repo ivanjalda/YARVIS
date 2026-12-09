@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "16 webs revisadas, 16 con fallos",
+ "detalle": "16 webs revisadas, 16 con fallos · auroraalma.com: gh_pages; dazmond.com: gh_pages; dazperformance.com: gh_pages; dazpremiumfit.com: gh_pages; equityintrinsic.com: gh_pages; linguaturbo.com: gh_pages; lotopulse.com: gh_pages; nexusterminalalerts.com: gh_pages; nichopro.com: gh_pages; promozia.com: gh_pages; realtribu.com: gh_pages; singvoz.com: gh_pages; sportevlab.com: gh_pages; studyanalytic.com: gh_pages; va…",
  "funcion": "Mira las cabeceras de seguridad de cada portada (HSTS, X-Content-Type-Options, Referrer-Policy, marcos); solo informa",
  "historial": [
   {
@@ -12,6 +12,11 @@
    "metrica": 16,
    "ok": true,
    "t": "2026-12-09T05:24:02Z"
+  },
+  {
+   "metrica": 16,
+   "ok": true,
+   "t": "2026-12-09T06:00:35Z"
   }
  ],
  "metrica": 16,
@@ -19,5 +24,5 @@
  "nombre": "cabeceras_seguridad",
  "ok": true,
  "segundos": 0.1,
- "ultima": "2026-12-09T05:24:02Z"
+ "ultima": "2026-12-09T06:00:35Z"
 }

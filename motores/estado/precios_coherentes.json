@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "16 webs revisadas, 2 con fallos",
+ "detalle": "16 webs revisadas, 2 con fallos · dazperformance.com: precio_298; nichopro.com: precio_0",
  "funcion": "Compara los precios de plan o suscripción visibles en la portada con los de su página Premium/precios (solo informa)",
  "historial": [
   {
@@ -12,12 +12,17 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-09T05:24:45Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-09T06:01:27Z"
   }
  ],
  "metrica": 2,
  "metrica_que_mide": "webs con precios distintos entre portada y página de precios",
  "nombre": "precios_coherentes",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-09T05:24:45Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-09T06:01:27Z"
 }

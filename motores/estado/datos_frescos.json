@@ -12,12 +12,17 @@
    "metrica": 39,
    "ok": true,
    "t": "2026-12-09T05:24:22Z"
+  },
+  {
+   "metrica": 39,
+   "ok": true,
+   "t": "2026-12-09T06:00:55Z"
   }
  ],
  "metrica": 39,
  "metrica_que_mide": "archivos de datos con más de 48 h sin actualizar",
  "nombre": "datos_frescos",
  "ok": true,
- "segundos": 11.2,
- "ultima": "2026-12-09T05:24:22Z"
+ "segundos": 10.9,
+ "ultima": "2026-12-09T06:00:55Z"
 }

@@ -1,0 +1,18 @@
+{
+ "cada_horas": 3,
+ "detalle": "19 repos leídos, 0 problemas",
+ "funcion": "Avisa de los procesos automáticos de cada repo cuyas 3 últimas ejecuciones terminadas han fallado",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T06:01:03Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "procesos automáticos con 3 fallos seguidos",
+ "nombre": "fallos_seguidos",
+ "ok": true,
+ "segundos": 2.8,
+ "ultima": "2026-12-09T06:01:03Z"
+}
