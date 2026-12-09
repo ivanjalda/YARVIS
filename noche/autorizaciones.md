@@ -435,3 +435,5 @@ Sin autorizaciones nuevas. VisaGlobo ya solo enseña noticias de visados de verd
 
 ## Turno de las 19:15 del 09/12 (RealTribu y Nexus Terminal, publicados)
 Sin autorizaciones nuevas. RealTribu ya enseña hola@realtribu.com en vez de tu Gmail personal; Nexus Terminal ya une bien sus guías en inglés y español para Google. El resumen de la mañana del turno de las 18:45 sigue valiendo tal cual.
+
+- 09/12 · DPF: crear su propia lista y formularios de Brevo (no usar las listas 7 y 8 de DAZMOND); sin eso no se captan correos. Opcional: Firebase propio de DPF para contar vistas por producto.
