@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 1 con fallos",
+ "funcion": "Comprueba og:title, og:description, og:image y twitter:card en cada portada",
+ "historial": [
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-09T04:03:10Z"
+  }
+ ],
+ "metrica": 1,
+ "metrica_que_mide": "webs con etiquetas de compartir incompletas",
+ "nombre": "compartir",
+ "ok": true,
+ "segundos": 0.3,
+ "ultima": "2026-12-09T04:03:10Z"
+}

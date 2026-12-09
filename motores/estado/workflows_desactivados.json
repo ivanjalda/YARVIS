@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "1 workflows desactivados en 19 repos revisados",
+ "funcion": "Busca workflows en estado disabled_* en cada repo (GitHub los apaga tras 60 días sin actividad) y avisa de los nuevos",
+ "historial": [
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-09T04:07:31Z"
+  }
+ ],
+ "metrica": 1,
+ "metrica_que_mide": "workflows desactivados",
+ "nombre": "workflows_desactivados",
+ "ok": true,
+ "segundos": 4.7,
+ "ultima": "2026-12-09T04:07:31Z"
+}

@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "0 kits con más de 14 días, 16 al día, 3 negocios sin kit",
+ "funcion": "Comprueba que existe noche/kits/<negocio>.md de cada negocio y cuántos días lleva sin actualizarse",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T04:03:33Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "kits con más de 14 días sin actualizar",
+ "nombre": "kits_negocio",
+ "ok": true,
+ "segundos": 4.7,
+ "ultima": "2026-12-09T04:03:33Z"
+}

@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "5 de 16 webs cargan analítica; sin analítica: auroraalma.com, dazmond.com, dazperformance.com, dazpremiumfit.com, linguaturbo.com, lotopulse.com, nexusterminalalerts.com, promozia.com, studyanalytic.com, valmontco.com, visaglobo.com",
+ "funcion": "Informa de qué webs cargan su script de analítica con consentimiento y cuáles no (solo avisa de cambios)",
+ "historial": [
+  {
+   "metrica": 5,
+   "ok": true,
+   "t": "2026-12-09T04:03:08Z"
+  }
+ ],
+ "metrica": 5,
+ "metrica_que_mide": "webs con analítica cargada",
+ "nombre": "analitica_estado",
+ "ok": true,
+ "segundos": 0.5,
+ "ultima": "2026-12-09T04:03:08Z"
+}

@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "16 portadas revisadas, 6 con fallos",
+ "detalle": "16 portadas revisadas, 0 con fallos",
  "funcion": "Revisa en cada portada título, descripción, idiomas (hreflang), datos estructurados y canonical",
  "historial": [
   {
@@ -12,12 +12,17 @@
    "metrica": 6,
    "ok": true,
    "t": "2026-12-08T20:49:10Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T04:06:28Z"
   }
  ],
- "metrica": 6,
+ "metrica": 0,
  "metrica_que_mide": "webs con algún fallo de SEO",
  "nombre": "seo_portada",
  "ok": true,
- "segundos": 0.3,
- "ultima": "2026-12-08T20:49:10Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-09T04:06:28Z"
 }

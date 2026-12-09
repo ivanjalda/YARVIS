@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 1 fallos",
+ "funcion": "Comprueba que el destino (action o endpoint) de los formularios de la portada existe",
+ "historial": [
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-09T04:03:19Z"
+  }
+ ],
+ "metrica": 1,
+ "metrica_que_mide": "formularios rotos",
+ "nombre": "formularios",
+ "ok": true,
+ "segundos": 0.8,
+ "ultima": "2026-12-09T04:03:19Z"
+}

@@ -1,0 +1,18 @@
+{
+ "cada_horas": 6,
+ "detalle": "sin clave de lectura",
+ "funcion": "Lee en Stripe (solo lectura) los cobros de 24 h y las suscripciones activas; avisa de cada venta nueva sin datos del cliente",
+ "historial": [
+  {
+   "metrica": null,
+   "ok": true,
+   "t": "2026-12-09T04:07:07Z"
+  }
+ ],
+ "metrica": null,
+ "metrica_que_mide": "cobros en las últimas 24 h",
+ "nombre": "ventas_stripe",
+ "ok": true,
+ "segundos": 0.0,
+ "ultima": "2026-12-09T04:07:07Z"
+}
