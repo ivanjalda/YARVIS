@@ -1,7 +1,7 @@
 {
  "errores_carga": [],
  "fallan": [],
- "fecha": "2026-12-08T20:49:30Z",
+ "fecha": "2026-12-09T01:46:04Z",
  "funcionando": 20,
  "motores": [
   {
@@ -23,7 +23,7 @@
    "metrica": 2,
    "nombre": "ceo_sincronia",
    "ok": true,
-   "ultima": "2026-12-08T20:47:10Z"
+   "ultima": "2026-12-09T01:45:30Z"
   },
   {
    "funcion": "Mide los días que quedan de certificado HTTPS de cada dominio y avisa si quedan menos de 14",
@@ -41,10 +41,10 @@
   },
   {
    "funcion": "Lista los repos cuyo director lleva más de 6 h sin actualizar yarvis/estado.json o no lo tiene",
-   "metrica": 4,
+   "metrica": 17,
    "nombre": "directores_frescos",
    "ok": true,
-   "ultima": "2026-12-08T20:47:14Z"
+   "ultima": "2026-12-09T01:45:35Z"
   },
   {
    "funcion": "Comprueba que cada dominio resuelve en DNS y avisa si deja de resolver o vuelve",
@@ -90,17 +90,17 @@
   },
   {
    "funcion": "Mantiene respaldo/pendiente_revision.json con lo de las IA de respaldo sin revisar y avisa si algo salió sin revisión",
-   "metrica": 5,
+   "metrica": 1,
    "nombre": "revision_respaldo",
    "ok": true,
-   "ultima": "2026-12-08T20:48:45Z"
+   "ultima": "2026-12-09T01:45:35Z"
   },
   {
    "funcion": "Mira la última ejecución de cada workflow de cada repo y avisa de fallos nuevos y de los que se arreglan",
    "metrica": 6,
    "nombre": "salud_workflows",
    "ok": true,
-   "ultima": "2026-12-08T20:49:10Z"
+   "ultima": "2026-12-09T01:46:01Z"
   },
   {
    "funcion": "Revisa en cada portada título, descripción, idiomas (hreflang), datos estructurados y canonical",
@@ -142,7 +142,7 @@
    "metrica": 16,
    "nombre": "webs_vivas",
    "ok": true,
-   "ultima": "2026-12-08T20:49:30Z"
+   "ultima": "2026-12-09T01:46:04Z"
   }
  ],
  "total": 20
