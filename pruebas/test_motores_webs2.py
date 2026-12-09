@@ -102,11 +102,23 @@ def prueba_legales():
         assert "no menciona a Community16 LLC" in r["avisos"][0] and "privacidad no responde" in r["avisos"][0], r
         assert m.run({"seco": False})["avisos"] == []
         e.red.paginas[A] = (200, pagina(cuerpo="Sin enlaces"))
+        r_hab = m.run({"seco": False})  # sin enlace, pero las rutas habituales existen: no es fallo
+        assert r_hab["metrica"] == 1 and "dazmond.com" not in r_hab["detalle"], r_hab
+        e.red.paginas[A + "aviso-legal.html"] = (404, "x")
+        e.red.paginas[A + "privacidad.html"] = (404, "x")
         r3 = m.run({"seco": False})
         assert r3["metrica"] == 2 and "no enlaza la página de aviso legal" in r3["avisos"][0], r3
+        assert "dazmond.com: legal_enlace" in r3["detalle"], r3
         e.red.paginas[B + "legal.html"] = (200, "Community16 LLC")
         assert any("Arreglado" in a for a in m.run({"seco": False})["avisos"])
 
+
+def prueba_legales_en_portada():
+    m = cargar("m_paginas_legales")
+    modal = pagina(cuerpo='<button onclick="abrir()">Aviso legal</button><div hidden>Aviso legal y política de privacidad de Community16 LLC</div>')
+    with Entorno({A: (200, modal), B: (200, modal)}, NEG2):
+        r = m.run({"seco": False})
+        assert r["ok"] and r["metrica"] == 0 and r["avisos"] == [], r
 
 def prueba_legales_casos_reales():
     m = cargar("m_paginas_legales")
