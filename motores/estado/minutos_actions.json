@@ -1,18 +1,18 @@
 {
  "cada_horas": 12,
- "detalle": "20 repos leídos, 3 problemas en dazmond-store, dazpremiumfit-store, sports-edge",
+ "detalle": "20 repos leídos, 4 problemas en YARVIS, dazmond-store, dazpremiumfit-store, sports-edge",
  "funcion": "Suma los minutos de procesos automáticos de las últimas 24 h por repo y avisa de los que se disparan",
  "historial": [
   {
-   "metrica": 3,
+   "metrica": 4,
    "ok": true,
-   "t": "2026-12-09T06:59:08Z"
+   "t": "2026-12-09T07:05:53Z"
   }
  ],
- "metrica": 3,
+ "metrica": 4,
  "metrica_que_mide": "repos con más de 300 minutos de procesos en 24 h",
  "nombre": "minutos_actions",
  "ok": true,
- "segundos": 5.0,
- "ultima": "2026-12-09T06:59:08Z"
+ "segundos": 5.4,
+ "ultima": "2026-12-09T07:05:53Z"
 }

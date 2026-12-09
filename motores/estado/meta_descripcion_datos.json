@@ -1,0 +1,22 @@
+{
+ "activos": [
+  "auroraalma.com|meta_descripcion",
+  "dazmond.com|meta_descripcion",
+  "dazperformance.com|meta_descripcion",
+  "equityintrinsic.com|meta_descripcion",
+  "lotopulse.com|meta_descripcion",
+  "singvoz.com|meta_descripcion",
+  "sportevlab.com|meta_descripcion",
+  "studyanalytic.com|meta_descripcion"
+ ],
+ "textos": {
+  "auroraalma.com|meta_descripcion": "La descripción de la portada es muy larga (192 caracteres; lo bueno es de 50 a 170).",
+  "dazmond.com|meta_descripcion": "La descripción de la portada es muy larga (187 caracteres; lo bueno es de 50 a 170).",
+  "dazperformance.com|meta_descripcion": "La descripción de la portada es muy larga (276 caracteres; lo bueno es de 50 a 170).",
+  "equityintrinsic.com|meta_descripcion": "La descripción de la portada es muy larga (177 caracteres; lo bueno es de 50 a 170).",
+  "lotopulse.com|meta_descripcion": "La descripción de la portada es muy larga (227 caracteres; lo bueno es de 50 a 170).",
+  "singvoz.com|meta_descripcion": "La descripción de la portada es muy larga (214 caracteres; lo bueno es de 50 a 170).",
+  "sportevlab.com|meta_descripcion": "La descripción de la portada es muy larga (225 caracteres; lo bueno es de 50 a 170).",
+  "studyanalytic.com|meta_descripcion": "La descripción de la portada es muy larga (256 caracteres; lo bueno es de 50 a 170)."
+ }
+}

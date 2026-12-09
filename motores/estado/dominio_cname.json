@@ -6,7 +6,7 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-09T06:58:30Z"
+   "t": "2026-12-09T07:05:35Z"
   }
  ],
  "metrica": 0,
@@ -14,5 +14,5 @@
  "nombre": "dominio_cname",
  "ok": true,
  "segundos": 1.0,
- "ultima": "2026-12-09T06:58:30Z"
+ "ultima": "2026-12-09T07:05:35Z"
 }

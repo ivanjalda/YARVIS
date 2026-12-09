@@ -1,0 +1,10 @@
+{
+ "activos": [
+  "dazperformance.com|asistente",
+  "nexusterminalalerts.com|asistente"
+ ],
+ "textos": {
+  "dazperformance.com|asistente": "No se ve el asistente virtual.",
+  "nexusterminalalerts.com|asistente": "No se ve el asistente virtual."
+ }
+}

@@ -6,13 +6,13 @@
   {
    "metrica": 65,
    "ok": true,
-   "t": "2026-12-09T07:04:28Z"
+   "t": "2026-12-09T07:06:10Z"
   }
  ],
  "metrica": 65,
  "metrica_que_mide": "workflows con tareas sin timeout-minutes",
  "nombre": "workflows_sin_timeout",
  "ok": true,
- "segundos": 10.5,
- "ultima": "2026-12-09T07:04:28Z"
+ "segundos": 10.8,
+ "ultima": "2026-12-09T07:06:10Z"
 }

@@ -6,13 +6,13 @@
   {
    "metrica": 8,
    "ok": true,
-   "t": "2026-12-09T06:59:03Z"
+   "t": "2026-12-09T07:05:47Z"
   }
  ],
  "metrica": 8,
  "metrica_que_mide": "webs con la descripción ausente o de longitud mala",
  "nombre": "meta_descripcion",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-09T06:59:03Z"
+ "segundos": 6.9,
+ "ultima": "2026-12-09T07:05:47Z"
 }

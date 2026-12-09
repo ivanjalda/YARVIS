@@ -6,13 +6,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-09T06:58:42Z"
+   "t": "2026-12-09T07:05:39Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs sin título principal (h1) en la portada",
  "nombre": "h1_portada",
  "ok": true,
- "segundos": 0.4,
- "ultima": "2026-12-09T06:58:42Z"
+ "segundos": 0.2,
+ "ultima": "2026-12-09T07:05:39Z"
 }

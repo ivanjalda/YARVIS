@@ -6,13 +6,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-09T06:59:17Z"
+   "t": "2026-12-09T07:05:54Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "repos con la última publicación de Pages en error",
  "nombre": "pages_builds",
  "ok": true,
- "segundos": 1.2,
- "ultima": "2026-12-09T06:59:17Z"
+ "segundos": 1.3,
+ "ultima": "2026-12-09T07:05:54Z"
 }

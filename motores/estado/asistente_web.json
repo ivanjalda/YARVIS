@@ -6,13 +6,13 @@
   {
    "metrica": 2,
    "ok": true,
-   "t": "2026-12-09T06:57:03Z"
+   "t": "2026-12-09T07:04:48Z"
   }
  ],
  "metrica": 2,
  "metrica_que_mide": "webs sin asistente virtual a la vista",
  "nombre": "asistente_web",
  "ok": true,
- "segundos": 0.8,
- "ultima": "2026-12-09T06:57:03Z"
+ "segundos": 2.3,
+ "ultima": "2026-12-09T07:04:48Z"
 }

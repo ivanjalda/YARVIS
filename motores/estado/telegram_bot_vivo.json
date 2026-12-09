@@ -6,13 +6,13 @@
   {
    "metrica": 1,
    "ok": true,
-   "t": "2026-12-09T07:03:31Z"
+   "t": "2026-12-09T07:05:58Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "1 si el bot responde, 0 si la clave no vale",
  "nombre": "telegram_bot_vivo",
  "ok": true,
- "segundos": 0.4,
- "ultima": "2026-12-09T07:03:31Z"
+ "segundos": 1.7,
+ "ultima": "2026-12-09T07:05:58Z"
 }
