@@ -367,3 +367,5 @@ Sin cambios en el orden de las 08:15 (arriba). Lo único nuevo es el punto 92, p
 
 ## Turno de las 13:15 del 09/12 (repaso, sin autorizaciones nuevas)
 Sin autorizaciones nuevas. La PR #13 de LotoPulse se volvió a probar y está bien; el turno programado no tiene permiso para fusionar, así que sigue siendo lo primero de la mañana: di «fusiona la PR 13 de LotoPulse» (punto 93). El orden de arriba no cambia.
+
+- 09/12 · ORION (asistente personal privado, repo privado ivanjalda/ORION): para ponerlo en marcha hace falta un token de Cloudflare con permiso para publicar (secretos CLOUDFLARE_API_TOKEN y CLOUDFLARE_ACCOUNT_ID en ORION) y activar el acceso privado de Cloudflare con community16jalda@gmail.com. Pasos sencillos en ORION/SETUP.md. Se hace en la sesión de claves.
