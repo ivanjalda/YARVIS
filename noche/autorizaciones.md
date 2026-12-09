@@ -327,3 +327,7 @@ La cola está entera «hecho» salvo lo que espera tu permiso. Si tienes 10 minu
 4. **Una sola frase para lo ya probado**: «fusiona todas las PR pendientes» (apartado 2) y «Sí al apartado 10 entero».
 5. **Dar acceso al turno automático** a ivanjalda/CEO-Community16 y dazmond-store: sin eso los puntos 35, 36, 38 y el inglés de DAZMOND (39) siguen parados.
 6. **Webs**: «sí al HTTPS» (punto 88) y «sí a las cabeceras de seguridad».
+
+## Turno de las 09:35 del 09/12 (SingVoz y Promozia, publicados)
+
+**Sin autorizaciones nuevas.** SingVoz: el cliente de EE. UU. ya ve la portada en inglés (antes en español). Promozia: las páginas por secciones ya no prometen una comparación de 90 días que aún no existe y llevan el botón de alta gratis arriba. Lo más importante para vender sigue siendo lo de siempre: altas de afiliados de Promozia (punto 9) y dar al turno acceso a ivanjalda/CEO-Community16.
