@@ -394,3 +394,18 @@ Sin autorizaciones nuevas. RealTribu ya tiene sus páginas legales propias (real
 
 
 - 09/12 · Equity Intrinsic: dar los enlaces reales de sus canales de Telegram (ES y EN, https://t.me/...) para ponerlos en su configuración. Confirmar si se quiere community16jalda@gmail.com como contacto legal en DAZMOND, DPF y Equity (ahora usan el correo de cada marca).
+
+## Turno de las 17:30 del 09/12 (LotoPulse, publicado en parte)
+LotoPulse ya tiene un solo título principal por página (lo pedía su motor de buscadores); fusionado y en vivo.
+
+95. **LotoPulse · los resultados no se actualizan a su hora** · GitHub se salta muchas tareas programadas: hoy los resultados se actualizaron 1 vez en vez de 4, la página «Números de hoy» sigue con la fecha del 8 de diciembre y los motores diarios nunca han corrido solos · por qué ayuda a vender: quien llega desde Google a ver los números de hoy y los encuentra viejos se va sin crear su cuenta gratis ni mirar Premium · la PR añade un vigía que cada 30 minutos relanza lo que vaya atrasado (no toca datos, precios, pagos ni redes; probado en seco) · qué haces tú: di «fusiona la PR 15 de LotoPulse» (https://github.com/ivanjalda/LotoLab/pull/15).
+
+### Resumen para la mañana (turno 09/12 17:30) — por orden de ventas
+1. **LotoPulse**: di «fusiona las PR 13 y 15 de LotoPulse» (puntos 93 y 95): quita la caja de 1,99 € sin cobro real y hace que los resultados se actualicen 4 veces al día.
+2. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos».
+3. **Precios iguales en web y pago**: puntos 91, 5 y 89.
+4. **Seguridad urgente**: PR #3 de Aurora Alma (punto 14).
+5. **Una frase para lo ya probado**: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
+6. **Acceso del turno automático** a ivanjalda/CEO-Community16 y a dazmond-store (puntos 35, 36, 38 y 39), y token REGISTRO_TOKEN en las 5 direcciones.
+7. **Fiscal**: confirmar con el gestor el formulario IRS 5472 + 1120 de 2025.
+8. **Equity Intrinsic**: enlaces reales de sus canales de Telegram (ES y EN).
