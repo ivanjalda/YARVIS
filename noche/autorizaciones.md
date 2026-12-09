@@ -40,7 +40,7 @@ Revisada el 07/12/2026 a las 04:30.
 
 10. SportEVLab PR #3 · Telegram personal (gratis 3 pronósticos, Premium todos) y lista privada de socios.
 11. Study Analytic PR #2 · cifra real de preguntas (35.667) y bot personal preparado; ya puesta al día y su generador no deshace el arreglo del móvil ni el SAT (turno 10:35).
-12. RealTribu PR #2 · 54 páginas de ciudad renovadas cada día y Premium activo a los 10 minutos del pago.
+12. RealTribu PR #2 · 54 páginas de ciudad renovadas cada día, páginas de temporada (Navidad y Nochevieja en 27 ciudades, ya en vivo) y Premium activo a los 10 minutos del pago.
 13. SingVoz PR #2 · 16 guías de búsqueda renovadas cada día y avisadas a Google y Bing.
 14. **Aurora Alma · fusionar la PR #3 (URGENTE, seguridad)** · sustituye a la PR #2. Hoy el bot de Telegram contesta al público cada 10 minutos y guarda la lista de personas en GitHub: con la PR #3 pasa a contestador seguro (da al momento 988, 024, 112, 911 y la web, sin guardar ningún dato), los textos de Gemini esperan la revisión de Claude y entran 28 motores de seguridad, crisis y recursos que bloquean cualquier cambio inseguro · di «fusiona la PR #3 de Aurora».
 - También Promozia PR #5 · 20 páginas de búsqueda de EE. UU. que se renuevan solas (11 pruebas OK).
