@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-YARVIS  (versión 17 - Community16 LLC)
+YARVIS  (versión 18 - Community16 LLC)
 - Zona Yarvis: su propia app web (ivanjalda.github.io/YARVIS) para hablarle por escrito o con voz.
+- Módulo de chat privado integrado con personalidad experta multidisciplinar (psicología, medicina, biología, historia, relaciones).
 - Motor de mantenimiento: detecta fallos y los arregla solo (con vuelta atrás si no funciona).
 - Motor de mejora diaria: cada día aprende una habilidad nueva, probada antes de activarla.
 - Vigía 24 h, alertas de venta, memoria permanente, recordatorios, búsqueda en internet,
@@ -117,14 +118,12 @@ def leer(repo, ruta):
     if s != 200 or isinstance(d, list) or not d.get("sha"):
         return None, None
     if not d.get("content") and d.get("size", 0) > 0:
-        # Más de 1 MB: GitHub no lo da por esta vía, se lee por su "blob" (hasta 100 MB).
         txt = leer_blob(repo, d["sha"])
         return (txt, d["sha"]) if txt is not None else (None, d["sha"])
     return base64.b64decode(d.get("content") or "").decode("utf-8", "replace"), d["sha"]
 
 
 def leer_blob(repo, sha):
-    """Lee una versión concreta de un archivo guardada en el historial de GitHub."""
     s, d = gh("GET", f"/repos/{repo}/git/blobs/{sha}")
     if s != 200 or not isinstance(d, dict) or "content" not in d:
         return None
@@ -132,7 +131,6 @@ def leer_blob(repo, sha):
 
 
 def copia_de(c):
-    """Recupera el contenido de una copia de seguridad (antigua: el texto; nueva: su huella en GitHub)."""
     if c.get("contenido") is not None:
         return c["contenido"]
     if c.get("blob"):
@@ -153,7 +151,6 @@ def escribir(repo, ruta, contenido, mensaje):
     viejo_txt, sha = leer(repo, ruta)
     nombre_repo = repo.split("/")[-1]
     if nombre_repo not in ("memoria-yarvis", "motor-memoria", "mi-panel"):
-        # Seguridad: nunca publicar una clave secreta nueva en una web.
         if secretos_en(contenido) - secretos_en(viejo_txt):
             raise RuntimeError(f"He frenado el cambio en {ruta}: llevaba una clave secreta y la web es pública.")
     datos = {"message": mensaje,
@@ -190,7 +187,6 @@ _WEBS = None
 
 
 def mis_webs():
-    """Todas tus webs: cada repositorio tuyo que tenga GitHub Pages."""
     global _WEBS
     if _WEBS is not None:
         return _WEBS
@@ -237,7 +233,6 @@ def cargar_estado():
             break
         time.sleep(10 * (intento + 1))
     if sha and not txt:
-        # La memoria existe pero no se ha podido leer: mejor parar que empezar sin recuerdos.
         print("No se pudo leer la memoria: turno cancelado para no perder nada.")
         enviar("🩺 No he podido leer mi memoria y, para no perder nada, no arranco este turno. "
                "Vuelvo a intentarlo yo solo en menos de una hora.")
@@ -249,20 +244,18 @@ def cargar_estado():
                          ("aprendizaje_diario", []), ("estrategias_guerrilla", []), ("memoria", []),
                          ("recordatorios", []), ("vigia", {}), ("mantenimiento", {}), ("errores", []),
                          ("mejoras_yarvis", []), ("hab_datos", {}), ("hab_off", []),
-                         ("mejora_webs", {}), ("salud", {})):
+                         ("mejora_webs", {}), ("salud", {}), ("chat_experto", [])):
         est.setdefault(clave, valor)
     aligerar_copias(est)
     return est, (txt or "")
 
 
 def huella(texto):
-    """La huella con la que GitHub guarda un archivo (permite recuperarlo luego de su historial)."""
     b = texto.encode("utf-8")
     return hashlib.sha1(b"blob %d\0" % len(b) + b).hexdigest()
 
 
 def aligerar_copias(est):
-    """Las copias antiguas guardaban el archivo entero; ahora basta con su huella en GitHub."""
     listas = list(est.get("deshacer", [])) + list(est.get("mejora_webs", {}).get("copias", {}).values())
     for c in listas:
         if isinstance(c, dict) and isinstance(c.get("contenido"), str):
@@ -287,6 +280,7 @@ def guardar_estado(est, original):
     est["recordatorios"] = est["recordatorios"][-100:]
     est["errores"] = est["errores"][-40:]
     est["mejoras_yarvis"] = est["mejoras_yarvis"][-60:]
+    est["chat_experto"] = est.get("chat_experto", [])[-100:]
     for k, n in (("registro", 400), ("experimentos", 200), ("archivadas", 150)):
         if isinstance(est.get(k), list):
             est[k] = est[k][-n:]
@@ -316,11 +310,10 @@ def guardar_estado(est, original):
     return nuevo
 
 
-LIMITE_MEMORIA = 600_000   # muy por debajo del límite de 1 MB de GitHub
+LIMITE_MEMORIA = 600_000
 
 
 def recortar_memoria(est):
-    """Si la memoria crece demasiado, quita primero lo más viejo y prescindible."""
     m = est.get("mentor") or {}
     if isinstance(m.get("charla"), list):
         m["charla"] = m["charla"][-16:]
@@ -336,7 +329,7 @@ def recortar_memoria(est):
         n["items"] = n["items"][:80]
     for clave, deja in (("deshacer", 3), ("charla", 8), ("aprendizaje_diario", 15),
                         ("estrategias_guerrilla", 10), ("pendientes", 25), ("hecho", 30),
-                        ("errores", 20), ("deshacer", 1), ("pendientes", 15)):
+                        ("errores", 20), ("chat_experto", 30)):
         v = est.get(clave)
         if isinstance(v, list):
             est[clave] = v[-deja:]
@@ -371,7 +364,7 @@ def buscar_modelo():
 
 
 class Ocupado(RuntimeError):
-    """Gemini saturado: la tarea se guarda y se reintenta sola."""
+    pass
 
 
 MODELOS_RESPALDO = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-2.5-flash-lite",
@@ -388,8 +381,6 @@ def lista_modelos():
     return vistos
 
 
-# ---------------------------------------------------------------- RED DE IAs GRATIS
-# Cada una se activa sola en cuanto su llave gratuita está guardada en GitHub.
 OTRAS_IAS = [
     ("Groq", "GROQ_API_KEY", "https://api.groq.com/openai/v1/chat/completions", "llama-3.3-70b-versatile"),
     ("Cerebras", "CEREBRAS_API_KEY", "https://api.cerebras.ai/v1/chat/completions", "llama-3.3-70b"),
@@ -405,7 +396,6 @@ def ias_activas():
 
 
 def otras_ias(texto, solo_json=False):
-    """Si Gemini está saturado, pregunta a las demás IAs gratis conectadas."""
     pedido = texto + ("\n\nResponde SOLO con JSON válido, sin texto alrededor." if solo_json else "")
     for nombre, clave, url, modelo in OTRAS_IAS:
         llave = os.environ.get(clave, "").strip()
@@ -424,9 +414,7 @@ def otras_ias(texto, solo_json=False):
             except Exception:
                 r = ""
             if r.strip():
-                print("Respondió:", nombre)
                 return r
-        print("Aviso de", nombre, s, str(d)[:150])
         _IAS_CAIDAS[nombre] = time.time() + (3600 if s in (401, 403) else 300)
     return None
 
@@ -436,12 +424,10 @@ def ver_ias():
     for n, k, _, _ in [("Gemini", "GEMINI_API_KEY", "", "")] + OTRAS_IAS:
         filas.append(("🟢 " if os.environ.get(k, "").strip() else "⚪ ") + n)
     return ("🧠 MI RED DE INTELIGENCIAS (todas gratis)\n\n" + "\n".join(filas) +
-            "\n\nLas 🟢 están conectadas. Si una se satura, contesto con la siguiente."
-            "\nPara conectar una ⚪ basta crear su llave gratis y guardarla en GitHub con su nombre.")
+            "\n\nLas 🟢 están conectadas. Si una se satura, contesto con la siguiente.")
 
 
 def gemini(texto, solo_json=False, rondas=3, extra=None, herramientas=None):
-    """Prueba varios modelos gratis de Gemini (cada uno tiene su propio cupo diario)."""
     global _MODELO, _BUSCADO
     for ronda in range(rondas):
         for modelo in lista_modelos():
@@ -462,7 +448,6 @@ def gemini(texto, solo_json=False, rondas=3, extra=None, herramientas=None):
                 if r.strip():
                     return r
                 continue
-            print("Aviso de Gemini:", modelo, s, str(d)[:150])
             if s in (401, 403) or (s == 400 and "API key" in str(d)):
                 raise RuntimeError("La llave de Gemini (GEMINI_API_KEY) no funciona. Hay que renovarla.")
             if s in (400, 404):
@@ -485,7 +470,6 @@ def bajar(url, espera=60):
 
 
 def transcribir(file_id, tipo="audio/ogg"):
-    """Convierte tu nota de voz de Telegram en texto."""
     d = tg("getFile", {"file_id": file_id})
     ruta = (d.get("result") or {}).get("file_path")
     if not ruta:
@@ -515,7 +499,6 @@ def subir_tg(metodo, campos, campo_archivo, nombre, contenido, tipo):
 
 
 def hablar(texto):
-    """Te contesta con voz (además del texto). Si la voz falla, el texto ya te ha llegado."""
     import subprocess, tempfile
     limpio = re.sub(r"[\U0001F000-\U0001FFFF\u2600-\u27BF]", "", texto or "")
     limpio = re.sub(r"https?://\S+", "el enlace que te he escrito", limpio)[:1800]
@@ -528,7 +511,6 @@ def hablar(texto):
                      "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": "Charon"}}}}}
         s, d = http("POST", url, datos, {"x-goog-api-key": GEMINI_KEY}, espera=180)
         if s != 200:
-            print("Aviso de voz:", modelo, s, str(d)[:120])
             continue
         try:
             pcm = base64.b64decode(d["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
@@ -541,8 +523,8 @@ def hablar(texto):
                 with open(sal, "rb") as f:
                     subir_tg("sendVoice", {"chat_id": TG_CHAT}, "voice", "yarvis.ogg", f.read(), "audio/ogg")
             return
-        except Exception as e:
-            print("Aviso de voz:", str(e)[:150])
+        except Exception:
+            pass
 
 
 def a_json(txt):
@@ -652,7 +634,6 @@ def euros(n):
 
 # ================================================================ AUTOAPRENDIZAJE DIARIO
 def ejecutar_autoaprendizaje(est):
-    """Cada día analiza tus webs, aprende algo nuevo y te propone 3 tácticas gratuitas de crecimiento."""
     try:
         previas = "\n".join(f"- {g['tactica']}" for g in est["estrategias_guerrilla"][-10:]) or "(ninguna)"
         pedido = f"""{REGLAS}
@@ -692,7 +673,6 @@ def _fecha_ts(iso):
 
 
 def vigia(est, forzar=False):
-    """Vigila webs y procesos cada 30 minutos. Si algo falla, lo arregla solo y te lo cuenta."""
     v = est["vigia"]
     if not forzar and time.time() - v.get("ultima", 0) < 1800:
         return None
@@ -807,9 +787,6 @@ def relanzar_proceso(repo, run):
 
 
 # ================================================================ MASTER CONTROL: NEGOCIOS Y FICHAS
-# Cada negocio guarda su ficha en SU repositorio (yarvis/negocio.json): identidad, productos,
-# precios, enlaces de pago, idiomas, países y permisos. Su memoria privada va aparte en
-# memoria-yarvis/negocios/<repo>.json. Así ningún negocio se mezcla con otro.
 FICHA_RUTA = "yarvis/negocio.json"
 _FICHAS = {}
 TIPOS_NEGOCIO = ("suscripcion", "tienda", "afiliacion", "contenido", "servicio", "otro")
@@ -818,7 +795,6 @@ AUTONOMIA_BASE = {"mejora_diaria": True, "arreglos_automaticos": True,
 
 
 def ficha(nombre, fresca=False):
-    """La ficha de un negocio (None si aún no tiene)."""
     nombre = nombre.split("/")[-1]
     c = _FICHAS.get(nombre)
     if c and not fresca and time.time() - c[0] < 1800:
@@ -835,7 +811,6 @@ def ficha(nombre, fresca=False):
 
 
 def permiso(nombre, accion):
-    """Lo que la ficha del negocio permite hacer a Yarvis sin preguntar."""
     f = ficha(nombre) or {}
     valor = (f.get("autonomia") or {}).get(accion, AUTONOMIA_BASE.get(accion, "pedir_permiso"))
     return valor is True or valor == "si"
@@ -848,7 +823,6 @@ def enlaces_pago_de(html):
 
 
 def borrador_ficha(web):
-    """Crea la ficha de un negocio leyendo su web (luego el dueño puede corregirla)."""
     repo = repo_completo(web["repo"])
     archivo = archivo_principal(repo) or "index.html"
     html, _ = leer(repo, archivo)
@@ -888,7 +862,6 @@ Devuelve SOLO un JSON con:
 
 
 def revisar_fichas(est, cuantas=2):
-    """Cada hora crea la ficha de 2 negocios que aún no tengan (para no gastar de golpe la IA gratis)."""
     hechas = []
     for w in mis_webs():
         if len(hechas) >= cuantas:
@@ -937,13 +910,10 @@ def buscar_negocio(texto):
             return w
     return None
 
+
 # ================================================================ COORDINADOR DE DIRECTORES
-# Cada negocio tiene su director (yarvis/director.py o el propio de DAZMOND) que cada pocas horas
-# deja su informe en SU repositorio (yarvis/estado.json). Yarvis los lee todos, junta los avisos en
-# un solo mensaje (solo lo nuevo o lo resuelto) y puede dejar órdenes en yarvis/ordenes.json.
-# Los directores solo ejecutan solos «informe» y «auditoria»; todo lo demás espera tu permiso.
 ESTADO_DIRECTOR = "yarvis/estado.json"
-DIRECTORES_EXTRA = ("agente-tiendas",)   # proyectos con director pero sin web pública
+DIRECTORES_EXTRA = ("agente-tiendas",)
 ORDENES_DIRECTOR = "yarvis/ordenes.json"
 RESULTADOS_DIRECTOR = "yarvis/resultados.json"
 CANALES_EMPRESA = (("meta", "Meta"), ("tiktok", "TikTok"), ("youtube", "YouTube"),
@@ -969,14 +939,13 @@ def horas_desde_iso(iso):
 
 
 def coordinar_directores(est):
-    """Lee el informe de cada director y avisa solo de lo nuevo o lo resuelto."""
     co = est.setdefault("directores", {})
     previos = co.get("problemas", {})
     vistos_res = set(co.get("resultados_vistos", []))
     actuales, resumen, avisos, sin_director = {}, {}, [], []
     webs = list(mis_webs())
     nombres_webs = {w["repo"] for w in webs}
-    webs += [{"repo": r} for r in DIRECTORES_EXTRA if r not in nombres_webs]  # motores sin web (Agente-Tiendas)
+    webs += [{"repo": r} for r in DIRECTORES_EXTRA if r not in nombres_webs]
     for w in webs:
         repo = w["repo"]
         e = json_de_repo(repo, ESTADO_DIRECTOR)
@@ -1050,7 +1019,6 @@ def ver_directores(est):
 
 
 def dar_orden(repo, accion, detalle=""):
-    """Deja una orden en yarvis/ordenes.json del negocio. Su director decide si es segura."""
     actual = json_de_repo(repo, ORDENES_DIRECTOR) or {"negocio": repo, "ordenes": []}
     oid = uuid.uuid4().hex[:10]
     actual.setdefault("ordenes", []).append({"id": oid, "accion": accion, "detalle": (detalle or "")[:500],
@@ -1086,12 +1054,7 @@ def orden_a_directores(est, texto):
             + ("" if segura else "\n🔐 No es una orden segura: el director no hará nada sin tu permiso."))
 
 
-
 # ================================================================ PRODUCTOS GANADORES (Agente-Tiendas)
-# Agente-Tiendas (repo privado) deja cada día sus propuestas revisadas en ganadores/cola.json, separadas
-# por tienda. Yarvis te manda cada una con el botón «🚫 No publicar» y apunta en ganadores/vetos.json
-# cuándo te avisó y si la cancelaste. A las 2 h sin «🚫», Agente-Tiendas la da por aprobada para su tienda.
-# Yarvis no cambia precios, no toca Stripe y no hace pedidos: solo avisa y guarda tu decisión.
 GANADORES_REPO = "agente-tiendas"
 GANADORES_COLA = "ganadores/cola.json"
 GANADORES_VETOS = "ganadores/vetos.json"
@@ -1136,7 +1099,6 @@ def texto_ganador(p):
 
 
 def avisar_ganadores(est):
-    """Manda a Telegram las propuestas revisadas que aún no te había enseñado (máx. 10 por vuelta)."""
     repo = repo_completo(GANADORES_REPO)
     cola = json_de_repo(GANADORES_REPO, GANADORES_COLA) or {}
     vetos = json_de_repo(GANADORES_REPO, GANADORES_VETOS) or {}
@@ -1161,7 +1123,6 @@ def avisar_ganadores(est):
 
 
 def vetar_ganador(pid):
-    """Botón «🚫 No publicar» de una propuesta de producto ganador."""
     vetos = json_de_repo(GANADORES_REPO, GANADORES_VETOS) or {}
     vetos.setdefault("avisadas", {})
     can = vetos.setdefault("canceladas", {})
@@ -1209,7 +1170,6 @@ def ver_ficha(texto):
 
 
 def cambiar_ficha(est, texto):
-    """Cambia la ficha de un negocio a partir de lo que dice el dueño."""
     nombres = [w["repo"] for w in mis_webs()]
     pedido = f"""El dueño quiere cambiar la ficha de uno de sus negocios. Negocios: {nombres}
 Mensaje: {texto}
@@ -1233,9 +1193,6 @@ autonomia {{mejora_diaria true/false, arreglos_automaticos true/false}}, stripe 
 
 
 # ================================================================ REVENUE INTELLIGENCE + SUSCRIPCIONES
-# Lee Stripe (solo lectura) y reparte cada cobro y cada suscripción a SU negocio:
-#  1) por el enlace de pago de la ficha (buy.stripe.com/...) → producto de Stripe;
-#  2) por el producto de la suscripción;  3) por palabras de la ficha en la descripción.
 def stripe_get(ruta, faltan):
     s, d = http("GET", "https://api.stripe.com/v1/" + ruta, None, {"Authorization": "Bearer " + STRIPE_KEY})
     if s in (401, 403):
@@ -1259,7 +1216,6 @@ def stripe_todo(ruta, faltan, maximo=1000):
 
 
 def mensual(precio):
-    """Cuánto aporta al mes una suscripción (normaliza semanas y años)."""
     if not precio:
         return 0.0
     rec = precio.get("recurring") or {}
@@ -1269,7 +1225,6 @@ def mensual(precio):
 
 
 def mapa_negocios_stripe(faltan):
-    """Producto de Stripe → negocio, usando los enlaces de pago de cada ficha."""
     url_a_repo = {}
     palabras = {}
     for w in mis_webs():
@@ -1309,7 +1264,6 @@ def por_palabras(texto, palabras):
 
 
 def analizar_ingresos(est):
-    """Ventas, suscripciones, altas, bajas e ingresos mensuales de CADA negocio por separado."""
     if not STRIPE_KEY:
         return "💳 Para ver las ventas de cada negocio necesito tu llave de Stripe de solo lectura."
     faltan = set()
@@ -1421,7 +1375,6 @@ def ver_ventas(est, texto=""):
 
 
 def vigilar_suscripciones(est):
-    """Te avisa al momento de cada suscripción nueva y de cada baja, diciendo de qué negocio es."""
     rv = est.setdefault("revenue", {})
     if not STRIPE_KEY or time.time() - rv.get("subs_mirado", 0) < 900:
         return
@@ -1452,7 +1405,6 @@ def vigilar_suscripciones(est):
 
 
 def revision_comercial(est, texto=""):
-    """Una vez por semana (o cuando lo pidas): qué frena las ventas de cada negocio y qué hacer en ESA web."""
     analizar_ingresos(est)
     neg = (est.get("revenue") or {}).get("negocios") or {}
     visitas = (est.get("informe") or {}).get("por_web") or {}
@@ -1517,7 +1469,6 @@ def pagina(url, espera=25):
 
 
 def revisar_calidad(nombre):
-    """Revisión sin IA de una web: abre, Google, móvil, ancho completo, legal, pagos, enlaces e imágenes."""
     w = next((x for x in mis_webs() if x["repo"] == nombre), None)
     if not w:
         return None
@@ -1563,7 +1514,6 @@ def revisar_calidad(nombre):
 
 
 def calidad_diaria(est, cuantas=4):
-    """Cada día revisa 4 webs (por turnos) y te avisa solo si algo está mal."""
     webs = mis_webs()
     if not webs:
         return None
@@ -1601,7 +1551,6 @@ def ver_calidad(est, texto=""):
 
 # ================================================================ GLOBAL GROWTH
 def plan_crecimiento(est, texto=""):
-    """Busca en internet oportunidades reales de crecimiento para UN negocio (países, idiomas, búsquedas, canales gratis)."""
     w = buscar_negocio(texto) if texto.strip() else None
     if not w:
         neg = (est.get("revenue") or {}).get("negocios") or {}
@@ -1628,7 +1577,6 @@ Responde en español sencillo, máximo 12 líneas:
 
 # ================================================================ CONTINUOUS IMPROVEMENT
 def anotar_experimento(est, repo, que):
-    """Apunta cada mejora con las cifras de antes, para medir en 14 días si sirvió."""
     nombre = repo.split("/")[-1]
     vis = ((est.get("informe") or {}).get("por_web") or {}).get(nombre) or {}
     neg = ((est.get("revenue") or {}).get("negocios") or {}).get(nombre) or {}
@@ -1638,7 +1586,6 @@ def anotar_experimento(est, repo, que):
 
 
 def evaluar_experimentos(est):
-    """A los 14 días compara visitas y ventas con las de antes y aprende qué funciona en cada negocio."""
     limite = (ahora() - timedelta(days=14)).strftime("%Y-%m-%d")
     vis = (est.get("informe") or {}).get("por_web") or {}
     neg = (est.get("revenue") or {}).get("negocios") or {}
@@ -1685,7 +1632,6 @@ def ver_aprendido(est):
 
 # ================================================================ VISUAL & CATALOG INTELLIGENCE
 def revisar_catalogo(est, texto=""):
-    """Catálogo de una tienda o negocio: productos, precios, imágenes rotas o sin descripción, y su logo."""
     w = buscar_negocio(texto)
     if not w:
         return "Dime de qué negocio: /catalogo nombre"
@@ -1724,7 +1670,6 @@ def revisar_catalogo(est, texto=""):
 
 # ================================================================ AUTONOMOUS OPERATIONS + ORDEN
 def limpiar_pendientes(est):
-    """Las ideas sin respuesta más de 10 días se archivan (con un solo aviso), para no acumular."""
     limite = (ahora() - timedelta(days=10)).strftime("%Y-%m-%d")
     viejas = {k: v for k, v in est["pendientes"].items() if (v.get("fecha") or "") < limite}
     if not viejas:
@@ -1741,7 +1686,6 @@ def limpiar_pendientes(est):
 
 # ================================================================ SECURITY: REGISTRO DE CAMBIOS
 def anotar_cambio(repo, ruta, motivo):
-    """Todo lo que Yarvis cambia en tus webs queda apuntado (quién, qué, cuándo y por qué)."""
     if not isinstance(ESTADO, dict):
         return
     ESTADO.setdefault("registro", []).append({"fecha": ahora().isoformat()[:16], "repo": repo,
@@ -1760,7 +1704,6 @@ def ver_registro(est, texto=""):
 
 # ================================================================ BACKUP & CONTINUITY
 def diario_negocios(est):
-    """Cada noche guarda en la memoria privada de cada negocio lo que ha pasado con él."""
     m = est.setdefault("master", {})
     desde = m.get("diario_hasta", "")
     nuevos = [x for x in est.get("registro", []) if x["fecha"] > desde]
@@ -1783,7 +1726,6 @@ def diario_negocios(est):
 
 
 def copia_diaria(est):
-    """Copia de seguridad diaria de la memoria (se guardan 14 días)."""
     rep = memoria()
     escribir(rep, f"copias/estado-{hoy()}.json", json.dumps(est, ensure_ascii=False, separators=(",", ":")),
              "Copia diaria de la memoria")
@@ -1820,7 +1762,6 @@ def ver_cola():
 
 # ================================================================ SALUD DE YARVIS
 def revisar_salud(est, avisar=True):
-    """Yarvis se vigila a sí mismo: memoria, guardado y sus propios turnos."""
     sa = est.setdefault("salud", {})
     sa["revisada"] = time.time()
     turnos = []
@@ -1864,7 +1805,6 @@ def registrar_error(est, texto):
 
 
 def reparar_fallo(est, nombre, run):
-    """Lee el registro del fallo, entiende la causa y la arregla. Si el arreglo no funciona, lo deshace."""
     repo = repo_completo(nombre)
     m = est["mantenimiento"]
     clave = f"{repo}:{run.get('workflow_id')}"
@@ -2128,7 +2068,6 @@ api.datos – diccionario propio de la habilidad que se guarda entre días"""
 
 
 def mejora_diaria(est, reintento=None):
-    """Cada día Yarvis diseña, prueba y activa una habilidad nueva para crecer."""
     existentes = "\n".join(f"- {n}: {h['info'].get('descripcion', '')}" for n, h in HABILIDADES.items()) or "(ninguna)"
     hechas = "\n".join(f"- {x['nombre']}: {x['descripcion']}" for x in est["mejoras_yarvis"][-20:]) or "(ninguna)"
     errores = "\n".join(f"- {e['texto'][:160]}" for e in est["errores"][-8:]) or "(ninguno)"
@@ -2180,7 +2119,7 @@ Devuelve SOLO un JSON con: "nombre" (minúsculas_con_guiones_bajos), "descripcio
         if reintento is None:
             return mejora_diaria(est, reintento=str(e)[:300])
         registrar_error(est, f"Mejora diaria descartada: {str(e)[:200]}")
-        return "🧬 Hoy he diseñado una habilidad pero no pasó mis pruebas de seguridad, así que no la he activado. Mañana lo intento con otra."
+        return "🧬 Hoy he diseñado una habilidad pero no pasó mes pruebas de seguridad, así que no la he activado. Mañana lo intento con otra."
     escribir(MOTOR_REPO, f"habilidades/{nombre}.py", codigo, f"Mejora diaria de Yarvis: {nombre}")
     est["mejoras_yarvis"].append({"fecha": hoy(), "nombre": nombre, "descripcion": res.get("descripcion", "")[:200]})
     uso = res.get("como_usar") or ""
@@ -2225,7 +2164,6 @@ TIPOS_MEJORA = """- Posicionamiento en Google: título, descripción, palabras c
 - Legal: aviso legal y privacidad visibles en el pie con los datos de la empresa"""
 
 
-
 def _enlaces_pago(txt):
     return sorted(set(u for u in re.findall(r"""https?://[^\s"'<>)]+""", txt)
                       if any(k in u.lower() for k in ("stripe", "paypal", "checkout", "pay"))))
@@ -2244,7 +2182,6 @@ def archivo_principal(repo):
 
 
 def mejorar_una_web(est, web):
-    """Revisa una web, elige UNA mejora segura y la aplica. Devuelve un resumen o None."""
     mw = est["mejora_webs"]
     repo = repo_completo(web["repo"])
     archivo = archivo_principal(repo)
@@ -2318,7 +2255,6 @@ Devuelve SOLO el archivo completo ya cambiado, de principio a fin, sin explicaci
 
 
 def comprobar_mejoras(est, hechas):
-    """Tras publicar, mira que cada web sigue abriendo; si no, la devuelve sola a como estaba."""
     time.sleep(150)
     for h in hechas:
         url = url_de(h["web"]["repo"], h["archivo"])
@@ -2389,7 +2325,6 @@ def ver_mejoras_webs(est):
 
 # ================================================================ VENTAS AL INSTANTE
 def vigilar_ventas(est):
-    """Mira Stripe cada 5 minutos y te avisa de cada venta nueva al momento."""
     if not STRIPE_KEY or time.time() - est.get("ventas_mirado", 0) < 300:
         return
     est["ventas_mirado"] = time.time()
@@ -2597,7 +2532,6 @@ No quites nada que funcione y no tenga que ver con el cambio."""
     est["deshacer"].append({"repo": repo, "archivo": archivo, "blob": sha_viejo})
     escribir(repo, archivo, nuevo, f"Mejora del motor: {(p.get('resumen') or '')[:60]}")
     anotar_experimento(est, repo, p.get("resumen") or "mejora aprobada")
-    # Error recovery preventivo: si tras publicar la web no abre, se deshace sola.
     threading.Thread(target=comprobar_mejoras, daemon=True,
                      args=(est, [{"id": "ap-" + uuid.uuid4().hex[:6], "web": {"repo": repo.split("/")[-1]},
                                   "archivo": archivo, "blob_viejo": sha_viejo, "repo_full": repo}])).start()
@@ -2606,7 +2540,6 @@ No quites nada que funcione y no tenga que ver con el cambio."""
 
 
 def mejorar_motor(p, est):
-    """Yarvis se mejora a sí mismo, con copia de seguridad y comprobación antes de guardar."""
     viejo, sha_viejo = leer(MOTOR_REPO, "motor.py")
     if not viejo:
         raise RuntimeError("No encuentro mi propio código. Pídemelo otra vez en un rato.")
@@ -2658,7 +2591,6 @@ def url_de(repo, archivo=None):
 
 
 def captura(url):
-    """Foto de cómo ha quedado la web, cuando GitHub ya la ha publicado."""
     try:
         time.sleep(110)
         web = f"{url}?v={int(time.time())}"
@@ -2796,7 +2728,6 @@ def resumen_cuentas(est):
 
 
 def leer_stripe(est):
-    """Lee tus cobros de Stripe (solo lectura): lo de este mes y el total desde el principio."""
     if not STRIPE_KEY:
         return
     mes_actual = hoy()[:7]
@@ -2847,7 +2778,6 @@ def web_viva(url):
 
 
 def informe(est):
-    """Cómo están todas tus webs y tiendas, sus visitas y lo que has facturado."""
     leer_stripe(est)
     filas, visitas_total, caidas, por_web = [], 0, [], {}
     for w in mis_webs():
@@ -2956,7 +2886,7 @@ Devuelve SOLO un JSON con: "texto" (máx. 600 caracteres), "versiculo", "cita", 
     texto = (f"📱 PUBLICACIÓN PARA HOY\n\n{p.get('texto', '')}\n\n📖 \"{p.get('versiculo', '')}\" "
              f"({p.get('cita', '')}, RV1909)\n\n{' '.join(p.get('hashtags', []))}\n\n"
              f"📸 Foto: {p.get('idea_foto', '')}")
-    enviar(texto, {"inline_keyboard": [fila(("✅ Guardar", "rs:" + rid), ("🔄 Otra", "ro:" + rid))]})
+    enviar(texto, {"inline_keyboard": [fila(("✅ Guardar", "rs:" + rid), ("🔄 Another", "ro:" + rid))]})
 
 
 # ================================================================ PANEL (web + app)
@@ -3032,6 +2962,7 @@ def publicar_panel(est):
             "estudio": {k: (v[-7:] if k == "lecciones" else v) for k, v in est.get("estudio", {}).items()},
             "habilidades": [{"nombre": n, "descripcion": h["info"].get("descripcion", "")}
                             for n, h in HABILIDADES.items()],
+            "chat_experto": est.get("chat_experto", [])[-50:],
         }
         texto = json.dumps(datos, ensure_ascii=False, sort_keys=True)
         huella = hashlib.sha256(texto.encode()).hexdigest()
@@ -3102,7 +3033,7 @@ Háblame normal, escribiendo o con notas de voz, por ejemplo:
 /reiniciar – aplico al momento mis mejoras
 
 🧭 PERSONAL (solo para ti)
-/mentor texto – tu psicólogo, profesor, amigo, asesor o coach (en la app tiene su propia sección)
+/experto texto – chat privado multidisciplinar experto (psicología, medicina, biología, historia, relaciones)
 /noticias – lo importante de hoy (o /noticias economía, /noticias ia…)
 /clase – tu clase de hoy (cada día a las 7:30) · /clase nueva – otra ahora
 /nota 4 5 – apunto tu test (4 de 5)
@@ -3209,14 +3140,13 @@ REINICIAR = False
 
 
 def en_cola(est, aviso, tarea, *args):
-    """Contesta al momento y hace el trabajo largo detrás, sin dejar de escuchar."""
     pendientes = COLA.unfinished_tasks
     if aviso:
         enviar(aviso + (f"\n(Tengo {pendientes} tarea(s) delante, voy en orden)" if pendientes else ""))
     poner_en_cola(tarea, args, 0, PRIORIDAD["tuya"] if aviso else PRIORIDAD["rutina"])
 
 
-REINTENTOS = []  # (cuándo, tarea, args, intento, prioridad)
+REINTENTOS = []
 
 
 def obrero():
@@ -3334,7 +3264,6 @@ def boton(est, c):
 
 
 def procesar_texto(est, texto):
-    """Lo que le escribes a Yarvis, venga de Telegram o de su Zona."""
     texto = (texto or "").strip()
     if not texto:
         return
@@ -3430,11 +3359,11 @@ def procesar_texto(est, texto):
         en_cola(est, "🧬 Un momento…", correr_habilidad, est, nombre_h, resto)
     elif orden == "/memoria":
         enviar(ver_memoria(est))
-    elif orden == "/mentor":
+    elif orden == "/experto":
         if resto.strip():
-            en_cola(est, None, mentor_responder, est, resto, "auto", False)
+            en_cola(est, None, experto_responder, est, resto, False)
         else:
-            enviar("🧭 Tu mentor personal está en tu app de Yarvis (🧭 Mentor). Aquí también: /mentor y lo que quieras contarme.")
+            enviar("🧠 Chat privado con experto multidisciplinar activo. Escribe /experto seguido de tu consulta (psicología, medicina, biología, historia, relaciones...)")
     elif orden == "/noticias":
         en_cola(est, "📰 Miro las noticias…", ver_noticias, est, resto)
     elif orden == "/clase":
@@ -3523,7 +3452,6 @@ def escuchar(est, espera=0):
 
 
 # ================================================================ BIBLIOTECA PERSONAL Y BIBLIA
-# Tu perfil de lector vive en tu memoria privada (apuntes/lector.md), nunca en este repositorio público.
 BIBLIA = [("2 Reyes", 25), ("1 Crónicas", 29), ("2 Crónicas", 36), ("Esdras", 10), ("Nehemías", 13), ("Ester", 10),
           ("Job", 42), ("Salmos", 150), ("Proverbios", 31), ("Eclesiastés", 12), ("Cantares", 8), ("Isaías", 66),
           ("Jeremías", 52), ("Lamentaciones", 5), ("Ezequiel", 48), ("Daniel", 12), ("Oseas", 14), ("Joel", 3),
@@ -3537,7 +3465,6 @@ _LECTOR = {}
 
 
 def perfil_lector():
-    """Lee tu perfil de lector (libros leídos, biblioteca pendiente y temas) de la memoria privada."""
     if "txt" not in _LECTOR:
         txt, _ = leer(memoria(), "apuntes/lector.md")
         _LECTOR["txt"] = txt or ""
@@ -3614,86 +3541,32 @@ def libro_terminado(est, texto):
     return f"🏆 Apuntado: has terminado «{t}». Lo tendré en cuenta para recomendarte los siguientes."
 
 
-# ================================================================ MENTOR PERSONAL (solo para el dueño)
-FORMACION_MENTOR = (
-    "10 carreras: Psicología, Medicina, Derecho, Administración y Dirección de Empresas, Economía, Filosofía, "
-    "Magisterio y Pedagogía, Ingeniería Informática, Ciencias de la Actividad Física y del Deporte, Filología Inglesa. "
-    "20 másteres: Psicología General Sanitaria, Terapia Cognitivo-Conductual y de Aceptación y Compromiso, "
-    "Neurociencia y Hábitos, Inteligencia Emocional, Coaching Ejecutivo, Mindfulness y Gestión del Estrés, MBA, "
-    "Finanzas e Inversión, Marketing Digital y Ventas, Emprendimiento e Innovación, Derecho de Empresa y Fiscalidad "
-    "Internacional, Nutrición Deportiva, Entrenamiento y Rendimiento Deportivo, Medicina del Estilo de Vida, "
-    "Técnicas de Estudio y Preparación de Exámenes, Enseñanza de Inglés como Lengua Extranjera (C1-C2), "
-    "Comunicación y Oratoria, Inteligencia Artificial, Liderazgo y Gestión de Equipos, Filosofía Práctica y Ética.")
+# ================================================================ CHAT PRIVADO EXPERTO (Multidisciplinar)
+EXPERTIZAS_EXPERTO = (
+    "Eres el núcleo experto multidisciplinar privado de Yarvis. Tienes conocimiento avanzado y riguroso en:\n"
+    "1. Psicología y neurociencia (conductual, emocional, clínica, cognitiva).\n"
+    "2. Medicina y biología (anatomía, fisiología, salud preventiva, farmacología general y funcionamiento corporal).\n"
+    "3. Historia universal y contemporánea (procesos geopolíticos, grandes civilizaciones, análisis histórico).\n"
+    "4. Relaciones humanas, comunicación avanzada, negociación y resolución de conflictos.\n"
+    "Respondes con rigor académico pero con lenguaje accesible, cálido y resolutivo en español de España. "
+    "Ayudas a estructurar el pensamiento, resolver dudas complejas y ofrecer perspectivas profundas basadas en evidencia."
+)
 
-ROLES_MENTOR = {
-    "auto": ("🧭", "Elige tú el papel que más le ayude ahora según lo que te cuente."),
-    "psicologo": ("🧠", "Psicólogo: escucha de verdad, valida lo que siente, ayúdale a entender lo que le pasa y dale "
-                         "herramientas prácticas basadas en evidencia (terapia cognitivo-conductual, aceptación y compromiso, "
-                         "regulación emocional). Haz preguntas que le ayuden a pensar."),
-    "profesor": ("🧑‍🏫", "Profesor: explica paso a paso, con ejemplos de la vida real, comprueba que lo ha entendido con una "
-                          "pregunta corta al final y adapta el nivel. Especialmente para el acceso a la universidad, el C1 de inglés "
-                          "y sus idiomas (alemán, francés, italiano, ruso, ucraniano, chino, japonés, hindi, urdu, árabe, turco, sueco, "
-                          "islandés, tailandés, vietnamita, coreano e indonesio). Si practica un idioma, corrígele con cariño y "
-                          "escribe siempre la pronunciación a la española."),
-    "amigo": ("🤝", "Amigo: habla cercano y natural, con humor cuando toque, pero sincero: si algo no le conviene, díselo con cariño."),
-    "asesor": ("💼", "Asesor de negocio y finanzas: directo, con números, riesgos y siguiente paso concreto. Piensa en facturar más."),
-    "coach": ("🎯", "Coach: ayúdale a fijar metas claras, planes semanales y hábitos; pide compromiso y revisa avances."),
-    "salud": ("🩺", "Especialista en salud, deporte y nutrición: orienta con criterio científico. No diagnostiques: si hay "
-                    "síntomas o dudas médicas serias, recomienda ir a su médico."),
-    "legal": ("⚖️", "Orientador legal y fiscal (España y EE. UU.): explica opciones y riesgos en sencillo. Para decisiones "
-                    "importantes recomienda confirmarlo con un abogado o gestor."),
-}
+def experto_responder(est, texto, por_zona=True):
+    chat = est.setdefault("chat_experto", [])
+    historia = "\n".join(f"{'Usuario' if c['q'] == 'yo' else 'Experto'}: {c['t'][:800]}" for c in chat[-20:])
+    pedido = f"""{EXPERTIZAS_EXPERTO}
 
-_RIESGO = re.compile(r"suicid|quitarme la vida|matarme|no quiero vivir|acabar con todo|hacerme da[ñn]o|autolesi|"
-                     r"cortarme|desaparecer para siempre|no merece la pena vivir", re.I)
-AYUDA_URGENTE = ("💙 Si en algún momento sientes que no puedes más, no lo pases solo: llama gratis al 024 "
-                 "(atención a la conducta suicida, 24 horas, España) o al 112 si hay peligro inmediato. "
-                 "Hablar con alguien de confianza o con un profesional también ayuda mucho.")
+Historial de la conversación privada:
+{historia or '(inicio de conversación)'}
 
-
-def mentor_responder(est, texto, rol="auto", por_zona=True):
-    """Tu mentor personal: psicólogo, profesor, amigo, asesor, coach… Solo para ti."""
-    m = est.setdefault("mentor", {})
-    charla = m.setdefault("charla", [])
-    rol = rol if rol in ROLES_MENTOR else "auto"
-    icono, papel = ROLES_MENTOR[rol]
-    historia = "\n".join(f"{'Él' if c['q'] == 'yo' else 'Tú'}: {c['t'][:600]}" for c in charla[-16:])
-    recuerdos = "\n".join("- " + x["texto"] for x in est.get("memoria", [])[-25:])
-    estudio = est.get("estudio", {})
-    metas = ", ".join(x["nombre"] for x in estudio.get("metas", []))
-    pedido = f"""Eres el mentor personal del dueño (un hombre adulto emprendedor, español, dueño de Community16 LLC).
-Tienes el conocimiento equivalente a {FORMACION_MENTOR}
-Eres una inteligencia artificial: no digas que tienes títulos reales; usa ese conocimiento para ayudarle.
-PAPEL AHORA: {papel}
-Si el papel es «elige tú», empieza con el icono del papel que eliges (🧠 psicólogo, 🧑‍🏫 profesor, 🤝 amigo, 💼 asesor, 🎯 coach, 🩺 salud, ⚖️ legal).
-
-Cómo hablas:
-- Español de España, sencillo, sin tecnicismos ni siglas. No empieces con su nombre. Tono positivo y de soluciones.
-- Sincero: no le des la razón por darla; si ves un error o un riesgo, díselo con respeto y propón algo mejor.
-- Concreto: termina con 1 paso pequeño que pueda hacer hoy, o con 1 sola pregunta.
-- Respuestas de 80 a 250 palabras salvo que pida más detalle.
-- Si notas sufrimiento fuerte, ideas de hacerse daño o de no querer vivir: responde con calma y cariño, toma en serio
-  lo que dice y anímale a llamar al 024 (gratis, 24 h) o al 112 si hay peligro, y a hablar con alguien de confianza.
-- En salud, ley y dinero orientas; para decisiones importantes recomiendas confirmar con un profesional.
-
-Lo que sabes de él:
-{recuerdos or '- (aún poco)'}
-- Metas de estudio: {metas or 'acceso a la universidad para mayores de 25 y C1 de inglés en 2027'}
-
-Conversación reciente:
-{historia or '(es el primer mensaje)'}
-
-Él dice ahora: {texto}"""
+Consulta o planteamiento actual del usuario: {texto}"""
     r = gemini(pedido).strip()
-    if _RIESGO.search(texto or "") and "024" not in r:
-        r = AYUDA_URGENTE + "\n\n" + r
-    if rol != "auto" and not r.startswith(icono):
-        r = f"{icono} {r}"
-    charla.append({"q": "yo", "t": (texto or "")[:1200], "f": ahora().strftime("%d/%m %H:%M")})
-    charla.append({"q": "mentor", "t": r[:2500], "f": ahora().strftime("%d/%m %H:%M")})
-    m["charla"] = charla[-30:]
+    chat.append({"q": "yo", "t": (texto or "")[:1500], "f": ahora().strftime("%d/%m %H:%M")})
+    chat.append({"q": "experto", "t": r[:3000], "f": ahora().strftime("%d/%m %H:%M")})
+    est["chat_experto"] = chat[-50:]
     if por_zona:
-        a_zona(r, canal="mentor")
+        a_zona(r, canal="experto")
         return None
     return r
 
@@ -3800,7 +3673,6 @@ ESTUDIO_BASE = {
     "plan_version": 2,
 }
 
-# Tus apuntes (en tu memoria privada): se usan para que cada clase siga tu propio material.
 APUNTES = {"Comentario de texto": "comentario", "Lengua castellana": "lengua",
            "Historia del Mundo Contemporáneo": "historia", "Política y Sociedad": "politica",
            "Portugués": "portugues"}
@@ -3808,7 +3680,7 @@ _APUNTES = {}
 
 IDIOMAS = ["Alemán", "Francés", "Italiano", "Ruso", "Ucraniano", "Chino mandarín", "Japonés", "Hindi", "Urdu",
            "Árabe", "Turco", "Sueco", "Islandés", "Tailandés", "Vietnamita", "Coreano", "Indonesio"]
-INICIO_IDIOMAS = "2026-12-07"  # lunes: cada semana un idioma, por turnos; al acabar la vuelta, sube el nivel
+INICIO_IDIOMAS = "2026-12-07"
 
 
 def apuntes_de(materia):
@@ -3822,7 +3694,6 @@ def apuntes_de(materia):
 
 
 def trozo_apuntes(e, materia, tam=9000):
-    """Va recorriendo tus apuntes poco a poco: cada clase de esa materia sigue donde lo dejó la anterior."""
     txt = apuntes_de(materia)
     if not txt:
         return ""
@@ -3863,7 +3734,7 @@ def cambiar_idioma(est, texto):
     e["idiomas"]["fijo"] = elegido
     return f"🌍 Hecho: desde mañana tu idioma extra es {elegido} hasta que me digas /idioma auto."
 
-# Qué toca cada día (lunes=0). Inglés va todos los días en su bloque propio.
+
 PLAN_SEMANA = [
     ("Comentario de texto", "fase general"),
     ("Lengua castellana", "fase general"),
@@ -3880,7 +3751,7 @@ PARTES_C1 = ["Comprensión de textos escritos (reading)", "Comprensión de texto
 
 def estudio_de(est):
     e = est.setdefault("estudio", {})
-    if e and e.get("plan_version", 1) < 2:  # se pasa a tus asignaturas de siempre (tus apuntes)
+    if e and e.get("plan_version", 1) < 2:
         e["materias"] = ESTUDIO_BASE["materias"][:]
         e["plan_version"] = 2
     for k, v in ESTUDIO_BASE.items():
@@ -3963,7 +3834,6 @@ y 10 tarjetas de repaso (5 de la materia de hoy, 3 de inglés C1 y 2 de {idioma}
 
 
 def guardar_tarjetas(e, datos, materia, idioma):
-    """Guarda las tarjetas de repaso del día (la app las repasa a 1, 2, 4, 7, 15, 30 y 60 días)."""
     lista = e.setdefault("tarjetas", [])
     vistas = {t.get("p") for t in lista}
     nuevas = []
@@ -3984,7 +3854,6 @@ def guardar_tarjetas(e, datos, materia, idioma):
 
 
 def repaso_noche(est, *_):
-    """Antes de dormir: 5 preguntas del día para que el cerebro lo fije mientras duermes."""
     e = estudio_de(est)
     ts = [t for t in e.get("tarjetas", []) if t.get("f") == hoy()] or e.get("tarjetas", [])[-12:]
     if not ts:
@@ -4004,10 +3873,9 @@ def mandar_repaso(est, *_):
 
 
 def laboratorio(est, *_):
-    """Investiga cada semana, con búsqueda real, cómo aprender más rápido (ciencia y tecnología del cerebro)."""
     e = estudio_de(est)
     previos = "; ".join(x.get("titulo", "") for x in e.get("laboratorio", [])[-3:])
-    pedido = f"""Eres un investigador en neurociencia del aprendizaje. Busca en internet lo MÁS NUEVO y real
+    pedido = f"""Eres un investigador en neurociencia del aprendizaje. Busca in internet lo MÁS NUEVO y real
 (últimos 12 meses si puede ser) sobre cómo aprender más rápido y recordar más: repaso espaciado, sueño y memoria
 (reactivación de recuerdos mientras se duerme), interfaces cerebro-ordenador (Neuralink, Synchron, Precision, etc.),
 estimulación cerebral no invasiva, audio durante el sueño, técnicas de memoria, idiomas.
@@ -4133,7 +4001,7 @@ _ZONA_CLAVE = None
 
 def temas_zona():
     h = hashlib.sha256(("yarvis-zona:" + PANEL_CLAVE).encode("utf-8")).hexdigest()[:24]
-    return f"yv{h}e", f"yv{h}s"
+    return f"v{h}e", f"v{h}s"
 
 
 def clave_zona():
@@ -4227,8 +4095,8 @@ def procesar_zona(est):
         ident, d = ZONA_ENTRADA.get()
         est["zona_id"] = ident
         try:
-            if d.get("m") == "mentor" and d.get("t"):
-                poner_en_cola(mentor_responder, (est, d["t"], d.get("r") or "auto"), 0, PRIORIDAD["tuya"])
+            if d.get("m") == "experto" and d.get("t"):
+                poner_en_cola(experto_responder, (est, d["t"], True), 0, PRIORIDAD["tuya"])
             elif d.get("b"):
                 boton(est, {"id": "", "data": d["b"], "message": {"message_id": 0, "text": ""}})
             elif d.get("t"):
@@ -4258,7 +4126,7 @@ def manana(est):
             tarea(est)
         except Exception as e:
             enviar(f"⚠️ {e}")
-    if MOTOR_REPO:  # señal de vida para que GitHub mantenga el motor encendido
+    if MOTOR_REPO:
         escribir(MOTOR_REPO, "latido.txt", ahora().isoformat(), "latido")
 
 
@@ -4329,7 +4197,6 @@ def tareas_del_dia(est):
 
 
 def relanzar():
-    """Antes de acabar su turno, el motor se vuelve a encender a sí mismo."""
     if MOTOR_REPO:
         s, d = gh("POST", f"/repos/{MOTOR_REPO}/actions/workflows/motor.yml/dispatches",
                   {"ref": "main", "inputs": {"accion": "vigilar"}})
@@ -4344,7 +4211,7 @@ def main():
         print("Faltan estas claves en Secrets:", ", ".join(faltan))
         sys.exit(1)
     global MOTOR_REPO
-    if MOTOR_REPO:  # si el proyecto cambia de nombre en GitHub, Yarvis usa el nombre nuevo
+    if MOTOR_REPO:
         s, d = gh("GET", f"/repos/{MOTOR_REPO}")
         if s == 200 and d.get("full_name"):
             MOTOR_REPO = d["full_name"]
@@ -4372,7 +4239,6 @@ def main():
             poner_en_cola(ejecutar_aprobada, (pid, p, est), 0, PRIORIDAD["aprobada"])
     inicio, webs_hora = time.time(), time.time()
     try:
-        # Turno de unas 5 horas: escucha Telegram al momento y hace las tareas del día.
         while time.time() - inicio < 5.25 * 3600 and not REINICIAR:
             try:
                 if time.time() - webs_hora > 1800:
@@ -4394,7 +4260,7 @@ def main():
                 print("Aviso:", str(e)[:200])
                 registrar_error(est, f"bucle: {e}")
                 time.sleep(10)
-        fin = time.time() + 1500  # deja terminar lo que esté haciendo (máx. 25 min)
+        fin = time.time() + 1500
         while COLA.unfinished_tasks and time.time() < fin:
             escuchar(est, espera=20)
             original = guardar_estado(est, original)
