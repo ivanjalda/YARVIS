@@ -29,7 +29,8 @@ EN_PORTADA = {
 def en_la_propia_portada(html, tipo):
     """Lo legal está dentro de la portada (ventana que abre un botón): el texto existe y nombra a Community16."""
     t = webs2.quitar_etiquetas(html)
-    return bool(EN_PORTADA[tipo].search(t)) and "community16" in t.lower()
+    # El texto puede estar en el JavaScript que abre la ventana: basta con que la página lo traiga.
+    return bool(EN_PORTADA[tipo].search(t)) and "community16" in (html or "").lower()
 
 
 def candidatos(html, base, tipo):
@@ -99,7 +100,8 @@ def revisar(n):
             ultimo = pg["codigo"]
             if webs.cargada(pg):
                 responde = True
-                if u.rstrip("/") == base.rstrip("/") or "community16" in webs2.quitar_etiquetas(pg["texto"]).lower():
+                # se mira la página entera: muchas webs pintan el texto legal con JavaScript
+                if u.rstrip("/") == base.rstrip("/") or "community16" in (pg["texto"] or "").lower():
                     nombra = True
                     break
         if not responde:

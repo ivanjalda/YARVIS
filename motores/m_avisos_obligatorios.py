@@ -10,7 +10,8 @@ CADA_HORAS = 24
 
 ASESORAMIENTO_FIN = (r"no (?:es|constituye|son)\s+(?:un\s+)?(?:asesoramiento|asesor[ií]a|consejo|recomendaci[oó]n)[^.]{0,30}(?:financier|inversi)"
                      r"|no (?:es|constituye)\s+asesoramiento|not (?:financial|investment)\s+advice|not a recommendation"
-                     r"|does not (?:constitute|provide)[^.]{0,30}(?:financial|investment)|fines (?:educativos|informativos)|educational (?:and informational )?purposes|informational purposes")
+                     r"|does not (?:constitute|provide)[^.]{0,30}(?:financial|investment)|fines (?:educativos|informativos)|educational (?:and informational )?purposes|informational purposes"
+                     r"|\bno\s+(?:es\s+)?(?:un\s+)?asesoramiento\s+(?:financier|de\s+inversi)")
 ASESORIA_LEGAL = (r"no (?:es|constituye)\s+(?:un\s+)?(?:asesoramiento|asesor[ií]a|consejo)\s+(?:legal|jur[ií]dic)|no (?:somos|es) (?:un )?(?:bufete|despacho|abogado)"
                   r"|not legal advice|not a law firm|does not (?:constitute|provide)[^.]{0,30}legal|no sustituye[^.]{0,30}abogado")
 REGLAS = [
