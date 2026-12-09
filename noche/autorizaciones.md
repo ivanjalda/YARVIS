@@ -295,3 +295,12 @@ Turno de las 02:25 del 09/12 (Nexus Terminal y Valmont, publicados): **sin autor
 83. **DAZ Performance · qué pasa al acabar los 7 días gratis** (para explicarlo claro junto a los planes, sin inventar) · dímelo en una frase.
 84. **SportEVLab · pronóstico gratis del día** con el resto para Premium (cambia el reparto gratis/Premium) · di «sí al pronóstico gratis del día» o «déjalo como está».
 85. **LotoPulse · alerta por correo de botes y resultados** (necesita lista de Brevo) · di «sí a la alerta por correo de LotoPulse».
+
+## Resumen para la mañana (turno 09/12 04:50) — por orden de ventas
+Este turno no añade autorizaciones nuevas (Nexus Terminal y RealTribu, más ligeras y con datos para Google, ya publicadas). Si solo tienes 10 minutos, hazlo en este orden:
+1. **Lo que hoy impide cobrar** (apartado 1): fusionar la PR #2 de SportEVLab, arreglar Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos» de Stripe.
+2. **Seguridad urgente**: fusionar la PR #3 de Aurora Alma (punto 14).
+3. **Una sola frase para lo ya probado**: «fusiona todas las PR pendientes» (apartado 2) y «Sí al apartado 10 entero».
+4. **Dar acceso al turno automático** a ivanjalda/CEO-Community16 y dazmond-store (apartado «Turno de noche (09/12 madrugada)»): sin eso los puntos 35, 36 y 38 de la cola siguen parados.
+5. **Webs**: «sí al HTTPS» y «sí a las cabeceras de seguridad» (gratis, en Cloudflare / GitHub Pages).
+
