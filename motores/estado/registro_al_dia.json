@@ -22,6 +22,11 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-09T05:08:08Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-09T05:26:11Z"
   }
  ],
  "metrica": 1,
@@ -29,5 +34,5 @@
  "nombre": "registro_al_dia",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-09T05:08:08Z"
+ "ultima": "2026-12-09T05:26:11Z"
 }

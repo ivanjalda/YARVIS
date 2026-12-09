@@ -7,6 +7,11 @@
    "metrica": 16,
    "ok": true,
    "t": "2026-12-09T05:06:12Z"
+  },
+  {
+   "metrica": 16,
+   "ok": true,
+   "t": "2026-12-09T05:24:02Z"
   }
  ],
  "metrica": 16,
@@ -14,5 +19,5 @@
  "nombre": "cabeceras_seguridad",
  "ok": true,
  "segundos": 0.1,
- "ultima": "2026-12-09T05:06:12Z"
+ "ultima": "2026-12-09T05:24:02Z"
 }

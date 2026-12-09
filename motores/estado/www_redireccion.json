@@ -12,6 +12,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T05:09:01Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T05:27:07Z"
   }
  ],
  "metrica": 0,
@@ -19,5 +24,5 @@
  "nombre": "www_redireccion",
  "ok": true,
  "segundos": 0.5,
- "ultima": "2026-12-09T05:09:01Z"
+ "ultima": "2026-12-09T05:27:07Z"
 }

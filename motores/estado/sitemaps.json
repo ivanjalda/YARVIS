@@ -22,12 +22,17 @@
    "metrica": 5764,
    "ok": true,
    "t": "2026-12-09T05:08:28Z"
+  },
+  {
+   "metrica": 5764,
+   "ok": true,
+   "t": "2026-12-09T05:26:33Z"
   }
  ],
  "metrica": 5764,
  "metrica_que_mide": "URLs totales en sitemaps",
  "nombre": "sitemaps",
  "ok": true,
- "segundos": 0.5,
- "ultima": "2026-12-09T05:08:28Z"
+ "segundos": 0.8,
+ "ultima": "2026-12-09T05:26:33Z"
 }

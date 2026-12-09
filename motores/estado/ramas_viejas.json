@@ -22,12 +22,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T05:08:07Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T05:26:10Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "ramas viejas en todos los repos",
  "nombre": "ramas_viejas",
  "ok": true,
- "segundos": 59.2,
- "ultima": "2026-12-09T05:08:07Z"
+ "segundos": 65.8,
+ "ultima": "2026-12-09T05:26:10Z"
 }

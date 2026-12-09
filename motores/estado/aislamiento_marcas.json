@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "416 páginas revisadas, 5 con mezcla de marcas",
+ "detalle": "416 páginas revisadas, 6 con mezcla de marcas",
  "funcion": "Detecta nombres de otros negocios en las páginas de cada web (regla de no mezclar marcas)",
  "historial": [
   {
@@ -22,12 +22,17 @@
    "metrica": 5,
    "ok": true,
    "t": "2026-12-09T05:06:12Z"
+  },
+  {
+   "metrica": 6,
+   "ok": true,
+   "t": "2026-12-09T05:24:02Z"
   }
  ],
- "metrica": 5,
+ "metrica": 6,
  "metrica_que_mide": "páginas con mezcla de marcas",
  "nombre": "aislamiento_marcas",
  "ok": true,
- "segundos": 16.6,
- "ultima": "2026-12-09T05:06:12Z"
+ "segundos": 14.8,
+ "ultima": "2026-12-09T05:24:02Z"
 }
