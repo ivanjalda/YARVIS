@@ -352,7 +352,7 @@ Sin cambios en el orden de las 08:15 (arriba). Lo único nuevo es el punto 92, p
 
 ## Turno de las 12:15 del 09/12 (LotoPulse y Study Analytic, PR listas sin fusionar)
 93. **LotoPulse · URGENTE: la portada está rota** · lotopulse.com enseña «Data could not be loaded» en Últimos resultados, sorteos de EE. UU. y el comprobador «¿He ganado?» · por qué ayuda a vender: sin números el visitante se va antes de crear su cuenta gratis o ver Premium · la causa era una caja «Desbloquear por 1,99 €» que no tenía enlace de Stripe (el botón desbloqueaba gratis, una promesa falsa) y que difuminaba los resultados; la PR la quita y deja un enlace a Premium sin precio (los precios no se tocan) · qué haces tú: di «fusiona la PR 13 de LotoPulse» (https://github.com/ivanjalda/LotoLab/pull/13).
-94. **Study Analytic · títulos en inglés** · en Admisiones y Ciudadanía los títulos de grupo salían en español al cliente de EE. UU. · qué haces tú: di «fusiona la PR 9 de Study Analytic» (https://github.com/ivanjalda/EXAM-ANALITICS/pull/9).
+94. ✅ HECHO (fusionada 09/12 14:15) **Study Analytic · títulos en inglés** · en Admisiones y Ciudadanía los títulos de grupo salían en español al cliente de EE. UU. · qué haces tú: di «fusiona la PR 9 de Study Analytic» (https://github.com/ivanjalda/EXAM-ANALITICS/pull/9).
 - Nota: este turno automático no tuvo permiso para fusionar PR; si quieres que los turnos fusionen solos los cambios de web que permiten las reglas, díselo a Claude en una conversación.
 
 ## Resumen para la mañana (turno 09/12 12:15) — por orden de ventas
