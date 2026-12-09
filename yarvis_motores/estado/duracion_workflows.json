@@ -1,0 +1,16 @@
+{
+ "actualizado": "2026-12-09T06:53:58Z",
+ "avisos": [],
+ "datos": {
+  "alargados": [],
+  "medidos": 91
+ },
+ "funcion": "Mide cuánto tarda cada proceso, guarda su tiempo normal y avisa de los que se alargan",
+ "metrica": 0,
+ "ms": 10,
+ "nombre": "duracion_workflows",
+ "numero": 10,
+ "ok": true,
+ "resumen": "0 procesos más lentos de lo normal de 91 medidos",
+ "riesgo": {}
+}

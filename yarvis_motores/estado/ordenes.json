@@ -1,0 +1,83 @@
+{
+ "actualizado": "2026-12-09T06:53:58Z",
+ "avisos": [],
+ "datos": {
+  "por_negocio": {
+   "Aurora Alma": {
+    "nota": "sin ordenes.json",
+    "ordenes": null
+   },
+   "DAZ Performance": {
+    "nota": "sin ordenes.json",
+    "ordenes": null
+   },
+   "DAZ Premium Fit": {
+    "nota": "sin ordenes.json",
+    "ordenes": null
+   },
+   "DAZMOND": {
+    "ordenes": 0,
+    "pendientes": [],
+    "resultados": 0,
+    "sin_respuesta": [],
+    "tiene_resultados": false
+   },
+   "Equity Intrinsic": {
+    "nota": "sin ordenes.json",
+    "ordenes": null
+   },
+   "LinguaTurbo": {
+    "nota": "sin ordenes.json",
+    "ordenes": null
+   },
+   "LotoPulse": {
+    "nota": "sin ordenes.json",
+    "ordenes": null
+   },
+   "Nexus Terminal": {
+    "nota": "sin ordenes.json",
+    "ordenes": null
+   },
+   "NichoPro": {
+    "nota": "sin ordenes.json",
+    "ordenes": null
+   },
+   "Promozia": {
+    "nota": "sin ordenes.json",
+    "ordenes": null
+   },
+   "RealTribu": {
+    "nota": "sin ordenes.json",
+    "ordenes": null
+   },
+   "SingVoz": {
+    "nota": "sin ordenes.json",
+    "ordenes": null
+   },
+   "SportEVLab": {
+    "nota": "sin ordenes.json",
+    "ordenes": null
+   },
+   "Study Analytic": {
+    "nota": "sin ordenes.json",
+    "ordenes": null
+   },
+   "Valmont": {
+    "nota": "sin ordenes.json",
+    "ordenes": null
+   },
+   "VisaGlobo": {
+    "nota": "sin ordenes.json",
+    "ordenes": null
+   }
+  }
+ },
+ "funcion": "Cuenta órdenes pendientes y sin respuesta de cada negocio y aprende cuánto tarda cada director en contestar",
+ "metrica": 0,
+ "ms": 0,
+ "nombre": "ordenes",
+ "numero": 3,
+ "ok": true,
+ "resumen": "0 órdenes pendientes, 0 sin respuesta; 1 negocios con ordenes.json",
+ "riesgo": {}
+}

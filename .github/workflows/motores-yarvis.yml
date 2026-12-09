@@ -1,0 +1,39 @@
+name: Motores de control de YARVIS (20 motores con memoria)
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yarvis-motores-control
+  cancel-in-progress: false
+
+jobs:
+  motores:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pruebas de los 20 motores
+        run: python pruebas/test_yarvis_motores_20.py
+      - name: Ejecutar los 20 motores
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN || github.token }}
+        run: python yarvis_motores/ejecutar.py
+      - name: Guardar estado y memoria
+        if: always()
+        run: |
+          git config user.name "yarvis-motores-control"
+          git config user.email "yarvis-motores-control@users.noreply.github.com"
+          git add yarvis_motores/estado yarvis_motores/memoria
+          if git diff --cached --quiet; then echo "sin cambios"; exit 0; fi
+          git commit -m "Motores de control de YARVIS: estado $(date -u +%H:%M)"
+          for i in 1 2 3 4; do git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0; sleep 5; done
+          exit 1

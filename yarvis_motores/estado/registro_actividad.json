@@ -1,0 +1,39 @@
+{
+ "actualizado": "2026-12-09T06:53:58Z",
+ "avisos": [],
+ "datos": {
+  "lineas_sin_fecha": 102,
+  "por_dia": {
+   "2026-12-07": 56,
+   "2026-12-08": 81,
+   "2026-12-09": 63
+  },
+  "por_negocio": {
+   "Aurora Alma": 15,
+   "DAZ Performance": 13,
+   "DAZ Premium Fit": 20,
+   "DAZMOND": 20,
+   "Equity Intrinsic": 14,
+   "LinguaTurbo": 19,
+   "LotoPulse": 14,
+   "Nexus Terminal": 14,
+   "NichoPro": 6,
+   "Promozia": 17,
+   "RealTribu": 19,
+   "SingVoz": 19,
+   "SportEVLab": 21,
+   "Study Analytic": 15,
+   "Valmont": 18,
+   "VisaGlobo": 16
+  },
+  "sin_mencion": []
+ },
+ "funcion": "Cuenta las líneas del registro por día y negocio y aprende cuántas escribe cada día normalmente",
+ "metrica": 302,
+ "ms": 4,
+ "nombre": "registro_actividad",
+ "numero": 8,
+ "ok": true,
+ "resumen": "302 líneas en el registro (63 fechadas hoy, 102 sin fecha); media 66.7/día; 0 negocios sin mención",
+ "riesgo": {}
+}

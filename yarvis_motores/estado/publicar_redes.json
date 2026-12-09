@@ -1,0 +1,48 @@
+{
+ "actualizado": "2026-12-09T06:53:58Z",
+ "avisos": [
+  [
+   "redes_no_vigente:Aurora Alma,Equity Intrinsic,LotoPulse,Nexus Terminal,NichoP",
+   "9 negocios no tienen la regla «auto_con_veto» en publicar_redes: Aurora Alma, Equity Intrinsic, LotoPulse, Nexus Terminal, NichoPro, RealTribu."
+  ]
+ ],
+ "datos": {
+  "sin_archivo": [],
+  "valores": {
+   "Aurora Alma": "pedir_permiso",
+   "DAZ Performance": "auto_con_veto",
+   "DAZ Premium Fit": "auto_con_veto",
+   "DAZMOND": "auto_con_veto",
+   "Equity Intrinsic": "pedir_permiso",
+   "LinguaTurbo": "auto_con_veto",
+   "LotoPulse": "pedir_permiso",
+   "Nexus Terminal": "pedir_permiso",
+   "NichoPro": "pedir_permiso",
+   "Promozia": "auto_con_veto",
+   "RealTribu": "pedir_permiso",
+   "SingVoz": "pedir_permiso",
+   "SportEVLab": "pedir_permiso",
+   "Study Analytic": "pedir_permiso",
+   "Valmont": "auto_con_veto",
+   "VisaGlobo": "auto_con_veto"
+  }
+ },
+ "funcion": "Lee la regla de publicación en redes de cada negocio y avisa de las que no siguen la regla vigente",
+ "metrica": 9,
+ "ms": 0,
+ "nombre": "publicar_redes",
+ "numero": 17,
+ "ok": true,
+ "resumen": "publicar_redes: auto_con_veto ×7, pedir_permiso ×9",
+ "riesgo": {
+  "Aurora Alma": 1,
+  "Equity Intrinsic": 1,
+  "LotoPulse": 1,
+  "Nexus Terminal": 1,
+  "NichoPro": 1,
+  "RealTribu": 1,
+  "SingVoz": 1,
+  "SportEVLab": 1,
+  "Study Analytic": 1
+ }
+}

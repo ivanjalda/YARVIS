@@ -1,0 +1,430 @@
+{
+ "actualizado": "2026-12-09T06:53:58Z",
+ "avisos": [],
+ "datos": {
+  "pocas_plataformas": [],
+  "por_negocio": {
+   "Aurora Alma": {
+    "archivos": [
+     "aurora-alma-plataformas.md",
+     "aurora-alma.md"
+    ],
+    "plataformas": [
+     "Amazon",
+     "Bing",
+     "Facebook",
+     "Instagram",
+     "LinkedIn",
+     "Pinterest",
+     "Quora",
+     "Reddit",
+     "Search Console",
+     "Telegram",
+     "Threads",
+     "TikTok",
+     "X",
+     "YouTube"
+    ]
+   },
+   "DAZ Performance": {
+    "archivos": [
+     "daz-performance.md"
+    ],
+    "plataformas": [
+     "Amazon",
+     "Bing",
+     "Facebook",
+     "Gumroad",
+     "Hotmart",
+     "Instagram",
+     "LinkedIn",
+     "Payhip",
+     "Pinterest",
+     "Quora",
+     "Reddit",
+     "Search Console",
+     "Telegram",
+     "Threads",
+     "TikTok",
+     "Udemy",
+     "X",
+     "YouTube"
+    ]
+   },
+   "DAZ Premium Fit": {
+    "archivos": [
+     "dazpremiumfit.md",
+     "dpf-competencia.md",
+     "dpf-comunidades.md",
+     "dpf-grandes-tiendas/LEEME.md"
+    ],
+    "plataformas": [
+     "Amazon",
+     "Bing",
+     "Facebook",
+     "Instagram",
+     "LinkedIn",
+     "Merchant",
+     "Pinterest",
+     "Quora",
+     "Reddit",
+     "Search Console",
+     "Target",
+     "Telegram",
+     "Threads",
+     "TikTok",
+     "Walmart",
+     "X",
+     "YouTube",
+     "eBay"
+    ]
+   },
+   "DAZMOND": {
+    "archivos": [
+     "dazmond-comunidades.md",
+     "dazmond-grandes-tiendas/LEEME.md",
+     "dazmond-grandes-tiendas/requisitos_dazmond.md",
+     "dazmond.md"
+    ],
+    "plataformas": [
+     "Amazon",
+     "Bing",
+     "Etsy",
+     "Facebook",
+     "Instagram",
+     "LinkedIn",
+     "Merchant",
+     "Pinterest",
+     "Quora",
+     "Reddit",
+     "Search Console",
+     "Target",
+     "Telegram",
+     "Threads",
+     "TikTok",
+     "Walmart",
+     "X",
+     "YouTube",
+     "eBay"
+    ]
+   },
+   "Equity Intrinsic": {
+    "archivos": [
+     "equity-intrinsic-fichas.md",
+     "equity-intrinsic.md"
+    ],
+    "plataformas": [
+     "Amazon",
+     "Bing",
+     "Facebook",
+     "Instagram",
+     "Medium",
+     "Merchant",
+     "Pinterest",
+     "Product Hunt",
+     "Quora",
+     "Reddit",
+     "Search Console",
+     "Substack",
+     "Telegram",
+     "TikTok",
+     "X",
+     "YouTube"
+    ]
+   },
+   "LinguaTurbo": {
+    "archivos": [
+     "linguaturbo-plataformas.md",
+     "linguaturbo.md"
+    ],
+    "plataformas": [
+     "Amazon",
+     "Bing",
+     "Facebook",
+     "Gumroad",
+     "Hotmart",
+     "Instagram",
+     "LinkedIn",
+     "Payhip",
+     "Pinterest",
+     "Product Hunt",
+     "Quora",
+     "Reddit",
+     "Search Console",
+     "Target",
+     "Telegram",
+     "Threads",
+     "TikTok",
+     "Udemy",
+     "Walmart",
+     "X",
+     "YouTube"
+    ]
+   },
+   "LotoPulse": {
+    "archivos": [
+     "lotopulse.md"
+    ],
+    "plataformas": [
+     "Amazon",
+     "Bing",
+     "Facebook",
+     "Instagram",
+     "Medium",
+     "Pinterest",
+     "Product Hunt",
+     "Quora",
+     "Reddit",
+     "Search Console",
+     "Substack",
+     "Target",
+     "Telegram",
+     "TikTok",
+     "Walmart",
+     "X",
+     "YouTube"
+    ]
+   },
+   "Nexus Terminal": {
+    "archivos": [
+     "nexus-terminal-publicaciones.md",
+     "nexus-terminal-ronda-ceo.md",
+     "nexus-terminal.md"
+    ],
+    "plataformas": [
+     "Amazon",
+     "Bing",
+     "Facebook",
+     "Instagram",
+     "Medium",
+     "Pinterest",
+     "Product Hunt",
+     "Quora",
+     "Reddit",
+     "Search Console",
+     "Substack",
+     "Target",
+     "Telegram",
+     "TikTok",
+     "Walmart",
+     "X",
+     "YouTube"
+    ]
+   },
+   "NichoPro": {
+    "archivos": [
+     "nichopro-plataformas.md",
+     "nichopro.md"
+    ],
+    "plataformas": [
+     "Amazon",
+     "Bing",
+     "Facebook",
+     "Gumroad",
+     "Hotmart",
+     "Instagram",
+     "LinkedIn",
+     "Medium",
+     "Merchant",
+     "Payhip",
+     "Pinterest",
+     "Product Hunt",
+     "Quora",
+     "Reddit",
+     "Search Console",
+     "Substack",
+     "Telegram",
+     "Threads",
+     "TikTok",
+     "Udemy",
+     "Walmart",
+     "X",
+     "YouTube"
+    ]
+   },
+   "Promozia": {
+    "archivos": [
+     "promozia.md"
+    ],
+    "plataformas": [
+     "Amazon",
+     "Bing",
+     "Facebook",
+     "Instagram",
+     "LinkedIn",
+     "Medium",
+     "Pinterest",
+     "Product Hunt",
+     "Quora",
+     "Reddit",
+     "Search Console",
+     "Substack",
+     "Target",
+     "Telegram",
+     "Threads",
+     "TikTok",
+     "Walmart",
+     "X",
+     "YouTube",
+     "eBay"
+    ]
+   },
+   "RealTribu": {
+    "archivos": [
+     "realtribu.md"
+    ],
+    "plataformas": [
+     "Amazon",
+     "Bing",
+     "Facebook",
+     "Instagram",
+     "LinkedIn",
+     "Medium",
+     "Pinterest",
+     "Product Hunt",
+     "Quora",
+     "Reddit",
+     "Search Console",
+     "Substack",
+     "Telegram",
+     "Threads",
+     "TikTok",
+     "X",
+     "YouTube"
+    ]
+   },
+   "SingVoz": {
+    "archivos": [
+     "singvoz.md"
+    ],
+    "plataformas": [
+     "Amazon",
+     "Bing",
+     "Facebook",
+     "Gumroad",
+     "Hotmart",
+     "Instagram",
+     "Payhip",
+     "Pinterest",
+     "Product Hunt",
+     "Quora",
+     "Reddit",
+     "Search Console",
+     "Telegram",
+     "TikTok",
+     "Udemy",
+     "X",
+     "YouTube"
+    ]
+   },
+   "SportEVLab": {
+    "archivos": [
+     "sportevlab.md"
+    ],
+    "plataformas": [
+     "Amazon",
+     "Bing",
+     "Facebook",
+     "Instagram",
+     "Medium",
+     "Pinterest",
+     "Product Hunt",
+     "Quora",
+     "Reddit",
+     "Search Console",
+     "Substack",
+     "Telegram",
+     "TikTok",
+     "X",
+     "YouTube"
+    ]
+   },
+   "Study Analytic": {
+    "archivos": [
+     "study-analytic.md"
+    ],
+    "plataformas": [
+     "Amazon",
+     "Bing",
+     "Facebook",
+     "Gumroad",
+     "Hotmart",
+     "Instagram",
+     "Payhip",
+     "Pinterest",
+     "Product Hunt",
+     "Quora",
+     "Reddit",
+     "Search Console",
+     "Telegram",
+     "TikTok",
+     "Udemy",
+     "X",
+     "YouTube"
+    ]
+   },
+   "Valmont": {
+    "archivos": [
+     "valmont.md"
+    ],
+    "plataformas": [
+     "Amazon",
+     "Bing",
+     "Facebook",
+     "Gumroad",
+     "Hotmart",
+     "Instagram",
+     "LinkedIn",
+     "Merchant",
+     "Payhip",
+     "Pinterest",
+     "Quora",
+     "Reddit",
+     "Search Console",
+     "Telegram",
+     "Threads",
+     "TikTok",
+     "Udemy",
+     "X",
+     "YouTube"
+    ]
+   },
+   "VisaGlobo": {
+    "archivos": [
+     "visaglobo.md"
+    ],
+    "plataformas": [
+     "Amazon",
+     "Bing",
+     "Facebook",
+     "Gumroad",
+     "Hotmart",
+     "Instagram",
+     "LinkedIn",
+     "Payhip",
+     "Pinterest",
+     "Product Hunt",
+     "Quora",
+     "Reddit",
+     "Search Console",
+     "Substack",
+     "Telegram",
+     "Threads",
+     "TikTok",
+     "Udemy",
+     "X",
+     "YouTube"
+    ]
+   }
+  },
+  "sin_kit": []
+ },
+ "funcion": "Dice qué negocios tienen kit de empresa en noche/kits y qué plataformas prepara cada uno",
+ "metrica": 0,
+ "ms": 22,
+ "nombre": "kits",
+ "numero": 16,
+ "ok": true,
+ "resumen": "16 de 16 negocios con kit; 0 sin kit; 0 con menos de 4 plataformas preparadas",
+ "riesgo": {}
+}

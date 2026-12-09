@@ -1,0 +1,76 @@
+{
+ "actualizado": "2026-12-09T06:53:58Z",
+ "avisos": [
+  [
+   "autorizaciones_esperan:105",
+   "Esperan tu sí 108 autorizaciones (la lista está en noche/autorizaciones.md)."
+  ]
+ ],
+ "datos": {
+  "mas_antigua_horas": 0.0,
+  "por_apartado": {
+   "1. Lo que hoy impide cobrar o vender": 24,
+   "10. Para encender los motores nuevos (puntos 21, 24, 26 y 27": 47,
+   "11. De las revisiones de las webs (08/12)": 9,
+   "12. De la noche del 08/12": 15,
+   "2. Mejoras ya probadas que solo esperan tu sí (di «fusiona t": 8,
+   "3. Interruptores de un clic": 5,
+   "4. Telegram de cada negocio (una sola sesión con @BotFather)": 9,
+   "5. Redes sociales y publicación automática": 15,
+   "6. Buscadores": 3,
+   "7. Tiendas y plataformas externas": 15,
+   "8. Decisiones de respuesta corta": 14,
+   "9. Limpieza y seguridad": 1,
+   "CEO (08/12)": 5,
+   "Hecho (se quita de la lista)": 6,
+   "Nuevas desde las 04:30 (sin ordenar todavía)": 8,
+   "Resumen para la mañana (turno 09/12 04:50) — por orden de ve": 6,
+   "Resumen para la mañana (turnos 07/12, 05:30 y 06:35) — hazlo": 14,
+   "Turno de las 05:18 del 09/12 (DAZ Performance y Promozia, pu": 4,
+   "Turno de noche (09/12 madrugada)": 2
+  },
+  "por_negocio": {
+   "Aurora Alma": 7,
+   "DAZ Performance": 16,
+   "DAZ Premium Fit": 19,
+   "DAZMOND": 19,
+   "Equity Intrinsic": 14,
+   "LinguaTurbo": 16,
+   "LotoPulse": 10,
+   "Nexus Terminal": 16,
+   "NichoPro": 9,
+   "Promozia": 19,
+   "RealTribu": 14,
+   "SingVoz": 14,
+   "SportEVLab": 16,
+   "Study Analytic": 13,
+   "Valmont": 17,
+   "VisaGlobo": 14
+  }
+ },
+ "funcion": "Cuenta lo que espera el sí del dueño por apartado y mide cuánto lleva esperando cada cosa",
+ "metrica": 108,
+ "ms": 8,
+ "nombre": "autorizaciones",
+ "numero": 6,
+ "ok": true,
+ "resumen": "108 autorizaciones numeradas y 102 líneas «También»; 0 nuevas desde la última vuelta",
+ "riesgo": {
+  "Aurora Alma": 1,
+  "DAZ Performance": 3,
+  "DAZ Premium Fit": 3,
+  "DAZMOND": 3,
+  "Equity Intrinsic": 3,
+  "LinguaTurbo": 3,
+  "LotoPulse": 2,
+  "Nexus Terminal": 3,
+  "NichoPro": 2,
+  "Promozia": 3,
+  "RealTribu": 3,
+  "SingVoz": 3,
+  "SportEVLab": 3,
+  "Study Analytic": 3,
+  "Valmont": 3,
+  "VisaGlobo": 3
+ }
+}

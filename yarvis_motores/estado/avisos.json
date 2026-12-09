@@ -1,0 +1,49 @@
+{
+ "actualizado": "2026-12-09T06:53:58Z",
+ "avisos": [
+  {
+   "clave": "director_viejo:DAZMOND",
+   "desde": "2026-12-09T06:52:17Z",
+   "motor": "directores",
+   "nuevo": false,
+   "texto": "DAZMOND: su director no se actualiza desde hace 2 días."
+  },
+  {
+   "clave": "autorizaciones_esperan:105",
+   "desde": "2026-12-09T06:52:17Z",
+   "motor": "autorizaciones",
+   "nuevo": false,
+   "texto": "Esperan tu sí 108 autorizaciones (la lista está en noche/autorizaciones.md)."
+  },
+  {
+   "clave": "respaldo_sin_revisar:1",
+   "desde": "2026-12-09T06:52:17Z",
+   "motor": "propuestas_respaldo",
+   "nuevo": false,
+   "texto": "Hay 1 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 2 días."
+  },
+  {
+   "clave": "fallos_seguidos:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria",
+   "desde": "2026-12-09T06:52:17Z",
+   "motor": "fallos_repetidos",
+   "nuevo": false,
+   "texto": "DAZMOND: «Médico (mantenimiento cada hora) y mejora diaria» lleva 4 fallos seguidos."
+  },
+  {
+   "clave": "fallos_seguidos:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)",
+   "desde": "2026-12-09T06:52:17Z",
+   "motor": "fallos_repetidos",
+   "nuevo": false,
+   "texto": "DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» lleva 3 fallos seguidos."
+  },
+  {
+   "clave": "redes_no_vigente:Aurora Alma,Equity Intrinsic,LotoPulse,Nexus Terminal,NichoP",
+   "desde": "2026-12-09T06:52:17Z",
+   "motor": "publicar_redes",
+   "nuevo": false,
+   "texto": "9 negocios no tienen la regla «auto_con_veto» en publicar_redes: Aurora Alma, Equity Intrinsic, LotoPulse, Nexus Terminal, NichoPro, RealTribu."
+  }
+ ],
+ "nota": "Los avisos con nuevo=true no se han dado antes; el coordinador solo debe enviar esos. Texto en español sencillo, sin datos personales.",
+ "total_activos": 6
+}

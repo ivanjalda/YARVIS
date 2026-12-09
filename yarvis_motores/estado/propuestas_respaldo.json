@@ -1,0 +1,33 @@
+{
+ "actualizado": "2026-12-09T06:53:58Z",
+ "avisos": [
+  [
+   "respaldo_sin_revisar:1",
+   "Hay 1 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 2 días."
+  ]
+ ],
+ "datos": {
+  "archivos_por_dia": {
+   "2026-12-07": 4,
+   "2026-12-08": 2,
+   "2026-12-09": 1
+  },
+  "mas_antigua_horas": 54.9,
+  "pendientes": [
+   "noche/propuestas/2026-12-07/0515-lotopulse-revision.md"
+  ],
+  "por_negocio": {
+   "LotoPulse": 1
+  }
+ },
+ "funcion": "Cuenta las propuestas que dejaron las IA de respaldo y siguen sin revisar por Claude, con su antigüedad",
+ "metrica": 1,
+ "ms": 0,
+ "nombre": "propuestas_respaldo",
+ "numero": 7,
+ "ok": true,
+ "resumen": "1 propuestas pendientes de revisión de 7 guardadas",
+ "riesgo": {
+  "LotoPulse": 1
+ }
+}

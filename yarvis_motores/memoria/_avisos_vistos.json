@@ -1,0 +1,50 @@
+{
+ "autorizaciones_esperan:105": {
+  "primera": "2026-12-09T06:52:17Z",
+  "ultima": "2026-12-09T06:53:58Z"
+ },
+ "director_viejo:DAZMOND": {
+  "primera": "2026-12-09T06:52:17Z",
+  "ultima": "2026-12-09T06:53:58Z"
+ },
+ "fallos_seguidos:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria": {
+  "primera": "2026-12-09T06:52:17Z",
+  "ultima": "2026-12-09T06:53:58Z"
+ },
+ "fallos_seguidos:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)": {
+  "primera": "2026-12-09T06:52:17Z",
+  "ultima": "2026-12-09T06:53:58Z"
+ },
+ "redes_no_vigente:Aurora Alma,Equity Intrinsic,LotoPulse,Nexus Terminal,NichoP": {
+  "primera": "2026-12-09T06:52:17Z",
+  "ultima": "2026-12-09T06:53:58Z"
+ },
+ "respaldo_sin_revisar:1": {
+  "primera": "2026-12-09T06:52:17Z",
+  "ultima": "2026-12-09T06:53:58Z"
+ },
+ "wf_cae:Aprende-Idiomas|.github/workflows/motores-extra.yml": {
+  "primera": "2026-12-09T06:52:17Z",
+  "ultima": "2026-12-09T06:52:17Z"
+ },
+ "wf_cae:DAZ-Premium-Fit-Performance|DAZ Redes · Publicación diaria": {
+  "primera": "2026-12-09T06:52:17Z",
+  "ultima": "2026-12-09T06:52:17Z"
+ },
+ "wf_cae:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria": {
+  "primera": "2026-12-09T06:52:17Z",
+  "ultima": "2026-12-09T06:52:17Z"
+ },
+ "wf_cae:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)": {
+  "primera": "2026-12-09T06:52:17Z",
+  "ultima": "2026-12-09T06:52:17Z"
+ },
+ "workflow_lento:EXAM-ANALITICS|Mantenimiento y mejora diaria": {
+  "primera": "2026-12-09T06:52:17Z",
+  "ultima": "2026-12-09T06:52:17Z"
+ },
+ "workflow_lento:Negocios-An-lisis-y-Predicci-n|Motores diarios": {
+  "primera": "2026-12-09T06:52:17Z",
+  "ultima": "2026-12-09T06:52:17Z"
+ }
+}

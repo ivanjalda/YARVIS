@@ -1,0 +1,144 @@
+{
+ "actualizado": "2026-12-09T06:53:58Z",
+ "avisos": [],
+ "datos": {
+  "por_negocio": {
+   "Aurora Alma": {
+    "dos_idiomas": true,
+    "hreflang_en_portada": true,
+    "lang_portada": "es",
+    "paginas_en": 12,
+    "paginas_es": 13,
+    "portada": "index.html"
+   },
+   "DAZ Performance": {
+    "dos_idiomas": true,
+    "hreflang_en_portada": true,
+    "lang_portada": "es",
+    "paginas_en": 0,
+    "paginas_es": 0,
+    "portada": "index.html"
+   },
+   "DAZ Premium Fit": {
+    "dos_idiomas": true,
+    "hreflang_en_portada": true,
+    "lang_portada": "en",
+    "paginas_en": 0,
+    "paginas_es": 10,
+    "portada": "index.html"
+   },
+   "DAZMOND": {
+    "dos_idiomas": true,
+    "hreflang_en_portada": true,
+    "lang_portada": "es",
+    "paginas_en": 0,
+    "paginas_es": 0,
+    "portada": "index.html"
+   },
+   "Equity Intrinsic": {
+    "dos_idiomas": true,
+    "hreflang_en_portada": true,
+    "lang_portada": "es",
+    "paginas_en": 508,
+    "paginas_es": 0,
+    "portada": "index.html"
+   },
+   "LinguaTurbo": {
+    "dos_idiomas": true,
+    "hreflang_en_portada": true,
+    "lang_portada": "en",
+    "paginas_en": 50,
+    "paginas_es": 50,
+    "portada": "index.html"
+   },
+   "LotoPulse": {
+    "dos_idiomas": true,
+    "hreflang_en_portada": true,
+    "lang_portada": "es",
+    "paginas_en": 0,
+    "paginas_es": 0,
+    "portada": "index.html"
+   },
+   "Nexus Terminal": {
+    "dos_idiomas": true,
+    "hreflang_en_portada": true,
+    "lang_portada": "es",
+    "paginas_en": 11,
+    "paginas_es": 0,
+    "portada": "index.html"
+   },
+   "NichoPro": {
+    "dos_idiomas": true,
+    "hreflang_en_portada": true,
+    "lang_portada": "es",
+    "paginas_en": 7,
+    "paginas_es": 7,
+    "portada": "index.html"
+   },
+   "Promozia": {
+    "dos_idiomas": true,
+    "hreflang_en_portada": true,
+    "lang_portada": "es",
+    "paginas_en": 8,
+    "paginas_es": 16,
+    "portada": "index.html"
+   },
+   "RealTribu": {
+    "dos_idiomas": true,
+    "hreflang_en_portada": true,
+    "lang_portada": "es",
+    "paginas_en": 184,
+    "paginas_es": 0,
+    "portada": "index.html"
+   },
+   "SingVoz": {
+    "dos_idiomas": true,
+    "hreflang_en_portada": true,
+    "lang_portada": "es",
+    "paginas_en": 1,
+    "paginas_es": 0,
+    "portada": "index.html"
+   },
+   "SportEVLab": {
+    "dos_idiomas": true,
+    "hreflang_en_portada": true,
+    "lang_portada": "es",
+    "paginas_en": 3,
+    "paginas_es": 0,
+    "portada": "index.html"
+   },
+   "Study Analytic": {
+    "dos_idiomas": true,
+    "hreflang_en_portada": true,
+    "lang_portada": "es",
+    "paginas_en": 0,
+    "paginas_es": 0,
+    "portada": "index.html"
+   },
+   "Valmont": {
+    "dos_idiomas": true,
+    "hreflang_en_portada": true,
+    "lang_portada": "es",
+    "paginas_en": 8,
+    "paginas_es": 0,
+    "portada": "index.html"
+   },
+   "VisaGlobo": {
+    "dos_idiomas": true,
+    "hreflang_en_portada": true,
+    "lang_portada": "es",
+    "paginas_en": 398,
+    "paginas_es": 398,
+    "portada": "index.html"
+   }
+  }
+ },
+ "funcion": "Comprueba carpetas /en/ y /es/, hreflang y lang en la portada de cada repo",
+ "metrica": 0,
+ "ms": 6,
+ "nombre": "idiomas_webs",
+ "numero": 18,
+ "ok": true,
+ "resumen": "16 de 16 repos con inglés y español detectados",
+ "riesgo": {}
+}
