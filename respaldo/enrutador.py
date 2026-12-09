@@ -120,6 +120,10 @@ def disponibles():
     return [n for n, k, url, _ in _proveedores() if os.environ.get(k, "").strip() and url]
 
 
+# Qué IA se probaron sin éxito en la última llamada (proveedor/modelo: código). Sin llaves.
+ULTIMOS_FALLOS = []
+
+
 def preguntar(texto, sistema="", maximo=2500, falso=None, falso_modelos=None, tarea=None):
     """Devuelve (respuesta, 'proveedor/modelo') o (None, motivo) si ninguna respondió.
     `falso` permite pruebas en seco: una función que recibe (proveedor, modelo) y devuelve (estado, datos).
@@ -127,7 +131,8 @@ def preguntar(texto, sistema="", maximo=2500, falso=None, falso_modelos=None, ta
     `tarea` (imagenes, rapidez, calculo, traduccion, chat_web, o revision/publicaciones) pone primero la IA que mejor la hace."""
     mensajes = ([{"role": "system", "content": sistema}] if sistema else []) + \
                [{"role": "user", "content": texto[:60000]}]
-    fallos = []
+    fallos = ULTIMOS_FALLOS
+    fallos.clear()
     for nombre, clave, url, modelos in orden(tarea):
         llave = os.environ.get(clave, "").strip()
         if not llave or not url:
