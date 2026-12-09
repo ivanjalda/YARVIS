@@ -1,0 +1,8 @@
+{
+  "_nota": "Modelos gratis de OpenRouter (ids que acaban en :free), de mas a menos preferido. Se pueden cambiar sin tocar el codigo. Si uno se retira (404) se salta al siguiente y se apunta en el registro; si todos fallan, el enrutador pregunta a OpenRouter cuales hay hoy. Tambien se puede forzar con la variable OPENROUTER_MODELS (ids separados por comas).",
+  "modelos": [
+    "openai/gpt-oss-120b:free",
+    "z-ai/glm-4.5-air:free",
+    "qwen/qwen3-next-80b-a3b-instruct:free"
+  ]
+}

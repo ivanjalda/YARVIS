@@ -10,7 +10,32 @@ Todas se llaman con el formato compatible con OpenAI (chat/completions).
 import json
 import os
 import urllib.error
+import sys
 import urllib.request
+
+# Modelos gratis de OpenRouter: se leen de respaldo/modelos_openrouter.json (o de OPENROUTER_MODELS).
+# Si el archivo falta o esta roto, se usa esta lista de reserva.
+_RESERVA_OPENROUTER = ["openai/gpt-oss-120b:free", "z-ai/glm-4.5-air:free",
+                       "qwen/qwen3-next-80b-a3b-instruct:free"]
+_ARCHIVO_OPENROUTER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "modelos_openrouter.json")
+
+
+def modelos_openrouter():
+    """Lista configurable de modelos :free de OpenRouter (variable de entorno > JSON > reserva)."""
+    env = os.environ.get("OPENROUTER_MODELS", "")
+    crudos = [m.strip() for m in env.split(",")] if env.strip() else None
+    if crudos is None:
+        try:
+            with open(_ARCHIVO_OPENROUTER, encoding="utf-8") as f:
+                crudos = json.load(f).get("modelos") or []
+        except Exception as e:
+            print(f"[enrutador] modelos_openrouter.json no se pudo leer ({e}); uso la lista de reserva", file=sys.stderr)
+            crudos = []
+    out = []
+    for m in crudos:
+        if isinstance(m, str) and m.strip().endswith(":free") and m.strip() not in out:
+            out.append(m.strip())
+    return out or list(_RESERVA_OPENROUTER)
 
 
 def _proveedores():
@@ -25,8 +50,7 @@ def _proveedores():
         ("Groq", "GROQ_API_KEY", "https://api.groq.com/openai/v1/chat/completions",
          ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "llama-3.3-70b-versatile", "llama-3.1-8b-instant"]),
         ("OpenRouter", "OPENROUTER_API_KEY", "https://openrouter.ai/api/v1/chat/completions",
-         ["deepseek/deepseek-chat-v3-0324:free", "qwen/qwen3-235b-a22b:free",
-          "meta-llama/llama-3.3-70b-instruct:free"]),
+         modelos_openrouter()),
         ("Mistral", "MISTRAL_API_KEY", "https://api.mistral.ai/v1/chat/completions",
          ["mistral-small-latest"]),
     ]
@@ -66,8 +90,8 @@ def orden(tarea=None):
     quien = PREFERIDA.get(tipo)
     if not quien:
         return lista
-    if tipo == "calculo":  # DeepSeek primero dentro de OpenRouter
-        lista = [(n, k, u, sorted(m, key=lambda x: "deepseek" not in x) if n == "OpenRouter" else m)
+    if tipo == "calculo":  # modelos de razonamiento (gpt-oss, deepseek) primero dentro de OpenRouter
+        lista = [(n, k, u, sorted(m, key=lambda x: not any(t in x for t in ("gpt-oss", "deepseek"))) if n == "OpenRouter" else m)
                  for n, k, u, m in lista]
     return [p for p in lista if p[0] == quien] + [p for p in lista if p[0] != quien]
 
@@ -180,6 +204,8 @@ def _probar(nombre, url, modelos, llave, mensajes, maximo, falso, falso_modelos,
             continue
         motivo = f" ({str(d)[:60]})" if s == 0 and d else ""
         fallos.append(f"{nombre}/{modelo}{etiqueta}: {s}{motivo}")
+        if s in (400, 404):
+            print(f"[enrutador] {nombre}/{modelo} no esta disponible ({s}); salto al siguiente", file=sys.stderr)
         if s in (401, 403):
             llave_mala = True
             break  # llave mala: no probar más modelos con esta llave

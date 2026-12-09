@@ -75,7 +75,7 @@ primera = lambda t: enrutador.orden(t)[0][0]
 ok(primera("imagenes") == "Gemini" and primera("rapidez") == "Groq" and primera("calculo") == "OpenRouter"
    and primera("traduccion") == "Mistral" and primera("chat_web") == "Cloudflare Workers AI", "cada tarea va primero a su IA")
 ok(primera(None) == "Gemini" and len(enrutador.orden("traduccion")) == 5, "sin tarea, orden de siempre y ninguna IA se pierde")
-ok("deepseek" in enrutador.orden("calculo")[0][3][0], "cálculo empieza por DeepSeek")
+ok(any(t in enrutador.orden("calculo")[0][3][0] for t in ("gpt-oss", "deepseek")), "cálculo empieza por un modelo de razonamiento (gpt-oss/DeepSeek)")
 ok(primera("revision") == "OpenRouter" and primera("publicaciones") == "Groq", "las tareas del turno usan su tipo")
 vistos = []
 def falso_tr(p, m):
@@ -111,6 +111,22 @@ with tempfile.TemporaryDirectory() as tmp:
     ok(turno.turnos_perdidos(tmp, ahora) == 3, "5 h sin propuesta: recupera 2 turnos más (3 en total)")
     open(os.path.join(tmp, "2026-12-09", "1250-y-publicaciones.md"), "w").write("y")
     ok(turno.turnos_perdidos(tmp, ahora) == 1, "propuesta reciente: solo el turno de ahora")
+
+# 6. Modelos de OpenRouter configurables y robustos
+lista = enrutador.modelos_openrouter()
+ok(lista and all(m.endswith(":free") for m in lista), "OpenRouter: lista del JSON, solo :free")
+ok(not any(x in " ".join(lista) for x in ("deepseek-chat-v3-0324", "qwen3-235b-a22b", "llama-3.3-70b-instruct:free")), "OpenRouter: ya no usa los 3 modelos retirados")
+os.environ["OPENROUTER_MODELS"] = "x/uno:free, y/dos:free, z/sin-gratis"
+ok(enrutador.modelos_openrouter() == ["x/uno:free", "y/dos:free"], "OpenRouter: OPENROUTER_MODELS manda y descarta lo que no es :free")
+del os.environ["OPENROUTER_MODELS"]
+os.environ["OPENROUTER_API_KEY"] = "o"
+vistos = []
+def f404(p, m):
+    vistos.append(m)
+    return (200, {"choices": [{"message": {"content": "ok"}}]}) if m == lista[-1] else (404, "retirado")
+r, q = enrutador.preguntar("hola", falso=f404)
+ok(q == "OpenRouter/" + lista[-1] and vistos == lista, "OpenRouter: 404 salta al siguiente modelo hasta dar con uno vivo")
+os.environ.pop("OPENROUTER_API_KEY", None)
 
 print("\nFALLOS:", fallos)
 sys.exit(1 if fallos else 0)

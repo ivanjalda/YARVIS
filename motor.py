@@ -401,10 +401,26 @@ def lista_modelos():
     return vistos
 
 
+def _modelos_openrouter():
+    """Modelos :free de OpenRouter desde respaldo/modelos_openrouter.json (o OPENROUTER_MODELS)."""
+    env = os.environ.get("OPENROUTER_MODELS", "")
+    try:
+        if env.strip():
+            lista = [m.strip() for m in env.split(",")]
+        else:
+            ruta = os.path.join(os.path.dirname(os.path.abspath(__file__)), "respaldo", "modelos_openrouter.json")
+            with open(ruta, encoding="utf-8") as f:
+                lista = json.load(f).get("modelos") or []
+        lista = [m for m in lista if isinstance(m, str) and m.endswith(":free")]
+    except Exception:
+        lista = []
+    return lista or ["openai/gpt-oss-120b:free", "z-ai/glm-4.5-air:free", "qwen/qwen3-next-80b-a3b-instruct:free"]
+
+
 OTRAS_IAS = [
     ("Groq", "GROQ_API_KEY", "https://api.groq.com/openai/v1/chat/completions", "llama-3.3-70b-versatile"),
     ("Cerebras", "CEREBRAS_API_KEY", "https://api.cerebras.ai/v1/chat/completions", "llama-3.3-70b"),
-    ("OpenRouter", "OPENROUTER_API_KEY", "https://openrouter.ai/api/v1/chat/completions", "deepseek/deepseek-chat-v3-0324:free"),
+    ("OpenRouter", "OPENROUTER_API_KEY", "https://openrouter.ai/api/v1/chat/completions", _modelos_openrouter()),
     ("Mistral", "MISTRAL_API_KEY", "https://api.mistral.ai/v1/chat/completions", "mistral-small-latest"),
     ("Hugging Face", "HF_TOKEN", "https://router.huggingface.co/v1/chat/completions", "meta-llama/Llama-3.3-70B-Instruct"),
 ]
@@ -421,20 +437,25 @@ def otras_ias(texto, solo_json=False):
         llave = os.environ.get(clave, "").strip()
         if not llave or time.time() < _IAS_CAIDAS.get(nombre, 0):
             continue
-        datos = {"model": modelo, "messages": [{"role": "user", "content": pedido[:120000]}], "temperature": 0.7}
-        if solo_json and nombre in ("Groq", "Mistral", "Cerebras"):
-            datos["response_format"] = {"type": "json_object"}
-        try:
-            s, d = http("POST", url, datos, {"Authorization": "Bearer " + llave}, espera=180)
-        except Exception as e:
-            s, d = 0, str(e)
-        if s == 200:
+        for mod in (modelo if isinstance(modelo, list) else [modelo]):
+            datos = {"model": mod, "messages": [{"role": "user", "content": pedido[:120000]}], "temperature": 0.7}
+            if solo_json and nombre in ("Groq", "Mistral", "Cerebras"):
+                datos["response_format"] = {"type": "json_object"}
             try:
-                r = d["choices"][0]["message"]["content"] or ""
-            except Exception:
-                r = ""
-            if r.strip():
-                return r
+                s, d = http("POST", url, datos, {"Authorization": "Bearer " + llave}, espera=180)
+            except Exception as e:
+                s, d = 0, str(e)
+            if s == 200:
+                try:
+                    r = d["choices"][0]["message"]["content"] or ""
+                except Exception:
+                    r = ""
+                if r.strip():
+                    return r
+            if s in (400, 404):
+                print(f"[otras_ias] {nombre}/{mod} no disponible ({s}); pruebo el siguiente", file=sys.stderr)
+                continue  # modelo retirado: siguiente modelo del mismo servicio
+            break
         _IAS_CAIDAS[nombre] = time.time() + (3600 if s in (401, 403) else 300)
     return None
 
