@@ -26,6 +26,17 @@ EN_PORTADA = {
 }
 
 
+def abre_con_boton(html, tipo):
+    """Enlace o botón con el nombre de la página legal que la abre con JavaScript (onclick), sin dirección propia."""
+    for href, texto, attrs in webs2.enlaces(html):
+        if EN_PORTADA[tipo].search(texto) and attrs.get("onclick") and (href.startswith("#") or href.lower().startswith("javascript")):
+            return True
+    for m in re.finditer(r"(?is)<button\b([^>]*)>(.*?)</button>", html or ""):
+        if EN_PORTADA[tipo].search(webs2.quitar_etiquetas(m.group(2))) and "onclick" in m.group(1).lower():
+            return True
+    return False
+
+
 def en_la_propia_portada(html, tipo):
     """Lo legal está dentro de la portada (ventana que abre un botón): el texto existe y nombra a Community16."""
     t = webs2.quitar_etiquetas(html)
@@ -83,7 +94,7 @@ def revisar(n):
     p = {}
     for tipo in ("legal", "privacidad"):
         cand = candidatos(r["texto"], base, tipo) or candidatos_de_scripts(r["texto"], base, n["dominio"], tipo)
-        if not cand and en_la_propia_portada(r["texto"], tipo):
+        if not cand and (en_la_propia_portada(r["texto"], tipo) or abre_con_boton(r["texto"], tipo)):
             continue
         if not cand:
             for ruta in RUTAS[tipo]:

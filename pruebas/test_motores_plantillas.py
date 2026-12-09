@@ -28,6 +28,7 @@ def prueba_resumen_problemas():
     assert len(webs2.resumen_problemas({f"a.com|{'c' * 50}{i}": "t" for i in range(20)})) <= 383
 
 
+
 def prueba_aviso_no_asesoramiento_corto():
     import re
     from motores import m_avisos_obligatorios as av
@@ -35,11 +36,20 @@ def prueba_aviso_no_asesoramiento_corto():
     assert not re.search(av.ASESORAMIENTO_FIN, "Te damos asesoramiento financiero personal.", re.I)
 
 
+
 def prueba_legal_pintado_con_javascript():
     from motores import m_paginas_legales as pl
     html = '<a href="#" onclick="showLegal()">Aviso legal</a> <a href="#">Política de privacidad</a><script>var t="Community16 LLC"</script>'
     assert pl.en_la_propia_portada(html, "legal") and pl.en_la_propia_portada(html, "privacidad")
     assert not pl.en_la_propia_portada('<a href="#">Aviso legal</a>', "legal")
+
+
+
+def prueba_legal_con_boton():
+    from motores import m_paginas_legales as pl
+    assert pl.abre_con_boton('<a href="#" onclick="showLegal(\'legal\');return false">Aviso legal</a>', "legal")
+    assert pl.abre_con_boton('<button onclick="abrir()">Política de privacidad</button>', "privacidad")
+    assert not pl.abre_con_boton('<a href="#">Aviso legal</a>', "legal")
 
 
 if __name__ == "__main__":
