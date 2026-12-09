@@ -428,3 +428,5 @@ Sin autorizaciones nuevas. VisaGlobo ya solo enseña noticias de visados de verd
 6. **Acceso del turno automático** a ivanjalda/CEO-Community16 y a dazmond-store (puntos 35, 36, 38 y 39).
 7. **Fiscal**: confirmar con el gestor el formulario IRS 5472 + 1120 de 2025.
 8. **Equity Intrinsic**: enlaces reales de sus canales de Telegram (ES y EN).
+
+- 09/12 · GitHub: comprobar en Settings → Billing que el límite de gasto de Actions está en 0 $ (así, si se acaban los 2.000 minutos gratis de los repos privados, las tareas se pausan hasta el 1 de enero en vez de cobrar). Con el ahorro aplicado el gasto baja a ~31 min/día; quedan ~465 min hasta fin de mes. Opción para ir sobrados: hacer públicos los repos de las direcciones (no tienen datos personales ni claves, pero sí estrategia de ventas).
