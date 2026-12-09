@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T06:53:58Z",
+ "actualizado": "2026-12-09T06:54:35Z",
  "errores_github": 31,
  "llamadas_github": 144,
  "motores": 20,
@@ -12,7 +12,7 @@
   "autorizaciones": {
    "metrica": 108,
    "ok": true,
-   "resumen": "108 autorizaciones numeradas y 102 líneas «También»; 0 nuevas desde la última vuelta"
+   "resumen": "108 autorizaciones numeradas y 102 líneas «También»; 1 nuevas desde la última vuelta"
   },
   "cola": {
    "metrica": 11,
@@ -85,9 +85,9 @@
    "resumen": "publicar_redes: auto_con_veto ×7, pedir_permiso ×9"
   },
   "registro_actividad": {
-   "metrica": 302,
+   "metrica": 305,
    "ok": true,
-   "resumen": "302 líneas en el registro (63 fechadas hoy, 102 sin fecha); media 66.7/día; 0 negocios sin mención"
+   "resumen": "305 líneas en el registro (66 fechadas hoy, 102 sin fecha); media 67.7/día; 0 negocios sin mención"
   },
   "salud_negocios": {
    "metrica": 4,
@@ -106,5 +106,5 @@
   }
  },
  "ok": 20,
- "segundos": 13.6
+ "segundos": 11.5
 }

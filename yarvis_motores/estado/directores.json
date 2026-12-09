@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T06:53:58Z",
+ "actualizado": "2026-12-09T06:54:35Z",
  "avisos": [
   [
    "director_viejo:DAZMOND",
@@ -124,7 +124,7 @@
  },
  "funcion": "Mide cuánto hace que cada director actualizó su estado y aprende su ritmo normal para saber cuándo es raro",
  "metrica": 1,
- "ms": 3,
+ "ms": 2,
  "nombre": "directores",
  "numero": 2,
  "ok": true,

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T06:53:58Z",
+ "actualizado": "2026-12-09T06:54:35Z",
  "avisos": [
   [
    "autorizaciones_esperan:105",
@@ -50,11 +50,11 @@
  },
  "funcion": "Cuenta lo que espera el sí del dueño por apartado y mide cuánto lleva esperando cada cosa",
  "metrica": 108,
- "ms": 8,
+ "ms": 13,
  "nombre": "autorizaciones",
  "numero": 6,
  "ok": true,
- "resumen": "108 autorizaciones numeradas y 102 líneas «También»; 0 nuevas desde la última vuelta",
+ "resumen": "108 autorizaciones numeradas y 102 líneas «También»; 1 nuevas desde la última vuelta",
  "riesgo": {
   "Aurora Alma": 1,
   "DAZ Performance": 3,

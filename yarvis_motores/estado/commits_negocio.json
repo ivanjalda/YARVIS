@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T06:53:58Z",
+ "actualizado": "2026-12-09T06:54:35Z",
  "avisos": [],
  "datos": {
   "por_negocio": {
@@ -14,7 +14,7 @@
    "DAZ Performance": {
     "automaticos": 6,
     "commits_7d": 100,
-    "horas_desde_ultimo": 0.5,
+    "horas_desde_ultimo": 0.6,
     "personas_o_conversacion": 94,
     "ritmo_normal_7d": 100.0,
     "ultimo": "2026-12-09T06:21:03Z"
@@ -38,7 +38,7 @@
    "Equity Intrinsic": {
     "automaticos": 88,
     "commits_7d": 100,
-    "horas_desde_ultimo": 1.0,
+    "horas_desde_ultimo": 1.1,
     "personas_o_conversacion": 12,
     "ritmo_normal_7d": 100.0,
     "ultimo": "2026-12-09T05:51:05Z"
@@ -46,7 +46,7 @@
    "LinguaTurbo": {
     "automaticos": 31,
     "commits_7d": 90,
-    "horas_desde_ultimo": 2.9,
+    "horas_desde_ultimo": 3.0,
     "personas_o_conversacion": 59,
     "ritmo_normal_7d": 90.0,
     "ultimo": "2026-12-09T03:57:07Z"
@@ -135,7 +135,7 @@
  },
  "funcion": "Cuenta commits de los últimos 7 días por negocio, quién los hace y aprende el ritmo normal de cada uno",
  "metrica": 1326,
- "ms": 1,
+ "ms": 2,
  "nombre": "commits_negocio",
  "numero": 11,
  "ok": true,

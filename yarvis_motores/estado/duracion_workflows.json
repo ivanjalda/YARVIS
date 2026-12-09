@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T06:53:58Z",
+ "actualizado": "2026-12-09T06:54:35Z",
  "avisos": [],
  "datos": {
   "alargados": [],
@@ -7,7 +7,7 @@
  },
  "funcion": "Mide cuánto tarda cada proceso, guarda su tiempo normal y avisa de los que se alargan",
  "metrica": 0,
- "ms": 10,
+ "ms": 17,
  "nombre": "duracion_workflows",
  "numero": 10,
  "ok": true,

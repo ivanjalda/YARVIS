@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T06:53:58Z",
+ "actualizado": "2026-12-09T06:54:35Z",
  "avisos": [],
  "datos": {
   "por_negocio": {
@@ -49,7 +49,7 @@
    "Equity Intrinsic": [
     {
      "borrador": false,
-     "horas": 15.5,
+     "horas": 15.6,
      "numero": 7,
      "titulo": "Motor 8 · ventas y cobros: pago de Stripe → Premium automático (apagado hasta autorización"
     }
@@ -205,7 +205,7 @@
    "SingVoz": [
     {
      "borrador": false,
-     "horas": 14.9,
+     "horas": 15.0,
      "numero": 8,
      "titulo": "10 motores nuevos: SEO, calidad y ventas (medibles)"
     },
