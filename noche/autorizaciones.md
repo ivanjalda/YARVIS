@@ -453,3 +453,5 @@ SingVoz ya no promete el código PRO «en 15 minutos» (GitHub solo lo envía ca
 7. **Una frase para lo ya probado**: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
 8. **Acceso del turno automático** a ivanjalda/CEO-Community16 y a dazmond-store (puntos 35, 36, 38 y 39).
 9. **Fiscal**: confirmar con el gestor el formulario IRS 5472 + 1120 de 2025.
+
+- 09/12 · Correos: añadir a la creación de correos (SESION_CLAVES bloque A) contacto@dazperformance.com, contacto@equityintrinsic.com, contacto@studyanalytic.com e info@linguaturbo.com (las webs ya los muestran). El gmail personal sigue en archivos de configuración de repos públicos (Study Analytic data/config.json, LinguaTurbo app.js lista de admin, User-Agent SEC de Equity): pasarlo a secretos o al correo de cada marca.
