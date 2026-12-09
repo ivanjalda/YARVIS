@@ -349,3 +349,16 @@ Sin cambios en el orden de las 08:15 (arriba). Lo único nuevo es el punto 92, p
 ## Turno de las 11:15 del 09/12 (Valmont y LinguaTurbo, publicados)
 - Sin autorizaciones nuevas. Recordatorio útil para vender: el punto 69 (precios tachados de Valmont: 1.700 $ junto a 59,90 $) y el producto Premium de LinguaTurbo en Stripe siguen esperando tu decisión.
 - SingVoz · fusionar la PR #10 (ivanjalda/Talento-Vocal#10) · tiempo máximo en mantenimiento, motor diario y cobros de Stripe, para que una tarea colgada no gaste minutos (aviso del motor «workflows sin tiempo máximo» de YARVIS). Solo 3 líneas · di «fusiona las PR 6, 8 y 10 de SingVoz».
+
+## Turno de las 12:15 del 09/12 (LotoPulse y Study Analytic, PR listas sin fusionar)
+93. **LotoPulse · URGENTE: la portada está rota** · lotopulse.com enseña «Data could not be loaded» en Últimos resultados, sorteos de EE. UU. y el comprobador «¿He ganado?» · por qué ayuda a vender: sin números el visitante se va antes de crear su cuenta gratis o ver Premium · la causa era una caja «Desbloquear por 1,99 €» que no tenía enlace de Stripe (el botón desbloqueaba gratis, una promesa falsa) y que difuminaba los resultados; la PR la quita y deja un enlace a Premium sin precio (los precios no se tocan) · qué haces tú: di «fusiona la PR 13 de LotoPulse» (https://github.com/ivanjalda/LotoLab/pull/13).
+94. **Study Analytic · títulos en inglés** · en Admisiones y Ciudadanía los títulos de grupo salían en español al cliente de EE. UU. · qué haces tú: di «fusiona la PR 9 de Study Analytic» (https://github.com/ivanjalda/EXAM-ANALITICS/pull/9).
+- Nota: este turno automático no tuvo permiso para fusionar PR; si quieres que los turnos fusionen solos los cambios de web que permiten las reglas, díselo a Claude en una conversación.
+
+## Resumen para la mañana (turno 09/12 12:15) — por orden de ventas
+1. **LotoPulse, portada rota**: fusionar la PR #13 (punto 93). Es lo primero: hoy la web no enseña ningún resultado.
+2. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos».
+3. **Precios iguales en web y pago**: puntos 91, 5 y 89.
+4. **Seguridad urgente**: PR #3 de Aurora Alma (punto 14).
+5. **Una frase para lo ya probado**: «fusiona todas las PR pendientes» (incluye la #9 de Study Analytic, punto 94) y «sí al apartado 10 entero».
+6. **Acceso del turno automático** a ivanjalda/CEO-Community16 (puntos 35, 36 y 38).
