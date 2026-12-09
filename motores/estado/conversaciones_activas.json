@@ -1,6 +1,6 @@
 {
  "cada_horas": 6,
- "detalle": "19 repos leídos, 0 sin actividad en 24 h",
+ "detalle": "No pude leer ningún repositorio (sin conexión o sin permiso); no cambio nada",
  "funcion": "Mira el último commit de cada repo y avisa de los negocios sin actividad en 24 h y en 48 h",
  "historial": [
   {
@@ -27,12 +27,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T06:57:48Z"
+  },
+  {
+   "metrica": 0,
+   "ok": false,
+   "t": "2026-12-09T15:25:44Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "negocios sin actividad en las últimas 24 h",
  "nombre": "conversaciones_activas",
- "ok": true,
- "segundos": 1.4,
- "ultima": "2026-12-09T06:57:48Z"
+ "ok": false,
+ "segundos": 0.3,
+ "ultima": "2026-12-09T15:25:44Z"
 }

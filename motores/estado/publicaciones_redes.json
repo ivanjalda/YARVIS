@@ -1,6 +1,6 @@
 {
  "cada_horas": 6,
- "detalle": "0 publicadas en 24 h, 0 vetadas, 18 en espera, en 5 negocios con cola",
+ "detalle": "No pude consultar GitHub (sin conexión o sin permiso)",
  "funcion": "Mira las colas de publicación de cada repo: salidas en 24 h, vetadas y en espera; avisa si una cola lleva 3 días sin publicar",
  "historial": [
   {
@@ -32,12 +32,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T06:59:56Z"
+  },
+  {
+   "metrica": 0,
+   "ok": false,
+   "t": "2026-12-09T15:25:53Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "publicaciones salidas en 24 h",
  "nombre": "publicaciones_redes",
- "ok": true,
- "segundos": 13.2,
- "ultima": "2026-12-09T06:59:56Z"
+ "ok": false,
+ "segundos": 1.7,
+ "ultima": "2026-12-09T15:25:53Z"
 }

@@ -1,6 +1,6 @@
 {
  "cada_horas": 1,
- "detalle": "4 workflows en fallo de 140 revisados en 19 repos",
+ "detalle": "No pude consultar GitHub (sin conexión o sin permiso)",
  "funcion": "Mira la última ejecución de cada workflow de cada repo y avisa de fallos nuevos y de los que se arreglan",
  "historial": [
   {
@@ -52,12 +52,17 @@
    "metrica": 4,
    "ok": true,
    "t": "2026-12-09T12:19:41Z"
+  },
+  {
+   "metrica": 0,
+   "ok": false,
+   "t": "2026-12-09T15:25:54Z"
   }
  ],
- "metrica": 4,
+ "metrica": 0,
  "metrica_que_mide": "workflows en fallo",
  "nombre": "salud_workflows",
- "ok": true,
- "segundos": 24.7,
- "ultima": "2026-12-09T12:19:41Z"
+ "ok": false,
+ "segundos": 1.5,
+ "ultima": "2026-12-09T15:25:54Z"
 }

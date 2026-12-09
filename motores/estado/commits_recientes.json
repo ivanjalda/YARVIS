@@ -1,6 +1,6 @@
 {
  "cada_horas": 6,
- "detalle": "19 repos leídos, 0 problemas",
+ "detalle": "No pude leer ningún repositorio (sin conexión o sin permiso); no cambio nada: dazmond-store, dazpremiumfit-store, DAZ-Premium-Fit-Performance, Vamont-Academy, nexus-terminal, nexus-market-scanner, equity-intelligence, Quedarpara.com, sports-edge, Talento-Vocal, EXAM-ANALITICS, Rastreador-de-Precios, Negocios-An-lisis-y-Predicci-n, Aprende-Idiomas, Visados, LotoLab, Psicologo-NO-TE-QUITES-LA-VIDA,…",
  "funcion": "Mira si cada repo de negocio ha tenido algún cambio (commit) en las últimas 48 h y avisa de los que se paran",
  "historial": [
   {
@@ -17,12 +17,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T06:57:46Z"
+  },
+  {
+   "metrica": 0,
+   "ok": false,
+   "t": "2026-12-09T15:25:44Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "repos de negocio sin commits en 48 h",
  "nombre": "commits_recientes",
- "ok": true,
- "segundos": 1.5,
- "ultima": "2026-12-09T06:57:46Z"
+ "ok": false,
+ "segundos": 0.4,
+ "ultima": "2026-12-09T15:25:44Z"
 }

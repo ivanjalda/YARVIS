@@ -42,12 +42,17 @@
    "metrica": 16,
    "ok": true,
    "t": "2026-12-09T06:58:29Z"
+  },
+  {
+   "metrica": 16,
+   "ok": true,
+   "t": "2026-12-09T15:25:49Z"
   }
  ],
  "metrica": 16,
  "metrica_que_mide": "dominios que resuelven",
  "nombre": "dns",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-09T06:58:29Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-09T15:25:49Z"
 }

@@ -32,6 +32,11 @@
    "metrica": null,
    "ok": true,
    "t": "2026-12-09T07:03:53Z"
+  },
+  {
+   "metrica": null,
+   "ok": true,
+   "t": "2026-12-09T15:25:57Z"
   }
  ],
  "metrica": null,
@@ -39,5 +44,5 @@
  "nombre": "ventas_stripe",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-09T07:03:53Z"
+ "ultima": "2026-12-09T15:25:57Z"
 }
