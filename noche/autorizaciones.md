@@ -303,4 +303,4 @@ Este turno no añade autorizaciones nuevas (Nexus Terminal y RealTribu, más lig
 3. **Una sola frase para lo ya probado**: «fusiona todas las PR pendientes» (apartado 2) y «Sí al apartado 10 entero».
 4. **Dar acceso al turno automático** a ivanjalda/CEO-Community16 y dazmond-store (apartado «Turno de noche (09/12 madrugada)»): sin eso los puntos 35, 36 y 38 de la cola siguen parados.
 5. **Webs**: «sí al HTTPS» y «sí a las cabeceras de seguridad» (gratis, en Cloudflare / GitHub Pages).
-
+86. **Clave de Stripe solo de lectura para YARVIS** (el motor de ventas te avisaría de cada venta nueva, sin datos del cliente; hoy está apagado): crea en Stripe una clave restringida con permiso solo de lectura en cargos y suscripciones y pégala en YARVIS → Settings → Secrets como STRIPE_KEY_LECTURA · di «sí a la clave de lectura de Stripe» y te guío.
