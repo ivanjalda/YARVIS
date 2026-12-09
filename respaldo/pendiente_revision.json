@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T15:25:53Z",
+ "actualizado": "2026-12-09T17:34:31Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -21,7 +21,21 @@
    "negocio": "Study Analytic",
    "ruta": "noche/propuestas/2026-12-09/0852-study-analytic-publicaciones.md",
    "tarea": "publicaciones"
+  },
+  {
+   "fecha": "2026-12-09",
+   "ia": "Groq/openai/gpt-oss-120b",
+   "negocio": "VisaGlobo",
+   "ruta": "noche/propuestas/2026-12-09/1628-visaglobo-publicaciones.md",
+   "tarea": "publicaciones"
+  },
+  {
+   "fecha": "2026-12-09",
+   "ia": "Cloudflare Workers AI/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "negocio": "LotoPulse",
+   "ruta": "noche/propuestas/2026-12-09/1701-lotopulse-revision.md",
+   "tarea": "revision"
   }
  ],
- "total": 3
+ "total": 5
 }

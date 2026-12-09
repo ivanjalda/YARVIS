@@ -15,7 +15,7 @@
   "tokens_caducados",
   "vigilante_ceo"
  ],
- "fecha": "2026-12-09T15:25:58Z",
+ "fecha": "2026-12-09T17:34:36Z",
  "funcionando": 87,
  "motores": [
   {
@@ -317,7 +317,7 @@
    "metrica": null,
    "nombre": "informe_ceo_fresco",
    "ok": false,
-   "ultima": "2026-12-09T15:25:50Z"
+   "ultima": "2026-12-09T17:34:31Z"
   },
   {
    "funcion": "Cuenta las issues abiertas (sin PR) de cada repo, sobre todo las creadas por motores; resume solo si cambia la lista",
@@ -538,10 +538,10 @@
   },
   {
    "funcion": "Mantiene respaldo/pendiente_revision.json con lo de las IA de respaldo sin revisar y avisa si algo salió sin revisión",
-   "metrica": 3,
+   "metrica": 5,
    "nombre": "revision_respaldo",
    "ok": true,
-   "ultima": "2026-12-09T15:25:53Z"
+   "ultima": "2026-12-09T17:34:31Z"
   },
   {
    "funcion": "Comprueba que cada web tiene robots.txt, que no bloquea todo a los buscadores y que enlaza un sitemap que responde",
@@ -562,7 +562,7 @@
    "metrica": 0,
    "nombre": "salud_workflows",
    "ok": false,
-   "ultima": "2026-12-09T15:25:54Z"
+   "ultima": "2026-12-09T17:34:35Z"
   },
   {
    "funcion": "Comprueba los scripts (.js) y hojas de estilo (.css) propios de la portada y avisa de los que dan error 4xx",
@@ -674,7 +674,7 @@
    "metrica": null,
    "nombre": "vigilante_ceo",
    "ok": false,
-   "ultima": "2026-12-09T15:25:57Z"
+   "ultima": "2026-12-09T17:34:35Z"
   },
   {
    "funcion": "Lee data/viralidad.json de cada repo y resume el gancho, formato y hora que mejor funcionan y si hay datos suficientes",
@@ -695,7 +695,7 @@
    "metrica": 16,
    "nombre": "webs_vivas",
    "ok": true,
-   "ultima": "2026-12-09T15:25:58Z"
+   "ultima": "2026-12-09T17:34:36Z"
   },
   {
    "funcion": "Busca workflows en estado disabled_* en cada repo (GitHub los apaga tras 60 días sin actividad) y avisa de los nuevos",
