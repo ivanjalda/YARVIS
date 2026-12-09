@@ -315,3 +315,15 @@ Lo demás de este turno no necesita tu sí: la página de planes de DAZ Performa
 
 ## Turno de las 07:15 del 09/12 (LotoPulse y DAZ Performance, publicados)
 Sin autorizaciones nuevas. LotoPulse ya enseña en todas sus páginas Privacidad, Términos, +18 y el teléfono de ayuda al jugador vigente (en EE. UU. 1-800-MY-RESET; antes ponía el número antiguo 1-800-GAMBLER). DAZ Performance lleva en todas sus páginas el aviso legal y «no sustituye el consejo médico», y su página legal explica las cookies. Equity Intrinsic ya lo tenía todo. El resumen de las 04:50 de arriba sigue siendo el orden para la mañana.
+
+## Turno de las 08:15 del 09/12 (Equity Intrinsic y Nexus Terminal, publicados)
+91. **Nexus Terminal · el precio de 2 guías en inglés no coincide con lo que cobra Stripe** · las guías /en/free-stock-scanner.html y /en/technical-analysis-for-beginners.html dicen «Pro $5/month», pero el enlace de pago de Stripe cobra **5,00 €** (comprobado hoy en la página de pago). Un cliente de EE. UU. que ve 5 $ y luego le piden 5 € (unos 5,80 $) desconfía y abandona. No lo he tocado porque es un precio · di **«pon 5 € en las guías de Nexus»** (lo dejo igual que Stripe) o, mejor para EE. UU., **«sí a dólares en inglés»** (punto 89) y crea en Stripe un precio en dólares.
+
+## Resumen para la mañana (turno 09/12 08:15) — por orden de ventas
+La cola está entera «hecho» salvo lo que espera tu permiso. Si tienes 10 minutos, en este orden:
+1. **Lo que hoy impide cobrar** (apartado 1): fusionar la PR #2 de SportEVLab, arreglar Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos» de Stripe (Equity Intrinsic sigue sin ningún enlace de pago real).
+2. **Precios que el cliente ve y paga iguales**: punto 91 (Nexus: 5 $ en la web, 5 € en Stripe) y puntos 5 y 89 (dólares para EE. UU.).
+3. **Seguridad urgente**: fusionar la PR #3 de Aurora Alma (punto 14).
+4. **Una sola frase para lo ya probado**: «fusiona todas las PR pendientes» (apartado 2) y «Sí al apartado 10 entero».
+5. **Dar acceso al turno automático** a ivanjalda/CEO-Community16 y dazmond-store: sin eso los puntos 35, 36, 38 y el inglés de DAZMOND (39) siguen parados.
+6. **Webs**: «sí al HTTPS» (punto 88) y «sí a las cabeceras de seguridad».
