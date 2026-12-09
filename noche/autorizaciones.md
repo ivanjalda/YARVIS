@@ -455,3 +455,18 @@ SingVoz ya no promete el código PRO «en 15 minutos» (GitHub solo lo envía ca
 9. **Fiscal**: confirmar con el gestor el formulario IRS 5472 + 1120 de 2025.
 
 - 09/12 · Correos: añadir a la creación de correos (SESION_CLAVES bloque A) contacto@dazperformance.com, contacto@equityintrinsic.com, contacto@studyanalytic.com e info@linguaturbo.com (las webs ya los muestran). El gmail personal sigue en archivos de configuración de repos públicos (Study Analytic data/config.json, LinguaTurbo app.js lista de admin, User-Agent SEC de Equity): pasarlo a secretos o al correo de cada marca.
+
+## Turno de las 22:15 del 09/12 (Equity Intrinsic publicado, Study Analytic revisado)
+Sin autorizaciones nuevas. Equity Intrinsic ya no enseña tu Gmail personal en el código público de sus motores (ahora contacto@equityintrinsic.com). Study Analytic está bien; su único freno es el precio en euros que ve el cliente de EE. UU. (punto 34).
+
+### Resumen para la mañana (turno 09/12 22:15) — por orden de ventas
+1. **Promozia · altas de afiliados** (punto 9): sin etiqueta de Amazon Associates, sus visitas no dejan ni un dólar.
+2. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos».
+3. **Precios en dólares para EE. UU.** (punto 34): Study Analytic y otras webs enseñan «€5/month» al cliente americano; di qué precio en dólares quieres y se cambian web y Stripe a la vez.
+4. **LotoPulse**: di «fusiona las PR 13 y 15 de LotoPulse» (puntos 93 y 95).
+5. **SingVoz · código PRO en minutos** (punto 96).
+6. **Precios iguales en web y pago**: puntos 91, 5 y 89.
+7. **Seguridad urgente**: PR #3 de Aurora Alma (punto 14).
+8. **Una frase para lo ya probado**: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
+9. **Acceso del turno automático** a ivanjalda/CEO-Community16 y a dazmond-store (puntos 35, 36 y 38).
+10. **Fiscal**: confirmar con el gestor el formulario IRS 5472 + 1120 de 2025.
