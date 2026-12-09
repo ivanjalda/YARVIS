@@ -362,3 +362,5 @@ Sin cambios en el orden de las 08:15 (arriba). Lo único nuevo es el punto 92, p
 4. **Seguridad urgente**: PR #3 de Aurora Alma (punto 14).
 5. **Una frase para lo ya probado**: «fusiona todas las PR pendientes» (incluye la #9 de Study Analytic, punto 94) y «sí al apartado 10 entero».
 6. **Acceso del turno automático** a ivanjalda/CEO-Community16 (puntos 35, 36 y 38).
+
+- 09/12 · DPF Instagram: borrar la publicación de la gorra (vídeo, render digital sin logo) y la de las zapatillas con recorte feo. Borrar no se puede deshacer: espera el sí del dueño.
