@@ -847,7 +847,8 @@ function anotar(m) {
 }
 
 function hablar(t) {
-  if (!voz || !("speechSynthesis" in window)) return;
+  if (!("speechSynthesis" in window)) return;
+  if (!voz) { speechSynthesis.cancel(); return; }
   const limpio = t.replace(/https?:\/\/\S+/g, "el enlace").replace(/[\u{1F000}-\u{1FFFF}\u{2600}-\u{27BF}]/gu, "").slice(0, 900);
   const u = new SpeechSynthesisUtterance(limpio); u.lang = "es-ES"; u.rate = 1.03;
   const vs = speechSynthesis.getVoices().filter(x => x.lang && x.lang.startsWith("es"));
@@ -974,6 +975,7 @@ $("#botonVoz").onclick = () => {
   voz = !voz; guardar("zona_voz", voz ? "1" : "0");
   $("#botonVoz").textContent = voz ? "🔊" : "🔇"; $("#botonVoz").classList.toggle("on", voz);
   if (voz) hablar("Te hablaré en voz alta.");
+  else { try { speechSynthesis.cancel(); } catch (x) {} $("#orbe") && $("#orbe").classList.remove("habla"); estadoMundo = "calma"; }
 };
 if (leer("zona_voz") === "1") { voz = true; $("#botonVoz").textContent = "🔊"; $("#botonVoz").classList.add("on"); }
 $("#botonDatos").onclick = () => { refrescarDatos(); };
