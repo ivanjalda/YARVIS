@@ -66,6 +66,8 @@ def run(ctx):
                 fallaron, motivos = [], {}
                 for trozo in antes.group(1).split(";"):
                     k = next((k for k, _ in ORDEN if k in trozo.lower()), None)
+                    if idx is not None and k == ORDEN[idx][0]:
+                        continue  # la que al final respondió solo cambió de modelo: no es un fallo
                     cod = re.search(r":\s*(\d{1,3})\b", trozo)
                     if k and (k, dict(ORDEN)[k]) not in fallaron:
                         fallaron.append((k, dict(ORDEN)[k]))
