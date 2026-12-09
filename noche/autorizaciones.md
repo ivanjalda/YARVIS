@@ -347,3 +347,4 @@ Sin cambios en el orden de las 08:15 (arriba). Lo único nuevo es el punto 92, p
 
 ## Turno de las 11:15 del 09/12 (Valmont y LinguaTurbo, publicados)
 - Sin autorizaciones nuevas. Recordatorio útil para vender: el punto 69 (precios tachados de Valmont: 1.700 $ junto a 59,90 $) y el producto Premium de LinguaTurbo en Stripe siguen esperando tu decisión.
+- SingVoz · fusionar la PR #10 (ivanjalda/Talento-Vocal#10) · tiempo máximo en mantenimiento, motor diario y cobros de Stripe, para que una tarea colgada no gaste minutos (aviso del motor «workflows sin tiempo máximo» de YARVIS). Solo 3 líneas · di «fusiona las PR 6, 8 y 10 de SingVoz».
