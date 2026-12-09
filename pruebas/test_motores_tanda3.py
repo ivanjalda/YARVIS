@@ -437,11 +437,12 @@ class Repos(Base):
         self.addCleanup(setattr, comun, "RAIZ", _raiz)
         url = RAW + "ivanjalda/YARVIS/main/noche/autorizaciones.md"
         self.red.paginas[url] = (200, "# Autorizaciones\n\n1. **Abrir cuenta X** · negocio A\n2. **Revisar Y** (2026-11-01)\n\n## Hecho\n- 3. Algo\n")
+        comun.ahora = lambda: dt.datetime(2026, 11, 5, 12, 0, tzinfo=dt.timezone.utc)
         r = m.run({"seco": False})
         self.assertEqual(r["metrica"], 1, r)  # el 2 trae fecha antigua; el 1 es nuevo para el motor
         self.assertEqual(len(r["avisos"]), 1)
         self.assertEqual(m.run({"seco": False})["avisos"], [], "resumen solo si cambia")
-        comun.ahora = lambda: AHORA + dt.timedelta(days=4)
+        comun.ahora = lambda: dt.datetime(2026, 11, 10, 12, 0, tzinfo=dt.timezone.utc)
         r3 = m.run({"seco": False})
         self.assertEqual(r3["metrica"], 2)
         self.assertEqual(len(r3["avisos"]), 1)
@@ -459,6 +460,7 @@ class Repos(Base):
         comun.RAIZ = tempfile.mkdtemp()  # sin noche/autorizaciones.md en disco: se lee la copia simulada
         self.addCleanup(setattr, comun, "RAIZ", _raiz)
         self.red.paginas[RAW + "ivanjalda/YARVIS/main/noche/autorizaciones.md"] = (200, "1. **Algo** (2026-11-01)\n")
+        comun.ahora = lambda: dt.datetime(2026, 11, 10, 12, 0, tzinfo=dt.timezone.utc)
         r = m.run({"seco": True})
         self.assertTrue(r["avisos"])
         self.assertFalse(self.memoria_existe("autorizaciones_antiguas"))
