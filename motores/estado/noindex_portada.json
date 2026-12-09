@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Comprueba que la portada no tiene la marca noindex (ni en el HTML ni en la cabecera): con ella la web no sale en Google",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T06:59:15Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con la portada bloqueada para Google",
+ "nombre": "noindex_portada",
+ "ok": true,
+ "segundos": 0.2,
+ "ultima": "2026-12-09T06:59:15Z"
+}

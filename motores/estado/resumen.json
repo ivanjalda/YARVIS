@@ -1,569 +1,709 @@
 {
  "errores_carga": [],
  "fallan": [],
- "fecha": "2026-12-09T06:18:06Z",
- "funcionando": 80,
+ "fecha": "2026-12-09T07:04:28Z",
+ "funcionando": 100,
  "motores": [
   {
    "funcion": "Pide una página que no existe en cada web y avisa si no tiene página 404 propia o responde 200",
    "metrica": 0,
    "nombre": "404_personalizada",
    "ok": true,
-   "ultima": "2026-12-09T06:14:04Z"
+   "ultima": "2026-12-09T06:56:38Z"
   },
   {
    "funcion": "Lee yarvis/estado.json de agente-tiendas y avisa de automatizaciones que fallan o de un estado parado",
    "metrica": 0,
    "nombre": "agente_tiendas",
    "ok": true,
-   "ultima": "2026-12-09T06:14:04Z"
+   "ultima": "2026-12-09T06:56:39Z"
   },
   {
    "funcion": "Detecta nombres de otros negocios en las páginas de cada web (regla de no mezclar marcas)",
    "metrica": 6,
    "nombre": "aislamiento_marcas",
    "ok": true,
-   "ultima": "2026-12-09T06:14:24Z"
+   "ultima": "2026-12-09T06:57:01Z"
+  },
+  {
+   "funcion": "Comprueba que las imágenes de la portada llevan texto alternativo (alt), para Google y para personas con lector de pantalla",
+   "metrica": 0,
+   "nombre": "alt_imagenes",
+   "ok": true,
+   "ultima": "2026-12-09T06:57:01Z"
   },
   {
    "funcion": "Informa de qué webs cargan su script de analítica con consentimiento y cuáles no (solo avisa de cambios)",
    "metrica": 5,
    "nombre": "analitica_estado",
    "ok": true,
-   "ultima": "2026-12-09T06:14:24Z"
+   "ultima": "2026-12-09T06:57:02Z"
   },
   {
    "funcion": "Comprueba que el año del «© AAAA» o «Copyright AAAA» del pie es el de este año o el anterior",
    "metrica": 0,
    "nombre": "ano_copyright",
    "ok": true,
-   "ultima": "2026-12-09T06:14:24Z"
+   "ultima": "2026-12-09T06:57:02Z"
+  },
+  {
+   "funcion": "Comprueba que cada web tiene su asistente virtual (chat de atención), regla del dueño",
+   "metrica": 2,
+   "nombre": "asistente_web",
+   "ok": true,
+   "ultima": "2026-12-09T06:57:03Z"
   },
   {
    "funcion": "Cuenta los puntos de autorizaciones.md y avisa una vez al día de los puntos nuevos",
-   "metrica": 87,
+   "metrica": 89,
    "nombre": "autorizaciones",
    "ok": true,
-   "ultima": "2026-12-09T06:14:24Z"
+   "ultima": "2026-12-09T06:57:03Z"
   },
   {
    "funcion": "Avisa de los puntos de autorizaciones.md con más de 3 días sin resolver (resumen solo si cambia)",
    "metrica": 0,
    "nombre": "autorizaciones_antiguas",
    "ok": true,
-   "ultima": "2026-12-09T06:14:24Z"
+   "ultima": "2026-12-09T06:57:03Z"
   },
   {
    "funcion": "Comprueba los avisos obligatorios: +18 y juego responsable, «no es asesoramiento financiero/legal» y teléfonos de crisis",
    "metrica": 0,
    "nombre": "avisos_obligatorios",
    "ok": true,
-   "ultima": "2026-12-09T06:14:24Z"
+   "ultima": "2026-12-09T06:57:03Z"
   },
   {
    "funcion": "Mira las cabeceras de seguridad de cada portada (HSTS, X-Content-Type-Options, Referrer-Policy, marcos); solo informa",
    "metrica": 16,
    "nombre": "cabeceras_seguridad",
    "ok": true,
-   "ultima": "2026-12-09T06:14:24Z"
+   "ultima": "2026-12-09T06:57:04Z"
   },
   {
    "funcion": "Comprueba que el canonical y los hreflang de la portada apuntan al dominio propio y no a github.io ni a otra web",
    "metrica": 0,
    "nombre": "canonical_coherente",
    "ok": true,
-   "ultima": "2026-12-09T06:14:25Z"
+   "ultima": "2026-12-09T06:57:04Z"
   },
   {
    "funcion": "Lista los motores del CEO-Community16 y avisa de los que no dejan estado o lo tienen parado",
    "metrica": 1,
    "nombre": "ceo_motores",
    "ok": true,
-   "ultima": "2026-12-09T06:14:31Z"
+   "ultima": "2026-12-09T06:57:18Z"
   },
   {
    "funcion": "Comprueba que estado/INFORME.md del CEO se actualiza cada pocas horas y lee «N de M en verde»",
    "metrica": 2,
    "nombre": "ceo_sincronia",
    "ok": true,
-   "ultima": "2026-12-09T06:14:31Z"
+   "ultima": "2026-12-09T06:57:19Z"
   },
   {
    "funcion": "Mide los días que quedan de certificado HTTPS de cada dominio y avisa si quedan menos de 14",
    "metrica": 59,
    "nombre": "certificados",
    "ok": true,
-   "ultima": "2026-12-09T06:14:32Z"
+   "ultima": "2026-12-09T06:57:19Z"
   },
   {
    "funcion": "Cuenta pendiente, en curso y hecho de la cola y avisa de tareas en curso paradas más de 12 h",
    "metrica": 10,
    "nombre": "cola",
    "ok": true,
-   "ultima": "2026-12-09T06:14:32Z"
+   "ultima": "2026-12-09T06:57:19Z"
+  },
+  {
+   "funcion": "Mira los commits de las últimas 24 h y avisa de archivos nuevos de más de 10 MB",
+   "metrica": 0,
+   "nombre": "commits_pesados",
+   "ok": true,
+   "ultima": "2026-12-09T06:57:44Z"
   },
   {
    "funcion": "Mira si cada repo de negocio ha tenido algún cambio (commit) en las últimas 48 h y avisa de los que se paran",
    "metrica": 0,
    "nombre": "commits_recientes",
    "ok": true,
-   "ultima": "2026-12-09T06:14:32Z"
+   "ultima": "2026-12-09T06:57:46Z"
   },
   {
    "funcion": "Comprueba og:title, og:description, og:image y twitter:card en cada portada",
    "metrica": 0,
    "nombre": "compartir",
    "ok": true,
-   "ultima": "2026-12-09T06:14:33Z"
+   "ultima": "2026-12-09T06:57:46Z"
   },
   {
    "funcion": "Comprueba que si la portada carga analítica (Google, Plausible, Facebook, Umami…) hay un aviso o gestión de cookies/consentimiento",
    "metrica": 0,
    "nombre": "consentimiento_analitica",
    "ok": true,
-   "ultima": "2026-12-09T06:14:33Z"
+   "ultima": "2026-12-09T06:57:46Z"
   },
   {
    "funcion": "Comprueba que la portada muestra un correo, teléfono, formulario o enlace de contacto",
    "metrica": 0,
    "nombre": "contacto_visible",
    "ok": true,
-   "ultima": "2026-12-09T06:14:33Z"
+   "ultima": "2026-12-09T06:57:47Z"
   },
   {
    "funcion": "Mira el último commit de cada repo y avisa de los negocios sin actividad en 24 h y en 48 h",
    "metrica": 0,
    "nombre": "conversaciones_activas",
    "ok": true,
-   "ultima": "2026-12-09T06:14:34Z"
+   "ultima": "2026-12-09T06:57:48Z"
   },
   {
    "funcion": "Cuenta las URLs del sitemap de cada negocio y manda un resumen semanal de cuánto crecen",
    "metrica": 0,
    "nombre": "crecimiento_paginas",
    "ok": true,
-   "ultima": "2026-12-09T06:14:35Z"
+   "ultima": "2026-12-09T06:57:50Z"
+  },
+  {
+   "funcion": "Mira los procesos con horario (cron) de cada repo y avisa si llevan más de 3 veces su intervalo sin ejecutarse",
+   "metrica": 16,
+   "nombre": "cron_atrasados",
+   "ok": true,
+   "ultima": "2026-12-09T06:58:11Z"
   },
   {
    "funcion": "Comprueba que la portada tiene datos estructurados para Google (ld+json) y que se pueden leer sin errores",
    "metrica": 0,
    "nombre": "datos_estructurados",
    "ok": true,
-   "ultima": "2026-12-09T06:14:35Z"
+   "ultima": "2026-12-09T06:58:12Z"
   },
   {
    "funcion": "Mira el último commit de cada data/*.json de los repos y avisa de los que llevan más de 48 h sin actualizarse",
    "metrica": 39,
    "nombre": "datos_frescos",
    "ok": true,
-   "ultima": "2026-12-09T06:14:44Z"
+   "ultima": "2026-12-09T06:58:23Z"
   },
   {
    "funcion": "Lista los repos cuyo director lleva más de 6 h sin actualizar yarvis/estado.json o no lo tiene",
    "metrica": 4,
    "nombre": "directores_frescos",
    "ok": true,
-   "ultima": "2026-12-09T06:14:47Z"
+   "ultima": "2026-12-09T06:58:29Z"
   },
   {
    "funcion": "Comprueba que cada dominio resuelve en DNS y avisa si deja de resolver o vuelve",
    "metrica": 16,
    "nombre": "dns",
    "ok": true,
-   "ultima": "2026-12-09T06:14:47Z"
+   "ultima": "2026-12-09T06:58:29Z"
+  },
+  {
+   "funcion": "Compara el dominio guardado en GitHub Pages de cada negocio con su dominio y avisa si son distintos",
+   "metrica": 0,
+   "nombre": "dominio_cname",
+   "ok": true,
+   "ultima": "2026-12-09T06:58:30Z"
+  },
+  {
+   "funcion": "Revisa hasta 10 enlaces de la portada que llevan a otras webs y avisa de los que ya no existen (error 404 o 410)",
+   "metrica": 0,
+   "nombre": "enlaces_externos",
+   "ok": true,
+   "ultima": "2026-12-09T06:58:32Z"
   },
   {
    "funcion": "Comprueba que los enlaces de pago de Stripe puestos en cada portada siguen respondiendo (no paga ni cambia nada)",
    "metrica": 0,
    "nombre": "enlaces_pago",
    "ok": true,
-   "ultima": "2026-12-09T06:14:47Z"
+   "ultima": "2026-12-09T06:58:32Z"
   },
   {
    "funcion": "Revisa los enlaces internos de cada portada (máximo 60 por web) y detecta los que dan error 4xx/5xx",
    "metrica": 0,
    "nombre": "enlaces_rotos",
    "ok": true,
-   "ultima": "2026-12-09T06:14:49Z"
+   "ultima": "2026-12-09T06:58:35Z"
+  },
+  {
+   "funcion": "Comprueba que los enlaces a canales o bots de Telegram (t.me) de la portada no dan error 404",
+   "metrica": 0,
+   "nombre": "enlaces_telegram",
+   "ok": true,
+   "ultima": "2026-12-09T06:58:35Z"
   },
   {
    "funcion": "Avisa de los procesos automáticos de cada repo cuyas 3 últimas ejecuciones terminadas han fallado",
-   "metrica": 0,
+   "metrica": 2,
    "nombre": "fallos_seguidos",
    "ok": true,
-   "ultima": "2026-12-09T06:14:51Z"
+   "ultima": "2026-12-09T06:58:39Z"
   },
   {
    "funcion": "Comprueba que el favicon responde y que, si la web es instalable, su manifest responde y tiene nombre",
    "metrica": 0,
    "nombre": "favicon_manifest",
    "ok": true,
-   "ultima": "2026-12-09T06:14:52Z"
+   "ultima": "2026-12-09T06:58:41Z"
   },
   {
    "funcion": "Busca en cada portada años o fechas pasadas (© 2025, «hasta el 31/12/2025», «temporada 2025») y avisa",
    "metrica": 0,
    "nombre": "fechas_caducadas",
    "ok": true,
-   "ultima": "2026-12-09T06:14:52Z"
+   "ultima": "2026-12-09T06:58:41Z"
   },
   {
    "funcion": "Comprueba que el destino (action o endpoint) de los formularios de la portada existe",
    "metrica": 0,
    "nombre": "formularios",
    "ok": true,
-   "ultima": "2026-12-09T06:14:53Z"
+   "ultima": "2026-12-09T06:58:42Z"
+  },
+  {
+   "funcion": "Comprueba que la portada tiene un título principal (h1) con texto, importante para Google",
+   "metrica": 0,
+   "nombre": "h1_portada",
+   "ok": true,
+   "ultima": "2026-12-09T06:58:42Z"
   },
   {
    "funcion": "Comprueba que la portada y su versión en inglés (/en/) dicen a Google que son la misma web en dos idiomas (hreflang es y en)",
    "metrica": 0,
    "nombre": "hreflang",
    "ok": true,
-   "ultima": "2026-12-09T06:14:53Z"
+   "ultima": "2026-12-09T06:58:43Z"
   },
   {
    "funcion": "Comprueba que http://<dominio> redirige a https",
    "metrica": 6,
    "nombre": "http_a_https",
    "ok": true,
-   "ultima": "2026-12-09T06:14:54Z"
+   "ultima": "2026-12-09T06:58:44Z"
   },
   {
    "funcion": "Comprueba <html lang>, que el texto coincide con el idioma declarado y que existe la versión en el otro idioma",
    "metrica": 0,
    "nombre": "idiomas",
    "ok": true,
-   "ultima": "2026-12-09T06:14:54Z"
+   "ultima": "2026-12-09T06:58:44Z"
   },
   {
    "funcion": "Comprueba las imágenes de la portada (src y og:image) y avisa de las que dan error 4xx o 5xx",
    "metrica": 0,
    "nombre": "imagenes_rotas",
    "ok": true,
-   "ultima": "2026-12-09T06:14:55Z"
+   "ultima": "2026-12-09T06:58:46Z"
   },
   {
    "funcion": "Comprueba que el informe del CEO (estado/INFORME.md) se actualizó hace menos de 3 h; avisa si se queda viejo y si vuelve",
-   "metrica": 1.3,
+   "metrica": 2.0,
    "nombre": "informe_ceo_fresco",
    "ok": true,
-   "ultima": "2026-12-09T06:14:55Z"
+   "ultima": "2026-12-09T06:58:47Z"
   },
   {
    "funcion": "Cuenta las issues abiertas (sin PR) de cada repo, sobre todo las creadas por motores; resume solo si cambia la lista",
    "metrica": 2,
    "nombre": "issues_abiertas",
    "ok": true,
-   "ultima": "2026-12-09T06:15:00Z"
+   "ultima": "2026-12-09T06:58:55Z"
+  },
+  {
+   "funcion": "Busca issues abiertas por motores (bots) con más de 7 días y avisa de las nuevas",
+   "metrica": 1,
+   "nombre": "issues_motores_viejas",
+   "ok": true,
+   "ultima": "2026-12-09T06:58:57Z"
   },
   {
    "funcion": "Comprueba que existe noche/kits/<negocio>.md de cada negocio y cuántos días lleva sin actualizarse",
    "metrica": 0,
    "nombre": "kits_negocio",
    "ok": true,
-   "ultima": "2026-12-09T06:15:04Z"
+   "ultima": "2026-12-09T06:59:03Z"
   },
   {
    "funcion": "Comprueba que la etiqueta html tiene lang (es o en en la portada; en en la versión /en/)",
    "metrica": 0,
    "nombre": "lang_html",
    "ok": true,
-   "ultima": "2026-12-09T06:15:04Z"
+   "ultima": "2026-12-09T06:59:03Z"
+  },
+  {
+   "funcion": "Comprueba que la portada tiene descripción para Google (meta description) de entre 50 y 170 caracteres",
+   "metrica": 8,
+   "nombre": "meta_descripcion",
+   "ok": true,
+   "ultima": "2026-12-09T06:59:03Z"
+  },
+  {
+   "funcion": "Suma los minutos de procesos automáticos de las últimas 24 h por repo y avisa de los que se disparan",
+   "metrica": 3,
+   "nombre": "minutos_actions",
+   "ok": true,
+   "ultima": "2026-12-09T06:59:08Z"
   },
   {
    "funcion": "Busca imágenes, scripts, estilos o marcos que se cargan con http:// en portadas https (contenido mixto)",
    "metrica": 0,
    "nombre": "mixed_content",
    "ok": true,
-   "ultima": "2026-12-09T06:15:04Z"
+   "ultima": "2026-12-09T06:59:08Z"
   },
   {
    "funcion": "Comprueba que la versión en inglés de cada web (mercado EE. UU.) muestra los precios en $ y no solo en € (solo informa)",
    "metrica": 2,
    "nombre": "moneda_mercado",
    "ok": true,
-   "ultima": "2026-12-09T06:15:05Z"
+   "ultima": "2026-12-09T06:59:08Z"
   },
   {
    "funcion": "Avisa de los motores cuyas últimas 10 ejecuciones alternan entre bien y fallo 3 o más veces",
    "metrica": 0,
    "nombre": "motores_intermitentes",
    "ok": true,
-   "ultima": "2026-12-09T06:15:05Z"
+   "ultima": "2026-12-09T06:59:08Z"
   },
   {
    "funcion": "Lee los estados de los motores y avisa de los que tardan más de 60 segundos",
    "metrica": 1,
    "nombre": "motores_lentos",
    "ok": true,
-   "ultima": "2026-12-09T06:15:05Z"
+   "ultima": "2026-12-09T06:59:08Z"
   },
   {
    "funcion": "Cuenta los workflows activos de cada repo frente al objetivo (mínimo 10, después 50) y avisa cuando uno cruza el 10",
    "metrica": 10,
    "nombre": "motores_por_negocio",
    "ok": true,
-   "ultima": "2026-12-09T06:15:08Z"
+   "ultima": "2026-12-09T06:59:15Z"
+  },
+  {
+   "funcion": "Comprueba que la portada no tiene la marca noindex (ni en el HTML ni en la cabecera): con ella la web no sale en Google",
+   "metrica": 0,
+   "nombre": "noindex_portada",
+   "ok": true,
+   "ultima": "2026-12-09T06:59:15Z"
   },
   {
    "funcion": "Comprueba que la imagen que se ve al compartir la portada en redes (og:image) existe y responde",
    "metrica": 0,
    "nombre": "og_imagen",
    "ok": true,
-   "ultima": "2026-12-09T06:15:09Z"
+   "ultima": "2026-12-09T06:59:15Z"
+  },
+  {
+   "funcion": "Mira la última publicación de la web (GitHub Pages) de cada repo y avisa si terminó con error",
+   "metrica": 0,
+   "nombre": "pages_builds",
+   "ok": true,
+   "ultima": "2026-12-09T06:59:17Z"
   },
   {
    "funcion": "Comprueba que la portada enlaza aviso legal y privacidad, que responden y que mencionan Community16 LLC",
    "metrica": 1,
    "nombre": "paginas_legales",
    "ok": true,
-   "ultima": "2026-12-09T06:15:09Z"
+   "ultima": "2026-12-09T06:59:18Z"
   },
   {
    "funcion": "Mide las imágenes de la portada y avisa de las que pesan más de 500 KB",
    "metrica": 1,
    "nombre": "peso_imagenes",
    "ok": true,
-   "ultima": "2026-12-09T06:15:10Z"
+   "ultima": "2026-12-09T06:59:18Z"
   },
   {
    "funcion": "Avisa si el HTML de la portada pesa más de 500 KB (se abre lento en el móvil)",
    "metrica": 0,
    "nombre": "peso_portada",
    "ok": true,
-   "ultima": "2026-12-09T06:15:10Z"
+   "ultima": "2026-12-09T06:59:19Z"
   },
   {
    "funcion": "Cuenta los puntos de PLAN-CEO.md sin marca de hecho (✅ o «hecho») y avisa si aparecen puntos nuevos",
    "metrica": 0,
    "nombre": "plan_ceo_pendiente",
    "ok": true,
-   "ultima": "2026-12-09T06:15:10Z"
+   "ultima": "2026-12-09T06:59:19Z"
   },
   {
    "funcion": "Cuenta las PR abiertas de todos los repos y cuántas esperan más de 2 días; resume solo si cambia la lista",
    "metrica": 10,
    "nombre": "pr_abiertas",
    "ok": true,
-   "ultima": "2026-12-09T06:15:15Z"
+   "ultima": "2026-12-09T06:59:27Z"
   },
   {
    "funcion": "Avisa de las PR abiertas hace más de 24 h hechas por una IA de respaldo (respaldo, gemini, cloudflare, ia-) sin revisar",
    "metrica": 0,
    "nombre": "pr_respaldo_sin_revisar",
    "ok": true,
-   "ultima": "2026-12-09T06:15:16Z"
+   "ultima": "2026-12-09T06:59:29Z"
   },
   {
    "funcion": "Compara los precios de plan o suscripción visibles en la portada con los de su página Premium/precios (solo informa)",
    "metrica": 1,
    "nombre": "precios_coherentes",
    "ok": true,
-   "ultima": "2026-12-09T06:15:16Z"
+   "ultima": "2026-12-09T06:59:29Z"
   },
   {
    "funcion": "Reúne las previsiones semanales de los repos (data/prediccion*.json, kit/...) y cuenta las que tienen datos reales",
    "metrica": 1,
    "nombre": "previsiones",
    "ok": true,
-   "ultima": "2026-12-09T06:15:30Z"
+   "ultima": "2026-12-09T06:59:43Z"
   },
   {
    "funcion": "Busca promesas como «garantizado», «sin riesgo», «ganancias seguras» o «cura» en portadas de inversión, apuestas y salud",
    "metrica": 0,
    "nombre": "promesas_prohibidas",
    "ok": true,
-   "ultima": "2026-12-09T06:15:31Z"
+   "ultima": "2026-12-09T06:59:43Z"
   },
   {
    "funcion": "Mira las colas de publicación de cada repo: salidas en 24 h, vetadas y en espera; avisa si una cola lleva 3 días sin publicar",
    "metrica": 0,
    "nombre": "publicaciones_redes",
    "ok": true,
-   "ultima": "2026-12-09T06:15:37Z"
+   "ultima": "2026-12-09T06:59:56Z"
   },
   {
    "funcion": "Busca ramas con cambios por delante de main que no tienen PR abierta (8 repos por pasada, rotando)",
-   "metrica": 38,
+   "metrica": 40,
    "nombre": "ramas_sin_pr",
    "ok": true,
-   "ultima": "2026-12-09T06:15:50Z"
+   "ultima": "2026-12-09T07:00:21Z"
   },
   {
    "funcion": "Cuenta ramas distintas de main sin commits en 7 días y sin PR abierta (solo informa)",
    "metrica": 0,
    "nombre": "ramas_viejas",
    "ok": true,
-   "ultima": "2026-12-09T06:16:55Z"
+   "ultima": "2026-12-09T07:02:23Z"
   },
   {
    "funcion": "Comprueba que cada repositorio de negocio tiene un README con contenido y avisa de los que no",
    "metrica": 12,
    "nombre": "readmes_repos",
    "ok": true,
-   "ultima": "2026-12-09T06:16:56Z"
+   "ultima": "2026-12-09T07:02:24Z"
   },
   {
    "funcion": "Mira el registro de la noche y avisa si algún negocio lleva más de 24 h sin línea",
    "metrica": 1,
    "nombre": "registro_al_dia",
    "ok": true,
-   "ultima": "2026-12-09T06:16:56Z"
+   "ultima": "2026-12-09T07:02:25Z"
   },
   {
    "funcion": "Busca líneas repetidas exactas en el «Registro de la noche» de noche/plan.md",
    "metrica": 0,
    "nombre": "registro_duplicados",
    "ok": true,
-   "ultima": "2026-12-09T06:16:56Z"
+   "ultima": "2026-12-09T07:02:25Z"
+  },
+  {
+   "funcion": "Mira si algún repo de negocio está archivado (solo lectura) o vacío y avisa",
+   "metrica": 0,
+   "nombre": "repos_archivados_o_vacios",
+   "ok": true,
+   "ultima": "2026-12-09T07:02:26Z"
   },
   {
    "funcion": "Mira el último turno de respaldo.yml: qué IA respondió y cuáles no (llave o modelo) en su cadena",
    "metrica": 1,
    "nombre": "respaldo_ias",
    "ok": true,
-   "ultima": "2026-12-09T06:16:56Z"
+   "ultima": "2026-12-09T07:02:27Z"
   },
   {
    "funcion": "Mantiene respaldo/pendiente_revision.json con lo de las IA de respaldo sin revisar y avisa si algo salió sin revisión",
    "metrica": 2,
    "nombre": "revision_respaldo",
    "ok": true,
-   "ultima": "2026-12-09T06:16:56Z"
+   "ultima": "2026-12-09T07:02:27Z"
   },
   {
    "funcion": "Comprueba que cada web tiene robots.txt, que no bloquea todo a los buscadores y que enlaza un sitemap que responde",
    "metrica": 0,
    "nombre": "robots_txt",
    "ok": true,
-   "ultima": "2026-12-09T06:16:57Z"
+   "ultima": "2026-12-09T07:02:29Z"
+  },
+  {
+   "funcion": "Si la portada ofrece un feed RSS o Atom, comprueba que responde y tiene al menos una entrada",
+   "metrica": 0,
+   "nombre": "rss_valido",
+   "ok": true,
+   "ultima": "2026-12-09T07:02:29Z"
   },
   {
    "funcion": "Mira la última ejecución de cada workflow de cada repo y avisa de fallos nuevos y de los que se arreglan",
-   "metrica": 6,
+   "metrica": 7,
    "nombre": "salud_workflows",
    "ok": true,
-   "ultima": "2026-12-09T06:17:17Z"
+   "ultima": "2026-12-09T07:02:57Z"
   },
   {
    "funcion": "Comprueba los scripts (.js) y hojas de estilo (.css) propios de la portada y avisa de los que dan error 4xx",
    "metrica": 0,
    "nombre": "scripts_rotos",
    "ok": true,
-   "ultima": "2026-12-09T06:17:18Z"
+   "ultima": "2026-12-09T07:02:59Z"
+  },
+  {
+   "funcion": "Comprueba que cada web muestra su sección de suscripción (parte gratis y parte de pago), regla del dueño",
+   "metrica": 0,
+   "nombre": "seccion_suscripcion",
+   "ok": true,
+   "ultima": "2026-12-09T07:02:59Z"
   },
   {
    "funcion": "Revisa en cada portada título, descripción, idiomas (hreflang), datos estructurados y canonical",
    "metrica": 0,
    "nombre": "seo_portada",
    "ok": true,
-   "ultima": "2026-12-09T06:17:18Z"
+   "ultima": "2026-12-09T07:02:59Z"
+  },
+  {
+   "funcion": "Mira las fechas (lastmod) del sitemap.xml y avisa si la más reciente tiene más de 14 días (la web no se actualiza)",
+   "metrica": 0,
+   "nombre": "sitemap_fechas",
+   "ok": true,
+   "ultima": "2026-12-09T07:03:00Z"
   },
   {
    "funcion": "Comprueba el sitemap.xml de cada web, cuenta sus URLs, guarda la serie y avisa si baja más de un 20 %",
-   "metrica": 5768,
+   "metrica": 5792,
    "nombre": "sitemaps",
    "ok": true,
-   "ultima": "2026-12-09T06:17:19Z"
+   "ultima": "2026-12-09T07:03:03Z"
   },
   {
    "funcion": "Cuenta los suscriptores que ya guardan los repos de cada negocio y avisa de altas nuevas (solo cifras)",
    "metrica": 0,
    "nombre": "suscriptores",
    "ok": true,
-   "ultima": "2026-12-09T06:17:36Z"
+   "ultima": "2026-12-09T07:03:23Z"
   },
   {
    "funcion": "Mide el tamaño de cada repo y su crecimiento diario; avisa si crece más de un 20 % en un día o pasa de 900 MB",
    "metrica": 1,
    "nombre": "tamano_repos",
    "ok": true,
-   "ultima": "2026-12-09T06:17:40Z"
+   "ultima": "2026-12-09T07:03:31Z"
+  },
+  {
+   "funcion": "Pregunta a Telegram si el bot de YARVIS sigue vivo y avisa si su clave caduca",
+   "metrica": 1,
+   "nombre": "telegram_bot_vivo",
+   "ok": true,
+   "ultima": "2026-12-09T07:03:31Z"
   },
   {
    "funcion": "Busca en el texto visible de la portada restos de relleno: lorem ipsum, TODO, FIXME, XXX, [precio], {{, undefined, NaN, null€",
    "metrica": 0,
    "nombre": "textos_de_relleno",
    "ok": true,
-   "ultima": "2026-12-09T06:17:41Z"
+   "ultima": "2026-12-09T07:03:31Z"
   },
   {
    "funcion": "Busca en cada portada textos de trabajo o errores visibles (TODO, lorem ipsum, undefined, NaN, avisos internos...)",
    "metrica": 0,
    "nombre": "textos_internos_visibles",
    "ok": true,
-   "ultima": "2026-12-09T06:17:41Z"
+   "ultima": "2026-12-09T07:03:32Z"
   },
   {
    "funcion": "Comprueba que el título de la portada y el de la versión en inglés (/en/) no son idénticos",
    "metrica": 0,
    "nombre": "titulos_duplicados",
    "ok": true,
-   "ultima": "2026-12-09T06:17:41Z"
+   "ultima": "2026-12-09T07:03:32Z"
   },
   {
    "funcion": "Revisa ejecuciones fallidas recientes y detecta señales de llaves o tokens caducados",
    "metrica": 0,
    "nombre": "tokens_caducados",
    "ok": true,
-   "ultima": "2026-12-09T06:17:54Z"
+   "ultima": "2026-12-09T07:03:52Z"
   },
   {
    "funcion": "Mide cuánto tarda y pesa la portada de cada web; avisa si una se pone al menos el doble de lenta que su media",
    "metrica": 0,
    "nombre": "velocidad",
    "ok": true,
-   "ultima": "2026-12-09T06:17:54Z"
+   "ultima": "2026-12-09T07:03:53Z"
   },
   {
    "funcion": "Lee en Stripe (solo lectura) los cobros de 24 h y las suscripciones activas; avisa de cada venta nueva sin datos del cliente",
    "metrica": null,
    "nombre": "ventas_stripe",
    "ok": true,
-   "ultima": "2026-12-09T06:17:54Z"
+   "ultima": "2026-12-09T07:03:53Z"
   },
   {
    "funcion": "Comprueba que la portada tiene la etiqueta viewport con width=device-width para que ocupe toda la pantalla del móvil",
    "metrica": 0,
    "nombre": "viewport_movil",
    "ok": true,
-   "ultima": "2026-12-09T06:17:54Z"
+   "ultima": "2026-12-09T07:03:53Z"
+  },
+  {
+   "funcion": "Comprueba que el vigilante del CEO corrió en las últimas 3 h y que su última ejecución no falló",
+   "metrica": 0,
+   "nombre": "vigilante_ceo",
+   "ok": true,
+   "ultima": "2026-12-09T07:03:54Z"
   },
   {
    "funcion": "Lee data/viralidad.json de cada repo y resume el gancho, formato y hora que mejor funcionan y si hay datos suficientes",
    "metrica": 0,
    "nombre": "viralidad",
    "ok": true,
-   "ultima": "2026-12-09T06:18:01Z"
+   "ultima": "2026-12-09T07:04:10Z"
   },
   {
    "funcion": "Cuenta los avisos de Telegram de las últimas 24 h y, si pasan de 25, pide agruparlos",
    "metrica": 2,
    "nombre": "volumen_avisos",
    "ok": true,
-   "ultima": "2026-12-09T06:18:01Z"
+   "ultima": "2026-12-09T07:04:10Z"
   },
   {
    "funcion": "Comprueba que cada dominio responde 200 por HTTPS, mide el tiempo y avisa si una web cae o vuelve",
    "metrica": 16,
    "nombre": "webs_vivas",
    "ok": true,
-   "ultima": "2026-12-09T06:18:02Z"
+   "ultima": "2026-12-09T07:04:11Z"
   },
   {
    "funcion": "Busca workflows en estado disabled_* en cada repo (GitHub los apaga tras 60 días sin actividad) y avisa de los nuevos",
    "metrica": 1,
    "nombre": "workflows_desactivados",
    "ok": true,
-   "ultima": "2026-12-09T06:18:05Z"
+   "ultima": "2026-12-09T07:04:17Z"
+  },
+  {
+   "funcion": "Lee los procesos automáticos de cada repo e informa de los que tienen tareas sin tiempo máximo",
+   "metrica": 65,
+   "nombre": "workflows_sin_timeout",
+   "ok": true,
+   "ultima": "2026-12-09T07:04:28Z"
   },
   {
    "funcion": "Comprueba que www.<dominio> responde o redirige al dominio principal, sin errores de certificado",
    "metrica": 0,
    "nombre": "www_redireccion",
    "ok": true,
-   "ultima": "2026-12-09T06:18:06Z"
+   "ultima": "2026-12-09T07:04:28Z"
   }
  ],
- "total": 80
+ "total": 100
 }

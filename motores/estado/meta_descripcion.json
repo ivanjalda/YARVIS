@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 8 con fallos · auroraalma.com: meta_descripcion; dazmond.com: meta_descripcion; dazperformance.com: meta_descripcion; equityintrinsic.com: meta_descripcion; lotopulse.com: meta_descripcion; singvoz.com: meta_descripcion; sportevlab.com: meta_descripcion; studyanalytic.com: meta_descripcion",
+ "funcion": "Comprueba que la portada tiene descripción para Google (meta description) de entre 50 y 170 caracteres",
+ "historial": [
+  {
+   "metrica": 8,
+   "ok": true,
+   "t": "2026-12-09T06:59:03Z"
+  }
+ ],
+ "metrica": 8,
+ "metrica_que_mide": "webs con la descripción ausente o de longitud mala",
+ "nombre": "meta_descripcion",
+ "ok": true,
+ "segundos": 0.2,
+ "ultima": "2026-12-09T06:59:03Z"
+}

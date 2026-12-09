@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Comprueba que la portada tiene un título principal (h1) con texto, importante para Google",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T06:58:42Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs sin título principal (h1) en la portada",
+ "nombre": "h1_portada",
+ "ok": true,
+ "segundos": 0.4,
+ "ultima": "2026-12-09T06:58:42Z"
+}

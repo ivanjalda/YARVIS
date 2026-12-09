@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "20 repos leídos, 1 problemas en nexus-market-scanner",
+ "funcion": "Busca issues abiertas por motores (bots) con más de 7 días y avisa de las nuevas",
+ "historial": [
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-09T06:58:57Z"
+  }
+ ],
+ "metrica": 1,
+ "metrica_que_mide": "issues de motores con más de 7 días",
+ "nombre": "issues_motores_viejas",
+ "ok": true,
+ "segundos": 1.7,
+ "ultima": "2026-12-09T06:58:57Z"
+}

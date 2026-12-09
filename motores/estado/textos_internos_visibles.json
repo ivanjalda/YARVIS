@@ -37,12 +37,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T06:17:41Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T07:03:32Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con textos internos visibles",
  "nombre": "textos_internos_visibles",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-09T06:17:41Z"
+ "segundos": 0.5,
+ "ultima": "2026-12-09T07:03:32Z"
 }

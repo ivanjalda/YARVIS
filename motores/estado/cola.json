@@ -37,6 +37,11 @@
    "metrica": 10,
    "ok": true,
    "t": "2026-12-09T06:14:32Z"
+  },
+  {
+   "metrica": 10,
+   "ok": true,
+   "t": "2026-12-09T06:57:19Z"
   }
  ],
  "metrica": 10,
@@ -44,5 +49,5 @@
  "nombre": "cola",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-09T06:14:32Z"
+ "ultima": "2026-12-09T06:57:19Z"
 }

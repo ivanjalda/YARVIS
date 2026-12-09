@@ -27,12 +27,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T06:14:55Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T06:58:46Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "imágenes rotas en portadas",
  "nombre": "imagenes_rotas",
  "ok": true,
- "segundos": 0.7,
- "ultima": "2026-12-09T06:14:55Z"
+ "segundos": 1.8,
+ "ultima": "2026-12-09T06:58:46Z"
 }

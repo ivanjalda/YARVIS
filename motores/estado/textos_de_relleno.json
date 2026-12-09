@@ -12,6 +12,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T06:17:41Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T07:03:31Z"
   }
  ],
  "metrica": 0,
@@ -19,5 +24,5 @@
  "nombre": "textos_de_relleno",
  "ok": true,
  "segundos": 0.2,
- "ultima": "2026-12-09T06:17:41Z"
+ "ultima": "2026-12-09T07:03:31Z"
 }

@@ -12,12 +12,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T06:17:41Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T07:03:32Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con el mismo título en español e inglés",
  "nombre": "titulos_duplicados",
  "ok": true,
- "segundos": 0.3,
- "ultima": "2026-12-09T06:17:41Z"
+ "segundos": 0.7,
+ "ultima": "2026-12-09T07:03:32Z"
 }

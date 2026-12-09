@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Comprueba que cada web muestra su sección de suscripción (parte gratis y parte de pago), regla del dueño",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T07:02:59Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs sin sección de suscripción a la vista",
+ "nombre": "seccion_suscripcion",
+ "ok": true,
+ "segundos": 0.3,
+ "ultima": "2026-12-09T07:02:59Z"
+}

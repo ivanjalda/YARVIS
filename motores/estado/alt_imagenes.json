@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Comprueba que las imágenes de la portada llevan texto alternativo (alt), para Google y para personas con lector de pantalla",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T06:57:01Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con más de la mitad de imágenes sin alt",
+ "nombre": "alt_imagenes",
+ "ok": true,
+ "segundos": 0.3,
+ "ultima": "2026-12-09T06:57:01Z"
+}

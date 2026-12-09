@@ -1,0 +1,18 @@
+{
+ "cada_horas": 6,
+ "detalle": "El bot de YARVIS responde bien",
+ "funcion": "Pregunta a Telegram si el bot de YARVIS sigue vivo y avisa si su clave caduca",
+ "historial": [
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-09T07:03:31Z"
+  }
+ ],
+ "metrica": 1,
+ "metrica_que_mide": "1 si el bot responde, 0 si la clave no vale",
+ "nombre": "telegram_bot_vivo",
+ "ok": true,
+ "segundos": 0.4,
+ "ultima": "2026-12-09T07:03:31Z"
+}

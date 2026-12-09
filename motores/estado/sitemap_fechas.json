@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Mira las fechas (lastmod) del sitemap.xml y avisa si la más reciente tiene más de 14 días (la web no se actualiza)",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T07:03:00Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con el sitemap sin fechas recientes",
+ "nombre": "sitemap_fechas",
+ "ok": true,
+ "segundos": 0.5,
+ "ultima": "2026-12-09T07:03:00Z"
+}

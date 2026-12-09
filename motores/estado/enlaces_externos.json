@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Revisa hasta 10 enlaces de la portada que llevan a otras webs y avisa de los que ya no existen (error 404 o 410)",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T06:58:32Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con enlaces externos rotos",
+ "nombre": "enlaces_externos",
+ "ok": true,
+ "segundos": 2.4,
+ "ultima": "2026-12-09T06:58:32Z"
+}

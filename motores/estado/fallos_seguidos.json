@@ -1,6 +1,6 @@
 {
  "cada_horas": 3,
- "detalle": "19 repos leídos, 0 problemas",
+ "detalle": "19 repos leídos, 2 problemas en dazmond-store",
  "funcion": "Avisa de los procesos automáticos de cada repo cuyas 3 últimas ejecuciones terminadas han fallado",
  "historial": [
   {
@@ -12,12 +12,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T06:14:51Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-09T06:58:39Z"
   }
  ],
- "metrica": 0,
+ "metrica": 2,
  "metrica_que_mide": "procesos automáticos con 3 fallos seguidos",
  "nombre": "fallos_seguidos",
  "ok": true,
- "segundos": 2.4,
- "ultima": "2026-12-09T06:14:51Z"
+ "segundos": 4.0,
+ "ultima": "2026-12-09T06:58:39Z"
 }

@@ -1,6 +1,6 @@
 {
  "cada_horas": 1,
- "detalle": "16 de 16 webs responden; tiempo medio 50 ms",
+ "detalle": "16 de 16 webs responden; tiempo medio 46 ms",
  "funcion": "Comprueba que cada dominio responde 200 por HTTPS, mide el tiempo y avisa si una web cae o vuelve",
  "historial": [
   {
@@ -42,6 +42,11 @@
    "metrica": 16,
    "ok": true,
    "t": "2026-12-09T06:18:02Z"
+  },
+  {
+   "metrica": 16,
+   "ok": true,
+   "t": "2026-12-09T07:04:11Z"
   }
  ],
  "metrica": 16,
@@ -49,5 +54,5 @@
  "nombre": "webs_vivas",
  "ok": true,
  "segundos": 0.8,
- "ultima": "2026-12-09T06:18:02Z"
+ "ultima": "2026-12-09T07:04:11Z"
 }

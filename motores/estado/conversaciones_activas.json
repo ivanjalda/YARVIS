@@ -22,12 +22,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T06:14:34Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T06:57:48Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "negocios sin actividad en las últimas 24 h",
  "nombre": "conversaciones_activas",
  "ok": true,
- "segundos": 0.8,
- "ultima": "2026-12-09T06:14:34Z"
+ "segundos": 1.4,
+ "ultima": "2026-12-09T06:57:48Z"
 }

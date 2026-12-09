@@ -37,12 +37,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T06:17:18Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T07:02:59Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con algún fallo de SEO",
  "nombre": "seo_portada",
  "ok": true,
- "segundos": 0.3,
- "ultima": "2026-12-09T06:17:18Z"
+ "segundos": 0.6,
+ "ultima": "2026-12-09T07:02:59Z"
 }

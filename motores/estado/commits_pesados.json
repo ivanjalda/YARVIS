@@ -1,0 +1,18 @@
+{
+ "cada_horas": 12,
+ "detalle": "20 repos leídos, 0 problemas",
+ "funcion": "Mira los commits de las últimas 24 h y avisa de archivos nuevos de más de 10 MB",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T06:57:44Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "archivos pesados nuevos (más de 10 MB)",
+ "nombre": "commits_pesados",
+ "ok": true,
+ "segundos": 25.0,
+ "ultima": "2026-12-09T06:57:44Z"
+}

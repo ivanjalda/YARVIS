@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "20 repos leídos, 65 problemas en CEO-Community16, DAZ-Premium-Fit-Performance, LotoLab, Negocios-An-lisis-y-Predicci-n, Psicologo-NO-TE-QUITES-LA-VIDA, Rastreador-de-Precios, Talento-Vocal, Vamont-Academy, YARVIS, dazmond-store, dazpremiumfit-store, equity-intelligence, nexus-market-scanner, sports-edge",
+ "funcion": "Lee los procesos automáticos de cada repo e informa de los que tienen tareas sin tiempo máximo",
+ "historial": [
+  {
+   "metrica": 65,
+   "ok": true,
+   "t": "2026-12-09T07:04:28Z"
+  }
+ ],
+ "metrica": 65,
+ "metrica_que_mide": "workflows con tareas sin timeout-minutes",
+ "nombre": "workflows_sin_timeout",
+ "ok": true,
+ "segundos": 10.5,
+ "ultima": "2026-12-09T07:04:28Z"
+}

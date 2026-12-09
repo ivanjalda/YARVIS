@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "19 repos leídos, 0 problemas",
+ "funcion": "Mira si algún repo de negocio está archivado (solo lectura) o vacío y avisa",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T07:02:26Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "repos archivados o vacíos",
+ "nombre": "repos_archivados_o_vacios",
+ "ok": true,
+ "segundos": 1.5,
+ "ultima": "2026-12-09T07:02:26Z"
+}
