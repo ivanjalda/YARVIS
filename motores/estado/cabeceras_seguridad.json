@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 16 con fallos",
+ "funcion": "Mira las cabeceras de seguridad de cada portada (HSTS, X-Content-Type-Options, Referrer-Policy, marcos); solo informa",
+ "historial": [
+  {
+   "metrica": 16,
+   "ok": true,
+   "t": "2026-12-09T05:06:12Z"
+  }
+ ],
+ "metrica": 16,
+ "metrica_que_mide": "webs a las que les falta alguna cabecera de seguridad",
+ "nombre": "cabeceras_seguridad",
+ "ok": true,
+ "segundos": 0.1,
+ "ultima": "2026-12-09T05:06:12Z"
+}

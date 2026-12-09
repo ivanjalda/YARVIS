@@ -1,18 +1,23 @@
 {
  "cada_horas": 24,
- "detalle": "16 webs revisadas, 5 con fallos",
+ "detalle": "16 webs revisadas, 4 con fallos",
  "funcion": "Comprueba que la portada enlaza aviso legal y privacidad, que responden y que mencionan Community16 LLC",
  "historial": [
   {
    "metrica": 5,
    "ok": true,
    "t": "2026-12-09T04:03:38Z"
+  },
+  {
+   "metrica": 4,
+   "ok": true,
+   "t": "2026-12-09T05:06:46Z"
   }
  ],
- "metrica": 5,
+ "metrica": 4,
  "metrica_que_mide": "webs con problemas en sus páginas legales",
  "nombre": "paginas_legales",
  "ok": true,
- "segundos": 1.2,
- "ultima": "2026-12-09T04:03:38Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-09T05:06:46Z"
 }

@@ -17,12 +17,17 @@
    "metrica": 59,
    "ok": true,
    "t": "2026-12-09T04:03:09Z"
+  },
+  {
+   "metrica": 59,
+   "ok": true,
+   "t": "2026-12-09T05:06:19Z"
   }
  ],
  "metrica": 59,
  "metrica_que_mide": "días mínimos de certificado",
  "nombre": "certificados",
  "ok": true,
- "segundos": 0.9,
- "ultima": "2026-12-09T04:03:09Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-09T05:06:19Z"
 }

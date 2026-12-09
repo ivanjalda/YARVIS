@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 2 con fallos",
+ "funcion": "Comprueba que la versión en inglés de cada web (mercado EE. UU.) muestra los precios en $ y no solo en € (solo informa)",
+ "historial": [
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-09T05:06:43Z"
+  }
+ ],
+ "metrica": 2,
+ "metrica_que_mide": "webs cuya versión en inglés solo muestra precios en euros",
+ "nombre": "moneda_mercado",
+ "ok": true,
+ "segundos": 0.2,
+ "ultima": "2026-12-09T05:06:43Z"
+}

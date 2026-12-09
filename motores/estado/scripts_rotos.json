@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 fallos",
+ "funcion": "Comprueba los scripts (.js) y hojas de estilo (.css) propios de la portada y avisa de los que dan error 4xx",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T05:08:27Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "scripts u hojas de estilo propios rotos",
+ "nombre": "scripts_rotos",
+ "ok": true,
+ "segundos": 0.5,
+ "ultima": "2026-12-09T05:08:27Z"
+}

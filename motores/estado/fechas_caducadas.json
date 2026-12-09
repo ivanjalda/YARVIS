@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Busca en cada portada años o fechas pasadas (© 2025, «hasta el 31/12/2025», «temporada 2025») y avisa",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T05:06:33Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con fechas o años caducados en la portada",
+ "nombre": "fechas_caducadas",
+ "ok": true,
+ "segundos": 0.1,
+ "ultima": "2026-12-09T05:06:33Z"
+}

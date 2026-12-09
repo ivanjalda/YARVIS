@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 1 con fallos",
+ "funcion": "Comprueba los avisos obligatorios: +18 y juego responsable, «no es asesoramiento financiero/legal» y teléfonos de crisis",
+ "historial": [
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-09T05:06:12Z"
+  }
+ ],
+ "metrica": 1,
+ "metrica_que_mide": "webs a las que les falta un aviso obligatorio",
+ "nombre": "avisos_obligatorios",
+ "ok": true,
+ "segundos": 0.1,
+ "ultima": "2026-12-09T05:06:12Z"
+}

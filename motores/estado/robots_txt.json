@@ -7,12 +7,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T04:06:04Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T05:08:09Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con problemas en robots.txt",
  "nombre": "robots_txt",
  "ok": true,
- "segundos": 1.0,
- "ultima": "2026-12-09T04:06:04Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-09T05:08:09Z"
 }

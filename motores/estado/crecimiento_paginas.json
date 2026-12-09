@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 sitemaps leídos; aún sin 7 días de historial",
+ "funcion": "Cuenta las URLs del sitemap de cada negocio y manda un resumen semanal de cuánto crecen",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T05:06:20Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "páginas nuevas en los sitemaps en 7 días",
+ "nombre": "crecimiento_paginas",
+ "ok": true,
+ "segundos": 0.2,
+ "ultima": "2026-12-09T05:06:20Z"
+}

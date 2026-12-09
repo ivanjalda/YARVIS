@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Busca promesas como «garantizado», «sin riesgo», «ganancias seguras» o «cura» en portadas de inversión, apuestas y salud",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T05:07:02Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con promesas prohibidas en la portada",
+ "nombre": "promesas_prohibidas",
+ "ok": true,
+ "segundos": 0.1,
+ "ultima": "2026-12-09T05:07:02Z"
+}

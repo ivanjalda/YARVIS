@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "19 repos leídos, 12 sin README útil",
+ "funcion": "Comprueba que cada repositorio de negocio tiene un README con contenido y avisa de los que no",
+ "historial": [
+  {
+   "metrica": 12,
+   "ok": true,
+   "t": "2026-12-09T05:08:08Z"
+  }
+ ],
+ "metrica": 12,
+ "metrica_que_mide": "repos sin README o con README casi vacío",
+ "nombre": "readmes_repos",
+ "ok": true,
+ "segundos": 0.7,
+ "ultima": "2026-12-09T05:08:08Z"
+}

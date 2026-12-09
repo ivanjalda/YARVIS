@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Comprueba que el canonical y los hreflang de la portada apuntan al dominio propio y no a github.io ni a otra web",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T05:06:12Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con canonical que no apunta a su dominio",
+ "nombre": "canonical_coherente",
+ "ok": true,
+ "segundos": 0.1,
+ "ultima": "2026-12-09T05:06:12Z"
+}

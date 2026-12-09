@@ -17,12 +17,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T04:03:15Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T05:06:32Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "enlaces de pago rotos",
  "nombre": "enlaces_pago",
  "ok": true,
- "segundos": 0.9,
- "ultima": "2026-12-09T04:03:15Z"
+ "segundos": 0.5,
+ "ultima": "2026-12-09T05:06:32Z"
 }

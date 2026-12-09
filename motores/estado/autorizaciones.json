@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "84 puntos pendientes y 6 hechos",
+ "detalle": "86 puntos pendientes y 6 hechos",
  "funcion": "Cuenta los puntos de autorizaciones.md y avisa una vez al día de los puntos nuevos",
  "historial": [
   {
@@ -17,12 +17,17 @@
    "metrica": 84,
    "ok": true,
    "t": "2026-12-09T04:03:08Z"
+  },
+  {
+   "metrica": 86,
+   "ok": true,
+   "t": "2026-12-09T05:06:12Z"
   }
  ],
- "metrica": 84,
+ "metrica": 86,
  "metrica_que_mide": "puntos pendientes de autorización",
  "nombre": "autorizaciones",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-09T04:03:08Z"
+ "ultima": "2026-12-09T05:06:12Z"
 }
