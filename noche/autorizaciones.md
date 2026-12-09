@@ -459,6 +459,12 @@ SingVoz ya no promete el código PRO «en 15 minutos» (GitHub solo lo envía ca
 ## Turno de las 22:15 del 09/12 (Equity Intrinsic publicado, Study Analytic revisado)
 Sin autorizaciones nuevas. Equity Intrinsic ya no enseña tu Gmail personal en el código público de sus motores (ahora contacto@equityintrinsic.com). Study Analytic está bien; su único freno es el precio en euros que ve el cliente de EE. UU. (punto 34).
 
+## Turno de las 23:15 del 09/12 (NichoPro y LinguaTurbo, publicados)
+NichoPro: en las guías de la LLC de EE. UU. (inglés y español) dos pasos mandaban a «la pestaña Jurisdicciones» y «la pestaña Bancos y pagos», que en esas páginas no existen; ahora son enlaces que llevan a la página buena. LinguaTurbo: la tarjeta Premium ya no presume de cosas que son gratis («resúmenes de exámenes», «sin publicidad»).
+
+Una autorización nueva:
+- **NichoPro · se puede cobrar, pero todavía no se entrega solo** · el botón Premium (5 €/mes, enlace de Stripe que ya existe) funciona y la web promete «informe diario por correo y Telegram», pero el motor que lo envía está parado esperando sus claves (data/premium.json dice «waiting»: 0 envíos). Si alguien paga hoy, no recibiría nada automático · por qué ayuda a vender: un primer cliente que no recibe lo pagado pide el reembolso y no repite · qué tienes que hacer tú: poner las claves del punto 67 (BREVO_API_KEY, BREVO_SENDER = info@nichopro.com, STRIPE_KEY de solo lectura) en la sesión de claves; mientras tanto, si Stripe te avisa de un pago de NichoPro, dímelo y preparo ese informe a mano para enviarlo.
+
 ### Resumen para la mañana (turno 09/12 22:15) — por orden de ventas
 1. **Promozia · altas de afiliados** (punto 9): sin etiqueta de Amazon Associates, sus visitas no dejan ni un dólar.
 2. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos».
