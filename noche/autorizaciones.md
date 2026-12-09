@@ -364,3 +364,6 @@ Sin cambios en el orden de las 08:15 (arriba). Lo único nuevo es el punto 92, p
 6. **Acceso del turno automático** a ivanjalda/CEO-Community16 (puntos 35, 36 y 38).
 
 - 09/12 · DPF Instagram: borrar la publicación de la gorra (vídeo, render digital sin logo) y la de las zapatillas con recorte feo. Borrar no se puede deshacer: espera el sí del dueño.
+
+## Turno de las 13:15 del 09/12 (repaso, sin autorizaciones nuevas)
+Sin autorizaciones nuevas. La PR #13 de LotoPulse se volvió a probar y está bien; el turno programado no tiene permiso para fusionar, así que sigue siendo lo primero de la mañana: di «fusiona la PR 13 de LotoPulse» (punto 93). El orden de arriba no cambia.
