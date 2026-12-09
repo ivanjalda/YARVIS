@@ -1,9 +1,21 @@
 {
- "actualizado": "2026-12-09T06:54:35Z",
+ "actualizado": "2026-12-09T22:36:20Z",
  "avisos": [
   [
-   "redes_no_vigente:Aurora Alma,Equity Intrinsic,LotoPulse,Nexus Terminal,NichoP",
-   "9 negocios no tienen la regla «auto_con_veto» en publicar_redes: Aurora Alma, Equity Intrinsic, LotoPulse, Nexus Terminal, NichoPro, RealTribu."
+   "redes_cambia:Nexus Terminal:auto_con_veto",
+   "Nexus Terminal: la regla de publicar en redes pasó de «pedir_permiso» a «auto_con_veto»."
+  ],
+  [
+   "redes_cambia:Equity Intrinsic:auto_con_veto",
+   "Equity Intrinsic: la regla de publicar en redes pasó de «pedir_permiso» a «auto_con_veto»."
+  ],
+  [
+   "redes_cambia:RealTribu:auto_con_veto",
+   "RealTribu: la regla de publicar en redes pasó de «pedir_permiso» a «auto_con_veto»."
+  ],
+  [
+   "redes_cambia:SportEVLab:auto_con_veto",
+   "SportEVLab: la regla de publicar en redes pasó de «pedir_permiso» a «auto_con_veto»."
   ]
  ],
  "datos": {
@@ -13,36 +25,28 @@
    "DAZ Performance": "auto_con_veto",
    "DAZ Premium Fit": "auto_con_veto",
    "DAZMOND": "auto_con_veto",
-   "Equity Intrinsic": "pedir_permiso",
+   "Equity Intrinsic": "auto_con_veto",
    "LinguaTurbo": "auto_con_veto",
-   "LotoPulse": "pedir_permiso",
-   "Nexus Terminal": "pedir_permiso",
-   "NichoPro": "pedir_permiso",
+   "LotoPulse": "auto_con_veto",
+   "Nexus Terminal": "auto_con_veto",
+   "NichoPro": "auto_con_veto",
    "Promozia": "auto_con_veto",
-   "RealTribu": "pedir_permiso",
-   "SingVoz": "pedir_permiso",
-   "SportEVLab": "pedir_permiso",
-   "Study Analytic": "pedir_permiso",
+   "RealTribu": "auto_con_veto",
+   "SingVoz": "auto_con_veto",
+   "SportEVLab": "auto_con_veto",
+   "Study Analytic": "auto_con_veto",
    "Valmont": "auto_con_veto",
    "VisaGlobo": "auto_con_veto"
   }
  },
  "funcion": "Lee la regla de publicación en redes de cada negocio y avisa de las que no siguen la regla vigente",
- "metrica": 9,
+ "metrica": 1,
  "ms": 0,
  "nombre": "publicar_redes",
  "numero": 17,
  "ok": true,
- "resumen": "publicar_redes: auto_con_veto ×7, pedir_permiso ×9",
+ "resumen": "publicar_redes: auto_con_veto ×15, pedir_permiso ×1",
  "riesgo": {
-  "Aurora Alma": 1,
-  "Equity Intrinsic": 1,
-  "LotoPulse": 1,
-  "Nexus Terminal": 1,
-  "NichoPro": 1,
-  "RealTribu": 1,
-  "SingVoz": 1,
-  "SportEVLab": 1,
-  "Study Analytic": 1
+  "Aurora Alma": 1
  }
 }

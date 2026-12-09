@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T06:54:35Z",
+ "actualizado": "2026-12-09T22:36:19Z",
  "avisos": [],
  "datos": {
   "por_negocio": {
@@ -8,14 +8,7 @@
    "DAZ Premium Fit": [],
    "DAZMOND": [],
    "Equity Intrinsic": [],
-   "LinguaTurbo": [
-    {
-     "etiquetas": [],
-     "horas": 5.0,
-     "numero": 16,
-     "titulo": "Motores en peligro (LinguaTurbo)"
-    }
-   ],
+   "LinguaTurbo": [],
    "LotoPulse": [],
    "Nexus Terminal": [],
    "NichoPro": [],
@@ -29,13 +22,11 @@
   }
  },
  "funcion": "Cuenta las issues abiertas (sin pull requests) por negocio y avisa de las nuevas",
- "metrica": 1,
+ "metrica": 0,
  "ms": 0,
  "nombre": "issues",
  "numero": 13,
  "ok": true,
- "resumen": "1 issues abiertas en 16 repos, 0 nuevas",
- "riesgo": {
-  "LinguaTurbo": 1
- }
+ "resumen": "0 issues abiertas en 16 repos, 0 nuevas",
+ "riesgo": {}
 }

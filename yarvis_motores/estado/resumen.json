@@ -1,48 +1,48 @@
 {
- "actualizado": "2026-12-09T06:54:35Z",
+ "actualizado": "2026-12-09T22:36:23Z",
  "errores_github": 31,
- "llamadas_github": 144,
+ "llamadas_github": 208,
  "motores": 20,
  "motores_lista": {
   "aprendizaje": {
    "metrica": 19,
    "ok": true,
-   "resumen": "19 motores con memoria; primeros en prioridad: DAZMOND, LinguaTurbo, DAZ Performance"
+   "resumen": "19 motores con memoria; primeros en prioridad: LinguaTurbo, SportEVLab, DAZMOND"
   },
   "autorizaciones": {
-   "metrica": 108,
+   "metrica": 174,
    "ok": true,
-   "resumen": "108 autorizaciones numeradas y 102 líneas «También»; 1 nuevas desde la última vuelta"
+   "resumen": "174 autorizaciones numeradas y 122 líneas «También»; 54 nuevas desde la última vuelta"
   },
   "cola": {
-   "metrica": 11,
+   "metrica": 7,
    "ok": true,
-   "resumen": "46 puntos: 5 a_medias, 5 en_curso, 1 espera, 34 hecho, 1 pendiente"
+   "resumen": "46 puntos: 4 a_medias, 2 en_curso, 1 espera, 38 hecho, 1 pendiente"
   },
   "cola_por_negocio": {
    "metrica": 0,
    "ok": true,
-   "resumen": "0 negocios sin punto propio en la cola; más cargados: Valmont (9), DAZMOND (8), DAZ Premium Fit (8)"
+   "resumen": "0 negocios sin punto propio en la cola; más cargados: Equity Intrinsic (7), RealTribu (7), LinguaTurbo (7)"
   },
   "commits_negocio": {
-   "metrica": 1326,
+   "metrica": 1462,
    "ok": true,
-   "resumen": "1326 commits en 7 días; 0 negocios sin cambios"
+   "resumen": "1462 commits en 7 días; 0 negocios sin cambios"
   },
   "directores": {
-   "metrica": 1,
-   "ok": true,
-   "resumen": "1 directores sin actualizar a tiempo; 0 sin archivo de estado"
-  },
-  "duracion_workflows": {
    "metrica": 0,
    "ok": true,
-   "resumen": "0 procesos más lentos de lo normal de 91 medidos"
+   "resumen": "0 directores sin actualizar a tiempo; 0 sin archivo de estado"
+  },
+  "duracion_workflows": {
+   "metrica": 6,
+   "ok": true,
+   "resumen": "6 procesos más lentos de lo normal de 111 medidos"
   },
   "fallos_repetidos": {
-   "metrica": 2,
+   "metrica": 0,
    "ok": true,
-   "resumen": "2 procesos con 3+ fallos seguidos en 16 repos"
+   "resumen": "0 procesos con 3+ fallos seguidos en 16 repos"
   },
   "idiomas_webs": {
    "metrica": 0,
@@ -50,14 +50,14 @@
    "resumen": "16 de 16 repos con inglés y español detectados"
   },
   "informe_yarvis": {
-   "metrica": 85,
+   "metrica": 90,
    "ok": true,
-   "resumen": "Informe escrito (85 líneas) en yarvis_motores/estado/INFORME.md"
+   "resumen": "Informe escrito (90 líneas) en yarvis_motores/estado/INFORME.md"
   },
   "issues": {
-   "metrica": 1,
+   "metrica": 0,
    "ok": true,
-   "resumen": "1 issues abiertas en 16 repos, 0 nuevas"
+   "resumen": "0 issues abiertas en 16 repos, 0 nuevas"
   },
   "kits": {
    "metrica": 0,
@@ -70,41 +70,41 @@
    "resumen": "0 órdenes pendientes, 0 sin respuesta; 1 negocios con ordenes.json"
   },
   "pr_abiertas": {
-   "metrica": 45,
+   "metrica": 48,
    "ok": true,
-   "resumen": "45 pull requests abiertas, 0 con más de 3 días"
+   "resumen": "48 pull requests abiertas, 8 con más de 3 días"
   },
   "propuestas_respaldo": {
-   "metrica": 1,
+   "metrica": 5,
    "ok": true,
-   "resumen": "1 propuestas pendientes de revisión de 7 guardadas"
+   "resumen": "5 propuestas pendientes de revisión de 12 guardadas"
   },
   "publicar_redes": {
-   "metrica": 9,
+   "metrica": 1,
    "ok": true,
-   "resumen": "publicar_redes: auto_con_veto ×7, pedir_permiso ×9"
+   "resumen": "publicar_redes: auto_con_veto ×15, pedir_permiso ×1"
   },
   "registro_actividad": {
-   "metrica": 305,
+   "metrica": 369,
    "ok": true,
-   "resumen": "305 líneas en el registro (66 fechadas hoy, 102 sin fecha); media 67.7/día; 0 negocios sin mención"
+   "resumen": "369 líneas en el registro (127 fechadas hoy, 104 sin fecha); media 66.2/día; 0 negocios sin mención"
   },
   "salud_negocios": {
-   "metrica": 4,
+   "metrica": 3,
    "ok": true,
-   "resumen": "4 procesos en fallo de 116 revisados en 16 negocios"
+   "resumen": "3 procesos en fallo de 154 revisados en 16 negocios"
   },
   "secretos_faltantes": {
-   "metrica": 79,
+   "metrica": 174,
    "ok": true,
-   "resumen": "67 nombres de secretos distintos en uso; 79 usos de secretos que constan como pendientes en autorizaciones.md"
+   "resumen": "71 nombres de secretos distintos en uso; 174 usos de secretos que constan como pendientes en autorizaciones.md"
   },
   "telegram_ruido": {
    "metrica": 0,
    "ok": true,
-   "resumen": "0 avisos leídos en 106 estados; 0 repetidos 3+ veces; 2 envíos en 24 h"
+   "resumen": "0 avisos leídos en 153 estados; 0 repetidos 3+ veces; 16 envíos en 24 h"
   }
  },
  "ok": 20,
- "segundos": 11.5
+ "segundos": 15.8
 }

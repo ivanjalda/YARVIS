@@ -1,41 +1,15 @@
 {
- "actualizado": "2026-12-09T06:54:35Z",
- "avisos": [
-  [
-   "fallos_seguidos:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria",
-   "DAZMOND: «Médico (mantenimiento cada hora) y mejora diaria» lleva 4 fallos seguidos."
-  ],
-  [
-   "fallos_seguidos:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)",
-   "DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» lleva 3 fallos seguidos."
-  ]
- ],
+ "actualizado": "2026-12-09T22:36:19Z",
+ "avisos": [],
  "datos": {
-  "repetidos": [
-   {
-    "negocio": "DAZMOND",
-    "primer_fallo_visto": "2026-12-09T05:48:16Z",
-    "seguidos": 4,
-    "url": "https://github.com/ivanjalda/dazmond-store/actions/runs/48246668457",
-    "workflow": "Médico (mantenimiento cada hora) y mejora diaria"
-   },
-   {
-    "negocio": "DAZMOND",
-    "primer_fallo_visto": "2026-12-09T05:41:08Z",
-    "seguidos": 3,
-    "url": "https://github.com/ivanjalda/dazmond-store/actions/runs/48245696769",
-    "workflow": "Tienda cada hora (bot, diseños, productos y pedidos)"
-   }
-  ]
+  "repetidos": []
  },
  "funcion": "Detecta procesos con 3+ fallos seguidos y recuerda desde cuándo fallan",
- "metrica": 2,
+ "metrica": 0,
  "ms": 1,
  "nombre": "fallos_repetidos",
  "numero": 9,
  "ok": true,
- "resumen": "2 procesos con 3+ fallos seguidos en 16 repos",
- "riesgo": {
-  "DAZMOND": 6
- }
+ "resumen": "0 procesos con 3+ fallos seguidos en 16 repos",
+ "riesgo": {}
 }

@@ -1,135 +1,128 @@
 {
- "actualizado": "2026-12-09T06:54:35Z",
- "avisos": [
-  [
-   "director_viejo:DAZMOND",
-   "DAZMOND: su director no se actualiza desde hace 2 días."
-  ]
- ],
+ "actualizado": "2026-12-09T22:36:19Z",
+ "avisos": [],
  "datos": {
   "por_negocio": {
    "Aurora Alma": {
-    "actualizado": "2026-12-09T03:40:50Z",
-    "edad_horas": 3.2,
-    "limite_horas": 48.0,
+    "actualizado": "2026-12-09T20:41:23Z",
+    "edad_horas": 1.9,
+    "limite_horas": 51.0,
     "obsoleto": false,
-    "ritmo_normal_horas": null
+    "ritmo_normal_horas": 17.0
    },
    "DAZ Performance": {
-    "actualizado": "2026-12-09T05:40:39Z",
-    "edad_horas": 1.2,
-    "limite_horas": 48.0,
+    "actualizado": "2026-12-09T20:45:13Z",
+    "edad_horas": 1.9,
+    "limite_horas": 45.2,
     "obsoleto": false,
-    "ritmo_normal_horas": null
+    "ritmo_normal_horas": 15.1
    },
    "DAZ Premium Fit": {
-    "actualizado": "2026-12-09T03:49:39Z",
-    "edad_horas": 3.1,
-    "limite_horas": 48.0,
+    "actualizado": "2026-12-09T20:43:36Z",
+    "edad_horas": 1.9,
+    "limite_horas": 50.7,
     "obsoleto": false,
-    "ritmo_normal_horas": null
+    "ritmo_normal_horas": 16.9
    },
    "DAZMOND": {
-    "actualizado": "2026-12-06T15:47:07Z",
-    "edad_horas": 63.1,
-    "limite_horas": 48.0,
-    "obsoleto": true,
-    "ritmo_normal_horas": null
+    "actualizado": "2026-12-09T21:19:09Z",
+    "edad_horas": 1.3,
+    "limite_horas": 232.6,
+    "obsoleto": false,
+    "ritmo_normal_horas": 77.5
    },
    "Equity Intrinsic": {
-    "actualizado": "2026-12-09T05:40:52Z",
-    "edad_horas": 1.2,
-    "limite_horas": 48.0,
+    "actualizado": "2026-12-09T20:46:56Z",
+    "edad_horas": 1.8,
+    "limite_horas": 45.3,
     "obsoleto": false,
-    "ritmo_normal_horas": null
+    "ritmo_normal_horas": 15.1
    },
    "LinguaTurbo": {
-    "actualizado": "2026-12-09T03:41:36Z",
-    "edad_horas": 3.2,
-    "limite_horas": 48.0,
+    "actualizado": "2026-12-09T20:42:41Z",
+    "edad_horas": 1.9,
+    "limite_horas": 51.1,
     "obsoleto": false,
-    "ritmo_normal_horas": null
+    "ritmo_normal_horas": 17.0
    },
    "LotoPulse": {
-    "actualizado": "2026-12-09T03:41:30Z",
-    "edad_horas": 3.2,
-    "limite_horas": 48.0,
+    "actualizado": "2026-12-09T20:43:12Z",
+    "edad_horas": 1.9,
+    "limite_horas": 51.1,
     "obsoleto": false,
-    "ritmo_normal_horas": null
+    "ritmo_normal_horas": 17.0
    },
    "Nexus Terminal": {
-    "actualizado": "2026-12-09T05:40:41Z",
-    "edad_horas": 1.2,
-    "limite_horas": 48.0,
+    "actualizado": "2026-12-09T20:47:13Z",
+    "edad_horas": 1.8,
+    "limite_horas": 45.3,
     "obsoleto": false,
-    "ritmo_normal_horas": null
+    "ritmo_normal_horas": 15.1
    },
    "NichoPro": {
-    "actualizado": "2026-12-09T03:45:47Z",
-    "edad_horas": 3.1,
-    "limite_horas": 48.0,
+    "actualizado": "2026-12-09T20:44:35Z",
+    "edad_horas": 1.9,
+    "limite_horas": 50.9,
     "obsoleto": false,
-    "ritmo_normal_horas": null
+    "ritmo_normal_horas": 17.0
    },
    "Promozia": {
-    "actualizado": "2026-12-09T03:44:31Z",
-    "edad_horas": 3.2,
-    "limite_horas": 48.0,
+    "actualizado": "2026-12-09T20:44:57Z",
+    "edad_horas": 1.9,
+    "limite_horas": 51.0,
     "obsoleto": false,
-    "ritmo_normal_horas": null
+    "ritmo_normal_horas": 17.0
    },
    "RealTribu": {
-    "actualizado": "2026-12-09T03:42:42Z",
-    "edad_horas": 3.2,
-    "limite_horas": 48.0,
+    "actualizado": "2026-12-09T20:43:18Z",
+    "edad_horas": 1.9,
+    "limite_horas": 51.0,
     "obsoleto": false,
-    "ritmo_normal_horas": null
+    "ritmo_normal_horas": 17.0
    },
    "SingVoz": {
-    "actualizado": "2026-12-09T03:40:53Z",
-    "edad_horas": 3.2,
-    "limite_horas": 48.0,
+    "actualizado": "2026-12-09T20:41:33Z",
+    "edad_horas": 1.9,
+    "limite_horas": 51.0,
     "obsoleto": false,
-    "ritmo_normal_horas": null
+    "ritmo_normal_horas": 17.0
    },
    "SportEVLab": {
-    "actualizado": "2026-12-09T05:41:28Z",
-    "edad_horas": 1.2,
-    "limite_horas": 48.0,
+    "actualizado": "2026-12-09T20:52:53Z",
+    "edad_horas": 1.7,
+    "limite_horas": 45.6,
     "obsoleto": false,
-    "ritmo_normal_horas": null
+    "ritmo_normal_horas": 15.2
    },
    "Study Analytic": {
-    "actualizado": "2026-12-09T03:43:55Z",
-    "edad_horas": 3.2,
-    "limite_horas": 48.0,
+    "actualizado": "2026-12-09T20:43:54Z",
+    "edad_horas": 1.9,
+    "limite_horas": 51.0,
     "obsoleto": false,
-    "ritmo_normal_horas": null
+    "ritmo_normal_horas": 17.0
    },
    "Valmont": {
-    "actualizado": "2026-12-09T03:43:45Z",
-    "edad_horas": 3.2,
-    "limite_horas": 48.0,
+    "actualizado": "2026-12-09T20:43:39Z",
+    "edad_horas": 1.9,
+    "limite_horas": 51.0,
     "obsoleto": false,
-    "ritmo_normal_horas": null
+    "ritmo_normal_horas": 17.0
    },
    "VisaGlobo": {
-    "actualizado": "2026-12-09T03:43:24Z",
-    "edad_horas": 3.2,
-    "limite_horas": 48.0,
+    "actualizado": "2026-12-09T20:43:44Z",
+    "edad_horas": 1.9,
+    "limite_horas": 51.0,
     "obsoleto": false,
-    "ritmo_normal_horas": null
+    "ritmo_normal_horas": 17.0
    }
   }
  },
  "funcion": "Mide cuánto hace que cada director actualizó su estado y aprende su ritmo normal para saber cuándo es raro",
- "metrica": 1,
+ "metrica": 0,
  "ms": 2,
  "nombre": "directores",
  "numero": 2,
  "ok": true,
- "resumen": "1 directores sin actualizar a tiempo; 0 sin archivo de estado",
- "riesgo": {
-  "DAZMOND": 2
- }
+ "resumen": "0 directores sin actualizar a tiempo; 0 sin archivo de estado",
+ "riesgo": {}
 }

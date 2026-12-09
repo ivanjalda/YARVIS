@@ -1,16 +1,76 @@
 {
- "actualizado": "2026-12-09T06:54:35Z",
- "avisos": [],
+ "actualizado": "2026-12-09T22:36:19Z",
+ "avisos": [
+  [
+   "workflow_lento:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria",
+   "DAZMOND: «Médico (mantenimiento cada hora) y mejora diaria» tarda 6.8 min y lo normal eran 4.1 min."
+  ],
+  [
+   "workflow_lento:dazmond-store|Publicar la web",
+   "DAZMOND: «Publicar la web» tarda 10.8 min y lo normal eran 2.4 min."
+  ],
+  [
+   "workflow_lento:dazpremiumfit-store|Publicar en redes (Facebook, Instagram, Threads y TikTok)",
+   "DAZ Premium Fit: «Publicar en redes (Facebook, Instagram, Threads y TikTok)» tarda 3.3 min y lo normal eran 0.5 min."
+  ],
+  [
+   "workflow_lento:DAZ-Premium-Fit-Performance|DAZ Guardián (revisa, repara y relanza motores cada 2 horas)",
+   "DAZ Performance: «DAZ Guardián (revisa, repara y relanza motores cada 2 horas)» tarda 2.9 min y lo normal eran 0.3 min."
+  ]
+ ],
  "datos": {
-  "alargados": [],
-  "medidos": 91
+  "alargados": [
+   {
+    "ahora_s": 410,
+    "negocio": "DAZMOND",
+    "normal_s": 245,
+    "workflow": "Médico (mantenimiento cada hora) y mejora diaria"
+   },
+   {
+    "ahora_s": 645,
+    "negocio": "DAZMOND",
+    "normal_s": 143,
+    "workflow": "Publicar la web"
+   },
+   {
+    "ahora_s": 198,
+    "negocio": "DAZ Premium Fit",
+    "normal_s": 30,
+    "workflow": "Publicar en redes (Facebook, Instagram, Threads y TikTok)"
+   },
+   {
+    "ahora_s": 171,
+    "negocio": "DAZ Performance",
+    "normal_s": 17,
+    "workflow": "DAZ Guardián (revisa, repara y relanza motores cada 2 horas)"
+   },
+   {
+    "ahora_s": 331,
+    "negocio": "Study Analytic",
+    "normal_s": 207,
+    "workflow": "Mantenimiento y mejora diaria"
+   },
+   {
+    "ahora_s": 334,
+    "negocio": "LinguaTurbo",
+    "normal_s": 151,
+    "workflow": "Motores extra"
+   }
+  ],
+  "medidos": 111
  },
  "funcion": "Mide cuánto tarda cada proceso, guarda su tiempo normal y avisa de los que se alargan",
- "metrica": 0,
- "ms": 17,
+ "metrica": 6,
+ "ms": 10,
  "nombre": "duracion_workflows",
  "numero": 10,
  "ok": true,
- "resumen": "0 procesos más lentos de lo normal de 91 medidos",
- "riesgo": {}
+ "resumen": "6 procesos más lentos de lo normal de 111 medidos",
+ "riesgo": {
+  "DAZ Performance": 1,
+  "DAZ Premium Fit": 1,
+  "DAZMOND": 2,
+  "LinguaTurbo": 1,
+  "Study Analytic": 1
+ }
 }
