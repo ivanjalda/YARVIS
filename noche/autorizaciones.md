@@ -345,3 +345,5 @@ Sin cambios en el orden de las 08:15 (arriba). Lo único nuevo es el punto 92, p
 5. **Acceso del turno automático** a ivanjalda/CEO-Community16 (puntos 35, 36 y 38).
 6. **Pequeños**: punto 92 (nombres en Stripe de DPF), «sí al HTTPS» (88) y cabeceras de seguridad.
 
+## Turno de las 11:15 del 09/12 (Valmont y LinguaTurbo, publicados)
+- Sin autorizaciones nuevas. Recordatorio útil para vender: el punto 69 (precios tachados de Valmont: 1.700 $ junto a 59,90 $) y el producto Premium de LinguaTurbo en Stripe siguen esperando tu decisión.
