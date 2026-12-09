@@ -331,3 +331,16 @@ La cola está entera «hecho» salvo lo que espera tu permiso. Si tienes 10 minu
 ## Turno de las 09:35 del 09/12 (SingVoz y Promozia, publicados)
 
 **Sin autorizaciones nuevas.** SingVoz: el cliente de EE. UU. ya ve la portada en inglés (antes en español). Promozia: las páginas por secciones ya no prometen una comparación de 90 días que aún no existe y llevan el botón de alta gratis arriba. Lo más importante para vender sigue siendo lo de siempre: altas de afiliados de Promozia (punto 9) y dar al turno acceso a ivanjalda/CEO-Community16.
+
+## Turno de las 10:15 del 09/12 (DAZ Premium Fit y SportEVLab, publicados)
+92. **DAZ Premium Fit · nombre en español en la página de pago de Stripe de 8 productos** · la web ya los enseña en inglés, pero los productos de Stripe se crearon con el nombre antiguo (p. ej. «Conjunto Yoga Acanalado Set»), y eso es lo que lee el cliente de EE. UU. al pagar. Cambiar nombres en Stripe necesita tu permiso (no toca precios) · di **«sí a renombrar en Stripe los 8 de DPF»** y lo hago.
+
+## Resumen para la mañana (turno 09/12 10:15) — por orden de ventas
+Sin cambios en el orden de las 08:15 (arriba). Lo único nuevo es el punto 92, pequeño. Si tienes 10 minutos:
+1. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos» (Equity Intrinsic sigue sin enlace de pago real).
+2. **Precios iguales en web y pago**: puntos 91, 5 y 89 (dólares para EE. UU.; SportEVLab también enseña «€5/month» en inglés).
+3. **Seguridad urgente**: PR #3 de Aurora Alma (punto 14).
+4. **Una frase para lo ya probado**: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
+5. **Acceso del turno automático** a ivanjalda/CEO-Community16 (puntos 35, 36 y 38).
+6. **Pequeños**: punto 92 (nombres en Stripe de DPF), «sí al HTTPS» (88) y cabeceras de seguridad.
+
