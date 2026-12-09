@@ -415,3 +415,16 @@ LotoPulse ya tiene un solo título principal por página (lo pedía su motor de 
 - 09/12 · SAIPH (clientes) pide: sí/no a activar secuencias de Brevo y correos a clientes; responder reseñas públicas y publicar en foros/Reddit; crear los canales de Telegram que faltan (12 de 15 webs que venden no tienen); reclamar perfiles de Trustpilot; aprobar premios del programa de referidos. Borradores en C16-Clientes-Comunidad/propuestas/<negocio>/.
 
 - 09/12 · POLARIS (tecnología): (1) primer ingreso más rápido y gratis: pack PDF de rutinas Push/Pull/Legs de DAZ Performance a la venta en Gumroad (~7 días) → ¿sí?; (2) abrir cuentas gratis de Cloudflare Web Analytics y Microsoft Clarity (código listo en C16-Tecnologia-Innovacion/propuestas/analitica/ y conversion/): 5 webs sin analítica y 13 sin eventos de compra; (3) opcional PSI_API_KEY (PageSpeed); (4) decidir qué hacer con el tamaño del repo de DAZMOND (~1,05 GB).
+
+## Turno de las 18:45 del 09/12 (VisaGlobo y DAZ Performance, publicados)
+Sin autorizaciones nuevas. VisaGlobo ya solo enseña noticias de visados de verdad y su asistente no desaparece de las guías; DAZ Performance explica bajo los planes que a los 7 días no se cobra nada.
+
+### Resumen para la mañana (turno 09/12 18:45) — por orden de ventas
+1. **LotoPulse**: di «fusiona las PR 13 y 15 de LotoPulse» (puntos 93 y 95).
+2. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos».
+3. **Precios iguales en web y pago**: puntos 91, 5 y 89 (VisaGlobo y DAZ Performance siguen enseñando euros al cliente de EE. UU.).
+4. **Seguridad urgente**: PR #3 de Aurora Alma (punto 14).
+5. **Una frase para lo ya probado**: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
+6. **Acceso del turno automático** a ivanjalda/CEO-Community16 y a dazmond-store (puntos 35, 36, 38 y 39).
+7. **Fiscal**: confirmar con el gestor el formulario IRS 5472 + 1120 de 2025.
+8. **Equity Intrinsic**: enlaces reales de sus canales de Telegram (ES y EN).
