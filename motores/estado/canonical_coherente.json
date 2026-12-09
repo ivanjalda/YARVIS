@@ -17,6 +17,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T06:00:35Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T06:14:25Z"
   }
  ],
  "metrica": 0,
@@ -24,5 +29,5 @@
  "nombre": "canonical_coherente",
  "ok": true,
  "segundos": 0.2,
- "ultima": "2026-12-09T06:00:35Z"
+ "ultima": "2026-12-09T06:14:25Z"
 }

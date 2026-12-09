@@ -7,12 +7,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T06:01:03Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T06:14:51Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "procesos automáticos con 3 fallos seguidos",
  "nombre": "fallos_seguidos",
  "ok": true,
- "segundos": 2.8,
- "ultima": "2026-12-09T06:01:03Z"
+ "segundos": 2.4,
+ "ultima": "2026-12-09T06:14:51Z"
 }

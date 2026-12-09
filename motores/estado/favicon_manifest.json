@@ -22,12 +22,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T06:01:03Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T06:14:52Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con fallos de favicon o manifest",
  "nombre": "favicon_manifest",
  "ok": true,
- "segundos": 0.6,
- "ultima": "2026-12-09T06:01:03Z"
+ "segundos": 1.0,
+ "ultima": "2026-12-09T06:14:52Z"
 }

@@ -7,12 +7,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T06:01:21Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T06:15:10Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con la portada demasiado pesada",
  "nombre": "peso_portada",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-09T06:01:21Z"
+ "segundos": 0.2,
+ "ultima": "2026-12-09T06:15:10Z"
 }

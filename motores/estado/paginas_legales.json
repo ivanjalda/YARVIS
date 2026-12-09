@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "16 webs revisadas, 2 con fallos · promozia.com: legal_enlace, privacidad_pagina; sportevlab.com: legal_nombre, privacidad_nombre",
+ "detalle": "16 webs revisadas, 1 con fallos · promozia.com: legal_enlace",
  "funcion": "Comprueba que la portada enlaza aviso legal y privacidad, que responden y que mencionan Community16 LLC",
  "historial": [
   {
@@ -22,12 +22,17 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-09T06:01:20Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-09T06:15:09Z"
   }
  ],
- "metrica": 2,
+ "metrica": 1,
  "metrica_que_mide": "webs con problemas en sus páginas legales",
  "nombre": "paginas_legales",
  "ok": true,
- "segundos": 1.2,
- "ultima": "2026-12-09T06:01:20Z"
+ "segundos": 0.9,
+ "ultima": "2026-12-09T06:15:09Z"
 }

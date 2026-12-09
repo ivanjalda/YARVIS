@@ -17,12 +17,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T06:01:41Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T06:15:31Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con promesas prohibidas en la portada",
  "nombre": "promesas_prohibidas",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-09T06:01:41Z"
+ "segundos": 0.2,
+ "ultima": "2026-12-09T06:15:31Z"
 }

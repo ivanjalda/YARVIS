@@ -32,6 +32,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T06:03:29Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T06:17:18Z"
   }
  ],
  "metrica": 0,
@@ -39,5 +44,5 @@
  "nombre": "seo_portada",
  "ok": true,
  "segundos": 0.3,
- "ultima": "2026-12-09T06:03:29Z"
+ "ultima": "2026-12-09T06:17:18Z"
 }

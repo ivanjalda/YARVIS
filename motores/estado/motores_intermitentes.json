@@ -1,12 +1,17 @@
 {
  "cada_horas": 12,
- "detalle": "0 de 68 motores intermitentes",
+ "detalle": "0 de 80 motores intermitentes",
  "funcion": "Avisa de los motores cuyas últimas 10 ejecuciones alternan entre bien y fallo 3 o más veces",
  "historial": [
   {
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T06:01:15Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-09T06:15:05Z"
   }
  ],
  "metrica": 0,
@@ -14,5 +19,5 @@
  "nombre": "motores_intermitentes",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-09T06:01:15Z"
+ "ultima": "2026-12-09T06:15:05Z"
 }

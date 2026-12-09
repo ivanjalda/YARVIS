@@ -22,12 +22,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-09T06:03:43Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-09T06:17:40Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "repos de más de 900 MB",
  "nombre": "tamano_repos",
  "ok": true,
- "segundos": 5.1,
- "ultima": "2026-12-09T06:03:43Z"
+ "segundos": 4.6,
+ "ultima": "2026-12-09T06:17:40Z"
 }

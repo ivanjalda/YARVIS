@@ -7,6 +7,11 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-09T06:04:03Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-09T06:18:01Z"
   }
  ],
  "metrica": 2,
@@ -14,5 +19,5 @@
  "nombre": "volumen_avisos",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-09T06:04:03Z"
+ "ultima": "2026-12-09T06:18:01Z"
 }
