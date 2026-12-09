@@ -290,3 +290,8 @@ Turno de las 02:25 del 09/12 (Nexus Terminal y Valmont, publicados): **sin autor
 
 - **Agente-Tiendas · despertador gratis para que trabaje a su hora** (09/12 02:50) · GitHub solo ha lanzado su tarea de cada hora 2 veces al día (ayer 05:10 y 16:53 UTC; las demás vueltas fueron a mano). La lista del día sale igual, pero las aprobaciones tras 2 h sin «🚫» se retrasan hasta 12 h. Arreglo gratis: una cuenta en cron-job.org a nombre de Community16 que cada 2 h pulse «Run workflow» de ganadores.yml con un token de GitHub de solo Actions sobre agente-tiendas (se pega allí, nunca en el chat). Cada 2 h gasta unos 900 min al mes de los 2.000 gratis de GitHub (menos que la tarea de cada hora que ya está programada) · di «sí al despertador de Agente-Tiendas» y te dejo los pasos exactos.
 - LinguaTurbo · dominio linguaturbo.com: caduca el 06/03/2027 (quedan 87 días, según el motor de dominios del CEO). Renovarlo o activar la renovación automática en el registrador (Cloudflare) es un pago · di «sí a renovar linguaturbo.com» o actívala tú; antes de 30 días te lo vuelvo a recordar.
+
+82. **Valmont · «primer capítulo gratis» a cambio del correo** (la mejora que más vende según la competencia): hoy la web no recoge correos, solo un enlace a info@ · dime qué lista de Brevo uso o di «créala».
+83. **DAZ Performance · qué pasa al acabar los 7 días gratis** (para explicarlo claro junto a los planes, sin inventar) · dímelo en una frase.
+84. **SportEVLab · pronóstico gratis del día** con el resto para Premium (cambia el reparto gratis/Premium) · di «sí al pronóstico gratis del día» o «déjalo como está».
+85. **LotoPulse · alerta por correo de botes y resultados** (necesita lista de Brevo) · di «sí a la alerta por correo de LotoPulse».
