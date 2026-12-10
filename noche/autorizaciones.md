@@ -35,6 +35,7 @@ Revisada el 07/12/2026 a las 04:30.
    - DAZ Premium Fit: 52 productos, unos 3 $ menos de media (noche/precios/dazpremiumfit.csv).
    - Incluye los 82 productos de DAZMOND y 10 de DAZ Premium Fit que el motor de productos ganadores marca por debajo del 10 % de beneficio.
    - Datos del 09/12 de Agente-Tiendas para decidir (motores 37 y 46, en vivo): DAZMOND está un 62 % por debajo de Cuyana, Taylor Stitch y Outerknown en 29 de 30 tipos de prenda, y DAZ Premium Fit un 14 % por debajo de Alphalete, YoungLA, Buffbunny y Darc Sport. Con la devolución media del sector (~28 % en ropa, NRF 2025) en vez del 5 % que usa el suelo, el beneficio mediano sale -8 % en DAZMOND y -17 % en DAZ Premium Fit (estimación). Hay margen para subir sin dejar de ser más baratos; conviene subir el 5 % del suelo cuando haya devoluciones reales.
+   - Más datos del 10/12 (motores 76 y 85): DAZ Premium Fit deja 1,71 $ de beneficio mediano por venta y el 55 % de sus productos deja menos de 3 $; DAZMOND 7,36 $ (17 % por debajo de 3 $). La mediana de las listas reales de Amazon es 19,50 $ y la nuestra 42,99 $ en DAZMOND: competimos por marca, no por precio bajo.
 9. **Promozia · altas de afiliados** (su fuente principal de ingresos) · date de alta con info@promozia.com en Amazon Afiliados España, Amazon Associates EE. UU., eBay Partner Network, Awin y Booking.com, y pásame cada etiqueta.
 
 ## 2. Mejoras ya probadas que solo esperan tu sí (di «fusiona todas las PR pendientes»)
