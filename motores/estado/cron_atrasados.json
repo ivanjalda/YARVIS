@@ -1,6 +1,6 @@
 {
  "cada_horas": 6,
- "detalle": "20 repos leídos, 41 problemas en Aprende-Idiomas, DAZ-Premium-Fit-Performance, EXAM-ANALITICS, LotoLab, Negocios-An-lisis-y-Predicci-n, Psicologo-NO-TE-QUITES-LA-VIDA, Quedarpara.com, Rastreador-de-Precios, Talento-Vocal, Vamont-Academy, Visados, YARVIS, dazmond-store, dazpremiumfit-store, equity-intelligence, nexus-terminal, sports-edge",
+ "detalle": "20 repos leídos, 29 problemas en Aprende-Idiomas, EXAM-ANALITICS, LotoLab, Negocios-An-lisis-y-Predicci-n, Quedarpara.com, Rastreador-de-Precios, Talento-Vocal, Vamont-Academy, Visados, YARVIS, dazpremiumfit-store, equity-intelligence, nexus-terminal, sports-edge",
  "funcion": "Mira los procesos con horario (cron) de cada repo y avisa si llevan más de 3 veces su intervalo sin ejecutarse",
  "historial": [
   {
@@ -22,12 +22,17 @@
    "metrica": 41,
    "ok": true,
    "t": "2026-12-10T07:18:59Z"
+  },
+  {
+   "metrica": 29,
+   "ok": true,
+   "t": "2026-12-10T12:48:14Z"
   }
  ],
- "metrica": 41,
+ "metrica": 29,
  "metrica_que_mide": "procesos programados atrasados",
  "nombre": "cron_atrasados",
  "ok": true,
- "segundos": 22.1,
- "ultima": "2026-12-10T07:18:59Z"
+ "segundos": 8.1,
+ "ultima": "2026-12-10T12:48:14Z"
 }

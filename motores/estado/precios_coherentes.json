@@ -32,6 +32,11 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-10T07:21:00Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-10T12:49:17Z"
   }
  ],
  "metrica": 1,
@@ -39,5 +44,5 @@
  "nombre": "precios_coherentes",
  "ok": true,
  "segundos": 0.2,
- "ultima": "2026-12-10T07:21:00Z"
+ "ultima": "2026-12-10T12:49:17Z"
 }

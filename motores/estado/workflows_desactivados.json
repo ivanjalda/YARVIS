@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "No pude consultar GitHub (sin conexión o sin permiso)",
+ "detalle": "1 workflows desactivados en 19 repos revisados",
  "funcion": "Busca workflows en estado disabled_* en cada repo (GitHub los apaga tras 60 días sin actividad) y avisa de los nuevos",
  "historial": [
   {
@@ -37,12 +37,17 @@
    "metrica": 0,
    "ok": false,
    "t": "2026-12-10T07:26:25Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-10T12:52:25Z"
   }
  ],
- "metrica": 0,
+ "metrica": 1,
  "metrica_que_mide": "workflows desactivados",
  "nombre": "workflows_desactivados",
- "ok": false,
- "segundos": 3.9,
- "ultima": "2026-12-10T07:26:25Z"
+ "ok": true,
+ "segundos": 0.0,
+ "ultima": "2026-12-10T12:52:25Z"
 }

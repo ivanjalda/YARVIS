@@ -1,12 +1,17 @@
 {
  "cada_horas": 24,
- "detalle": "Los estados pesan 0.2 MB en 170 archivos (límite 20 MB)",
+ "detalle": "Los estados pesan 0.2 MB en 205 archivos (límite 20 MB)",
  "funcion": "Mide cuánto pesa la carpeta motores/estado y avisa si pasa de 20 MB, para recortar historiales a tiempo",
  "historial": [
   {
    "metrica": 0.2,
    "ok": true,
    "t": "2026-12-10T07:19:37Z"
+  },
+  {
+   "metrica": 0.2,
+   "ok": true,
+   "t": "2026-12-10T12:48:35Z"
   }
  ],
  "metrica": 0.2,
@@ -14,5 +19,5 @@
  "nombre": "estado_tamano",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-10T07:19:37Z"
+ "ultima": "2026-12-10T12:48:35Z"
 }

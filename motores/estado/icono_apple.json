@@ -7,6 +7,11 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-10T07:19:47Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-10T12:48:41Z"
   }
  ],
  "metrica": 2,
@@ -14,5 +19,5 @@
  "nombre": "icono_apple",
  "ok": true,
  "segundos": 0.1,
- "ultima": "2026-12-10T07:19:47Z"
+ "ultima": "2026-12-10T12:48:41Z"
 }

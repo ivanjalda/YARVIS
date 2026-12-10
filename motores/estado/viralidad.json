@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "No pude consultar GitHub (sin conexión o sin permiso)",
+ "detalle": "0 de 14 negocios con datos de viralidad suficientes",
  "funcion": "Lee data/viralidad.json de cada repo y resume el gancho, formato y hora que mejor funcionan y si hay datos suficientes",
  "historial": [
   {
@@ -37,12 +37,17 @@
    "metrica": 0,
    "ok": false,
    "t": "2026-12-10T07:26:21Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T12:52:25Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "negocios con datos de viralidad suficientes",
  "nombre": "viralidad",
- "ok": false,
- "segundos": 3.8,
- "ultima": "2026-12-10T07:26:21Z"
+ "ok": true,
+ "segundos": 1.1,
+ "ultima": "2026-12-10T12:52:25Z"
 }

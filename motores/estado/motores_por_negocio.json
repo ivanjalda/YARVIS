@@ -37,12 +37,17 @@
    "metrica": 6,
    "ok": true,
    "t": "2026-12-10T07:20:33Z"
+  },
+  {
+   "metrica": 6,
+   "ok": true,
+   "t": "2026-12-10T12:49:06Z"
   }
  ],
  "metrica": 6,
  "metrica_que_mide": "negocios por debajo de 10 motores",
  "nombre": "motores_por_negocio",
  "ok": true,
- "segundos": 5.9,
- "ultima": "2026-12-10T07:20:33Z"
+ "segundos": 0.0,
+ "ultima": "2026-12-10T12:49:06Z"
 }

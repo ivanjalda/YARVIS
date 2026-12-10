@@ -1,18 +1,23 @@
 {
  "cada_horas": 24,
- "detalle": "plan.md 289 KB (límite 300); autorizaciones.md 106 KB (límite 150)",
+ "detalle": "plan.md 301 KB (límite 300); autorizaciones.md 106 KB (límite 150)",
  "funcion": "Mide en KB plan.md (límite 300) y autorizaciones.md (límite 150) y avisa si crecen demasiado para archivar lo viejo",
  "historial": [
   {
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T07:20:44Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-10T12:49:11Z"
   }
  ],
- "metrica": 0,
+ "metrica": 1,
  "metrica_que_mide": "archivos de la noche que pasan de su límite de tamaño",
  "nombre": "plan_tamano",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-10T07:20:44Z"
+ "ultima": "2026-12-10T12:49:11Z"
 }

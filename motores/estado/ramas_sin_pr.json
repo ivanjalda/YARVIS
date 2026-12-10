@@ -1,6 +1,6 @@
 {
  "cada_horas": 12,
- "detalle": "8 repos de 20 leídos, 112 problemas en Rastreador-de-Precios, Talento-Vocal, Vamont-Academy, Visados, YARVIS, agente-tiendas, dazmond-store, dazpremiumfit-store",
+ "detalle": "8 repos de 20 leídos, 116 problemas en Rastreador-de-Precios, Talento-Vocal, Vamont-Academy, Visados, YARVIS, agente-tiendas, dazmond-store, dazpremiumfit-store",
  "funcion": "Busca ramas con cambios por delante de main que no tienen PR abierta (8 repos por pasada, rotando)",
  "historial": [
   {
@@ -27,12 +27,17 @@
    "metrica": 167,
    "ok": true,
    "t": "2026-12-10T07:22:25Z"
+  },
+  {
+   "metrica": 171,
+   "ok": true,
+   "t": "2026-12-10T12:49:50Z"
   }
  ],
- "metrica": 167,
+ "metrica": 171,
  "metrica_que_mide": "ramas con cambios y sin PR abierta",
  "nombre": "ramas_sin_pr",
  "ok": true,
- "segundos": 42.0,
- "ultima": "2026-12-10T07:22:25Z"
+ "segundos": 32.0,
+ "ultima": "2026-12-10T12:49:50Z"
 }

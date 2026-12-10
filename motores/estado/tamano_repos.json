@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "No pude consultar GitHub (sin conexión o sin permiso)",
+ "detalle": "1 repos de más de 900 MB; el mayor es dazmond-store con 1098 MB",
  "funcion": "Mide el tamaño de cada repo y su crecimiento diario; avisa si crece más de un 20 % en un día o pasa de 900 MB",
  "historial": [
   {
@@ -37,12 +37,17 @@
    "metrica": 0,
    "ok": false,
    "t": "2026-12-10T07:26:11Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-10T12:52:09Z"
   }
  ],
- "metrica": 0,
+ "metrica": 1,
  "metrica_que_mide": "repos de más de 900 MB",
  "nombre": "tamano_repos",
- "ok": false,
- "segundos": 3.8,
- "ultima": "2026-12-10T07:26:11Z"
+ "ok": true,
+ "segundos": 0.0,
+ "ultima": "2026-12-10T12:52:09Z"
 }

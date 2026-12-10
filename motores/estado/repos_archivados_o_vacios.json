@@ -12,12 +12,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T07:25:02Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T12:51:41Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "repos archivados o vacíos",
  "nombre": "repos_archivados_o_vacios",
  "ok": true,
- "segundos": 1.4,
- "ultima": "2026-12-10T07:25:02Z"
+ "segundos": 0.0,
+ "ultima": "2026-12-10T12:51:41Z"
 }

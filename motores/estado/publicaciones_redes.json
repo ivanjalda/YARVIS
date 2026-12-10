@@ -1,6 +1,6 @@
 {
  "cada_horas": 6,
- "detalle": "0 publicadas en 24 h, 0 vetadas, 23 en espera, en 6 negocios con cola",
+ "detalle": "0 publicadas en 24 h, 0 vetadas, 24 en espera, en 6 negocios con cola",
  "funcion": "Mira las colas de publicación de cada repo: salidas en 24 h, vetadas y en espera; avisa si una cola lleva 3 días sin publicar",
  "historial": [
   {
@@ -47,12 +47,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T07:21:31Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T12:49:18Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "publicaciones salidas en 24 h",
  "nombre": "publicaciones_redes",
  "ok": true,
- "segundos": 12.0,
- "ultima": "2026-12-10T07:21:31Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-10T12:49:18Z"
 }

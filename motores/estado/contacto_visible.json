@@ -32,12 +32,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T07:18:33Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T12:48:04Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs sin contacto visible en la portada",
  "nombre": "contacto_visible",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-10T07:18:33Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-10T12:48:04Z"
 }

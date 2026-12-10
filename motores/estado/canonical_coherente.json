@@ -32,12 +32,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T07:17:50Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T12:47:40Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con canonical que no apunta a su dominio",
  "nombre": "canonical_coherente",
  "ok": true,
- "segundos": 0.5,
- "ultima": "2026-12-10T07:17:50Z"
+ "segundos": 0.1,
+ "ultima": "2026-12-10T12:47:40Z"
 }

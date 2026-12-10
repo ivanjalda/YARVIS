@@ -12,12 +12,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T07:19:37Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T12:48:35Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con enlaces de Telegram rotos",
  "nombre": "enlaces_telegram",
  "ok": true,
- "segundos": 0.5,
- "ultima": "2026-12-10T07:19:37Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-10T12:48:35Z"
 }

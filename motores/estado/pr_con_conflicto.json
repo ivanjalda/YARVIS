@@ -1,18 +1,23 @@
 {
  "cada_horas": 12,
- "detalle": "48 PR abiertas, 1 revisadas ahora, 0 con conflicto",
+ "detalle": "48 PR abiertas, 0 revisadas ahora, 0 con conflicto",
  "funcion": "Revisa (20 por pasada, rotando) las PR abiertas de los repos y avisa de las que tienen conflictos (dirty)",
  "historial": [
   {
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T07:20:58Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T12:49:17Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "PR abiertas con conflictos",
  "nombre": "pr_con_conflicto",
  "ok": true,
- "segundos": 3.0,
- "ultima": "2026-12-10T07:20:58Z"
+ "segundos": 0.9,
+ "ultima": "2026-12-10T12:49:17Z"
 }

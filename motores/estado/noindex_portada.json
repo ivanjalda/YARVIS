@@ -12,12 +12,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T07:20:39Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T12:49:09Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con la portada bloqueada para Google",
  "nombre": "noindex_portada",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-10T07:20:39Z"
+ "segundos": 0.1,
+ "ultima": "2026-12-10T12:49:09Z"
 }

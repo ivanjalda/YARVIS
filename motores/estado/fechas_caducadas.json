@@ -32,6 +32,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T07:19:42Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T12:48:39Z"
   }
  ],
  "metrica": 0,
@@ -39,5 +44,5 @@
  "nombre": "fechas_caducadas",
  "ok": true,
  "segundos": 0.1,
- "ultima": "2026-12-10T07:19:42Z"
+ "ultima": "2026-12-10T12:48:39Z"
 }

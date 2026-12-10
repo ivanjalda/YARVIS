@@ -22,12 +22,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T07:20:22Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T12:49:01Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con el idioma de la página mal declarado",
  "nombre": "lang_html",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-10T07:20:22Z"
+ "segundos": 0.1,
+ "ultima": "2026-12-10T12:49:01Z"
 }

@@ -17,12 +17,17 @@
    "metrica": 4,
    "ok": true,
    "t": "2026-12-10T07:20:27Z"
+  },
+  {
+   "metrica": 4,
+   "ok": true,
+   "t": "2026-12-10T12:49:06Z"
   }
  ],
  "metrica": 4,
  "metrica_que_mide": "repos con más de 300 minutos de procesos en 24 h",
  "nombre": "minutos_actions",
  "ok": true,
- "segundos": 4.7,
- "ultima": "2026-12-10T07:20:27Z"
+ "segundos": 3.9,
+ "ultima": "2026-12-10T12:49:06Z"
 }

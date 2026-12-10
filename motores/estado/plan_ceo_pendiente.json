@@ -27,12 +27,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T07:20:44Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T12:49:11Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "puntos pendientes del plan del CEO",
  "nombre": "plan_ceo_pendiente",
  "ok": true,
- "segundos": 0.3,
- "ultima": "2026-12-10T07:20:44Z"
+ "segundos": 0.1,
+ "ultima": "2026-12-10T12:49:11Z"
 }

@@ -1,6 +1,6 @@
 {
  "cada_horas": 12,
- "detalle": "0 suscriptores en 0 negocios con datos; sin acceso a 16 repos",
+ "detalle": "0 suscriptores en 0 negocios con datos",
  "funcion": "Cuenta los suscriptores que ya guardan los repos de cada negocio y avisa de altas nuevas (solo cifras)",
  "historial": [
   {
@@ -42,12 +42,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T07:26:07Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T12:52:09Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "suscriptores totales",
  "nombre": "suscriptores",
  "ok": true,
- "segundos": 15.1,
- "ultima": "2026-12-10T07:26:07Z"
+ "segundos": 1.1,
+ "ultima": "2026-12-10T12:52:09Z"
 }

@@ -7,12 +7,17 @@
    "metrica": 8,
    "ok": true,
    "t": "2026-12-10T07:19:45Z"
+  },
+  {
+   "metrica": 8,
+   "ok": true,
+   "t": "2026-12-10T12:48:40Z"
   }
  ],
  "metrica": 8,
  "metrica_que_mide": "repos sin .gitignore útil",
  "nombre": "gitignore_basico",
  "ok": true,
- "segundos": 1.4,
- "ultima": "2026-12-10T07:19:45Z"
+ "segundos": 0.5,
+ "ultima": "2026-12-10T12:48:40Z"
 }

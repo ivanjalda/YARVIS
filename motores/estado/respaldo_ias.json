@@ -42,12 +42,17 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-10T07:25:04Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-10T12:51:42Z"
   }
  ],
  "metrica": 2,
  "metrica_que_mide": "IAs de respaldo que no respondieron en el último turno",
  "nombre": "respaldo_ias",
  "ok": true,
- "segundos": 1.3,
- "ultima": "2026-12-10T07:25:04Z"
+ "segundos": 0.7,
+ "ultima": "2026-12-10T12:51:42Z"
 }
