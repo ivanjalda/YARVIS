@@ -476,3 +476,22 @@ Una autorización nueva:
 8. **Una frase para lo ya probado**: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
 9. **Acceso del turno automático** a ivanjalda/CEO-Community16 y a dazmond-store (puntos 35, 36 y 38).
 10. **Fiscal**: confirmar con el gestor el formulario IRS 5472 + 1120 de 2025.
+
+## Turno de las 01:15 del 10/12 (DAZ Premium Fit y DAZ Performance, publicados)
+DAZ Premium Fit: en la ficha de cada prenda, el color salía sin traducir y mezclado (en español «COLOR · BLACK» debajo de «… · Negro»; en inglés salían «Negro» o «blanco»); ahora sale en el idioma del cliente. DAZ Performance: quien entra en inglés en Biblioteca, Ciencia y Blog o en las fichas de ejercicios (solo existen en español) ahora ve un aviso con enlace a las guías en inglés y a la prueba gratis de 7 días, en vez de irse.
+
+Una autorización nueva:
+97. **DAZ Performance · «coach certificado»: ¿es verdad?** · la página «Entrenador personal online» (y su versión en inglés), la sección «Técnica DAZ (entrenador certificado)» y las guías («by certified coaches») prometen una revisión semanal de un entrenador certificado, pero en el repositorio no hay ningún título ni nombre que lo respalde y el plan diario lo envía el bot · por qué ayuda a vender: una promesa que no se puede demostrar es un riesgo con la ley de anuncios de EE. UU. (FTC) y con las reseñas; si es verdad, enseñar el título real da mucha confianza · qué haces tú: di «sí, el coach es X con el título Y» (y se pone en la web con su nombre) o «quítalo» (y se cambia por «plan revisado cada semana con tus datos»).
+
+### Resumen para la mañana (turno 10/12 01:15) — por orden de ventas
+1. **Promozia · altas de afiliados** (punto 9): sin etiqueta de Amazon Associates, sus visitas no dejan ni un dólar.
+2. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos».
+3. **Precios en dólares para EE. UU.** (puntos 34 y 87): DAZ Performance, Study Analytic y otras enseñan euros al cliente americano.
+4. **LotoPulse**: di «fusiona las PR 13 y 15 de LotoPulse» (puntos 93 y 95).
+5. **SingVoz · código PRO en minutos** (punto 96).
+6. **DAZ Performance · «coach certificado»** (punto 97, nuevo): confirmar o quitar.
+7. **Precios iguales en web y pago**: puntos 91, 5 y 89.
+8. **Seguridad urgente**: PR #3 de Aurora Alma (punto 14).
+9. **Una frase para lo ya probado**: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
+10. **Acceso del turno automático** a ivanjalda/CEO-Community16 y a dazmond-store (puntos 35, 36 y 38).
+11. **Fiscal**: confirmar con el gestor el formulario IRS 5472 + 1120 de 2025.
