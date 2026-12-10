@@ -37,12 +37,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-10T12:49:17Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-10T20:08:48Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "PR de IA de respaldo sin revisar tras 24 h",
  "nombre": "pr_respaldo_sin_revisar",
  "ok": true,
- "segundos": 0.0,
- "ultima": "2026-12-10T12:49:17Z"
+ "segundos": 0.8,
+ "ultima": "2026-12-10T20:08:48Z"
 }

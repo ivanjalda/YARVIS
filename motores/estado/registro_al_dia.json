@@ -1,6 +1,6 @@
 {
  "cada_horas": 6,
- "detalle": "8 de 19 negocios sin línea en 24 h",
+ "detalle": "10 de 19 negocios sin línea en 24 h",
  "funcion": "Mira el registro de la noche y avisa si algún negocio lleva más de 24 h sin línea",
  "historial": [
   {
@@ -62,12 +62,17 @@
    "metrica": 8,
    "ok": true,
    "t": "2026-12-10T12:51:41Z"
+  },
+  {
+   "metrica": 10,
+   "ok": true,
+   "t": "2026-12-10T20:09:07Z"
   }
  ],
- "metrica": 8,
+ "metrica": 10,
  "metrica_que_mide": "negocios sin línea en las últimas 24 h",
  "nombre": "registro_al_dia",
  "ok": true,
- "segundos": 0.0,
- "ultima": "2026-12-10T12:51:41Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-10T20:09:07Z"
 }

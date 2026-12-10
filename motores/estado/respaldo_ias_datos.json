@@ -1,8 +1,12 @@
 {
  "activos": [
+  "respaldo|gemini",
+  "respaldo|openrouter",
   "respaldo|parado"
  ],
  "textos": {
+  "respaldo|gemini": "Gemini no respondió en el último turno (cupo gratis agotado).",
+  "respaldo|openrouter": "OpenRouter no respondió en el último turno (modelo retirado).",
   "respaldo|parado": "Hace más de 4 h que ningún turno de respaldo termina bien."
  }
 }

@@ -1,6 +1,8 @@
 {
- "activos": {},
- "ultima": "2026-12-10T14:53:21Z",
+ "activos": {
+  "YARVIS|silencio": "Hace 6 horas que no hay ningún cambio de una persona ni de Claude; conviene retomar el trabajo."
+ },
+ "ultima": "2026-12-10T20:09:30Z",
  "vistos": [
   "YARVIS"
  ]
