@@ -523,3 +523,23 @@ Una autorización nueva (pequeña):
 11. **LotoPulse · info@** (punto 98, nuevo) y **fiscal**: IRS 5472 + 1120 de 2025 con el gestor.
 
 - 10/12 · Borrar la rama sobrante «diag-dox» del repo equity-intelligence (la creó un ayudante para un diagnóstico; el token no puede borrar ramas).
+
+## Turno de las 05:15 del 10/12 (Equity Intrinsic publicado, Study Analytic revisado)
+Equity Intrinsic: la columna de noticias de la portada ya solo enseña noticias de mercado (antes salían cartas de consultorio personal y una noticia de COVID, que restaban seriedad a una web que pide confianza para el Premium). Study Analytic: web revisada entera y bien.
+
+Una autorización nueva:
+99. **Study Analytic · las altas gratis no te llegan** · quien crea su perfil gratis en «My space / Mi espacio» escribe su nombre y correo, pero se guardan solo en su navegador: tú no recibes ningún correo de interesado y no se le puede escribir cuando salga un resumen o se acerque su examen · por qué ayuda a vender: casi nadie paga en la primera visita; tener su correo y su examen permite venderle Premium unas semanas antes de la fecha · qué tienes que hacer tú: di «sí, crea la lista de Brevo de Study Analytic» (en tu Brevo hoy hay listas de DAZMOND, Nexus y Equity, ninguna de Study Analytic) y pon BREVO_API_KEY en el repositorio EXAM-ANALITICS (sesión de claves); el turno conecta el perfil gratis a esa lista con una casilla de permiso.
+
+### Resumen para la mañana (turno 10/12 05:15) — por orden de ventas
+1. **Promozia · altas de afiliados** (punto 9): sin etiqueta de Amazon Associates, sus visitas no dejan ni un dólar.
+2. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos».
+3. **Precios en dólares para EE. UU.** (puntos 5, 34 y 87).
+4. **Study Analytic · lista de Brevo para las altas gratis** (punto 99, nuevo).
+5. **LotoPulse**: decidir la caja de 1,99 € (PR #13, punto 93) y «fusiona la PR 15 de LotoPulse» (punto 95).
+6. **Facebook**: pasar el control de seguridad del perfil para seguir creando páginas.
+7. **SingVoz · código PRO en minutos** (punto 96) y **DAZ Performance · «coach certificado»** (punto 97).
+8. **Precios iguales en web y pago**: puntos 91, 5 y 89.
+9. **Seguridad urgente**: PR #3 de Aurora Alma (punto 14).
+10. **Una frase para lo ya probado**: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
+11. **Acceso del turno automático** a ivanjalda/CEO-Community16 y a dazmond-store (puntos 35, 36 y 38).
+12. **LotoPulse · info@** (punto 98) y **fiscal**: IRS 5472 + 1120 de 2025 con el gestor.
