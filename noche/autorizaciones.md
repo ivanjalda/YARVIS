@@ -565,3 +565,5 @@ Turno de las 07:15 del 10/12 (Valmont y Aurora Alma, publicados): **sin autoriza
 - 10/12 · LinguaTurbo: dar de alta su podcast en Apple Podcasts, Spotify y Amazon Music (gratis; necesita las cuentas del dueño).
 
 Turno de las 14:15 del 10/12 (LinguaTurbo y Valmont, publicados): **sin autorizaciones nuevas**. LinguaTurbo: los exámenes oficiales ya salen en inglés al visitante de EE. UU. Valmont: en las páginas de temas en inglés salen primero los libros en inglés.
+
+- 10/12 · RealTribu: las páginas de planes y 54 páginas de ciudad enlazan tarjetas «Citas +18», y 27 páginas de ciudad llevan «citas» en el título. ¿Se quitan de los índices generales y se dejan solo en su sección? (parches listos en Quedarpara.com/propuestas/tribu_hubs_adultas_propuesta y tribu_titulos_ciudad_sin_citas). Seguridad: la guía de seguridad y los términos no dicen que nunca se comparte la ubicación exacta.
