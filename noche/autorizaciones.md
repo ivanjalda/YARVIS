@@ -495,3 +495,6 @@ Una autorización nueva:
 9. **Una frase para lo ya probado**: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
 10. **Acceso del turno automático** a ivanjalda/CEO-Community16 y a dazmond-store (puntos 35, 36 y 38).
 11. **Fiscal**: confirmar con el gestor el formulario IRS 5472 + 1120 de 2025.
+
+## Turno de las 03:15 del 10/12 (RealTribu y SingVoz, publicados)
+Sin autorizaciones nuevas. En las dos webs el aviso de cookies sale ya en un solo idioma (el de la página) y en el móvil ya no tapa los botones de alta ni deja el «Rechazar» escondido detrás del asistente. Lo que más ayudaría a vender en RealTribu sigue siendo tu sí a los precios en dólares para EE. UU. (puntos 5 y 34): hoy el visitante americano ve «Premium €5/month».
