@@ -32,12 +32,17 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-10T02:13:44Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-10T07:18:03Z"
   }
  ],
  "metrica": 2,
  "metrica_que_mide": "motores del CEO sin estado o con estado parado",
  "nombre": "ceo_motores",
  "ok": true,
- "segundos": 7.3,
- "ultima": "2026-12-10T02:13:44Z"
+ "segundos": 12.9,
+ "ultima": "2026-12-10T07:18:03Z"
 }

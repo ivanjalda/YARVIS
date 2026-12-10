@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 5 con fallos · auroraalma.com: titulo_longitud; dazperformance.com: titulo_longitud; lotopulse.com: titulo_longitud; nexusterminalalerts.com: titulo_longitud; studyanalytic.com: titulo_longitud",
+ "funcion": "Comprueba que el título de la portada (title) tiene entre 10 y 70 caracteres para que Google lo muestre entero",
+ "historial": [
+  {
+   "metrica": 5,
+   "ok": true,
+   "t": "2026-12-10T07:26:12Z"
+  }
+ ],
+ "metrica": 5,
+ "metrica_que_mide": "webs con el título de la portada demasiado corto o largo",
+ "nombre": "titulo_longitud",
+ "ok": true,
+ "segundos": 0.2,
+ "ultima": "2026-12-10T07:26:12Z"
+}

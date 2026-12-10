@@ -1,0 +1,18 @@
+{
+ "cada_horas": 6,
+ "detalle": "0 de 130 motores sin ejecutarse a su hora",
+ "funcion": "Mira cuándo se ejecutó cada motor por última vez y avisa si lleva más de 3 veces su intervalo (mínimo 6 horas) sin hacerlo",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:20:33Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "motores sin ejecutarse a su hora",
+ "nombre": "motores_sin_ejecutar",
+ "ok": true,
+ "segundos": 0.0,
+ "ultima": "2026-12-10T07:20:33Z"
+}

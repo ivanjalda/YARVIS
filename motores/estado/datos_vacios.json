@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "17 repos leídos, 2 problemas en EXAM-ANALITICS, Vamont-Academy; sin leer: agente-tiendas, CEO-Community16 · EXAM-ANALITICS: data/fechas.json, Vamont-Academy: data/aprobaciones.json",
+ "funcion": "Mira hasta 15 archivos .json de data/ de cada repo y avisa de los que se quedan vacíos ([] o {} o casi sin contenido)",
+ "historial": [
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-10T07:19:24Z"
+  }
+ ],
+ "metrica": 2,
+ "metrica_que_mide": "archivos JSON de data/ vacíos",
+ "nombre": "datos_vacios",
+ "ok": true,
+ "segundos": 14.4,
+ "ultima": "2026-12-10T07:19:24Z"
+}

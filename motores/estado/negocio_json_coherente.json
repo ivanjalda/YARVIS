@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "19 repos leídos, 0 problemas",
+ "funcion": "Si el repo tiene negocio.json (o yarvis/negocio.json), comprueba que su dominio y su nombre coinciden con los de negocios.py",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:20:36Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "repos con negocio.json que no coincide",
+ "nombre": "negocio_json_coherente",
+ "ok": true,
+ "segundos": 2.9,
+ "ultima": "2026-12-10T07:20:36Z"
+}

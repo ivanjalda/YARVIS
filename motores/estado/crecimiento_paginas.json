@@ -27,12 +27,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T06:57:50Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:18:37Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "páginas nuevas en los sitemaps en 7 días",
  "nombre": "crecimiento_paginas",
  "ok": true,
- "segundos": 1.5,
- "ultima": "2026-12-09T06:57:50Z"
+ "segundos": 1.7,
+ "ultima": "2026-12-10T07:18:37Z"
 }

@@ -1,0 +1,18 @@
+{
+ "cada_horas": 12,
+ "detalle": "Los últimos cambios de YARVIS no llegan a cubrir 48 h; no saco conclusiones esta vez",
+ "funcion": "Busca cada negocio en los mensajes «Turno …» de los últimos cambios de YARVIS y avisa de los que llevan 48 h sin turno",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:20:39Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "negocios sin ningún turno en 48 h",
+ "nombre": "negocios_sin_turno",
+ "ok": true,
+ "segundos": 2.3,
+ "ultima": "2026-12-10T07:20:39Z"
+}

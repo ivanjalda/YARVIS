@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Comprueba que /.git/HEAD y /.git/config de cada web no se pueden leer desde fuera (si se leen, hay que taparlo ya)",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:19:43Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con la carpeta .git abierta",
+ "nombre": "git_expuesto",
+ "ok": true,
+ "segundos": 0.8,
+ "ultima": "2026-12-10T07:19:43Z"
+}

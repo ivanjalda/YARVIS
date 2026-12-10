@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "16 webs revisadas, 1 fallos · nichopro.com: img_2fb4d939",
+ "detalle": "16 webs revisadas, 0 fallos",
  "funcion": "Mide las imágenes de la portada y avisa de las que pesan más de 500 KB",
  "historial": [
   {
@@ -27,12 +27,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-09T06:59:18Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:20:44Z"
   }
  ],
- "metrica": 1,
+ "metrica": 0,
  "metrica_que_mide": "imágenes de portada de más de 500 KB",
  "nombre": "peso_imagenes",
  "ok": true,
  "segundos": 0.5,
- "ultima": "2026-12-09T06:59:18Z"
+ "ultima": "2026-12-10T07:20:44Z"
 }

@@ -17,6 +17,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T06:59:15Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:20:39Z"
   }
  ],
  "metrica": 0,
@@ -24,5 +29,5 @@
  "nombre": "og_imagen",
  "ok": true,
  "segundos": 0.5,
- "ultima": "2026-12-09T06:59:15Z"
+ "ultima": "2026-12-10T07:20:39Z"
 }

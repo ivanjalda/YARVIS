@@ -42,12 +42,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T02:15:19Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:21:31Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "publicaciones salidas en 24 h",
  "nombre": "publicaciones_redes",
  "ok": true,
- "segundos": 8.1,
- "ultima": "2026-12-10T02:15:19Z"
+ "segundos": 12.0,
+ "ultima": "2026-12-10T07:21:31Z"
 }

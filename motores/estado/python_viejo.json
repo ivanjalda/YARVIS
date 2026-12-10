@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "20 repos leídos, 0 problemas",
+ "funcion": "Mira los procesos de cada repo y avisa si piden una versión de Python anterior a la 3.9",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:21:42Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "procesos con Python anterior a 3.9",
+ "nombre": "python_viejo",
+ "ok": true,
+ "segundos": 10.6,
+ "ultima": "2026-12-10T07:21:42Z"
+}

@@ -1,0 +1,18 @@
+{
+ "cada_horas": 6,
+ "detalle": "100 motores cargados (máximo visto 100)",
+ "funcion": "Lee cuántos motores se han cargado, avisa si baja frente al máximo visto y celebra cada hito de 50 en 50 una sola vez",
+ "historial": [
+  {
+   "metrica": 100,
+   "ok": true,
+   "t": "2026-12-10T07:26:16Z"
+  }
+ ],
+ "metrica": 100,
+ "metrica_que_mide": "motores cargados en la última pasada",
+ "nombre": "total_motores",
+ "ok": true,
+ "segundos": 0.0,
+ "ultima": "2026-12-10T07:26:16Z"
+}

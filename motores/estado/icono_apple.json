@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 2 con fallos · lotopulse.com: icono_apple; valmontco.com: icono_apple",
+ "funcion": "Comprueba que la portada declara el icono para móviles (apple-touch-icon)",
+ "historial": [
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-10T07:19:47Z"
+  }
+ ],
+ "metrica": 2,
+ "metrica_que_mide": "webs sin icono apple-touch-icon",
+ "nombre": "icono_apple",
+ "ok": true,
+ "segundos": 0.1,
+ "ultima": "2026-12-10T07:19:47Z"
+}

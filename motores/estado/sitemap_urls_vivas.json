@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Prueba hasta 8 direcciones del sitemap.xml de cada web (las primeras y las últimas) y avisa si alguna ya no existe (error 404 o 410)",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:25:51Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con direcciones del sitemap que ya no existen",
+ "nombre": "sitemap_urls_vivas",
+ "ok": true,
+ "segundos": 5.3,
+ "ultima": "2026-12-10T07:25:51Z"
+}

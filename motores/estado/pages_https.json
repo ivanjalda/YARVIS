@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "20 repos leídos, 6 problemas en Aprende-Idiomas, Negocios-An-lisis-y-Predicci-n, Psicologo-NO-TE-QUITES-LA-VIDA, Rastreador-de-Precios, Visados, dazpremiumfit-store",
+ "funcion": "Mira las webs de GitHub Pages con dominio propio y avisa si no obligan a usar HTTPS (autorización 88)",
+ "historial": [
+  {
+   "metrica": 6,
+   "ok": true,
+   "t": "2026-12-10T07:20:42Z"
+  }
+ ],
+ "metrica": 6,
+ "metrica_que_mide": "webs con dominio propio sin HTTPS obligatorio",
+ "nombre": "pages_https",
+ "ok": true,
+ "segundos": 1.5,
+ "ultima": "2026-12-10T07:20:42Z"
+}

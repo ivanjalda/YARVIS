@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Mira si la portada carga jQuery por debajo de 3.5 o Bootstrap por debajo de 4.6 (por la versión que aparece en el nombre o la dirección)",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:20:22Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con jQuery o Bootstrap antiguos",
+ "nombre": "librerias_viejas",
+ "ok": true,
+ "segundos": 0.3,
+ "ultima": "2026-12-10T07:20:22Z"
+}

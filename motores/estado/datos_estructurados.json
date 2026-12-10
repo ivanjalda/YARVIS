@@ -17,12 +17,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T06:58:12Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:18:59Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con datos estructurados ausentes o rotos",
  "nombre": "datos_estructurados",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-09T06:58:12Z"
+ "segundos": 0.1,
+ "ultima": "2026-12-10T07:18:59Z"
 }

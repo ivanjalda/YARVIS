@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "Todavía no hay permiso de GitHub para consultar esto en YARVIS, dazmond-store, dazpremiumfit-store, DAZ-Premium-Fit-Performance, Vamont-Academy, nexus-terminal, nexus-market-scanner, equity-intelligence, Quedarpara.com, sports-edge, Talento-Vocal, EXAM-ANALITICS, Rastreador-de-Precios, Negocios-An-lisis-y-Predicci-n, Aprende-Idiomas, Visados, LotoLab, Psicologo-NO-TE-QUITES-LA-VIDA, agente-tienda…",
+ "funcion": "Mira las alertas de seguridad de librerías (Dependabot) de cada repo y avisa de las altas o críticas abiertas",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:17:28Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "alertas altas o críticas abiertas",
+ "nombre": "alertas_dependencias",
+ "ok": true,
+ "segundos": 1.2,
+ "ultima": "2026-12-10T07:17:28Z"
+}

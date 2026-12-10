@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Comprueba que, si la portada tiene muchas imágenes, la mayoría (salvo las 3 primeras) usa loading=\"lazy\" para cargar más rápido",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:19:48Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con muchas imágenes sin carga diferida",
+ "nombre": "imagenes_sin_lazy",
+ "ok": true,
+ "segundos": 0.1,
+ "ultima": "2026-12-10T07:19:48Z"
+}

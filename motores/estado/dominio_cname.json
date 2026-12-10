@@ -7,12 +7,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T07:05:35Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:19:30Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "negocios con dominio de Pages distinto",
  "nombre": "dominio_cname",
  "ok": true,
- "segundos": 1.0,
- "ultima": "2026-12-09T07:05:35Z"
+ "segundos": 0.9,
+ "ultima": "2026-12-10T07:19:30Z"
 }

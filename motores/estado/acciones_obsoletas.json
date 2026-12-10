@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "20 repos leídos, 0 problemas",
+ "funcion": "Mira los procesos de cada repo y avisa si usan versiones antiguas de checkout, setup-python, setup-node, upload-artifact o cache",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:17:02Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "procesos con acciones antiguas",
+ "nombre": "acciones_obsoletas",
+ "ok": true,
+ "segundos": 11.5,
+ "ultima": "2026-12-10T07:17:02Z"
+}

@@ -17,6 +17,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-09T06:59:19Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:20:44Z"
   }
  ],
  "metrica": 0,
@@ -24,5 +29,5 @@
  "nombre": "peso_portada",
  "ok": true,
  "segundos": 0.1,
- "ultima": "2026-12-09T06:59:19Z"
+ "ultima": "2026-12-10T07:20:44Z"
 }

@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "20 repos leídos, 0 problemas",
+ "funcion": "Comprueba que la rama principal de cada repo se llama main o master y avisa si tiene otro nombre",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:21:43Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "repos con la rama principal con otro nombre",
+ "nombre": "rama_principal",
+ "ok": true,
+ "segundos": 1.4,
+ "ultima": "2026-12-10T07:21:43Z"
+}

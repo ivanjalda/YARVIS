@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Comprueba que la versión /en/ de cada web (si existe) tiene su texto en inglés y no en español",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:19:49Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs cuya versión /en/ está en español",
+ "nombre": "ingles_real_en",
+ "ok": true,
+ "segundos": 0.3,
+ "ultima": "2026-12-10T07:19:49Z"
+}

@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Comprueba que la portada empieza con <!DOCTYPE html> y declara su codificación de letras (meta charset)",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:19:46Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con la base del HTML incompleta",
+ "nombre": "html_basico",
+ "ok": true,
+ "segundos": 0.2,
+ "ultima": "2026-12-10T07:19:46Z"
+}

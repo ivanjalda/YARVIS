@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "18 repos leídos, 0 problemas; sin leer: agente-tiendas, CEO-Community16",
+ "funcion": "Lee hasta 15 archivos .json de la carpeta data/ de cada repo y avisa de los que no se pueden leer como JSON",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:20:13Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "archivos JSON de data/ que no se pueden leer",
+ "nombre": "json_invalidos",
+ "ok": true,
+ "segundos": 14.1,
+ "ultima": "2026-12-10T07:20:13Z"
+}

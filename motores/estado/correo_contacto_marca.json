@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 1 con fallos · auroraalma.com: correo_marca",
+ "funcion": "Avisa si la portada o su página de contacto o legal muestran el correo general community16jalda@gmail.com en lugar del correo de la marca",
+ "historial": [
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-10T07:18:35Z"
+  }
+ ],
+ "metrica": 1,
+ "metrica_que_mide": "webs que muestran el correo general como contacto",
+ "nombre": "correo_contacto_marca",
+ "ok": true,
+ "segundos": 1.0,
+ "ultima": "2026-12-10T07:18:35Z"
+}

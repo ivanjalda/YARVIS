@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "19 repos leídos, 0 negocios con el kit en modo seco",
+ "funcion": "Mira la configuración del kit de motores de cada repo y avisa de los negocios que siguen en modo seco (lo que enciende el apartado 10 de autorizaciones)",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:20:15Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "negocios con el kit de motores en modo seco",
+ "nombre": "kits_en_seco",
+ "ok": true,
+ "segundos": 2.4,
+ "ultima": "2026-12-10T07:20:15Z"
+}

@@ -52,12 +52,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T02:16:36Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:26:16Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs lentas (más de 3 segundos)",
  "nombre": "velocidad",
  "ok": true,
- "segundos": 0.3,
- "ultima": "2026-12-10T02:16:36Z"
+ "segundos": 0.2,
+ "ultima": "2026-12-10T07:26:16Z"
 }

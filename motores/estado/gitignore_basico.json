@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "20 repos leídos, 8 problemas en DAZ-Premium-Fit-Performance, EXAM-ANALITICS, Negocios-An-lisis-y-Predicci-n, Psicologo-NO-TE-QUITES-LA-VIDA, Quedarpara.com, Talento-Vocal, YARVIS, equity-intelligence",
+ "funcion": "Comprueba que cada repo tiene .gitignore y que protege .env o __pycache__",
+ "historial": [
+  {
+   "metrica": 8,
+   "ok": true,
+   "t": "2026-12-10T07:19:45Z"
+  }
+ ],
+ "metrica": 8,
+ "metrica_que_mide": "repos sin .gitignore útil",
+ "nombre": "gitignore_basico",
+ "ok": true,
+ "segundos": 1.4,
+ "ultima": "2026-12-10T07:19:45Z"
+}

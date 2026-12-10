@@ -1,18 +1,23 @@
 {
  "cada_horas": 24,
- "detalle": "16 webs revisadas, 2 con fallos · dazperformance.com: asistente; nexusterminalalerts.com: asistente",
+ "detalle": "16 webs revisadas, 1 con fallos · dazperformance.com: asistente",
  "funcion": "Comprueba que cada web tiene su asistente virtual (chat de atención), regla del dueño",
  "historial": [
   {
    "metrica": 2,
    "ok": true,
    "t": "2026-12-09T07:04:48Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-10T07:17:49Z"
   }
  ],
- "metrica": 2,
+ "metrica": 1,
  "metrica_que_mide": "webs sin asistente virtual a la vista",
  "nombre": "asistente_web",
  "ok": true,
- "segundos": 2.3,
- "ultima": "2026-12-09T07:04:48Z"
+ "segundos": 1.0,
+ "ultima": "2026-12-10T07:17:49Z"
 }

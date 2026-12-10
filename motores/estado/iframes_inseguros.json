@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Busca en la portada marcos incrustados (iframe) cuya dirección empieza por http:// en vez de https://",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:19:47Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con iframes http://",
+ "nombre": "iframes_inseguros",
+ "ok": true,
+ "segundos": 0.1,
+ "ultima": "2026-12-10T07:19:47Z"
+}

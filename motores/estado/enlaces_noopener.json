@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Cuenta los enlaces de la portada con target=\"_blank\" hacia otra web sin rel=\"noopener\" o \"noreferrer\" y avisa si son más de 3",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T07:19:32Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con enlaces sin noopener",
+ "nombre": "enlaces_noopener",
+ "ok": true,
+ "segundos": 0.1,
+ "ultima": "2026-12-10T07:19:32Z"
+}
