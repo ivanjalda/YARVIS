@@ -521,3 +521,5 @@ Una autorización nueva (pequeña):
 9. **Una frase para lo ya probado**: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
 10. **Acceso del turno automático** a ivanjalda/CEO-Community16 y a dazmond-store (puntos 35, 36 y 38).
 11. **LotoPulse · info@** (punto 98, nuevo) y **fiscal**: IRS 5472 + 1120 de 2025 con el gestor.
+
+- 10/12 · Borrar la rama sobrante «diag-dox» del repo equity-intelligence (la creó un ayudante para un diagnóstico; el token no puede borrar ramas).
