@@ -1,6 +1,6 @@
 {
  "cada_horas": 3,
- "detalle": "19 repos leídos, 1 problemas en sports-edge",
+ "detalle": "19 repos leídos, 0 problemas",
  "funcion": "Avisa de los procesos automáticos de cada repo cuyas 3 últimas ejecuciones terminadas han fallado",
  "historial": [
   {
@@ -32,12 +32,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-10T02:14:47Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-10T05:56:11Z"
   }
  ],
- "metrica": 1,
+ "metrica": 0,
  "metrica_que_mide": "procesos automáticos con 3 fallos seguidos",
  "nombre": "fallos_seguidos",
  "ok": true,
- "segundos": 3.3,
- "ultima": "2026-12-10T02:14:47Z"
+ "segundos": 3.7,
+ "ultima": "2026-12-10T05:56:11Z"
 }

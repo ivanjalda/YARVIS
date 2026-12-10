@@ -1,7 +1,7 @@
 {
  "errores_carga": [],
  "fallan": [],
- "fecha": "2026-12-10T02:16:38Z",
+ "fecha": "2026-12-10T05:56:38Z",
  "funcionando": 100,
  "motores": [
   {
@@ -100,7 +100,7 @@
    "metrica": 1,
    "nombre": "ceo_sincronia",
    "ok": true,
-   "ultima": "2026-12-10T02:13:46Z"
+   "ultima": "2026-12-10T05:56:02Z"
   },
   {
    "funcion": "Mide los días que quedan de certificado HTTPS de cada dominio y avisa si quedan menos de 14",
@@ -188,10 +188,10 @@
   },
   {
    "funcion": "Lista los repos cuyo director lleva más de 6 h sin actualizar yarvis/estado.json o no lo tiene",
-   "metrica": 3,
+   "metrica": 18,
    "nombre": "directores_frescos",
    "ok": true,
-   "ultima": "2026-12-10T02:14:41Z"
+   "ultima": "2026-12-10T05:56:07Z"
   },
   {
    "funcion": "Comprueba que cada dominio resuelve en DNS y avisa si deja de resolver o vuelve",
@@ -237,10 +237,10 @@
   },
   {
    "funcion": "Avisa de los procesos automáticos de cada repo cuyas 3 últimas ejecuciones terminadas han fallado",
-   "metrica": 1,
+   "metrica": 0,
    "nombre": "fallos_seguidos",
    "ok": true,
-   "ultima": "2026-12-10T02:14:47Z"
+   "ultima": "2026-12-10T05:56:11Z"
   },
   {
    "funcion": "Comprueba que el favicon responde y que, si la web es instalable, su manifest responde y tiene nombre",
@@ -300,10 +300,10 @@
   },
   {
    "funcion": "Comprueba que el informe del CEO (estado/INFORME.md) se actualizó hace menos de 3 h; avisa si se queda viejo y si vuelve",
-   "metrica": 6.5,
+   "metrica": 10.2,
    "nombre": "informe_ceo_fresco",
    "ok": true,
-   "ultima": "2026-12-10T02:14:47Z"
+   "ultima": "2026-12-10T05:56:11Z"
   },
   {
    "funcion": "Cuenta las issues abiertas (sin PR) de cada repo, sobre todo las creadas por motores; resume solo si cambia la lista",
@@ -527,7 +527,7 @@
    "metrica": 7,
    "nombre": "revision_respaldo",
    "ok": true,
-   "ultima": "2026-12-10T02:15:42Z"
+   "ultima": "2026-12-10T05:56:11Z"
   },
   {
    "funcion": "Comprueba que cada web tiene robots.txt, que no bloquea todo a los buscadores y que enlaza un sitemap que responde",
@@ -545,10 +545,10 @@
   },
   {
    "funcion": "Mira la última ejecución de cada workflow de cada repo y avisa de fallos nuevos y de los que se arreglan",
-   "metrica": 6,
+   "metrica": 4,
    "nombre": "salud_workflows",
    "ok": true,
-   "ultima": "2026-12-10T02:16:05Z"
+   "ultima": "2026-12-10T05:56:34Z"
   },
   {
    "funcion": "Comprueba los scripts (.js) y hojas de estilo (.css) propios de la portada y avisa de los que dan error 4xx",
@@ -660,7 +660,7 @@
    "metrica": 1,
    "nombre": "vigilante_ceo",
    "ok": true,
-   "ultima": "2026-12-10T02:16:37Z"
+   "ultima": "2026-12-10T05:56:35Z"
   },
   {
    "funcion": "Lee data/viralidad.json de cada repo y resume el gancho, formato y hora que mejor funcionan y si hay datos suficientes",
@@ -681,7 +681,7 @@
    "metrica": 16,
    "nombre": "webs_vivas",
    "ok": true,
-   "ultima": "2026-12-10T02:16:38Z"
+   "ultima": "2026-12-10T05:56:38Z"
   },
   {
    "funcion": "Busca workflows en estado disabled_* en cada repo (GitHub los apaga tras 60 días sin actividad) y avisa de los nuevos",
