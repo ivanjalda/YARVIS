@@ -545,3 +545,5 @@ Una autorización nueva:
 12. **LotoPulse · info@** (punto 98) y **fiscal**: IRS 5472 + 1120 de 2025 con el gestor.
 
 - 10/12 · Para la sesión: crear secreto PSI_API_KEY (Google PageSpeed, gratis) en Vamont-Academy y nexus-terminal; verificar dominio en Pinterest y Meta para Valmont; enlazar en Valmont su canal de Telegram; confirmar que cuenta-config.js de Nexus Terminal solo lleva la clave pública de Firebase.
+
+- 10/12 · URGENTE: el cupón de bienvenida del 10% CIRCULO10 deja con pérdidas ~228 productos de DAZMOND y ~77 de DPF (rompe el margen mínimo en casi todo el catálogo). Decidir: pausarlo o limitarlo a productos con margen suficiente (toca Stripe → permiso del dueño). DAZMOND: producto «DAZ Premium Distressed Cap» en su catálogo (mezcla de marcas) → renombrar u ocultar. Ambas tiendas: añadir política de devoluciones y validez del precio en los datos de producto para Google (hasMerchantReturnPolicy, priceValidUntil, shippingDetails en DPF).
