@@ -500,3 +500,24 @@ Una autorización nueva:
 Sin autorizaciones nuevas. En las dos webs el aviso de cookies sale ya en un solo idioma (el de la página) y en el móvil ya no tapa los botones de alta ni deja el «Rechazar» escondido detrás del asistente. Lo que más ayudaría a vender en RealTribu sigue siendo tu sí a los precios en dólares para EE. UU. (puntos 5 y 34): hoy el visitante americano ve «Premium €5/month».
 
 - 10/12 · Facebook ha puesto un control de seguridad en el perfil «Ivan Jalda» («confirma que eres una persona», URL /checkpoint/). Solo puede pasarlo el dueño (Claude no resuelve comprobaciones de este tipo). Hasta entonces no se pueden crear las páginas que faltan (LinguaTurbo hoy, luego NichoPro, VisaGlobo, LotoPulse, SingVoz, RealTribu). Hacerlo al empezar la sesión de claves.
+
+## Turno de las 04:15 del 10/12 (LotoPulse y Promozia, publicados)
+LotoPulse vuelve a enseñar los resultados en su portada (comprobado en vivo): el fallo venía de la caja «Desbloquear por 1,99 €», que también tapaba los resultados oficiales. Se arregló sin tocar ningún precio. Además, la web ya no enseña tu Gmail personal: ahora sale redes@lotopulse.com. Promozia: quien entra en sus páginas de ofertas de EE. UU. y pulsa «Cupones» o «Alertas gratis» llega a la parte de EE. UU. y en su idioma (antes algunos acababan en las ofertas de España).
+
+Cambia el punto 93: la portada ya funciona. Lo que queda en la PR #13 de LotoPulse es solo una decisión tuya: la caja «Desbloquear por 1,99 € con Stripe» de las combinaciones no cobra nada (el botón desbloquea gratis y no hay enlace de pago). O la quitas (di «fusiona la PR 13 de LotoPulse») o creas el enlace de pago de 1,99 € en Stripe y se conecta.
+
+Una autorización nueva (pequeña):
+98. **LotoPulse · correo info@lotopulse.com** · la web usa ahora redes@lotopulse.com, que es el único correo de la marca activo · por qué ayuda a vender: un info@ en el aviso legal da más confianza que un correo de «redes» · qué tienes que hacer: en Cloudflare → lotopulse.com → Email Routing, crea info@ con reenvío a tu Gmail y di «ya está info@lotopulse»; el turno cambia la web en 1 minuto.
+
+### Resumen para la mañana (turno 10/12 04:15) — por orden de ventas
+1. **Promozia · altas de afiliados** (punto 9): sin etiqueta de Amazon Associates, sus visitas no dejan ni un dólar; todos los enlaces llevan hoy a otras webs de ofertas.
+2. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos».
+3. **Precios en dólares para EE. UU.** (puntos 5, 34 y 87).
+4. **LotoPulse**: decidir la caja de 1,99 € (PR #13, punto 93) y «fusiona la PR 15 de LotoPulse» (punto 95, resultados 4 veces al día).
+5. **Facebook**: pasar el control de seguridad del perfil para seguir creando páginas.
+6. **SingVoz · código PRO en minutos** (punto 96) y **DAZ Performance · «coach certificado»** (punto 97).
+7. **Precios iguales en web y pago**: puntos 91, 5 y 89.
+8. **Seguridad urgente**: PR #3 de Aurora Alma (punto 14).
+9. **Una frase para lo ya probado**: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
+10. **Acceso del turno automático** a ivanjalda/CEO-Community16 y a dazmond-store (puntos 35, 36 y 38).
+11. **LotoPulse · info@** (punto 98, nuevo) y **fiscal**: IRS 5472 + 1120 de 2025 con el gestor.
