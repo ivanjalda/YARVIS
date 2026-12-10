@@ -529,6 +529,7 @@ Equity Intrinsic: la columna de noticias de la portada ya solo enseña noticias 
 
 Una autorización nueva:
 99. **Study Analytic · las altas gratis no te llegan** · quien crea su perfil gratis en «My space / Mi espacio» escribe su nombre y correo, pero se guardan solo en su navegador: tú no recibes ningún correo de interesado y no se le puede escribir cuando salga un resumen o se acerque su examen · por qué ayuda a vender: casi nadie paga en la primera visita; tener su correo y su examen permite venderle Premium unas semanas antes de la fecha · qué tienes que hacer tú: di «sí, crea la lista de Brevo de Study Analytic» (en tu Brevo hoy hay listas de DAZMOND, Nexus y Equity, ninguna de Study Analytic) y pon BREVO_API_KEY en el repositorio EXAM-ANALITICS (sesión de claves); el turno conecta el perfil gratis a esa lista con una casilla de permiso.
+100. **DAZMOND · Pinterest automático por canales** · ya están listos 116 canales (uno por sección y colección, con fotos reales, precio y enlace) en dazmond.com/feeds/rss/; los pasos están en rss/LEEME.md del repositorio dazmond-store. Falta solo conectarlos en la cuenta de empresa de Pinterest de DAZMOND (Ajustes › Publicación masiva › Fuentes RSS), que necesita su sesión. Respuesta corta: «conecta los canales de Pinterest de DAZMOND».
 
 ### Resumen para la mañana (turno 10/12 05:15) — por orden de ventas
 1. **Promozia · altas de afiliados** (punto 9): sin etiqueta de Amazon Associates, sus visitas no dejan ni un dólar.
