@@ -60,6 +60,7 @@ def main(argv=None):
     seco = a.seco or comun.env("SECO") in ("1", "true", "si", "sí")
 
     motores, errores_carga = cargar(a.carpeta)
+    comun.CACHE_ACTIVA = True
     resumen_ruta = os.path.join(comun.ESTADO, "resumen.json")
     previo = comun.leer_json(resumen_ruta, {}) or {}
     previos_fallan = set(previo.get("fallan", []))
@@ -84,6 +85,10 @@ def main(argv=None):
             ok, metrica = False, None
             detalle = f"error: {e.__class__.__name__}: {e}"[:500]
             traceback.print_exc()
+        if not ok and comun.CUPO_AGOTADO:
+            # No es un fallo del motor: GitHub no deja más consultas esta hora. Se repite en la próxima pasada.
+            print("ESPERA " + mod.NOMBRE + " · cupo de GitHub agotado; se repite en la próxima pasada")
+            continue
         est.update({
             "nombre": mod.NOMBRE, "funcion": mod.FUNCION, "metrica_que_mide": mod.METRICA,
             "cada_horas": mod.CADA_HORAS, "ultima": comun.iso(), "ok": ok, "metrica": metrica,

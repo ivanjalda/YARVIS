@@ -82,19 +82,48 @@ def http_json(url, cabeceras=None, datos=None, metodo=None, espera=30):
         return codigo, raw
 
 
+# Durante una pasada real (ejecutar.py) se reutilizan las lecturas repetidas de GitHub y,
+# si se agota el cupo por hora, se deja de preguntar: esos motores se repiten en la pasada siguiente.
+CACHE_ACTIVA = False
+_CACHE = {}
+CUPO_AGOTADO = False
+
+
+def _es_cupo(c, d):
+    texto = json.dumps(d) if isinstance(d, (dict, list)) else str(d)
+    return c in (403, 429) and "rate limit" in texto.lower()
+
+
 def gh(ruta, metodo="GET", datos=None):
     """API de GitHub con GH_TOKEN (solo lectura salvo que el motor diga otra cosa)."""
+    global CUPO_AGOTADO
+    lectura = (metodo or "GET") == "GET" and datos is None
+    if lectura and CACHE_ACTIVA and ruta in _CACHE:
+        return _CACHE[ruta]
+    if CUPO_AGOTADO:
+        return 0, "cupo de GitHub agotado en esta pasada"
     token = env("GH_TOKEN")
     cab = {"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
     if token:
         cab["Authorization"] = "Bearer " + token
-    return http_json("https://api.github.com" + ruta, cab, datos, metodo)
+    c, d = http_json("https://api.github.com" + ruta, cab, datos, metodo)
+    if _es_cupo(c, d):
+        CUPO_AGOTADO = True
+        return 0, "cupo de GitHub agotado en esta pasada"
+    if lectura and CACHE_ACTIVA and c in (200, 404):
+        _CACHE[ruta] = (c, d)
+    return c, d
 
 
 def raw(repo, ruta, rama="main"):
     """Texto de un archivo de un repositorio (o None)."""
     token = env("GH_TOKEN")
     if token:
+        # Primero el archivo en crudo (no gasta cupo de la API); si no, por la API
+        c, d = http_json(f"https://raw.githubusercontent.com/{repo}/{rama}/{ruta}",
+                         {"Authorization": "token " + token})
+        if c == 200:
+            return d if isinstance(d, str) else json.dumps(d)
         c, d = gh(f"/repos/{repo}/contents/{ruta}?ref={rama}")
         if c == 200 and isinstance(d, dict) and d.get("content"):
             import base64
