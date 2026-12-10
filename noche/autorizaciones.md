@@ -539,7 +539,7 @@ Una autorización nueva:
 3. **Precios en dólares para EE. UU.** (puntos 5, 34 y 87).
 4. **Study Analytic · lista de Brevo para las altas gratis** (punto 99, nuevo).
 5. **LotoPulse**: decidir la caja de 1,99 € (PR #13, punto 93) y «fusiona la PR 15 de LotoPulse» (punto 95).
-6. **Facebook**: pasar el control de seguridad del perfil para seguir creando páginas.
+6. **Facebook**: pasar el control de seguridad del perfil para seguir creando páginas. Además, mientras no se pase, DAZMOND no publica en Instagram ni en Facebook (punto 101).
 7. **SingVoz · código PRO en minutos** (punto 96) y **DAZ Performance · «coach certificado»** (punto 97).
 8. **Precios iguales en web y pago**: puntos 91, 5 y 89.
 9. **Seguridad urgente**: PR #3 de Aurora Alma (punto 14).
