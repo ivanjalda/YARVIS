@@ -1,0 +1,41 @@
+name: Despertador de los repos privados
+# GitHub ha dejado de lanzar a su hora las tareas programadas de los repos privados (desde el 09/12 por la tarde).
+# Este flujo vive en un repo público (sus programaciones sí funcionan) y solo "pulsa el botón" de las tareas privadas.
+# No lee ni muestra ningún dato privado. Necesita el secreto DESPERTADOR_TOKEN (token fino con permiso Actions: escritura
+# en los repos privados de la lista). Sin el secreto termina en verde sin hacer nada.
+on:
+  schedule:
+    - cron: "7 5 * * *"     # 06:07 Madrid: CEO (informe de las 07:00) y direcciones
+    - cron: "23 1,5,9,13,17,21 * * *"   # agente-tiendas: ganadores (veto de 2 h)
+    - cron: "11 17 * * *"   # agente-tiendas: director (segunda vuelta)
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: despertador-privados
+  cancel-in-progress: false
+jobs:
+  despertar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Pulsar las tareas que tocan
+        env:
+          GH_TOKEN: ${{ secrets.DESPERTADOR_TOKEN }}
+          CUAL: ${{ github.event.schedule }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "Falta el secreto DESPERTADOR_TOKEN: no hago nada."; exit 0; fi
+          lanzar() { curl -s -o /dev/null -w "$1/$2: %{http_code}\n" -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/ivanjalda/$1/actions/workflows/$2/dispatches" -d "$3"; }
+          if [ "$CUAL" = "7 5 * * *" ] || [ -z "$CUAL" ]; then
+            lanzar CEO-Community16 motores-ceo.yml '{"ref":"main","inputs":{"informe":"true"}}'
+            lanzar CEO-Community16 vigilante.yml '{"ref":"main"}'
+            lanzar C16-Operaciones-Finanzas motores-diarios.yml '{"ref":"main"}'
+            lanzar C16-Producto-Contenido motores-diarios.yml '{"ref":"main"}'
+            lanzar C16-Ecommerce-Marca motores.yml '{"ref":"main"}'
+            lanzar C16-Clientes-Comunidad motores-diarios.yml '{"ref":"main"}'
+            lanzar C16-Tecnologia-Innovacion motores.yml '{"ref":"main"}'
+            lanzar ORION motores.yml '{"ref":"main"}'
+            lanzar agente-tiendas director-yarvis.yml '{"ref":"main"}'
+          fi
+          if [ "$CUAL" = "23 1,5,9,13,17,21 * * *" ]; then lanzar agente-tiendas ganadores.yml '{"ref":"main"}'; fi
+          if [ "$CUAL" = "11 17 * * *" ]; then lanzar agente-tiendas director-yarvis.yml '{"ref":"main"}'; fi

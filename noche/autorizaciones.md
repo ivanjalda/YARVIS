@@ -556,3 +556,5 @@ Una autorización nueva:
 - 10/12 · DPF: activar la medición de clics (analitica.activo=true) → desplegar el Worker de Cloudflare de analítica de DPF con el evento nuevo y poner el secreto ANALITICA_TOKEN (sesión de claves, junto a Cloudflare).
 
 Turno de las 07:15 del 10/12 (Valmont y Aurora Alma, publicados): **sin autorizaciones nuevas**. Aurora Alma: la PR #3 (punto 14, seguridad) sigue lista para fusionar sin conflictos; solo falta tu sí.
+
+- 10/12 · URGENTE: desde el 09/12 por la tarde GitHub no lanza a su hora las tareas programadas de los repos PRIVADOS (CEO, direcciones, agente-tiendas, ORION); a mano sí funcionan y los repos públicos van bien. Arreglo preparado: flujo «Despertador» en YARVIS (público) que las lanza a su hora. Falta crear un token fino DESPERTADOR_TOKEN (permiso Actions: lectura y escritura en CEO-Community16, los 5 C16-*, agente-tiendas y ORION) y guardarlo como secreto en YARVIS. Mirar también en GitHub → Settings → Billing el consumo de Actions.
