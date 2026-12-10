@@ -1,6 +1,6 @@
 {
  "cada_horas": 3,
- "detalle": "19 repos leídos, 0 problemas",
+ "detalle": "19 repos leídos, 1 problemas en Aprende-Idiomas",
  "funcion": "Avisa de los procesos automáticos de cada repo cuyas 3 últimas ejecuciones terminadas han fallado",
  "historial": [
   {
@@ -52,12 +52,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T20:08:46Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-10T23:27:42Z"
   }
  ],
- "metrica": 0,
+ "metrica": 1,
  "metrica_que_mide": "procesos automáticos con 3 fallos seguidos",
  "nombre": "fallos_seguidos",
  "ok": true,
- "segundos": 2.8,
- "ultima": "2026-12-10T20:08:46Z"
+ "segundos": 3.5,
+ "ultima": "2026-12-10T23:27:42Z"
 }

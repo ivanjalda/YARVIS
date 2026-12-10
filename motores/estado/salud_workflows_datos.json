@@ -1,10 +1,9 @@
 {
  "fallos": {
-  "ivanjalda/Aprende-Idiomas|Motores extra": "https://github.com/ivanjalda/Aprende-Idiomas/actions/runs/48555626470",
-  "ivanjalda/Quedarpara.com|.github/workflows/valoraciones.yml": "https://github.com/ivanjalda/Quedarpara.com/actions/runs/48246900902",
+  "ivanjalda/Aprende-Idiomas|Motores extra": "https://github.com/ivanjalda/Aprende-Idiomas/actions/runs/48663090000",
   "ivanjalda/agente-tiendas|Auditoria de catalogo": "https://github.com/ivanjalda/agente-tiendas/actions/runs/47653066642",
   "ivanjalda/agente-tiendas|Gestionar borradores": "https://github.com/ivanjalda/agente-tiendas/actions/runs/47643885782",
   "ivanjalda/agente-tiendas|Informe diario tienda": "https://github.com/ivanjalda/agente-tiendas/actions/runs/47667108232"
  },
- "ultima": "2026-12-10T20:09:29Z"
+ "ultima": "2026-12-10T23:28:05Z"
 }
