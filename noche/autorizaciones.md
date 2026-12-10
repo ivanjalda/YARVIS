@@ -498,3 +498,5 @@ Una autorización nueva:
 
 ## Turno de las 03:15 del 10/12 (RealTribu y SingVoz, publicados)
 Sin autorizaciones nuevas. En las dos webs el aviso de cookies sale ya en un solo idioma (el de la página) y en el móvil ya no tapa los botones de alta ni deja el «Rechazar» escondido detrás del asistente. Lo que más ayudaría a vender en RealTribu sigue siendo tu sí a los precios en dólares para EE. UU. (puntos 5 y 34): hoy el visitante americano ve «Premium €5/month».
+
+- 10/12 · Facebook ha puesto un control de seguridad en el perfil «Ivan Jalda» («confirma que eres una persona», URL /checkpoint/). Solo puede pasarlo el dueño (Claude no resuelve comprobaciones de este tipo). Hasta entonces no se pueden crear las páginas que faltan (LinguaTurbo hoy, luego NichoPro, VisaGlobo, LotoPulse, SingVoz, RealTribu). Hacerlo al empezar la sesión de claves.
