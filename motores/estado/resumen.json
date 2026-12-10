@@ -1,7 +1,7 @@
 {
  "errores_carga": [],
  "fallan": [],
- "fecha": "2026-12-10T12:52:26Z",
+ "fecha": "2026-12-10T14:53:24Z",
  "funcionando": 150,
  "motores": [
   {
@@ -468,10 +468,10 @@
   },
   {
    "funcion": "Comprueba que el informe del CEO (estado/INFORME.md) se actualizó hace menos de 3 h; avisa si se queda viejo y si vuelve",
-   "metrica": 5.8,
+   "metrica": 7.8,
    "nombre": "informe_ceo_fresco",
    "ok": true,
-   "ultima": "2026-12-10T12:48:42Z"
+   "ultima": "2026-12-10T14:52:55Z"
   },
   {
    "funcion": "Comprueba que la versión /en/ de cada web (si existe) tiene su texto en inglés y no en español",
@@ -821,7 +821,7 @@
    "metrica": 9,
    "nombre": "revision_respaldo",
    "ok": true,
-   "ultima": "2026-12-10T12:51:42Z"
+   "ultima": "2026-12-10T14:52:55Z"
   },
   {
    "funcion": "Comprueba que cada web tiene robots.txt, que no bloquea todo a los buscadores y que enlaza un sitemap que responde",
@@ -842,7 +842,7 @@
    "metrica": 5,
    "nombre": "salud_workflows",
    "ok": true,
-   "ultima": "2026-12-10T12:52:05Z"
+   "ultima": "2026-12-10T14:53:20Z"
   },
   {
    "funcion": "Cuenta los scripts de otros dominios dentro de <head> sin async ni defer y avisa si hay más de 8 (frenan la carga)",
@@ -881,10 +881,10 @@
   },
   {
    "funcion": "Cuenta las horas desde el último cambio de una persona o de Claude en YARVIS (sin contar robots) y avisa si pasan de 4",
-   "metrica": 0.1,
+   "metrica": 1.1,
    "nombre": "silencio_commits",
    "ok": true,
-   "ultima": "2026-12-10T12:52:06Z"
+   "ultima": "2026-12-10T14:53:21Z"
   },
   {
    "funcion": "Mira las fechas (lastmod) del sitemap.xml y avisa si la más reciente tiene más de 14 días (la web no se actualiza)",
@@ -975,7 +975,7 @@
    "metrica": 1,
    "nombre": "turnos_colgados",
    "ok": true,
-   "ultima": "2026-12-10T12:52:23Z"
+   "ultima": "2026-12-10T14:53:21Z"
   },
   {
    "funcion": "Mide cuánto tarda y pesa la portada de cada web; avisa si una se pone al menos el doble de lenta que su media",
@@ -1003,7 +1003,7 @@
    "metrica": 1,
    "nombre": "vigilante_ceo",
    "ok": true,
-   "ultima": "2026-12-10T12:52:24Z"
+   "ultima": "2026-12-10T14:53:21Z"
   },
   {
    "funcion": "Lee data/viralidad.json de cada repo y resume el gancho, formato y hora que mejor funcionan y si hay datos suficientes",
@@ -1024,7 +1024,7 @@
    "metrica": 16,
    "nombre": "webs_vivas",
    "ok": true,
-   "ultima": "2026-12-10T12:52:25Z"
+   "ultima": "2026-12-10T14:53:24Z"
   },
   {
    "funcion": "Busca workflows en estado disabled_* en cada repo (GitHub los apaga tras 60 días sin actividad) y avisa de los nuevos",

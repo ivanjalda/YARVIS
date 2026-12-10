@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T05:56:11Z",
+ "actualizado": "2026-12-10T14:52:55Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -49,7 +49,21 @@
    "negocio": "LotoPulse",
    "ruta": "noche/propuestas/2026-12-09/1847-lotopulse-publicaciones.md",
    "tarea": "publicaciones"
+  },
+  {
+   "fecha": "2026-12-10",
+   "ia": "Groq/openai/gpt-oss-120b",
+   "negocio": "Equity Intrinsic",
+   "ruta": "noche/propuestas/2026-12-10/0656-equity-intrinsic-publicaciones.md",
+   "tarea": "publicaciones"
+  },
+  {
+   "fecha": "2026-12-10",
+   "ia": "Cloudflare Workers AI/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "negocio": "RealTribu",
+   "ruta": "noche/propuestas/2026-12-10/0714-realtribu-revision.md",
+   "tarea": "revision"
   }
  ],
- "total": 7
+ "total": 9
 }
