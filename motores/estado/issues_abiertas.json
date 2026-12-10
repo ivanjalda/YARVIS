@@ -1,6 +1,6 @@
 {
  "cada_horas": 12,
- "detalle": "2 issues abiertas (2 creadas por motores)",
+ "detalle": "1 issues abiertas (1 creadas por motores)",
  "funcion": "Cuenta las issues abiertas (sin PR) de cada repo, sobre todo las creadas por motores; resume solo si cambia la lista",
  "historial": [
   {
@@ -32,12 +32,17 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-09T06:58:55Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-10T02:14:56Z"
   }
  ],
- "metrica": 2,
+ "metrica": 1,
  "metrica_que_mide": "issues abiertas",
  "nombre": "issues_abiertas",
  "ok": true,
- "segundos": 8.5,
- "ultima": "2026-12-09T06:58:55Z"
+ "segundos": 8.8,
+ "ultima": "2026-12-10T02:14:56Z"
 }

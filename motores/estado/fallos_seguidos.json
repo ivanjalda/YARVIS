@@ -1,6 +1,6 @@
 {
  "cada_horas": 3,
- "detalle": "No pude leer ningún repositorio (sin conexión o sin permiso); no cambio nada: dazmond-store, dazpremiumfit-store, DAZ-Premium-Fit-Performance, Vamont-Academy, nexus-terminal, nexus-market-scanner, equity-intelligence, Quedarpara.com, sports-edge, Talento-Vocal, EXAM-ANALITICS, Rastreador-de-Precios, Negocios-An-lisis-y-Predicci-n, Aprende-Idiomas, Visados, LotoLab, Psicologo-NO-TE-QUITES-LA-VIDA,…",
+ "detalle": "19 repos leídos, 1 problemas en sports-edge",
  "funcion": "Avisa de los procesos automáticos de cada repo cuyas 3 últimas ejecuciones terminadas han fallado",
  "historial": [
   {
@@ -27,12 +27,17 @@
    "metrica": 0,
    "ok": false,
    "t": "2026-12-09T15:25:50Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-10T02:14:47Z"
   }
  ],
- "metrica": 0,
+ "metrica": 1,
  "metrica_que_mide": "procesos automáticos con 3 fallos seguidos",
  "nombre": "fallos_seguidos",
- "ok": false,
- "segundos": 0.3,
- "ultima": "2026-12-09T15:25:50Z"
+ "ok": true,
+ "segundos": 3.3,
+ "ultima": "2026-12-10T02:14:47Z"
 }

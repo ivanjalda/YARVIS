@@ -1,6 +1,6 @@
 {
  "cada_horas": 1,
- "detalle": "No pude leer la fecha de estado/INFORME.md en CEO-Community16; no cambio nada",
+ "detalle": "Informe del CEO actualizado hace 6.5 h (viejo)",
  "funcion": "Comprueba que el informe del CEO (estado/INFORME.md) se actualizó hace menos de 3 h; avisa si se queda viejo y si vuelve",
  "historial": [
   {
@@ -32,12 +32,17 @@
    "metrica": null,
    "ok": false,
    "t": "2026-12-09T17:34:31Z"
+  },
+  {
+   "metrica": 6.5,
+   "ok": true,
+   "t": "2026-12-10T02:14:47Z"
   }
  ],
- "metrica": null,
+ "metrica": 6.5,
  "metrica_que_mide": "horas desde la última actualización del informe del CEO",
  "nombre": "informe_ceo_fresco",
- "ok": false,
- "segundos": 0.1,
- "ultima": "2026-12-09T17:34:31Z"
+ "ok": true,
+ "segundos": 0.5,
+ "ultima": "2026-12-10T02:14:47Z"
 }

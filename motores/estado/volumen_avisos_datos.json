@@ -1,6 +1,8 @@
 {
- "activos": {},
- "ultima": "2026-12-09T15:25:57Z",
+ "activos": {
+  "avisos|mucho": "Hoy han salido 46 avisos en 24 h. Para que Telegram solo hable cuando aporta, conviene agrupar mensajes en uno solo."
+ },
+ "ultima": "2026-12-10T02:16:37Z",
  "vistos": [
   "avisos"
  ]

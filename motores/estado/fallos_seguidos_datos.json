@@ -1,6 +1,8 @@
 {
- "activos": {},
- "ultima": "2026-12-09T12:19:16Z",
+ "activos": {
+  "sports-edge|fallo:Revision diaria": "El proceso «Revision diaria» ha fallado las 3 últimas veces; conviene revisarlo."
+ },
+ "ultima": "2026-12-10T02:14:46Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",

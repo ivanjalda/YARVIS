@@ -1,0 +1,8 @@
+{
+ "activos": [
+  "respaldo|parado"
+ ],
+ "textos": {
+  "respaldo|parado": "Hace más de 4 h que ningún turno de respaldo termina bien."
+ }
+}

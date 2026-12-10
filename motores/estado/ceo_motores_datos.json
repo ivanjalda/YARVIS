@@ -1,0 +1,10 @@
+{
+ "activos": [
+  "ceo|sin_ejecutar",
+  "ceo|sin_supervision_direcciones"
+ ],
+ "textos": {
+  "ceo|sin_ejecutar": "el motor «ejecutar» no deja estado en estado/ejecutar.json.",
+  "ceo|sin_supervision_direcciones": "el motor «supervision_direcciones» no deja estado en estado/supervision_direcciones.json."
+ }
+}

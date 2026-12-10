@@ -1,6 +1,6 @@
 {
  "cada_horas": 6,
- "detalle": "7 pendientes, 1 en curso, 38 hechas",
+ "detalle": "6 pendientes, 1 en curso, 39 hechas",
  "funcion": "Cuenta pendiente, en curso y hecho de la cola y avisa de tareas en curso paradas más de 12 h",
  "historial": [
   {
@@ -47,12 +47,17 @@
    "metrica": 7,
    "ok": true,
    "t": "2026-12-09T15:25:44Z"
+  },
+  {
+   "metrica": 6,
+   "ok": true,
+   "t": "2026-12-10T02:13:46Z"
   }
  ],
- "metrica": 7,
+ "metrica": 6,
  "metrica_que_mide": "tareas pendientes en la cola",
  "nombre": "cola",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-09T15:25:44Z"
+ "ultima": "2026-12-10T02:13:46Z"
 }
