@@ -3,9 +3,10 @@ name: Motores de YARVIS (cada hora)
 on:
   schedule:
     - cron: "41 * * * *"
+    - cron: "11 * * * *"  # segundo horario: GitHub se salta muchos; los motores solo corren si les toca
   workflow_run:
     # Respaldo: el horario de GitHub se retrasa mucho en este repo; cada vez que termina el Motor, se pasa revista.
-    workflows: ["Motor"]
+    workflows: ["Motor", "Turno de respaldo (IA gratis)"]
     types: [completed]
   workflow_dispatch:
     inputs:
@@ -28,7 +29,7 @@ concurrency:
 jobs:
   motores:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 55  # con 150 motores la pasada completa tarda unos 20 min
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
