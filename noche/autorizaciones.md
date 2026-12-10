@@ -66,6 +66,7 @@ Revisada el 07/12/2026 a las 04:30.
 25. **Claves que pegas tú en GitHub** (yo te guío; nunca las escribo):
     - NichoPro: BREVO_API_KEY, BREVO_SENDER (info@nichopro.com), STRIPE_KEY (restringida, solo lectura) y TELEGRAM_OWNER_CHAT (tu número de chat).
     - Study Analytic y LinguaTurbo: GEMINI_API_KEY gratis (aistudio.google.com → Get API key).
+    - VisaGlobo: la misma GEMINI_API_KEY gratis como secreto de ivanjalda/Visados (sus motores Meridiano redactan borradores con IA gratis; hasta entonces usan plantillas propias).
     - VisaGlobo, cuando existan bot y redes: VISAGLOBO_BOT_TOKEN, OWNER_CHAT_ID, VETO_API, META_PAGE_ID, META_PAGE_TOKEN e IG_USER_ID.
 
 ## 5. Redes sociales y publicación automática
