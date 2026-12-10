@@ -551,3 +551,5 @@ Una autorización nueva:
 - 10/12 · URGENTE: el cupón de bienvenida del 10% CIRCULO10 deja con pérdidas ~228 productos de DAZMOND y ~77 de DPF (rompe el margen mínimo en casi todo el catálogo). Decidir: pausarlo o limitarlo a productos con margen suficiente (toca Stripe → permiso del dueño). DAZMOND: producto «DAZ Premium Distressed Cap» en su catálogo (mezcla de marcas) → renombrar u ocultar. Ambas tiendas: añadir política de devoluciones y validez del precio en los datos de producto para Google (hasMerchantReturnPolicy, priceValidUntil, shippingDetails en DPF).
 
 - 10/12 · DAZMOND (compra): el pago de Stripe obliga a volver a elegir la talla → crear enlaces de pago por talla o un campo de talla obligatorio en Stripe (cambio de pagos, permiso del dueño). Banner de «la entrega en Navidad ya no está garantizada»: ¿mantener, reescribir o cambiar a «regalo de Año Nuevo / Reyes»?
+
+- 10/12 · DPF: activar la medición de clics (analitica.activo=true) → desplegar el Worker de Cloudflare de analítica de DPF con el evento nuevo y poner el secreto ANALITICA_TOKEN (sesión de claves, junto a Cloudflare).
