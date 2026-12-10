@@ -563,3 +563,5 @@ Turno de las 07:15 del 10/12 (Valmont y Aurora Alma, publicados): **sin autoriza
 - 10/12 · Equity Intrinsic muestra en su portada tarjetas de «Publicidad» de Nexus Terminal y Valmont (promoción cruzada entre marcas propias). ¿Se mantienen o se quitan por la regla de aislamiento? (En SingVoz se quitó un bloque parecido.) Autoría: confirmar nombre y credenciales del autor que se mostrarán en DAZ Performance y Equity.
 
 - 10/12 · LinguaTurbo: dar de alta su podcast en Apple Podcasts, Spotify y Amazon Music (gratis; necesita las cuentas del dueño).
+
+Turno de las 14:15 del 10/12 (LinguaTurbo y Valmont, publicados): **sin autorizaciones nuevas**. LinguaTurbo: los exámenes oficiales ya salen en inglés al visitante de EE. UU. Valmont: en las páginas de temas en inglés salen primero los libros en inglés.
