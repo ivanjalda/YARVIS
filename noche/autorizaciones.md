@@ -554,3 +554,5 @@ Una autorización nueva:
 - 10/12 · DAZMOND (compra): el pago de Stripe obliga a volver a elegir la talla → crear enlaces de pago por talla o un campo de talla obligatorio en Stripe (cambio de pagos, permiso del dueño). Banner de «la entrega en Navidad ya no está garantizada»: ¿mantener, reescribir o cambiar a «regalo de Año Nuevo / Reyes»?
 
 - 10/12 · DPF: activar la medición de clics (analitica.activo=true) → desplegar el Worker de Cloudflare de analítica de DPF con el evento nuevo y poner el secreto ANALITICA_TOKEN (sesión de claves, junto a Cloudflare).
+
+Turno de las 07:15 del 10/12 (Valmont y Aurora Alma, publicados): **sin autorizaciones nuevas**. Aurora Alma: la PR #3 (punto 14, seguridad) sigue lista para fusionar sin conflictos; solo falta tu sí.
