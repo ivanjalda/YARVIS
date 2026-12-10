@@ -1,91 +1,77 @@
 {
- "actualizado": "2026-12-09T22:36:23Z",
+ "actualizado": "2026-12-10T11:22:55Z",
  "avisos": [
   {
-   "clave": "wf_cae:Aprende-Idiomas|Motores extra",
-   "desde": "2026-12-09T22:36:23Z",
+   "clave": "wf_ok:sports-edge|Revision diaria",
+   "desde": "2026-12-10T11:22:55Z",
    "motor": "salud_negocios",
    "nuevo": true,
-   "texto": "LinguaTurbo: el proceso «Motores extra» ha fallado en su última vuelta."
+   "texto": "SportEVLab: «Revision diaria» vuelve a funcionar."
   },
   {
-   "clave": "wf_cae:sports-edge|Revision diaria",
-   "desde": "2026-12-09T22:36:23Z",
-   "motor": "salud_negocios",
-   "nuevo": true,
-   "texto": "SportEVLab: el proceso «Revision diaria» ha fallado en su última vuelta."
-  },
-  {
-   "clave": "wf_ok:DAZ-Premium-Fit-Performance|DAZ Redes · Publicación diaria",
-   "desde": "2026-12-09T22:36:23Z",
-   "motor": "salud_negocios",
-   "nuevo": true,
-   "texto": "DAZ Performance: «DAZ Redes · Publicación diaria» vuelve a funcionar."
-  },
-  {
-   "clave": "wf_ok:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria",
-   "desde": "2026-12-09T22:36:23Z",
-   "motor": "salud_negocios",
-   "nuevo": true,
-   "texto": "DAZMOND: «Médico (mantenimiento cada hora) y mejora diaria» vuelve a funcionar."
-  },
-  {
-   "clave": "wf_ok:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)",
-   "desde": "2026-12-09T22:36:23Z",
-   "motor": "salud_negocios",
-   "nuevo": true,
-   "texto": "DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» vuelve a funcionar."
-  },
-  {
-   "clave": "autorizaciones_esperan:170",
-   "desde": "2026-12-09T22:36:23Z",
+   "clave": "autorizaciones_esperan:210",
+   "desde": "2026-12-10T11:22:55Z",
    "motor": "autorizaciones",
    "nuevo": true,
-   "texto": "Esperan tu sí 174 autorizaciones (la lista está en noche/autorizaciones.md)."
+   "texto": "Esperan tu sí 213 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 28 h esperando."
   },
   {
-   "clave": "respaldo_sin_revisar:5",
-   "desde": "2026-12-09T22:36:23Z",
+   "clave": "respaldo_sin_revisar:7",
+   "desde": "2026-12-10T11:22:55Z",
    "motor": "propuestas_respaldo",
    "nuevo": true,
-   "texto": "Hay 5 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 2 días."
+   "texto": "Hay 7 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 3 días."
+  },
+  {
+   "clave": "workflow_lento:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)",
+   "desde": "2026-12-10T11:22:55Z",
+   "motor": "duracion_workflows",
+   "nuevo": true,
+   "texto": "DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 19.6 min y lo normal eran 9.2 min."
+  },
+  {
+   "clave": "workflow_lento:dazpremiumfit-store|Tienda cada hora (bot, diseños, productos y pedidos)",
+   "desde": "2026-12-10T11:22:55Z",
+   "motor": "duracion_workflows",
+   "nuevo": true,
+   "texto": "DAZ Premium Fit: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 16.5 min y lo normal eran 10.2 min."
+  },
+  {
+   "clave": "pr_viejas:11",
+   "desde": "2026-12-10T11:22:55Z",
+   "motor": "pr_abiertas",
+   "nuevo": true,
+   "texto": "Hay 11 pull request(s) abiertas desde hace más de 3 días (la más antigua: DAZMOND #1, 3 días)."
+  },
+  {
+   "clave": "ruido_volumen:4",
+   "desde": "2026-12-10T11:22:55Z",
+   "motor": "telegram_ruido",
+   "nuevo": true,
+   "texto": "Se enviaron 41 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
+  },
+  {
+   "clave": "redes_no_vigente:Aurora Alma",
+   "desde": "2026-12-10T11:22:55Z",
+   "motor": "publicar_redes",
+   "nuevo": true,
+   "texto": "1 negocios no tienen la regla «auto_con_veto» en publicar_redes: Aurora Alma."
   },
   {
    "clave": "workflow_lento:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria",
    "desde": "2026-12-09T22:36:23Z",
    "motor": "duracion_workflows",
-   "nuevo": true,
-   "texto": "DAZMOND: «Médico (mantenimiento cada hora) y mejora diaria» tarda 6.8 min y lo normal eran 4.1 min."
-  },
-  {
-   "clave": "workflow_lento:dazmond-store|Publicar la web",
-   "desde": "2026-12-09T22:36:23Z",
-   "motor": "duracion_workflows",
-   "nuevo": true,
-   "texto": "DAZMOND: «Publicar la web» tarda 10.8 min y lo normal eran 2.4 min."
-  },
-  {
-   "clave": "workflow_lento:dazpremiumfit-store|Publicar en redes (Facebook, Instagram, Threads y TikTok)",
-   "desde": "2026-12-09T22:36:23Z",
-   "motor": "duracion_workflows",
-   "nuevo": true,
-   "texto": "DAZ Premium Fit: «Publicar en redes (Facebook, Instagram, Threads y TikTok)» tarda 3.3 min y lo normal eran 0.5 min."
+   "nuevo": false,
+   "texto": "DAZMOND: «Médico (mantenimiento cada hora) y mejora diaria» tarda 11.4 min y lo normal eran 4.1 min."
   },
   {
    "clave": "workflow_lento:DAZ-Premium-Fit-Performance|DAZ Guardián (revisa, repara y relanza motores cada 2 horas)",
    "desde": "2026-12-09T22:36:23Z",
    "motor": "duracion_workflows",
-   "nuevo": true,
+   "nuevo": false,
    "texto": "DAZ Performance: «DAZ Guardián (revisa, repara y relanza motores cada 2 horas)» tarda 2.9 min y lo normal eran 0.3 min."
-  },
-  {
-   "clave": "pr_viejas:8",
-   "desde": "2026-12-09T22:36:23Z",
-   "motor": "pr_abiertas",
-   "nuevo": true,
-   "texto": "Hay 8 pull request(s) abiertas desde hace más de 3 días (la más antigua: DAZMOND #1, 3 días)."
   }
  ],
  "nota": "Los avisos con nuevo=true no se han dado antes; el coordinador solo debe enviar esos. Texto en español sencillo, sin datos personales.",
- "total_activos": 16
+ "total_activos": 10
 }

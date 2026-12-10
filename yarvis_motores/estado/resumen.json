@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-09T22:36:23Z",
+ "actualizado": "2026-12-10T11:22:55Z",
  "errores_github": 31,
- "llamadas_github": 208,
+ "llamadas_github": 161,
  "motores": 20,
  "motores_lista": {
   "aprendizaje": {
@@ -10,9 +10,9 @@
    "resumen": "19 motores con memoria; primeros en prioridad: LinguaTurbo, SportEVLab, DAZMOND"
   },
   "autorizaciones": {
-   "metrica": 174,
+   "metrica": 213,
    "ok": true,
-   "resumen": "174 autorizaciones numeradas y 122 líneas «También»; 54 nuevas desde la última vuelta"
+   "resumen": "213 autorizaciones numeradas y 131 líneas «También»; 26 nuevas desde la última vuelta"
   },
   "cola": {
    "metrica": 7,
@@ -25,9 +25,9 @@
    "resumen": "0 negocios sin punto propio en la cola; más cargados: Equity Intrinsic (7), RealTribu (7), LinguaTurbo (7)"
   },
   "commits_negocio": {
-   "metrica": 1462,
+   "metrica": 1478,
    "ok": true,
-   "resumen": "1462 commits en 7 días; 0 negocios sin cambios"
+   "resumen": "1478 commits en 7 días; 0 negocios sin cambios"
   },
   "directores": {
    "metrica": 0,
@@ -37,7 +37,7 @@
   "duracion_workflows": {
    "metrica": 6,
    "ok": true,
-   "resumen": "6 procesos más lentos de lo normal de 111 medidos"
+   "resumen": "6 procesos más lentos de lo normal de 117 medidos"
   },
   "fallos_repetidos": {
    "metrica": 0,
@@ -50,14 +50,14 @@
    "resumen": "16 de 16 repos con inglés y español detectados"
   },
   "informe_yarvis": {
-   "metrica": 90,
+   "metrica": 84,
    "ok": true,
-   "resumen": "Informe escrito (90 líneas) en yarvis_motores/estado/INFORME.md"
+   "resumen": "Informe escrito (84 líneas) en yarvis_motores/estado/INFORME.md"
   },
   "issues": {
-   "metrica": 0,
+   "metrica": 1,
    "ok": true,
-   "resumen": "0 issues abiertas en 16 repos, 0 nuevas"
+   "resumen": "1 issues abiertas en 16 repos, 0 nuevas"
   },
   "kits": {
    "metrica": 0,
@@ -72,12 +72,12 @@
   "pr_abiertas": {
    "metrica": 48,
    "ok": true,
-   "resumen": "48 pull requests abiertas, 8 con más de 3 días"
+   "resumen": "48 pull requests abiertas, 11 con más de 3 días"
   },
   "propuestas_respaldo": {
-   "metrica": 5,
+   "metrica": 7,
    "ok": true,
-   "resumen": "5 propuestas pendientes de revisión de 12 guardadas"
+   "resumen": "7 propuestas pendientes de revisión de 14 guardadas"
   },
   "publicar_redes": {
    "metrica": 1,
@@ -85,26 +85,26 @@
    "resumen": "publicar_redes: auto_con_veto ×15, pedir_permiso ×1"
   },
   "registro_actividad": {
-   "metrica": 369,
+   "metrica": 398,
    "ok": true,
-   "resumen": "369 líneas en el registro (127 fechadas hoy, 104 sin fecha); media 66.2/día; 0 negocios sin mención"
+   "resumen": "398 líneas en el registro (30 fechadas hoy, 104 sin fecha); media 73.5/día; 0 negocios sin mención"
   },
   "salud_negocios": {
-   "metrica": 3,
+   "metrica": 2,
    "ok": true,
-   "resumen": "3 procesos en fallo de 154 revisados en 16 negocios"
+   "resumen": "2 procesos en fallo de 156 revisados en 16 negocios"
   },
   "secretos_faltantes": {
-   "metrica": 174,
+   "metrica": 176,
    "ok": true,
-   "resumen": "71 nombres de secretos distintos en uso; 174 usos de secretos que constan como pendientes en autorizaciones.md"
+   "resumen": "72 nombres de secretos distintos en uso; 176 usos de secretos que constan como pendientes en autorizaciones.md"
   },
   "telegram_ruido": {
-   "metrica": 0,
+   "metrica": 1,
    "ok": true,
-   "resumen": "0 avisos leídos en 153 estados; 0 repetidos 3+ veces; 16 envíos en 24 h"
+   "resumen": "0 avisos leídos en 219 estados; 0 repetidos 3+ veces; 41 envíos en 24 h"
   }
  },
  "ok": 20,
- "segundos": 15.8
+ "segundos": 25.1
 }

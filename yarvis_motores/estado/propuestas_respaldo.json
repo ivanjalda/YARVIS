@@ -1,39 +1,42 @@
 {
- "actualizado": "2026-12-09T22:36:19Z",
+ "actualizado": "2026-12-10T11:22:50Z",
  "avisos": [
   [
-   "respaldo_sin_revisar:5",
-   "Hay 5 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 2 días."
+   "respaldo_sin_revisar:7",
+   "Hay 7 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 3 días."
   ]
  ],
  "datos": {
   "archivos_por_dia": {
    "2026-12-07": 4,
    "2026-12-08": 2,
-   "2026-12-09": 6
+   "2026-12-09": 6,
+   "2026-12-10": 2
   },
-  "mas_antigua_horas": 70.6,
+  "mas_antigua_horas": 83.4,
   "pendientes": [
    "noche/propuestas/2026-12-07/0515-lotopulse-revision.md",
    "noche/propuestas/2026-12-09/0306-sportevlab-revision.md",
    "noche/propuestas/2026-12-09/0852-study-analytic-publicaciones.md",
    "noche/propuestas/2026-12-09/1628-visaglobo-publicaciones.md",
-   "noche/propuestas/2026-12-09/1701-lotopulse-revision.md"
+   "noche/propuestas/2026-12-09/1701-lotopulse-revision.md",
+   "noche/propuestas/2026-12-09/1846-lotopulse-publicaciones.md",
+   "noche/propuestas/2026-12-09/1847-lotopulse-publicaciones.md"
   ],
   "por_negocio": {
-   "LotoPulse": 2,
+   "LotoPulse": 4,
    "SportEVLab": 1,
    "Study Analytic": 1,
    "VisaGlobo": 1
   }
  },
  "funcion": "Cuenta las propuestas que dejaron las IA de respaldo y siguen sin revisar por Claude, con su antigüedad",
- "metrica": 5,
+ "metrica": 7,
  "ms": 0,
  "nombre": "propuestas_respaldo",
  "numero": 7,
  "ok": true,
- "resumen": "5 propuestas pendientes de revisión de 12 guardadas",
+ "resumen": "7 propuestas pendientes de revisión de 14 guardadas",
  "riesgo": {
   "LotoPulse": 1,
   "SportEVLab": 1,

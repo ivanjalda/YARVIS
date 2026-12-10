@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T22:36:19Z",
+ "actualizado": "2026-12-10T11:22:50Z",
  "avisos": [],
  "datos": {
   "por_negocio": {
@@ -433,7 +433,7 @@
  },
  "funcion": "Reparte los puntos de la cola entre los 16 negocios (directos y generales) y marca los negocios sin atención",
  "metrica": 0,
- "ms": 5,
+ "ms": 7,
  "nombre": "cola_por_negocio",
  "numero": 5,
  "ok": true,

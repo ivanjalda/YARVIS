@@ -1,21 +1,9 @@
 {
- "actualizado": "2026-12-09T22:36:20Z",
+ "actualizado": "2026-12-10T11:22:51Z",
  "avisos": [
   [
-   "redes_cambia:Nexus Terminal:auto_con_veto",
-   "Nexus Terminal: la regla de publicar en redes pasó de «pedir_permiso» a «auto_con_veto»."
-  ],
-  [
-   "redes_cambia:Equity Intrinsic:auto_con_veto",
-   "Equity Intrinsic: la regla de publicar en redes pasó de «pedir_permiso» a «auto_con_veto»."
-  ],
-  [
-   "redes_cambia:RealTribu:auto_con_veto",
-   "RealTribu: la regla de publicar en redes pasó de «pedir_permiso» a «auto_con_veto»."
-  ],
-  [
-   "redes_cambia:SportEVLab:auto_con_veto",
-   "SportEVLab: la regla de publicar en redes pasó de «pedir_permiso» a «auto_con_veto»."
+   "redes_no_vigente:Aurora Alma",
+   "1 negocios no tienen la regla «auto_con_veto» en publicar_redes: Aurora Alma."
   ]
  ],
  "datos": {
