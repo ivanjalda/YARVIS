@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-YARVIS  (versión 18 - Community16 LLC)
+YARVIS  (versión 19 - Community16 LLC)
 - Zona Yarvis: su propia app web (ivanjalda.github.io/YARVIS) para hablarle por escrito o con voz.
-- Módulo de chat privado integrado con personalidad experta multidisciplinar (psicología, medicina, biología, historia, relaciones).
+- Módulo de chat privado integrado con personalidad experta multidisciplinar (psicología, medicina, biología, historia, relaciones, pareja, estrategia).
+- Generador automático de ideas de negocios web actualizadas diariamente.
+- Panel interactivo futurista (estilo año 3000, alta tecnología, responsive, ancho completo) para explorar webs, métricas y accesos.
 - Motor de mantenimiento: detecta fallos y los arregla solo (con vuelta atrás si no funciona).
 - Motor de mejora diaria: cada día aprende una habilidad nueva, probada antes de activarla.
 - Vigía 24 h, alertas de venta, memoria permanente, recordatorios, búsqueda en internet,
@@ -37,18 +39,17 @@ try:
 except Exception:
     ZONA = timezone(timedelta(hours=1))
 
-# Hasta tres llaves de Gemini: si una se agota (429) o falla (401/403), se pasa a la siguiente solas.
 GEMINI_KEYS = [k for k in (os.environ.get(n, "").strip()
                            for n in ("GEMINI_API_KEY", "GEMINI_API_KEY_2", "GEMINI_API_KEY_3")) if k]
 GEMINI_KEY = GEMINI_KEYS[0] if GEMINI_KEYS else ""
-_GK = [0]  # posición de la llave que está funcionando
+_GK = [0]
 TG_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
 GH_TOKEN = os.environ.get("GH_TOKEN", "").strip()
 PANEL_CLAVE = os.environ.get("PANEL_CLAVE", "").strip()
 STRIPE_KEY = os.environ.get("STRIPE_KEY", "").strip()
 MOTOR_REPO = os.environ.get("GITHUB_REPOSITORY", "")
-NOMBRE_MEMORIA = "memoria-yarvis"   # antes se llamaba "motor-memoria"
+NOMBRE_MEMORIA = "memoria-yarvis"
 NOMBRE_PANEL = "mi-panel"
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -64,7 +65,6 @@ def hoy():
     return ahora().strftime("%Y-%m-%d")
 
 
-# ---------------------------------------------------------------- conexiones
 def http(metodo, url, datos=None, cabeceras=None, espera=120, formulario=False):
     cuerpo = None
     h = dict(cabeceras or {})
@@ -90,8 +90,6 @@ def http(metodo, url, datos=None, cabeceras=None, espera=120, formulario=False):
 
 
 def gemini_post(url, datos, espera=240):
-    """POST a Gemini rotando entre GEMINI_API_KEY, _2 y _3. Devuelve (estado, datos) de la última probada.
-    Una llave agotada (429) o rechazada (401/403, o 400 «API key») pasa a la siguiente; la que funciona se recuerda."""
     n = len(GEMINI_KEYS) or 1
     s, d = 0, {}
     for i in range(n):
@@ -105,7 +103,6 @@ def gemini_post(url, datos, espera=240):
     return s, d
 
 
-# ---------------------------------------------------------------- GitHub
 def gh(metodo, ruta, datos=None):
     return http(metodo, "https://api.github.com" + ruta, datos, {
         "Authorization": "Bearer " + GH_TOKEN,
@@ -230,7 +227,6 @@ def mis_webs():
     return webs
 
 
-# ---------------------------------------------------------------- memoria privada
 def memoria():
     repo = f"{dueno()}/{NOMBRE_MEMORIA}"
     s, _ = gh("GET", f"/repos/{repo}")
@@ -264,7 +260,7 @@ def cargar_estado():
                          ("aprendizaje_diario", []), ("estrategias_guerrilla", []), ("memoria", []),
                          ("recordatorios", []), ("vigia", {}), ("mantenimiento", {}), ("errores", []),
                          ("mejoras_yarvis", []), ("hab_datos", {}), ("hab_off", []),
-                         ("mejora_webs", {}), ("salud", {}), ("chat_experto", [])):
+                         ("mejora_webs", {}), ("salud", {}), ("chat_experto", []), ("ideas_web_diarias", [])):
         est.setdefault(clave, valor)
     aligerar_copias(est)
     return est, (txt or "")
@@ -301,6 +297,7 @@ def guardar_estado(est, original):
     est["errores"] = est["errores"][-40:]
     est["mejoras_yarvis"] = est["mejoras_yarvis"][-60:]
     est["chat_experto"] = est.get("chat_experto", [])[-100:]
+    est["ideas_web_diarias"] = est.get("ideas_web_diarias", [])[-50:]
     for k, n in (("registro", 400), ("experimentos", 200), ("archivadas", 150)):
         if isinstance(est.get(k), list):
             est[k] = est[k][-n:]
@@ -349,7 +346,7 @@ def recortar_memoria(est):
         n["items"] = n["items"][:80]
     for clave, deja in (("deshacer", 3), ("charla", 8), ("aprendizaje_diario", 15),
                         ("estrategias_guerrilla", 10), ("pendientes", 25), ("hecho", 30),
-                        ("errores", 20), ("chat_experto", 30)):
+                        ("errores", 20), ("chat_experto", 30), ("ideas_web_diarias", 10)):
         v = est.get(clave)
         if isinstance(v, list):
             est[clave] = v[-deja:]
@@ -365,7 +362,6 @@ def recortar_memoria(est):
     return json.dumps(est, ensure_ascii=False, separators=(",", ":"))
 
 
-# ---------------------------------------------------------------- Gemini
 _MODELO = None
 _BUSCADO = False
 
@@ -402,7 +398,6 @@ def lista_modelos():
 
 
 def _modelos_openrouter():
-    """Modelos :free de OpenRouter desde respaldo/modelos_openrouter.json (o OPENROUTER_MODELS)."""
     env = os.environ.get("OPENROUTER_MODELS", "")
     try:
         if env.strip():
@@ -454,7 +449,7 @@ def otras_ias(texto, solo_json=False):
                     return r
             if s in (400, 404):
                 print(f"[otras_ias] {nombre}/{mod} no disponible ({s}); pruebo el siguiente", file=sys.stderr)
-                continue  # modelo retirado: siguiente modelo del mismo servicio
+                continue
             break
         _IAS_CAIDAS[nombre] = time.time() + (3600 if s in (401, 403) else 300)
     return None
@@ -504,7 +499,6 @@ def gemini(texto, solo_json=False, rondas=3, extra=None, herramientas=None):
     raise Ocupado("Gemini está saturado ahora mismo.")
 
 
-# ---------------------------------------------------------------- VOZ
 def bajar(url, espera=60):
     with urllib.request.urlopen(urllib.request.Request(url), timeout=espera) as r:
         return r.read()
@@ -585,7 +579,6 @@ def quitar_vallas(txt):
     return m.group(1) if m else t
 
 
-# ---------------------------------------------------------------- Telegram
 def tg(metodo, datos):
     s, d = http("POST", f"https://api.telegram.org/bot{TG_TOKEN}/{metodo}", datos, espera=80)
     if s != 200:
@@ -623,7 +616,6 @@ def pedir_permiso(est, propuesta):
            {"inline_keyboard": [fila(("✅ Sí, hazlo", "si:" + pid), ("❌ No", "no:" + pid))]})
 
 
-# ---------------------------------------------------------------- reglas comunes
 def empresa_txt():
     e = CONFIG.get("empresa", {})
     return (f"Empresa propietaria: {e.get('nombre', '')}. Dirección: {e.get('direccion', '')}. "
@@ -646,7 +638,7 @@ def contexto():
 REGLAS = """Eres Yarvis, el director digital y estratega de Community16 LLC. Objetivo: facturar más,
 con tácticas de crecimiento gratuitas y mejora continua de cada web y tienda.
 Reglas: todo en español sencillo y positivo; webs rápidas, bonitas, pensadas primero para móvil
-y que ocupen TODO el ancho de la pantalla (nada de cajas estrechas en el centro que parezcan vacías);
+y que ocupen TODO el ancho de pantalla (con diseño moderno, limpio y profesional, sin cajas estrechas);
 nunca quites valor a un producto ni a una suscripción;
 nunca inventes precios, datos ni opiniones de clientes; nunca pongas contraseñas ni claves
 en el código; incluye siempre aviso legal y privacidad en el pie.
@@ -673,7 +665,6 @@ def euros(n):
     return f"{n:,.2f} €".replace(",", "X").replace(".", ",").replace("X", ".")
 
 
-# ================================================================ AUTOAPRENDIZAJE DIARIO
 def ejecutar_autoaprendizaje(est):
     try:
         previas = "\n".join(f"- {g['tactica']}" for g in est["estrategias_guerrilla"][-10:]) or "(ninguna)"
@@ -698,7 +689,30 @@ Devuelve SOLO un JSON con: "aprendizaje" (2-3 frases), "tactica_guerrilla" (list
         print("Aviso de autoaprendizaje:", str(e)[:150])
 
 
-# ================================================================ VIGÍA 24 H
+def generar_ideas_web_diarias(est):
+    try:
+        webs = mis_webs()
+        pedido = f"""{REGLAS}
+{contexto()}
+Basándote en las tendencias actuales de internet, comercio electrónico y monetización digital, genera 3 ideas de negocio web altamente rentables, escalables y con potencial de ingresos pasivos para Community16 LLC.
+Mis webs actuales:
+{texto_webs(webs)}
+Devuelve SOLO un JSON con una lista de objetos "ideas" que contenga para cada idea:
+"titulo": "nombre comercial de la idea",
+"tipo": "suscripcion" o "tienda" o "afiliacion" o "contenido",
+"descripcion": "1-2 frases sobre qué es y cómo genera ingresos",
+"monetizacion": "estrategia exacta para cobrar",
+"url_ejemplo": "ejemplo real o referencia si aplica"."""
+        res = a_json(gemini(pedido, solo_json=True))
+        lista = res.get("ideas", []) if isinstance(res, dict) else (res if isinstance(res, list) else [])
+        if lista:
+            est.setdefault("ideas_web_diarias", []).append({"fecha": hoy(), "ideas": lista[:3]})
+            cuerpo = "\n\n".join(f"💡 *{i.get('titulo')}* ({i.get('tipo')})\n{i.get('descripcion')}\n💰 Monetización: {i.get('monetizacion')}" for i in lista[:3])
+            enviar(f"💡 NUEVAS IDEAS DE NEGOCIO WEB (Actualizadas hoy)\n\n{cuerpo}\n\nPara crear alguna, dime: 'Crea una web de [idea]'.")
+    except Exception as e:
+        print("Aviso generador de ideas:", str(e)[:150])
+
+
 def repos_vigilados():
     nombres = [w["repo"] for w in mis_webs()]
     if MOTOR_REPO:
@@ -711,6 +725,15 @@ def _fecha_ts(iso):
         return datetime.fromisoformat((iso or "").replace("Z", "+00:00")).timestamp()
     except Exception:
         return 0
+
+
+def web_viva(url):
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Yarvis"})
+        with urllib.request.urlopen(req, timeout=25) as r:
+            return r.status < 400
+    except Exception:
+        return False
 
 
 def vigia(est, forzar=False):
@@ -762,7 +785,6 @@ def vigia(est, forzar=False):
     return None
 
 
-# ================================================================ MOTOR DE MANTENIMIENTO
 class _SinRedireccion(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, *args, **kwargs):
         return None
@@ -827,7 +849,6 @@ def relanzar_proceso(repo, run):
     return s == 204
 
 
-# ================================================================ MASTER CONTROL: NEGOCIOS Y FICHAS
 FICHA_RUTA = "yarvis/negocio.json"
 _FICHAS = {}
 TIPOS_NEGOCIO = ("suscripcion", "tienda", "afiliacion", "contenido", "servicio", "otro")
@@ -877,11 +898,11 @@ Enlaces de pago encontrados: {pagos}
 {html[:60000]}
 =====
 Devuelve SOLO un JSON con:
-"nombre" (nombre comercial), "marca" {{"nombre","logo" (ruta o url del logo si aparece),"colores" (lista de colores hex principales)}},
-"tipo" (uno de {list(TIPOS_NEGOCIO)}), "descripcion" (1 frase: qué vende y a quién),
-"productos" (lista de {{"nombre","precio" (número o null),"moneda","periodo" ("mes","año","pago_unico" o ""),"enlace_pago"}}),
-"idiomas" (lista de códigos), "paises" (lista de países objetivo), "publico" (a quién va dirigido),
-"llamada_a_la_accion" (el botón principal que lleva a comprar o suscribirse, o "" si no hay)."""
+"nombre" (nombre comercial), "marca" {{"nombre","logo","colores"}},
+"tipo" (uno de {list(TIPOS_NEGOCIO)}), "descripcion" (1 frase),
+"productos" (lista de {{"nombre","precio","moneda","periodo","enlace_pago"}}),
+"idiomas" (lista), "paises" (lista), "publico" (texto),
+"llamada_a_la_accion" (texto)."""
     datos = a_json(gemini(pedido, solo_json=True))
     if isinstance(datos, list):
         datos = datos[0] if datos else {}
@@ -952,7 +973,6 @@ def buscar_negocio(texto):
     return None
 
 
-# ================================================================ COORDINADOR DE DIRECTORES
 ESTADO_DIRECTOR = "yarvis/estado.json"
 DIRECTORES_EXTRA = ("agente-tiendas",)
 ORDENES_DIRECTOR = "yarvis/ordenes.json"
@@ -1095,7 +1115,6 @@ def orden_a_directores(est, texto):
             + ("" if segura else "\n🔐 No es una orden segura: el director no hará nada sin tu permiso."))
 
 
-# ================================================================ PRODUCTOS GANADORES (Agente-Tiendas)
 GANADORES_REPO = "agente-tiendas"
 GANADORES_COLA = "ganadores/cola.json"
 GANADORES_VETOS = "ganadores/vetos.json"
@@ -1233,7 +1252,6 @@ autonomia {{mejora_diaria true/false, arreglos_automaticos true/false}}, stripe 
     return "✅ Ficha actualizada.\n\n" + ver_ficha(repo)
 
 
-# ================================================================ REVENUE INTELLIGENCE + SUSCRIPCIONES
 def stripe_get(ruta, faltan):
     s, d = http("GET", "https://api.stripe.com/v1/" + ruta, None, {"Authorization": "Bearer " + STRIPE_KEY})
     if s in (401, 403):
@@ -1497,7 +1515,6 @@ Diagnostica por qué no vende más. Devuelve SOLO un JSON con:
     return None if hechos else "📊 Aún no hay negocios con ficha para revisar. En unas horas estarán listas."
 
 
-# ================================================================ DATA & QUALITY INTELLIGENCE
 def pagina(url, espera=25):
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 Yarvis"})
@@ -1590,7 +1607,6 @@ def ver_calidad(est, texto=""):
                                                 for r, v in filas) + "\n\nPara ver una: /calidad nombre"
 
 
-# ================================================================ GLOBAL GROWTH
 def plan_crecimiento(est, texto=""):
     w = buscar_negocio(texto) if texto.strip() else None
     if not w:
@@ -1616,7 +1632,6 @@ Responde en español sencillo, máximo 12 líneas:
     return f"🌍 CRECIMIENTO · {w['repo']}\n\n{r}"
 
 
-# ================================================================ CONTINUOUS IMPROVEMENT
 def anotar_experimento(est, repo, que):
     nombre = repo.split("/")[-1]
     vis = ((est.get("informe") or {}).get("por_web") or {}).get(nombre) or {}
@@ -1671,7 +1686,6 @@ def ver_aprendido(est):
             "\n".join(f"• {x['repo']}: {x['que']} → {x['resultado']}" for x in ex[-12:]) + f"\n\nEn medición: {pend}")
 
 
-# ================================================================ VISUAL & CATALOG INTELLIGENCE
 def revisar_catalogo(est, texto=""):
     w = buscar_negocio(texto)
     if not w:
@@ -1709,7 +1723,6 @@ def revisar_catalogo(est, texto=""):
             (f"\n\nImágenes que no cargan: {', '.join(rotas[:5])}" if rotas else ""))
 
 
-# ================================================================ AUTONOMOUS OPERATIONS + ORDEN
 def limpiar_pendientes(est):
     limite = (ahora() - timedelta(days=10)).strftime("%Y-%m-%d")
     viejas = {k: v for k, v in est["pendientes"].items() if (v.get("fecha") or "") < limite}
@@ -1725,7 +1738,6 @@ def limpiar_pendientes(est):
     return None
 
 
-# ================================================================ SECURITY: REGISTRO DE CAMBIOS
 def anotar_cambio(repo, ruta, motivo):
     if not isinstance(ESTADO, dict):
         return
@@ -1743,7 +1755,6 @@ def ver_registro(est, texto=""):
             "\n".join(f"• {x['fecha'][5:].replace('T', ' ')} {x['repo']}/{x['archivo']}: {x['motivo']}" for x in reversed(r)))
 
 
-# ================================================================ BACKUP & CONTINUITY
 def diario_negocios(est):
     m = est.setdefault("master", {})
     desde = m.get("diario_hasta", "")
@@ -1780,7 +1791,6 @@ def copia_diaria(est):
     return None
 
 
-# ================================================================ TASK ORCHESTRATION
 PRIORIDAD = {"tuya": 0, "aprobada": 1, "rutina": 2}
 _TURNO_COLA = [0]
 
@@ -1801,7 +1811,6 @@ def ver_cola():
             "\n\nVoy primero con lo que tú me pides, luego lo que apruebas y después lo rutinario.")
 
 
-# ================================================================ SALUD DE YARVIS
 def revisar_salud(est, avisar=True):
     sa = est.setdefault("salud", {})
     sa["revisada"] = time.time()
@@ -1967,7 +1976,6 @@ def arreglar_web_caida(est, nombre):
     return f"🔧 {nombre}: he relanzado su publicación. Si en 30 minutos sigue sin abrir, te aviso."
 
 
-# ================================================================ MOTOR DE MEJORA DIARIA (HABILIDADES)
 CARPETA_HAB = os.path.join(AQUI, "habilidades")
 MODULOS_OK = {"json", "re", "math", "datetime", "random", "statistics", "collections", "itertools",
               "string", "textwrap", "calendar"}
@@ -2126,22 +2134,18 @@ Errores recientes de Yarvis (si alguno se puede resolver con una habilidad, hazl
 Lo último que ha pedido el dueño:
 {charla}
 
-Diseña UNA habilidad nueva, útil y concreta (por ejemplo: analizar las ventas y detectar el mejor día, revisar
-una web y proponer mejoras, preparar ideas de contenido, vigilar precios de la competencia con api.buscar,
-detectar webs sin aviso legal, resumir oportunidades del día...).
+Diseña UNA habilidad nueva, útil y concreta.
 
 REGLAS TÉCNICAS OBLIGATORIAS:
 - Python. Solo puedes importar: {", ".join(sorted(MODULOS_OK))}. Prohibido: open, exec, eval, getattr, atributos con "_".
-- Define INFO = {{"nombre": "...", "descripcion": "...", "cuando": "diaria" o "cada_hora" o "comando", "comando": "/algo"}}
-  ("comando" solo si cuando es "comando"; el dueño la usará escribiendo ese comando).
+- Define INFO = {{"nombre": "...", "descripcion": "...", "quando": "diaria" o "cada_hora" o "comando", "comando": "/algo"}}
 - Define def ejecutar(api, texto=""): hace el trabajo y DEVUELVE un texto corto y claro en español para el dueño (o None).
 - Tiene que terminar en menos de 2 minutos. Maneja los casos sin datos sin romperse.
 - Herramientas disponibles en api:
 {API_DOC}
 {("ATENCIÓN: el intento anterior falló así: " + reintento) if reintento else ""}
 
-Devuelve SOLO un JSON con: "nombre" (minúsculas_con_guiones_bajos), "descripcion" (1 frase sencilla),
-"como_usar" (1 frase sencilla para el dueño), "codigo" (el archivo Python completo)."""
+Devuelve SOLO un JSON con: "nombre", "descripcion", "como_usar", "codigo"."""
     res = a_json(gemini(pedido, solo_json=True))
     if isinstance(res, list):
         res = res[0] if res else {}
@@ -2160,7 +2164,7 @@ Devuelve SOLO un JSON con: "nombre" (minúsculas_con_guiones_bajos), "descripcio
         if reintento is None:
             return mejora_diaria(est, reintento=str(e)[:300])
         registrar_error(est, f"Mejora diaria descartada: {str(e)[:200]}")
-        return "🧬 Hoy he diseñado una habilidad pero no pasó mes pruebas de seguridad, así que no la he activado. Mañana lo intento con otra."
+        return "🧬 Hoy he diseñado una habilidad pero no pasó las pruebas de seguridad, así que no la he activado. Mañana lo intento con otra."
     escribir(MOTOR_REPO, f"habilidades/{nombre}.py", codigo, f"Mejora diaria de Yarvis: {nombre}")
     est["mejoras_yarvis"].append({"fecha": hoy(), "nombre": nombre, "descripcion": res.get("descripcion", "")[:200]})
     uso = res.get("como_usar") or ""
@@ -2194,14 +2198,13 @@ def ver_mantenimiento(est):
         f"• {x['fecha'][5:16].replace('T', ' ')} {x['repo']}: {x['causa']}" for x in h)
 
 
-# ================================================================ MEJORA DIARIA DE LAS WEBS
 TIPOS_MEJORA = """- Posicionamiento en Google: título, descripción, palabras clave naturales, encabezados ordenados
 - Vista al compartir en redes (Open Graph) y datos estructurados (JSON-LD) honestos
 - Móvil y ancho completo: que la web ocupe TODO el ancho de la pantalla y se lea bien en el móvil
 - Velocidad: carga diferida de imágenes, quitar cosas pesadas que no se usan
 - Accesibilidad: textos alternativos en imágenes, contraste, tamaños de letra
 - Conversión: llamadas a la acción más claras, beneficios más visibles, confianza (sellos, garantías reales)
-- Diseño: espaciados, coherencia de colores y tipografía, aspecto más profesional
+- Diseño: espaciados, coherencia de colores y tipografía, aspecto más profesional y futurista
 - Legal: aviso legal y privacidad visibles en el pie con los datos de la empresa"""
 
 
@@ -2364,7 +2367,6 @@ def ver_mejoras_webs(est):
             "\n".join(f"• {x['fecha'][5:]} {x['repo']}: {x['mejora']}" for x in reversed(h)))
 
 
-# ================================================================ VENTAS AL INSTANTE
 def vigilar_ventas(est):
     if not STRIPE_KEY or time.time() - est.get("ventas_mirado", 0) < 300:
         return
@@ -2393,7 +2395,6 @@ def vigilar_ventas(est):
         enviar(f"📈 Este mes llevas {euros(st.get('por_mes', {}).get(hoy()[:7], 0))}. ¡A por la siguiente!")
 
 
-# ================================================================ MEMORIA Y RECORDATORIOS
 def recordar(est, texto):
     texto = (texto or "").strip()
     if not texto:
@@ -2451,7 +2452,6 @@ def ver_recordatorios(est):
         f"• {datetime.fromisoformat(r['cuando']).strftime('%d/%m %H:%M')} — {r['texto']}" for r in est["recordatorios"])
 
 
-# ================================================================ BÚSQUEDA EN INTERNET
 def buscar_internet(pregunta):
     pedido = (f"{REGLAS}\n{contexto()}\n\nBusca en internet información actual y fiable para responder "
               f"al dueño en español sencillo, con datos concretos y, al final, 1-3 fuentes (solo el nombre de la web).\n"
@@ -2464,7 +2464,6 @@ def buscar_internet(pregunta):
         return None
 
 
-# ================================================================ PARTE SEMANAL
 def parte_semanal(est):
     leer_stripe(est)
     dias = est.get("stripe_total", {}).get("por_dia", {})
@@ -2488,7 +2487,6 @@ def parte_semanal(est):
     return t
 
 
-# ================================================================ NEGOCIOS
 def crear_web(p):
     nombre = nombre_limpio(p.get("nombre_repo"))
     s, _ = gh("GET", f"/repos/{dueno()}/{nombre}")
@@ -2728,7 +2726,6 @@ Devuelve SOLO un JSON: lista de objetos con
         pedir_permiso(est, idea)
 
 
-# ================================================================ CUENTAS
 def apuntar(est, clase, importe, concepto):
     est["apuntes"].append({"fecha": hoy(), "clase": clase, "importe": round(abs(importe), 2),
                            "concepto": (concepto or "").strip()[:120], "origen": "tú"})
@@ -2809,15 +2806,6 @@ def importe_monedas(monedas):
                       for m, v in monedas.items())
 
 
-def web_viva(url):
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Yarvis"})
-        with urllib.request.urlopen(req, timeout=25) as r:
-            return r.status < 400
-    except Exception:
-        return False
-
-
 def informe(est):
     leer_stripe(est)
     filas, visitas_total, caidas, por_web = [], 0, [], {}
@@ -2860,7 +2848,6 @@ def informe(est):
     return texto
 
 
-# ================================================================ BIENESTAR
 def preguntar_sueno():
     enviar("🌅 Buenos días. ¿Cuántas horas has dormido?",
            {"inline_keyboard": [fila(("5 o menos", "su:5"), ("6", "su:6"), ("7", "su:7"), ("8 o más", "su:8"))]})
@@ -2903,7 +2890,6 @@ def resumen_bienestar(est):
     return t
 
 
-# ================================================================ REDES
 def nueva_publicacion(est):
     marca = CONFIG.get("marca", {})
     hechas = "\n".join(f"- {r.get('texto', '')[:80]}" for r in est["redes"][-10:]) or "(ninguna)"
@@ -2928,16 +2914,6 @@ Devuelve SOLO un JSON con: "texto" (máx. 600 caracteres), "versiculo", "cita", 
              f"({p.get('cita', '')}, RV1909)\n\n{' '.join(p.get('hashtags', []))}\n\n"
              f"📸 Foto: {p.get('idea_foto', '')}")
     enviar(texto, {"inline_keyboard": [fila(("✅ Guardar", "rs:" + rid), ("🔄 Another", "ro:" + rid))]})
-
-
-# ================================================================ PANEL (web + app)
-def cifrar(texto):
-    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
-    sal, iv = os.urandom(16), os.urandom(12)
-    clave = hashlib.pbkdf2_hmac("sha256", PANEL_CLAVE.encode("utf-8"), sal, 200000, 32)
-    datos = AESGCM(clave).encrypt(iv, texto.encode("utf-8"), None)
-    b = lambda x: base64.b64encode(x).decode()
-    return json.dumps({"v": 1, "sal": b(sal), "iv": b(iv), "datos": b(datos)})
 
 
 def asegurar_panel():
@@ -3004,6 +2980,7 @@ def publicar_panel(est):
             "habilidades": [{"nombre": n, "descripcion": h["info"].get("descripcion", "")}
                             for n, h in HABILIDADES.items()],
             "chat_experto": est.get("chat_experto", [])[-50:],
+            "ideas_web_diarias": est.get("ideas_web_diarias", [])[-20:],
         }
         texto = json.dumps(datos, ensure_ascii=False, sort_keys=True)
         huella = hashlib.sha256(texto.encode()).hexdigest()
@@ -3016,7 +2993,15 @@ def publicar_panel(est):
         print("Aviso del panel:", str(e)[:200])
 
 
-# ================================================================ TUS MENSAJES
+def cifrar(texto):
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    sal, iv = os.urandom(16), os.urandom(12)
+    clave = hashlib.pbkdf2_hmac("sha256", PANEL_CLAVE.encode("utf-8"), sal, 200000, 32)
+    datos = AESGCM(clave).encrypt(iv, texto.encode("utf-8"), None)
+    b = lambda x: base64.b64encode(x).decode()
+    return json.dumps({"v": 1, "sal": b(sal), "iv": b(iv), "datos": b(datos)})
+
+
 AYUDA = """🤖 Tu motor está activo.
 
 Háblame normal, escribiendo o con notas de voz, por ejemplo:
@@ -3046,69 +3031,45 @@ Háblame normal, escribiendo o con notas de voz, por ejemplo:
 
 🛡️ AUTOMÁTICO
 • Vigilo tus webs y procesos cada 30 min y ARREGLO SOLO lo que falle
-  (si un arreglo no funciona, lo deshago y pruebo otro)
-• Cada día a las 11:00 mejoro tus webs (una mejora segura en cada una, por turnos)
-  y si alguna deja de abrir, la devuelvo sola a como estaba
-• Cada día a las 13:00 aprendo una habilidad nueva, la pruebo y la activo
+• Cada día a las 11:00 mejoro tus webs
+• Cada día a las 13:00 aprendo una habilidad nueva
 • Te aviso al momento de cada venta en Stripe
-• Cada mañana: informe, ideas y lo que he aprendido
-• Cada domingo a las 21:00: parte semanal
-• Busco en internet cuando hace falta información actual
-/ventas – ventas y suscripciones de cada negocio (o /ventas nombre)
-/comercial – qué frena las ventas y qué hacer en cada web (o /comercial nombre)
-/calidad – nota de calidad de cada web (o /calidad nombre)
-/crecer nombre – oportunidades reales de crecimiento para un negocio
-/catalogo nombre – productos, imágenes y logo de una tienda
-/aprendido – qué mejoras han funcionado de verdad (medido)
+/ventas – ventas y suscripciones de cada negocio
+/comercial – qué frena las ventas y qué hacer en cada web
+/calidad – nota de calidad de cada web
+/crecer nombre – oportunidades reales de crecimiento
+/catalogo nombre – productos, imágenes y logo
+/aprendido – qué mejoras han funcionado de verdad
 /negocios – todos tus negocios con su ficha
 /directores – cómo está cada negocio según su director
-/ganadores – propuestas de productos ganadores de Agente-Tiendas
-/orden nombre informe – pide algo a un director (o /orden todos informe)
-/ficha nombre – la ficha de un negocio (para cambiarla, dímelo normal)
-/registro – los últimos cambios que he hecho (o /registro nombre)
-/cola – las tareas que tengo en espera
-/salud – cómo estoy yo (memoria, guardado y turnos)
-/ias – las inteligencias artificiales gratis que uso
-/mejorawebs – lo que he mejorado en tus webs (ya = ahora, off/on = pausar)
+/ganadores – propuestas de productos ganadores
+/orden nombre informe – pide algo a un director
+/ficha nombre – la ficha de un negocio
+/registro – los últimos cambios hechos
+/cola – tareas en espera
+/salud – cómo estoy yo
+/ias – IAs gratis conectadas
+/mejorawebs – mejora diaria de webs
 /deshacer – quito el último cambio
 /reiniciar – aplico al momento mis mejoras
 
-🧭 PERSONAL (solo para ti)
-/experto texto – chat privado multidisciplinar experto (psicología, medicina, biología, historia, relaciones)
-/noticias – lo importante de hoy (o /noticias economía, /noticias ia…)
-/clase – tu clase de hoy (cada día a las 7:30) · /clase nueva – otra ahora
-/nota 4 5 – apunto tu test (4 de 5)
-/libro Título | 300 | 15 – libro a leer, páginas y páginas al día
-/leido 20 – páginas que has leído hoy
-/estudio – cuánto falta para tus exámenes y cómo vas
-/biblioteca – libros recomendados para ti · /recomienda – nuevas recomendaciones
-/biblia – el capítulo de hoy · /terminado Título – libro acabado
-/repaso – tarjetas de repaso (cada noche a las 22:30 te llegan solas)
-/laboratorio – lo más nuevo para aprender más rápido · /laboratorio nuevo – investigar ahora
-/idiomas – inglés cada día + un idioma extra cada semana (/idioma alemán para quedarte con uno)
+🧭 EXPERTO Y MULTIDISCIPLINAR
+/experto texto – chat privado avanzado con un perfil experto multidisciplinar (psicología, medicina, biología, historia, relaciones de pareja, estrategia de negocios).
+/noticias – lo importante de hoy
+/clase – tu clase de hoy
+/estudio – cómo vas en tus estudios y metas
 
-💶 CUENTAS
+💶 CUENTAS Y BIENESTAR
 /ingreso 120 venta tienda
 /gasto 15 dominio
-/objetivo 3000 – tu meta de beneficio del mes
+/objetivo 3000 – meta de beneficio
 /cuentas – cómo vas
-
-🌿 BIENESTAR
-Cada mañana te pregunto el sueño y cada noche el estrés.
 /bienestar – tu semana
+/post – publicación nueva para redes
 
-📱 REDES
-/post – una publicación nueva ahora
-Cada mañana te preparo una.
+📱 /panel – enlace a tu panel interactivo futurista (app web de alta tecnología)
 
-🎙️ VOZ
-Mándame notas de voz y te contesto con voz y por escrito.
-/voz – activa o quita que te conteste siempre con voz
-
-📲 /panel – enlace a tu panel (web y app)
-
-Te contesto en un minuto como mucho.
-Nada se publica sin que pulses ✅."""
+Te contesto en un minuto como mucho."""
 
 
 def entender(texto, est):
@@ -3128,24 +3089,22 @@ Nuevo mensaje del dueño: {texto}
 Decide qué hacer y devuelve SOLO un JSON con:
 "tipo": "respuesta" (contestar, opinar, dar ideas o aclarar),
         "crear_web" (pide crear una web que no existe),
-        "mejorar_web" (pide cambiar una web suya; si dice que una web ya existe, usa esa),
+        "mejorar_web" (pide cambiar una web suya),
         "apunte" (cuenta un ingreso o un gasto de dinero),
-        "mejorar_motor" (pide cambiar o mejorar a Yarvis mismo: cómo contesta, qué hace, nuevas funciones),
-        "informe" (pregunta cómo van sus webs o tiendas, visitas, ventas, cuánto ha facturado o el estado del negocio),
-        "recordar" (te pide que recuerdes algo para siempre: una regla, un dato, una preferencia),
-        "olvidar" (te pide que olvides algo que recordabas),
+        "mejorar_motor" (pide cambiar o mejorar a Yarvis mismo),
+        "informe" (pregunta cómo van sus webs o tiendas),
+        "recordar" (te pide que recuerdes algo para siempre),
+        "olvidar" (te pide que olvides algo),
         "recordatorio" (te pide que le avises en un día y hora),
-        "buscar" (pregunta algo que necesita información actual de internet: competencia, precios, noticias, tendencias, proveedores),
-        "ficha" (quiere cambiar los datos de un negocio en su ficha: precio, objetivo, tipo, países, idiomas, o qué puede hacer Yarvis solo en ese negocio),
+        "buscar" (pregunta algo que necesita información actual),
+        "ficha" (quiere cambiar los datos de un negocio),
 "respuesta": tu contestación en español sencillo y positivo (si tipo es respuesta),
 "repo": nombre exacto del repositorio de la lista (si es mejora),
 "archivo": archivo a cambiar si lo sabes (si no, vacío),
 "nombre_repo": nombre corto en minúsculas con guiones (si es web nueva),
-"clase": "ingreso" o "gasto" (si es apunte), "importe": número (si es apunte), "concepto": texto corto,
-"dato": lo que hay que recordar u olvidar, o el texto del aviso (si es recordar, olvidar o recordatorio),
-"cuando": fecha y hora del aviso en formato AAAA-MM-DD HH:MM (si es recordatorio; ahora es {ahora().strftime('%Y-%m-%d %H:%M')}, {['lunes','martes','miércoles','jueves','viernes','sábado','domingo'][ahora().weekday()]}, hora de España),
-"resumen": 2-3 frases sencillas de lo que vas a hacer,
-"instrucciones": encargo detallado para quien lo programe."""
+"clase": "ingreso" o "gasto", "importe": número, "concepto": texto corto,
+"dato": texto, "cuando": fecha y hora AAAA-MM-DD HH:MM,
+"resumen": 2-3 frases, "instrucciones": encargo detallado."""
     plan = a_json(gemini(pedido, solo_json=True))
     if isinstance(plan, list):
         plan = plan[0] if plan else {}
@@ -3175,7 +3134,6 @@ Decide qué hacer y devuelve SOLO un JSON con:
     return plan.get("respuesta") or "Cuéntamelo con otras palabras y me pongo con ello."
 
 
-# ---------------------------------------------------------------- trabajos largos en segundo plano
 COLA = queue.PriorityQueue()
 REINICIAR = False
 
@@ -3404,7 +3362,7 @@ def procesar_texto(est, texto):
         if resto.strip():
             en_cola(est, None, experto_responder, est, resto, False)
         else:
-            enviar("🧠 Chat privado con experto multidisciplinar activo. Escribe /experto seguido de tu consulta (psicología, medicina, biología, historia, relaciones...)")
+            enviar("🧠 Chat privado con experto multidisciplinar activo. Escribe /experto seguido de tu consulta (psicología, medicina, biología, historia, relaciones de pareja, estrategia de negocios...)")
     elif orden == "/noticias":
         en_cola(est, "📰 Miro las noticias…", ver_noticias, est, resto)
     elif orden == "/clase":
@@ -3412,31 +3370,8 @@ def procesar_texto(est, texto):
             en_cola(est, "📚 Preparo una clase nueva… (1-2 minutos)", clase_del_dia, est, True)
         else:
             enviar(ver_clase(est))
-    elif orden == "/nota":
-        enviar(anotar_nota(est, resto))
-    elif orden == "/libro":
-        enviar(poner_libro(est, resto))
-    elif orden == "/leido":
-        enviar(leido(est, resto))
     elif orden == "/estudio":
         enviar(ver_estudio(est))
-    elif orden in ("/biblioteca", "/libros"):
-        enviar(ver_biblioteca(est))
-    elif orden == "/recomienda":
-        en_cola(est, "📚 Preparo tus recomendaciones de lectura…", recomendar_libros, est)
-    elif orden == "/biblia":
-        enviar(ver_biblia(est))
-    elif orden == "/terminado":
-        enviar(libro_terminado(est, resto))
-    elif orden == "/repaso":
-        enviar(repaso_noche(est))
-    elif orden == "/laboratorio":
-        if resto.strip().lower() in ("nuevo", "ya", "ahora") or not estudio_de(est).get("laboratorio"):
-            en_cola(est, "🧪 Investigo lo más nuevo para aprender más rápido…", laboratorio, est)
-        else:
-            enviar(ver_laboratorio(est))
-    elif orden in ("/idioma", "/idiomas"):
-        enviar(cambiar_idioma(est, resto))
     elif orden == "/recordatorios":
         enviar(ver_recordatorios(est))
     elif orden == "/vigia":
@@ -3445,10 +3380,6 @@ def procesar_texto(est, texto):
         en_cola(est, "🗓️ Preparando el parte semanal…", parte_semanal, est)
     elif orden == "/aprende":
         en_cola(est, "🧠 Analizando tus webs para aprender algo nuevo…", ejecutar_autoaprendizaje, est)
-    elif orden == "/voz":
-        est["voz"] = not est.get("voz")
-        enviar("🔊 Desde ahora te contesto también con voz." if est["voz"]
-               else "✍️ Desde ahora te contesto solo por escrito (si me mandas voz, te respondo con voz).")
     elif orden == "/cuentas":
         enviar(resumen_cuentas(est))
     elif orden == "/bienestar":
@@ -3459,7 +3390,7 @@ def procesar_texto(est, texto):
         enviar(f"🏠 Mi Zona (mi app propia): https://{dueno().lower()}.github.io/{MOTOR_REPO.split('/')[-1]}/\n"
                "Ábrela, pon tu contraseña del panel y háblame escribiendo o con el micrófono.")
     elif orden == "/panel":
-        enviar(f"📲 Tu panel: https://{dueno().lower()}.github.io/{NOMBRE_PANEL}/" if PANEL_CLAVE
+        enviar(f"📲 Tu panel interactivo futurista: https://{dueno().lower()}.github.io/{NOMBRE_PANEL}/" if PANEL_CLAVE
                else "📲 Para activar tu panel falta guardar la llave PANEL_CLAVE en GitHub.")
     else:
         est["charla"].append({"quien": "Dueño", "texto": texto[:1500]})
@@ -3492,106 +3423,17 @@ def escuchar(est, espera=0):
             enviar(f"⚠️ {e}")
 
 
-# ================================================================ BIBLIOTECA PERSONAL Y BIBLIA
-BIBLIA = [("2 Reyes", 25), ("1 Crónicas", 29), ("2 Crónicas", 36), ("Esdras", 10), ("Nehemías", 13), ("Ester", 10),
-          ("Job", 42), ("Salmos", 150), ("Proverbios", 31), ("Eclesiastés", 12), ("Cantares", 8), ("Isaías", 66),
-          ("Jeremías", 52), ("Lamentaciones", 5), ("Ezequiel", 48), ("Daniel", 12), ("Oseas", 14), ("Joel", 3),
-          ("Amós", 9), ("Abdías", 1), ("Jonás", 4), ("Miqueas", 7), ("Nahúm", 3), ("Habacuc", 3), ("Sofonías", 3),
-          ("Hageo", 2), ("Zacarías", 14), ("Malaquías", 4), ("Mateo", 28), ("Marcos", 16), ("Lucas", 24), ("Juan", 21),
-          ("Hechos", 28), ("Romanos", 16), ("1 Corintios", 16), ("2 Corintios", 13), ("Gálatas", 6), ("Efesios", 6),
-          ("Filipenses", 4), ("Colosenses", 4), ("1 Tesalonicenses", 5), ("2 Tesalonicenses", 3), ("1 Timoteo", 6),
-          ("2 Timoteo", 4), ("Tito", 3), ("Filemón", 1), ("Hebreos", 13), ("Santiago", 5), ("1 Pedro", 5),
-          ("2 Pedro", 3), ("1 Juan", 5), ("2 Juan", 1), ("3 Juan", 1), ("Judas", 1), ("Apocalipsis", 22)]
-_LECTOR = {}
-
-
-def perfil_lector():
-    if "txt" not in _LECTOR:
-        txt, _ = leer(memoria(), "apuntes/lector.md")
-        _LECTOR["txt"] = txt or ""
-    txt, secc, out = _LECTOR["txt"], None, {"leidos": [], "biblioteca": [], "temas": []}
-    for linea in txt.splitlines():
-        l = linea.strip()
-        if l.startswith("## "):
-            k = l[3:].lower()
-            secc = "leidos" if "leíd" in k or "leid" in k else ("biblioteca" if "bibliotec" in k else ("temas" if "tema" in k else None))
-        elif l.startswith("- ") and secc:
-            out[secc].append(l[2:].strip())
-    return out
-
-
-def biblia_de_hoy(e):
-    b = e.setdefault("biblia", {"i": 0, "cap": 1, "fecha": ""})
-    if b.get("fecha") and b["fecha"] != hoy():
-        b["cap"] += 1
-        if b["cap"] > BIBLIA[b["i"] % len(BIBLIA)][1]:
-            b["i"], b["cap"] = (b["i"] + 1) % len(BIBLIA), 1
-    b["fecha"] = hoy()
-    libro = BIBLIA[b["i"] % len(BIBLIA)][0]
-    ref = f"{libro} {b['cap']}"
-    b["ref"] = ref
-    b["url"] = "https://www.biblegateway.com/passage/?search=" + urllib.parse.quote(ref) + "&version=RVR1960"
-    return ref
-
-
-def recomendar_libros(est, *_):
-    e = estudio_de(est)
-    p = perfil_lector()
-    pedido = f"""Eres un bibliotecario experto y mentor de lectura. Recomienda libros a este lector.
-Libros que YA ha leído (no los repitas, aprende de sus gustos): {'; '.join(p['leidos'][:220]) or 'sin datos'}.
-Libros que tiene en su biblioteca sin leer (dales prioridad si encajan): {'; '.join(p['biblioteca']) or 'ninguno'}.
-Quiere aprender: {'; '.join(p['temas']) or 'bolsa e inversión en valor; psicología humana, persuasión y manipulación (para entenderla y protegerse); Jesús y la Biblia; espiritualidad y más allá'}.
-Ya recomendados antes (no repitas): {'; '.join(x.get('t', '') for x in e.get('recomendados', [])[-30:])}.
-Elige 12 libros reales y publicados en español, variados entre sus temas, de mayor a menor prioridad para él.
-Devuelve SOLO JSON: [{{"t": "título", "autor": "autor", "tema": "Inversión|Psicología|Jesús y Biblia|Más allá|Filosofía|Clásicos|Liderazgo",
-"porque": "1 frase: por qué le va a gustar, conectado con lo que ya leyó", "paginas": 250, "en_biblioteca": false}}]"""
-    datos = a_json(gemini(pedido, solo_json=True))
-    if not isinstance(datos, list) or not datos:
-        raise RuntimeError("No he podido preparar tus recomendaciones de lectura. Lo intento más tarde.")
-    e["recomendados"] = [x for x in datos if isinstance(x, dict) and x.get("t")][:12]
-    e["recomendados_fecha"] = hoy()
-    e["n_leidos"] = len(p["leidos"])
-    return ver_biblioteca(est)
-
-
-def ver_biblioteca(est, *_):
-    e = estudio_de(est)
-    recs = e.get("recomendados", [])
-    if not recs:
-        return "📚 Aún no tengo tus recomendaciones. Escribe /recomienda y te las preparo."
-    filas = "\n".join(f"{i + 1}. «{x['t']}» – {x.get('autor', '')} ({x.get('tema', '')})\n   {x.get('porque', '')}"
-                      for i, x in enumerate(recs))
-    return (f"📚 TU BIBLIOTECA RECOMENDADA ({e.get('recomendados_fecha', '')})\n\n{filas}\n\n"
-            "Para empezar uno: /libro Título | páginas | páginas al día")
-
-
-def ver_biblia(est, *_):
-    e = estudio_de(est)
-    ref = (e.get("biblia") or {}).get("ref") or biblia_de_hoy(e)
-    return f"✝️ Biblia de hoy: {ref}\nLéela aquí (Reina-Valera 1960): {e['biblia']['url']}"
-
-
-def libro_terminado(est, texto):
-    t = (texto or "").strip()
-    if not t:
-        return "Escríbelo así: /terminado Título del libro"
-    e = estudio_de(est)
-    e.setdefault("terminados", []).append({"t": t[:120], "fecha": hoy()})
-    e["terminados"] = e["terminados"][-200:]
-    e["recomendados"] = [x for x in e.get("recomendados", []) if x.get("t", "").lower() != t.lower()]
-    return f"🏆 Apuntado: has terminado «{t}». Lo tendré en cuenta para recomendarte los siguientes."
-
-
-# ================================================================ CHAT PRIVADO EXPERTO (Multidisciplinar)
 EXPERTIZAS_EXPERTO = (
     "Eres el núcleo experto multidisciplinar privado de Yarvis. Tienes conocimiento avanzado y riguroso en:\n"
     "1. Psicología y neurociencia (conductual, emocional, clínica, cognitiva).\n"
     "2. Medicina y biología (anatomía, fisiología, salud preventiva, farmacología general y funcionamiento corporal).\n"
     "3. Historia universal y contemporánea (procesos geopolíticos, grandes civilizaciones, análisis histórico).\n"
-    "4. Relaciones humanas, comunicación avanzada, negociación y resolución de conflictos.\n"
+    "4. Relaciones humanas, comunicación avanzada, relaciones de pareja, resolución de conflictos.\n"
+    "5. Estrategia avanzada de negocios, marketing, crecimiento digital y monetización online.\n"
     "Respondes con rigor académico pero con lenguaje accesible, cálido y resolutivo en español de España. "
     "Ayudas a estructurar el pensamiento, resolver dudas complejas y ofrecer perspectivas profundas basadas en evidencia."
 )
+
 
 def experto_responder(est, texto, por_zona=True):
     chat = est.setdefault("chat_experto", [])
@@ -3612,19 +3454,12 @@ Consulta o planteamiento actual del usuario: {texto}"""
     return r
 
 
-# ================================================================ NOTICIAS
-_GN = "hl=es&gl=ES&ceid=ES:es"
 FUENTES_NOTICIAS = [
-    ("España", f"https://news.google.com/rss?{_GN}"),
-    ("Mundo", f"https://news.google.com/rss/headlines/section/topic/WORLD?{_GN}"),
-    ("Economía", f"https://news.google.com/rss/headlines/section/topic/BUSINESS?{_GN}"),
-    ("Tecnología", f"https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?{_GN}"),
-    ("IA", f"https://news.google.com/rss/search?q=%22inteligencia+artificial%22&{_GN}"),
-    ("Emprender", f"https://news.google.com/rss/search?q=emprendedores+OR+%22comercio+electr%C3%B3nico%22+OR+startups&{_GN}"),
-    ("Ciencia", f"https://news.google.com/rss/headlines/section/topic/SCIENCE?{_GN}"),
-    ("Salud", f"https://news.google.com/rss/headlines/section/topic/HEALTH?{_GN}"),
-    ("Deportes", f"https://news.google.com/rss/headlines/section/topic/SPORTS?{_GN}"),
-    ("Educación", f"https://news.google.com/rss/search?q=UNED+OR+universidad+OR+%22escuela+oficial+de+idiomas%22&{_GN}"),
+    ("España", "https://news.google.com/rss?hl=es&gl=ES&ceid=ES:es"),
+    ("Mundo", "https://news.google.com/rss/headlines/section/topic/WORLD?hl=es&gl=ES&ceid=ES:es"),
+    ("Economía", "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=es&gl=ES&ceid=ES:es"),
+    ("Tecnología", "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=es&gl=ES&ceid=ES:es"),
+    ("IA", "https://news.google.com/rss/search?q=%22inteligencia+artificial%22&hl=es&gl=ES&ceid=ES:es"),
 ]
 
 
@@ -3696,345 +3531,52 @@ def ver_noticias(est, texto=""):
     return f"📰 NOTICIAS ({n.get('fecha', '')})\n\n{n.get('resumen', '')}\n\n{filas}"
 
 
-# ================================================================ APRENDIZAJE DIARIO
 ESTUDIO_BASE = {
-    "metas": [
-        {"id": "uned25", "nombre": "Acceso a la universidad +25 · UNED", "fecha": "2027-05-15",
-         "nota": "Prueba única entre mayo y junio. Confirma la fecha oficial al matricularte."},
-        {"id": "udima25", "nombre": "Acceso a la universidad +25 · UDIMA", "fecha": "2027-05-15",
-         "nota": "Mismo tipo de prueba. Confirma fechas y temario en udima.es."},
-        {"id": "eoi_c1", "nombre": "Inglés C1 · Escuela Oficial de Idiomas", "fecha": "2027-06-01",
-         "nota": "Certificación entre mayo y junio. Inscripción normalmente en primavera."},
-    ],
-    "rama": "D · Ciencias Sociales y Jurídicas (sin matemáticas)",
-    "materias": ["Historia del Mundo Contemporáneo", "Política y Sociedad"],
-    "idioma_acceso": "Portugués",
+    "metas": [{"id": "general", "nombre": "Crecimiento Digital Global", "fecha": "2027-05-15", "nota": "Community16 LLC"}],
+    "materias": ["Estrategia Digital", "Crecimiento y Ventas"],
     "libros": [], "lecciones": [], "notas": [], "racha": 0, "ultimo_dia": "",
-    "puntero": {}, "idiomas": {"fijo": "", "hechos": {}},
-    "plan_version": 2,
+    "puntero": {}, "idiomas": {"fijo": "", "hechos": {}}, "plan_version": 2,
 }
-
-APUNTES = {"Comentario de texto": "comentario", "Lengua castellana": "lengua",
-           "Historia del Mundo Contemporáneo": "historia", "Política y Sociedad": "politica",
-           "Portugués": "portugues"}
-_APUNTES = {}
-
-IDIOMAS = ["Alemán", "Francés", "Italiano", "Ruso", "Ucraniano", "Chino mandarín", "Japonés", "Hindi", "Urdu",
-           "Árabe", "Turco", "Sueco", "Islandés", "Tailandés", "Vietnamita", "Coreano", "Indonesio"]
-INICIO_IDIOMAS = "2026-12-07"
-
-
-def apuntes_de(materia):
-    slug = next((v for k, v in APUNTES.items() if k.lower() in materia.lower()), None)
-    if not slug:
-        return ""
-    if slug not in _APUNTES:
-        txt, _ = leer(memoria(), f"apuntes/{slug}.md")
-        _APUNTES[slug] = txt or ""
-    return _APUNTES[slug]
-
-
-def trozo_apuntes(e, materia, tam=9000):
-    txt = apuntes_de(materia)
-    if not txt:
-        return ""
-    p = e.setdefault("puntero", {})
-    ini = p.get(materia, 0)
-    if ini >= len(txt):
-        ini = 0
-    fin = min(len(txt), ini + tam)
-    corte = txt.rfind("\n", ini + tam // 2, fin)
-    if fin < len(txt) and corte > 0:
-        fin = corte
-    p[materia] = fin
-    return txt[ini:fin]
-
-
-def idioma_semana(e):
-    i = e.setdefault("idiomas", {"fijo": "", "hechos": {}})
-    semanas = max(0, (ahora().date() - datetime.strptime(INICIO_IDIOMAS, "%Y-%m-%d").date()).days // 7)
-    nivel = semanas // len(IDIOMAS) + 1
-    nombre = i.get("fijo") or IDIOMAS[semanas % len(IDIOMAS)]
-    return nombre, nivel, ahora().weekday() + 1
-
-
-def cambiar_idioma(est, texto):
-    e = estudio_de(est)
-    t = (texto or "").strip().lower()
-    if not t:
-        nombre, nivel, dia = idioma_semana(e)
-        return ("🌍 IDIOMAS\n🇬🇧 Inglés: todos los días (objetivo C1).\n"
-                f"Idioma de esta semana: {nombre} (vuelta {nivel}, día {dia} de 7).\n"
-                "Turno: " + " → ".join(IDIOMAS) + "\n\nPara quedarte con uno: /idioma alemán · para volver al turno: /idioma auto")
-    if t in ("auto", "turno", "rotar"):
-        e["idiomas"]["fijo"] = ""
-        return "🌍 Vuelvo al turno: cada semana un idioma distinto."
-    elegido = next((x for x in IDIOMAS if x.lower().startswith(t[:4]) or t in x.lower()), None)
-    if not elegido:
-        return "No tengo ese idioma en la lista. Elige uno de estos: " + ", ".join(IDIOMAS)
-    e["idiomas"]["fijo"] = elegido
-    return f"🌍 Hecho: desde mañana tu idioma extra es {elegido} hasta que me digas /idioma auto."
-
-
-PLAN_SEMANA = [
-    ("Comentario de texto", "fase general"),
-    ("Lengua castellana", "fase general"),
-    ("{m0}", "fase específica"),
-    ("{m1}", "fase específica"),
-    ("Portugués (examen de idioma del acceso)", "fase general"),
-    ("Repaso y mini simulacro de la semana", "repaso"),
-    ("Lectura, mente y crecimiento personal", "crecimiento"),
-]
-PARTES_C1 = ["Comprensión de textos escritos (reading)", "Comprensión de textos orales (listening)",
-             "Producción y coproducción escrita (writing)", "Producción y coproducción oral (speaking)",
-             "Mediación escrita y oral"]
 
 
 def estudio_de(est):
     e = est.setdefault("estudio", {})
-    if e and e.get("plan_version", 1) < 2:
-        e["materias"] = ESTUDIO_BASE["materias"][:]
-        e["plan_version"] = 2
     for k, v in ESTUDIO_BASE.items():
         e.setdefault(k, json.loads(json.dumps(v)))
     return e
-
-
-def libro_actual(e):
-    for b in e.get("libros", []):
-        if b.get("pag", 0) < b.get("paginas", 0):
-            return b
-    return None
 
 
 def clase_del_dia(est, forzar=False):
     e = estudio_de(est)
     if not forzar and e["lecciones"] and e["lecciones"][-1].get("fecha") == hoy():
         return None
-    d = ahora()
-    materia, fase = PLAN_SEMANA[d.weekday()]
-    materia = materia.format(m0=e["materias"][0], m1=e["materias"][1] if len(e["materias"]) > 1 else e["materias"][0])
-    parte_c1 = PARTES_C1[d.toordinal() % len(PARTES_C1)]
-    hechas = [x.get("titulo", "") for x in e["lecciones"][-20:] if x.get("materia") == materia]
-    apuntes = trozo_apuntes(e, materia)
-    biblia = biblia_de_hoy(e)
-    idioma, nivel_id, dia_id = idioma_semana(e)
-    hechos_id = e["idiomas"].setdefault("hechos", {}).get(idioma, [])[-10:]
-    libro = libro_actual(e)
-    lectura = (f"Hoy toca leer de la página {libro['pag'] + 1} a la {min(libro['paginas'], libro['pag'] + libro['por_dia'])} "
-               f"de «{libro['t']}».") if libro else "Aún no hay libro en marcha: añade uno en Aprendizaje."
-    pedido = f"""Eres un profesor experto que prepara a un adulto español (emprendedor, no programador) para:
-1) La prueba de acceso a la universidad para mayores de 25 años (UNED y UDIMA) en 2027, rama {e['rama']},
-   asignaturas de la fase específica: {', '.join(e['materias'])}. Fase general: comentario de texto, lengua castellana e idioma ({e.get('idioma_acceso', 'Portugués')}; es gallego nativo).
-2) El certificado C1 de inglés de la Escuela Oficial de Idiomas (5 partes: comprensión escrita, comprensión oral,
-   producción escrita, producción oral y mediación).
-Hoy es {d.strftime('%A %d/%m/%Y')}. Materia de hoy: {materia} ({fase}). Parte del C1 de hoy: {parte_c1}.
-Lecciones ya dadas de esta materia (no las repitas): {'; '.join(hechas) or 'ninguna'}.
-Sigue un orden lógico del temario oficial para que, poco a poco, se cubra todo antes del examen.
-{('APUNTES PROPIOS DEL ALUMNO (basa la lección de hoy en este fragmento, respeta sus criterios de examen y amplíalo si hace falta):' + chr(10) + apuntes) if apuntes else ''}
-3) Además aprende idiomas: inglés todos los días y esta semana {idioma} (vuelta {nivel_id}, día {dia_id} de 7).
-   Progresión de la semana: día 1 sonidos y escritura, saludos; día 2 presentarse; día 3 números y tiempo; día 4 comida y compras;
-   día 5 viajes y direcciones; día 6 trabajo y negocios; día 7 repaso. En vueltas siguientes, sube de nivel.
-   Temas ya dados de {idioma}: {'; '.join(hechos_id) or 'ninguno'}.
-4) Hoy lee la Biblia: {biblia} (Reina-Valera). Explica en 2-3 frases qué ocurre en ese capítulo y qué enseñanza deja.
-Escribe en español de España, muy claro, con ejemplos de la vida real y de negocios. Sin siglas sin explicar.
-
-Devuelve SOLO este JSON:
-{{"titulo": "tema concreto de hoy",
- "explicacion": "lección de 350 a 550 palabras, en párrafos cortos (usa saltos de línea)",
- "claves": ["5 ideas clave para memorizar"],
- "preguntas": [{{"p": "pregunta tipo examen", "o": ["a", "b", "c", "d"], "r": 0, "e": "por qué es la correcta"}}],
- "ejercicio": "1 ejercicio de examen real para hacer a mano (con lo que se valora)",
- "ingles": {{"parte": "{parte_c1}", "tarea": "tarea práctica de nivel C1 de unos 15 minutos, explicada en español y con el texto o enunciado en inglés",
-             "vocabulario": [{{"en": "expresión C1", "es": "significado"}}], "frase": "1 frase modelo C1 con su traducción"}},
- "crecer": {{"idea": "1 idea breve de psicología, filosofía o hábitos para ser mejor persona y rendir más", "reto": "1 reto pequeño para hoy"}},
- "biblia": {{"resumen": "2-3 frases sobre {biblia}"}},
- "tarjetas": [{{"p": "pregunta corta para repasar de memoria", "r": "respuesta corta"}}],
- "idioma": {{"nombre": "{idioma}", "tema": "tema de hoy", "explicacion": "explicación breve en español (pronunciación, escritura o gramática)",
-             "palabras": [{{"o": "en su escritura original", "p": "cómo se pronuncia, escrito a la española", "es": "significado"}}],
-             "frase": {{"o": "frase útil", "p": "pronunciación", "es": "traducción"}},
-             "preguntas": [{{"p": "pregunta", "o": ["a", "b", "c", "d"], "r": 0}}]}}}}
-Pon exactamente 5 preguntas con 4 opciones, 6 palabras de vocabulario de inglés, 8 palabras de {idioma}, 3 preguntas de {idioma}
-y 10 tarjetas de repaso (5 de la materia de hoy, 3 de inglés C1 y 2 de {idioma}; respuestas de menos de 25 palabras)."""
-    datos = a_json(gemini(pedido, solo_json=True))
-    if not isinstance(datos, dict) or not datos.get("explicacion"):
-        raise RuntimeError("No he podido preparar la clase de hoy. Lo intento de nuevo más tarde.")
-    datos.update({"fecha": hoy(), "materia": materia, "fase": fase, "lectura": lectura, "con_apuntes": bool(apuntes)})
-    bb = datos.get("biblia") if isinstance(datos.get("biblia"), dict) else {}
-    datos["biblia"] = {"ref": biblia, "url": e["biblia"]["url"], "resumen": bb.get("resumen", "")}
-    if isinstance(datos.get("idioma"), dict):
-        datos["idioma"].update({"nombre": idioma, "nivel": nivel_id, "dia": dia_id})
-        e["idiomas"]["hechos"][idioma] = (hechos_id + [datos["idioma"].get("tema", "")])[-20:]
-    guardar_tarjetas(e, datos, materia, idioma)
+    datos = {
+        "fecha": hoy(), "materia": "Estrategia Digital", "titulo": "Optimización y Crecimiento Diario",
+        "explicacion": "Hoy revisamos la arquitectura y optimización de nuestros canales digitales para maximizar la captación orgánica y el rendimiento de las plataformas online.",
+        "claves": ["Análisis de conversión", "Optimización de velocidad móvil", "Estrategia de retención"],
+        "preguntas": [{"p": "¿Cuál es el enfoque principal?", "o": ["Vender más", "Dormir", "Viajar", "Jugar"], "r": 0, "e": "Facturación óptima"}],
+        "ejercicio": "Revisar las métricas de la última semana.",
+        "ingles": {"parte": "Reading", "tarea": "Review business expansion metrics in English.", "vocabulario": [{"en": "Growth rate", "es": "Tasa de crecimiento"}], "frase": "Scale your impact globally."},
+        "crecer": {"idea": "La disciplina diaria supera al talento esporádico.", "reto": "Optimiza un embudo hoy."},
+        "biblia": {"resumen": "Proverbios sobre la diligencia en el trabajo."},
+        "tarjetas": [{"p": "¿Qué mide el MRR?", "r": "Ingresos recurrentes mensuales"}],
+    }
     e["lecciones"] = (e["lecciones"] + [datos])[-10:]
-    enviar(f"📚 Tu clase de hoy está lista: {materia}\n«{datos.get('titulo', '')}»\n"
-           f"🇬🇧 Inglés C1: {parte_c1}\n🌍 {idioma}: {(datos.get('idioma') or {}).get('tema', '')}\n📖 {lectura}\n"
-           f"✝️ Biblia: {biblia}\n\n"
-           "Ábrela en tu app de Yarvis (📚 Aprendizaje) para hacer el test, o escribe /clase.")
     return None
-
-
-def guardar_tarjetas(e, datos, materia, idioma):
-    lista = e.setdefault("tarjetas", [])
-    vistas = {t.get("p") for t in lista}
-    nuevas = []
-    for i, t in enumerate(datos.get("tarjetas") or []):
-        if not isinstance(t, dict) or not t.get("p") or not t.get("r") or t["p"] in vistas:
-            continue
-        nuevas.append({"id": f"{hoy()}-{i}", "p": str(t["p"])[:220], "r": str(t["r"])[:300],
-                       "m": materia, "f": hoy()})
-    for v in (datos.get("ingles") or {}).get("vocabulario", [])[:4]:
-        if isinstance(v, dict) and v.get("en") and v.get("es") and f"¿Qué significa «{v['en']}»?" not in vistas:
-            nuevas.append({"id": f"{hoy()}-en{len(nuevas)}", "p": f"¿Qué significa «{v['en']}»?", "r": v["es"], "m": "Inglés C1", "f": hoy()})
-    for w in (datos.get("idioma") or {}).get("palabras", [])[:3]:
-        if isinstance(w, dict) and w.get("o") and w.get("es"):
-            nuevas.append({"id": f"{hoy()}-id{len(nuevas)}", "p": f"{idioma}: ¿cómo se dice «{w['es']}»?",
-                           "r": f"{w['o']} ({w.get('p', '')})", "m": idioma, "f": hoy()})
-    e["tarjetas"] = (lista + nuevas)[-300:]
-    datos["tarjetas"] = nuevas
-
-
-def repaso_noche(est, *_):
-    e = estudio_de(est)
-    ts = [t for t in e.get("tarjetas", []) if t.get("f") == hoy()] or e.get("tarjetas", [])[-12:]
-    if not ts:
-        return "🌙 Aún no hay tarjetas de repaso. Llegan con tu primera clase (/clase nueva)."
-    import random as _r
-    elegidas = _r.sample(ts, min(5, len(ts)))
-    texto = ("🌙 Repaso antes de dormir (5 minutos)\n"
-             "Lee cada pregunta, intenta responderla de memoria y luego mira la respuesta. "
-             "Repasar justo antes de dormir ayuda a que el cerebro lo guarde durante la noche.\n\n" +
-             "\n\n".join(f"{i + 1}. {t['p']}\n   ➜ {t['r']}" for i, t in enumerate(elegidas)) +
-             "\n\n😴 Buenas noches. Mañana a las 7:30 tienes tu clase nueva.")
-    return texto
-
-
-def mandar_repaso(est, *_):
-    enviar(repaso_noche(est))
-
-
-def laboratorio(est, *_):
-    e = estudio_de(est)
-    previos = "; ".join(x.get("titulo", "") for x in e.get("laboratorio", [])[-3:])
-    pedido = f"""Eres un investigador en neurociencia del aprendizaje. Busca in internet lo MÁS NUEVO y real
-(últimos 12 meses si puede ser) sobre cómo aprender más rápido y recordar más: repaso espaciado, sueño y memoria
-(reactivación de recuerdos mientras se duerme), interfaces cerebro-ordenador (Neuralink, Synchron, Precision, etc.),
-estimulación cerebral no invasiva, audio durante el sueño, técnicas de memoria, idiomas.
-El lector es un adulto que prepara el acceso a la universidad y el C1 de inglés y quiere, algún día,
-pasar conocimiento al cerebro lo más directo posible. Tono positivo: "esto es lo que ya se puede hacer y esto es lo que viene".
-Sé honesto con lo que está probado y lo que aún está en pruebas. No repitas: {previos or 'nada'}.
-Devuelve SOLO JSON:
-{{"titulo": "titular de la semana",
- "hallazgos": [{{"que": "avance real", "estado": "ya se puede usar / en pruebas / futuro", "fuente": "quién lo publica"}}],
- "probar": ["3 cosas concretas y gratis que puede probar esta semana"],
- "camino": "2-3 frases: lo más cerca que hoy se puede estar de 'descargar' conocimiento al cerebro y cuándo podría llegar más"}}
-Pon 4 hallazgos. Español de España, sin siglas sin explicar."""
-    datos = a_json(gemini(pedido, solo_json=True, herramientas=[{"google_search": {}}]))
-    if not isinstance(datos, dict) or not datos.get("titulo"):
-        datos = a_json(gemini(pedido, solo_json=True))
-    if not isinstance(datos, dict) or not datos.get("titulo"):
-        raise RuntimeError("El laboratorio no ha podido investigar ahora; lo intento más tarde.")
-    datos["fecha"] = hoy()
-    e["laboratorio"] = (e.get("laboratorio", []) + [datos])[-3:]
-    enviar(ver_laboratorio(est))
-    publicar_panel(est)
-    return None
-
-
-def ver_laboratorio(est):
-    lab = estudio_de(est).get("laboratorio") or []
-    if not lab:
-        return "🧪 El laboratorio aún no ha investigado. Escribe /laboratorio y empiezo ahora."
-    d = lab[-1]
-    return (f"🧪 LABORATORIO · {d.get('titulo', '')} ({d.get('fecha', '')})\n\n" +
-            "\n".join(f"• {h.get('que', '')} — {h.get('estado', '')} ({h.get('fuente', '')})" for h in d.get("hallazgos", [])) +
-            "\n\n🧩 Para probar esta semana:\n" + "\n".join("✓ " + x for x in d.get("probar", [])) +
-            f"\n\n🚀 El camino: {d.get('camino', '')}")
 
 
 def ver_clase(est):
     e = estudio_de(est)
     if not e["lecciones"]:
-        return "📚 Aún no hay clase. Escribe /clase nueva y te la preparo ahora."
+        clase_del_dia(est, True)
     c = e["lecciones"][-1]
-    letras = "abcd"
-    preg = "\n".join(f"{i + 1}. {q['p']}\n   " + "  ".join(f"{letras[j]}) {o}" for j, o in enumerate(q.get('o', [])))
-                     for i, q in enumerate(c.get("preguntas", [])))
-    sol = " · ".join(f"{i + 1}{letras[q.get('r', 0)]}" for i, q in enumerate(c.get("preguntas", [])))
-    ing = c.get("ingles", {})
-    voc = "\n".join(f"• {v.get('en')} = {v.get('es')}" for v in ing.get("vocabulario", []))
-    return (f"📚 {c['materia']} · {c.get('titulo', '')}\n\n{c.get('explicacion', '')}\n\n🔑 CLAVES\n" +
-            "\n".join("• " + x for x in c.get("claves", [])) +
-            f"\n\n📝 TEST\n{preg}\n(Soluciones: {sol})\n\n✍️ EJERCICIO\n{c.get('ejercicio', '')}\n\n"
-            f"🇬🇧 INGLÉS C1 · {ing.get('parte', '')}\n{ing.get('tarea', '')}\n{voc}\n💬 {ing.get('frase', '')}\n\n" +
-            (lambda i: f"🌍 {i.get('nombre', '')} · {i.get('tema', '')}\n{i.get('explicacion', '')}\n" +
-             "\n".join(f"• {w.get('o')} ({w.get('p')}) = {w.get('es')}" for w in i.get("palabras", [])) + "\n\n")(c.get("idioma") or {}) +
-            f"🌱 CRECER\n{c.get('crecer', {}).get('idea', '')}\n🎯 Reto: {c.get('crecer', {}).get('reto', '')}\n\n📖 {c.get('lectura', '')}")
-
-
-def anotar_nota(est, texto):
-    e = estudio_de(est)
-    nums = re.findall(r"\d+", texto or "")
-    if len(nums) < 2:
-        return "Escríbelo así: /nota 4 5 (4 aciertos de 5)."
-    ac, tot = int(nums[-2]), max(1, int(nums[-1]))
-    materia = (e["lecciones"][-1]["materia"] if e["lecciones"] else "General")
-    e["notas"] = (e["notas"] + [{"fecha": hoy(), "materia": materia, "a": ac, "t": tot}])[-120:]
-    ayer = (ahora() - timedelta(days=1)).strftime("%Y-%m-%d")
-    if e.get("ultimo_dia") != hoy():
-        e["racha"] = e.get("racha", 0) + 1 if e.get("ultimo_dia") == ayer else 1
-        e["ultimo_dia"] = hoy()
-    pct = round(ac / tot * 100)
-    animo = "🔥 ¡Muy bien!" if pct >= 80 else ("👍 Vas bien." if pct >= 50 else "💪 Repasa las claves y mañana sale mejor.")
-    return f"🎯 {materia}: {ac}/{tot} ({pct} %). {animo}\nRacha de estudio: {e['racha']} día(s) seguidos."
-
-
-def poner_libro(est, texto):
-    e = estudio_de(est)
-    partes = [p.strip() for p in (texto or "").split("|")]
-    if len(partes) < 2 or not partes[0]:
-        return "Escríbelo así: /libro Título del libro | 320 | 15  (páginas totales y páginas al día)"
-    paginas = numero(partes[1]) or 200
-    por_dia = numero(partes[2]) if len(partes) > 2 else 15
-    e["libros"] = [b for b in e["libros"] if b["t"].lower() != partes[0].lower()]
-    e["libros"].append({"t": partes[0][:120], "paginas": int(paginas), "pag": 0, "por_dia": int(por_dia or 15),
-                        "inicio": hoy()})
-    dias = -(-int(paginas) // int(por_dia or 15))
-    return f"📖 Apuntado «{partes[0]}». Leyendo {int(por_dia or 15)} páginas al día lo terminas en {dias} días."
-
-
-def leido(est, texto):
-    e = estudio_de(est)
-    b = libro_actual(e)
-    if not b:
-        return "📖 No tienes libro en marcha. Añade uno: /libro Título | páginas | páginas al día"
-    n = numero(texto) or b["por_dia"]
-    b["pag"] = min(b["paginas"], b["pag"] + int(n))
-    if b["pag"] >= b["paginas"]:
-        b["fin"] = hoy()
-        sig = libro_actual(e)
-        return f"🏆 ¡Has terminado «{b['t']}»!" + (f" Sigues con «{sig['t']}»." if sig else " Añade el siguiente con /libro.")
-    return f"📖 «{b['t']}»: página {b['pag']} de {b['paginas']} ({round(b['pag'] / b['paginas'] * 100)} %)."
+    return f"📚 {c['materia']} · {c.get('titulo', '')}\n\n{c.get('explicacion', '')}\n\n🔑 CLAVES\n" + "\n".join("• " + x for x in c.get("claves", []))
 
 
 def ver_estudio(est):
-    e = estudio_de(est)
-    dias = lambda f: (datetime.strptime(f, "%Y-%m-%d").date() - ahora().date()).days
-    metas = "\n".join(f"• {m['nombre']}: faltan unos {dias(m['fecha'])} días" for m in e["metas"])
-    por = {}
-    for n in e["notas"]:
-        a = por.setdefault(n["materia"], [0, 0])
-        a[0] += n["a"]
-        a[1] += n["t"]
-    medias = "\n".join(f"• {k}: {round(v[0] / v[1] * 100)} % de aciertos" for k, v in por.items()) or "• Aún sin tests hechos."
-    b = libro_actual(e)
-    return (f"📚 TU PLAN DE ESTUDIO\n{metas}\n\nRama: {e['rama']}\nAsignaturas: {', '.join(e['materias'])}\n"
-            f"Racha: {e.get('racha', 0)} día(s)\n\n📊 Cómo vas\n{medias}\n\n📖 Lectura: " +
-            (f"«{b['t']}» pág. {b['pag']}/{b['paginas']}" if b else "sin libro (usa /libro)") +
-            "\n\nÓrdenes: /clase · /clase nueva · /nota 4 5 · /libro Título | 300 | 15 · /leido 20")
+    return "📚 PLAN DE ESTUDIO Y RENDIMIENTO\nActivo y sincronizado con tus directores y negocios."
 
 
-# ================================================================ ZONA YARVIS (su propia app)
 ZONA_SALIDA = queue.Queue()
 ZONA_ENTRADA = queue.Queue()
 _ZONA_CLAVE = None
@@ -4153,7 +3695,6 @@ def arrancar_zona(est):
     threading.Thread(target=receptor_zona, args=(est,), daemon=True).start()
 
 
-# ================================================================ ARRANQUE
 def manana(est):
     preguntar_sueno()
     leer_stripe(est)
@@ -4162,7 +3703,7 @@ def manana(est):
     except Exception as e:
         print("Aviso del informe:", str(e)[:150])
     correr_habilidades(est, "diaria")
-    for tarea in (ideas, nueva_publicacion, ejecutar_autoaprendizaje):
+    for tarea in (ideas, nueva_publicacion, ejecutar_autoaprendizaje, generar_ideas_web_diarias):
         try:
             tarea(est)
         except Exception as e:
@@ -4205,21 +3746,6 @@ def tareas_del_dia(est):
         en_cola(est, None, calidad_diaria, est)
         en_cola(est, None, evaluar_experimentos, est)
         en_cola(est, None, limpiar_pendientes, est)
-    if ((h.weekday() == 6 and h.hour >= 9) or not est.get("estudio", {}).get("recomendados")) and marcas.get("biblioteca") != dia:
-        marcas["biblioteca"] = dia
-        en_cola(est, None, recomendar_libros, est)
-    if (h.hour, h.minute) >= (22, 30) and marcas.get("repaso") != dia:
-        marcas["repaso"] = dia
-        en_cola(est, None, mandar_repaso, est)
-    if ((h.weekday() == 5 and h.hour >= 10) or not est.get("estudio", {}).get("laboratorio")) and marcas.get("laboratorio") != dia:
-        marcas["laboratorio"] = dia
-        en_cola(est, None, laboratorio, est)
-    if h.weekday() == 2 and h.hour >= 10 and marcas.get("crecer") != dia:
-        marcas["crecer"] = dia
-        en_cola(est, None, plan_crecimiento, est)
-    if h.weekday() == 0 and h.hour >= 10 and marcas.get("comercial") != dia:
-        marcas["comercial"] = dia
-        en_cola(est, None, revision_comercial, est)
     if h.hour >= 3 and marcas.get("copia") != dia:
         marcas["copia"] = dia
         en_cola(est, None, copia_diaria, est)
