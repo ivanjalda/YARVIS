@@ -1,15 +1,30 @@
 {
- "actualizado": "2026-12-10T11:22:50Z",
- "avisos": [],
+ "actualizado": "2026-12-11T04:34:40Z",
+ "avisos": [
+  [
+   "fallos_seguidos:Aprende-Idiomas|Motores extra",
+   "LinguaTurbo: «Motores extra» lleva 5 fallos seguidos."
+  ]
+ ],
  "datos": {
-  "repetidos": []
+  "repetidos": [
+   {
+    "negocio": "LinguaTurbo",
+    "primer_fallo_visto": "2026-12-10T13:22:54Z",
+    "seguidos": 5,
+    "url": "https://github.com/ivanjalda/Aprende-Idiomas/actions/runs/48689713465",
+    "workflow": "Motores extra"
+   }
+  ]
  },
  "funcion": "Detecta procesos con 3+ fallos seguidos y recuerda desde cuándo fallan",
- "metrica": 0,
+ "metrica": 1,
  "ms": 1,
  "nombre": "fallos_repetidos",
  "numero": 9,
  "ok": true,
- "resumen": "0 procesos con 3+ fallos seguidos en 16 repos",
- "riesgo": {}
+ "resumen": "1 procesos con 3+ fallos seguidos en 16 repos",
+ "riesgo": {
+  "LinguaTurbo": 3
+ }
 }

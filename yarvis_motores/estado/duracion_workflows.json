@@ -1,42 +1,48 @@
 {
- "actualizado": "2026-12-10T11:22:50Z",
+ "actualizado": "2026-12-11T04:34:40Z",
  "avisos": [
   [
    "workflow_lento:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria",
-   "DAZMOND: «Médico (mantenimiento cada hora) y mejora diaria» tarda 11.4 min y lo normal eran 4.1 min."
+   "DAZMOND: «Médico (mantenimiento cada hora) y mejora diaria» tarda 8.2 min y lo normal eran 4.1 min."
   ],
   [
    "workflow_lento:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)",
-   "DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 19.6 min y lo normal eran 9.2 min."
+   "DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 20.3 min y lo normal eran 9.3 min."
   ],
   [
-   "workflow_lento:dazpremiumfit-store|Tienda cada hora (bot, diseños, productos y pedidos)",
-   "DAZ Premium Fit: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 16.5 min y lo normal eran 10.2 min."
+   "workflow_lento:dazmond-store|Motor diario DAZMOND",
+   "DAZMOND: «Motor diario DAZMOND» tarda 25.9 min y lo normal eran 16.5 min."
   ],
   [
-   "workflow_lento:DAZ-Premium-Fit-Performance|DAZ Guardián (revisa, repara y relanza motores cada 2 horas)",
-   "DAZ Performance: «DAZ Guardián (revisa, repara y relanza motores cada 2 horas)» tarda 2.9 min y lo normal eran 0.3 min."
+   "workflow_lento:dazpremiumfit-store|Publicar en redes (Facebook, Instagram, Threads y TikTok)",
+   "DAZ Premium Fit: «Publicar en redes (Facebook, Instagram, Threads y TikTok)» tarda 2.9 min y lo normal eran 0.6 min."
   ]
  ],
  "datos": {
   "alargados": [
    {
-    "ahora_s": 687,
+    "ahora_s": 495,
     "negocio": "DAZMOND",
-    "normal_s": 245,
+    "normal_s": 248,
     "workflow": "Médico (mantenimiento cada hora) y mejora diaria"
    },
    {
-    "ahora_s": 1177,
+    "ahora_s": 1220,
     "negocio": "DAZMOND",
-    "normal_s": 551,
+    "normal_s": 559,
     "workflow": "Tienda cada hora (bot, diseños, productos y pedidos)"
    },
    {
-    "ahora_s": 992,
+    "ahora_s": 1555,
+    "negocio": "DAZMOND",
+    "normal_s": 990,
+    "workflow": "Motor diario DAZMOND"
+   },
+   {
+    "ahora_s": 173,
     "negocio": "DAZ Premium Fit",
-    "normal_s": 609,
-    "workflow": "Tienda cada hora (bot, diseños, productos y pedidos)"
+    "normal_s": 36,
+    "workflow": "Publicar en redes (Facebook, Instagram, Threads y TikTok)"
    },
    {
     "ahora_s": 171,
@@ -45,32 +51,45 @@
     "workflow": "DAZ Guardián (revisa, repara y relanza motores cada 2 horas)"
    },
    {
-    "ahora_s": 331,
+    "ahora_s": 124,
+    "negocio": "Valmont",
+    "normal_s": 62,
+    "workflow": "Academia (copia de Shopify, cobros, ventas y web)"
+   },
+   {
+    "ahora_s": 499,
     "negocio": "Study Analytic",
     "normal_s": 207,
     "workflow": "Mantenimiento y mejora diaria"
    },
    {
+    "ahora_s": 727,
+    "negocio": "Study Analytic",
+    "normal_s": 242,
+    "workflow": "Motor diario"
+   },
+   {
     "ahora_s": 373,
     "negocio": "NichoPro",
-    "normal_s": 168,
+    "normal_s": 182,
     "workflow": "Motores diarios"
    }
   ],
-  "medidos": 117
+  "medidos": 132
  },
  "funcion": "Mide cuánto tarda cada proceso, guarda su tiempo normal y avisa de los que se alargan",
- "metrica": 6,
- "ms": 14,
+ "metrica": 9,
+ "ms": 16,
  "nombre": "duracion_workflows",
  "numero": 10,
  "ok": true,
- "resumen": "6 procesos más lentos de lo normal de 117 medidos",
+ "resumen": "9 procesos más lentos de lo normal de 132 medidos",
  "riesgo": {
   "DAZ Performance": 1,
   "DAZ Premium Fit": 1,
-  "DAZMOND": 2,
+  "DAZMOND": 3,
   "NichoPro": 1,
-  "Study Analytic": 1
+  "Study Analytic": 2,
+  "Valmont": 1
  }
 }

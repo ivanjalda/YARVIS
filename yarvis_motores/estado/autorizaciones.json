@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-10T11:22:50Z",
+ "actualizado": "2026-12-11T04:34:40Z",
  "avisos": [
   [
    "autorizaciones_esperan:210",
-   "Esperan tu sí 213 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 28 h esperando."
+   "Esperan tu sí 214 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 45 h esperando."
   ]
  ],
  "datos": {
-  "mas_antigua_horas": 28.5,
+  "mas_antigua_horas": 45.7,
   "por_apartado": {
    "1. Lo que hoy impide cobrar o vender": 26,
    "10. Para encender los motores nuevos (puntos 21, 24, 26 y 27": 48,
@@ -32,7 +32,7 @@
    "Turno de las 01:15 del 10/12 (DAZ Premium Fit y DAZ Performa": 12,
    "Turno de las 03:15 del 10/12 (RealTribu y SingVoz, publicado": 1,
    "Turno de las 04:15 del 10/12 (LotoPulse y Promozia, publicad": 13,
-   "Turno de las 05:15 del 10/12 (Equity Intrinsic publicado, St": 20,
+   "Turno de las 05:15 del 10/12 (Equity Intrinsic publicado, St": 25,
    "Turno de las 05:18 del 09/12 (DAZ Performance y Promozia, pu": 4,
    "Turno de las 08:15 del 09/12 (Equity Intrinsic y Nexus Termi": 1,
    "Turno de las 10:15 del 09/12 (DAZ Premium Fit y SportEVLab, ": 1,
@@ -52,28 +52,28 @@
    "Aurora Alma": 18,
    "DAZ Performance": 24,
    "DAZ Premium Fit": 36,
-   "DAZMOND": 47,
-   "Equity Intrinsic": 19,
-   "LinguaTurbo": 16,
+   "DAZMOND": 48,
+   "Equity Intrinsic": 20,
+   "LinguaTurbo": 17,
    "LotoPulse": 24,
-   "Nexus Terminal": 19,
+   "Nexus Terminal": 20,
    "NichoPro": 10,
    "Promozia": 24,
-   "RealTribu": 15,
+   "RealTribu": 16,
    "SingVoz": 21,
    "SportEVLab": 28,
    "Study Analytic": 19,
-   "Valmont": 19,
-   "VisaGlobo": 16
+   "Valmont": 20,
+   "VisaGlobo": 17
   }
  },
  "funcion": "Cuenta lo que espera el sí del dueño por apartado y mide cuánto lleva esperando cada cosa",
- "metrica": 213,
- "ms": 20,
+ "metrica": 214,
+ "ms": 22,
  "nombre": "autorizaciones",
  "numero": 6,
  "ok": true,
- "resumen": "213 autorizaciones numeradas y 131 líneas «También»; 26 nuevas desde la última vuelta",
+ "resumen": "214 autorizaciones numeradas y 135 líneas «También»; 5 nuevas desde la última vuelta",
  "riesgo": {
   "Aurora Alma": 3,
   "DAZ Performance": 3,

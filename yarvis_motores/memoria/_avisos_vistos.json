@@ -9,11 +9,23 @@
  },
  "autorizaciones_esperan:210": {
   "primera": "2026-12-10T11:22:55Z",
-  "ultima": "2026-12-10T11:22:55Z"
+  "ultima": "2026-12-11T04:34:40Z"
+ },
+ "cola_en_curso:32": {
+  "primera": "2026-12-11T04:34:40Z",
+  "ultima": "2026-12-11T04:34:40Z"
+ },
+ "cola_en_curso:37": {
+  "primera": "2026-12-11T04:34:40Z",
+  "ultima": "2026-12-11T04:34:40Z"
  },
  "director_viejo:DAZMOND": {
   "primera": "2026-12-09T06:52:17Z",
   "ultima": "2026-12-09T06:54:35Z"
+ },
+ "fallos_seguidos:Aprende-Idiomas|Motores extra": {
+  "primera": "2026-12-11T04:34:40Z",
+  "ultima": "2026-12-11T04:34:40Z"
  },
  "fallos_seguidos:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria": {
   "primera": "2026-12-09T06:52:17Z",
@@ -26,6 +38,10 @@
  "pr_viejas:11": {
   "primera": "2026-12-10T11:22:55Z",
   "ultima": "2026-12-10T11:22:55Z"
+ },
+ "pr_viejas:17": {
+  "primera": "2026-12-11T04:34:40Z",
+  "ultima": "2026-12-11T04:34:40Z"
  },
  "pr_viejas:8": {
   "primera": "2026-12-09T22:36:23Z",
@@ -49,7 +65,7 @@
  },
  "redes_no_vigente:Aurora Alma": {
   "primera": "2026-12-10T11:22:55Z",
-  "ultima": "2026-12-10T11:22:55Z"
+  "ultima": "2026-12-11T04:34:40Z"
  },
  "redes_no_vigente:Aurora Alma,Equity Intrinsic,LotoPulse,Nexus Terminal,NichoP": {
   "primera": "2026-12-09T06:52:17Z",
@@ -59,6 +75,10 @@
   "primera": "2026-12-09T06:52:17Z",
   "ultima": "2026-12-09T06:54:35Z"
  },
+ "respaldo_sin_revisar:11": {
+  "primera": "2026-12-11T04:34:40Z",
+  "ultima": "2026-12-11T04:34:40Z"
+ },
  "respaldo_sin_revisar:5": {
   "primera": "2026-12-09T22:36:23Z",
   "ultima": "2026-12-09T22:36:23Z"
@@ -66,6 +86,10 @@
  "respaldo_sin_revisar:7": {
   "primera": "2026-12-10T11:22:55Z",
   "ultima": "2026-12-10T11:22:55Z"
+ },
+ "ruido_volumen:3": {
+  "primera": "2026-12-11T04:34:40Z",
+  "ultima": "2026-12-11T04:34:40Z"
  },
  "ruido_volumen:4": {
   "primera": "2026-12-10T11:22:55Z",
@@ -89,11 +113,23 @@
  },
  "wf_cae:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)": {
   "primera": "2026-12-09T06:52:17Z",
-  "ultima": "2026-12-09T06:52:17Z"
+  "ultima": "2026-12-11T04:34:40Z"
+ },
+ "wf_cae:equity-intelligence|Mesa de las Leyendas (Legends Table)": {
+  "primera": "2026-12-11T04:34:40Z",
+  "ultima": "2026-12-11T04:34:40Z"
  },
  "wf_cae:sports-edge|Revision diaria": {
   "primera": "2026-12-09T22:36:23Z",
   "ultima": "2026-12-09T22:36:23Z"
+ },
+ "wf_ok:Aprende-Idiomas|.github/workflows/motores-extra.yml": {
+  "primera": "2026-12-11T04:34:40Z",
+  "ultima": "2026-12-11T04:34:40Z"
+ },
+ "wf_ok:Aprende-Idiomas|Motores extra": {
+  "primera": "2026-12-11T04:34:40Z",
+  "ultima": "2026-12-11T04:34:40Z"
  },
  "wf_ok:DAZ-Premium-Fit-Performance|DAZ Redes · Publicación diaria": {
   "primera": "2026-12-09T22:36:23Z",
@@ -123,9 +159,13 @@
   "primera": "2026-12-09T06:52:17Z",
   "ultima": "2026-12-09T06:52:17Z"
  },
+ "workflow_lento:dazmond-store|Motor diario DAZMOND": {
+  "primera": "2026-12-11T04:34:40Z",
+  "ultima": "2026-12-11T04:34:40Z"
+ },
  "workflow_lento:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria": {
   "primera": "2026-12-09T22:36:23Z",
-  "ultima": "2026-12-10T11:22:55Z"
+  "ultima": "2026-12-11T04:34:40Z"
  },
  "workflow_lento:dazmond-store|Publicar la web": {
   "primera": "2026-12-09T22:36:23Z",
@@ -133,11 +173,11 @@
  },
  "workflow_lento:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)": {
   "primera": "2026-12-10T11:22:55Z",
-  "ultima": "2026-12-10T11:22:55Z"
+  "ultima": "2026-12-11T04:34:40Z"
  },
  "workflow_lento:dazpremiumfit-store|Publicar en redes (Facebook, Instagram, Threads y TikTok)": {
   "primera": "2026-12-09T22:36:23Z",
-  "ultima": "2026-12-09T22:36:23Z"
+  "ultima": "2026-12-11T04:34:40Z"
  },
  "workflow_lento:dazpremiumfit-store|Tienda cada hora (bot, diseños, productos y pedidos)": {
   "primera": "2026-12-10T11:22:55Z",
