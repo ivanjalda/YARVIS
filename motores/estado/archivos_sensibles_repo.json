@@ -1,6 +1,6 @@
 {
  "cada_horas": 12,
- "detalle": "20 repos leídos, 0 en total",
+ "detalle": "19 repos leídos, 0 en total; sin leer: dazmond-store",
  "funcion": "Busca en cada repo archivos con pinta de secretos (.env, claves .pem/.key, credenciales); solo mira los nombres",
  "historial": [
   {
@@ -12,12 +12,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T12:47:38Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-11T01:23:54Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "archivos con pinta de secreto en repos",
  "nombre": "archivos_sensibles_repo",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-10T12:47:38Z"
+ "segundos": 9.7,
+ "ultima": "2026-12-11T01:23:54Z"
 }

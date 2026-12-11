@@ -1,9 +1,13 @@
 {
  "lista": {
+  "Aprende-Idiomas#22": {
+   "motor": true,
+   "titulo": "Motores en peligro (LinguaTurbo)"
+  },
   "nexus-market-scanner#1": {
    "motor": true,
    "titulo": "Mejoras de hoy"
   }
  },
- "ultima": "2026-12-10T02:14:56Z"
+ "ultima": "2026-12-11T01:24:40Z"
 }
