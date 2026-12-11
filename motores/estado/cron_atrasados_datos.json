@@ -48,10 +48,9 @@
   "sports-edge|cron:c16-publicar.yml": "El proceso «C16 revisar veto y publicar» debería correr cada hora y lleva 6 horas sin hacerlo; conviene revisarlo.",
   "sports-edge|cron:director-yarvis.yml": "El proceso «Director (informa a YARVIS)» debería correr cada 3 horas y lleva 16 horas sin hacerlo; conviene revisarlo.",
   "sports-edge|cron:mantenimiento.yml": "El proceso «Mantenimiento» debería correr cada 2 horas y lleva 16 horas sin hacerlo; conviene revisarlo.",
-  "sports-edge|cron:premium.yml": "El proceso «Premium» debería correr cada hora y lleva 17 horas sin hacerlo; conviene revisarlo.",
   "sports-edge|cron:resultados.yml": "El proceso «Resultados Telegram» debería correr cada hora y lleva 5 horas sin hacerlo; conviene revisarlo."
  },
- "ultima": "2026-12-11T22:25:27Z",
+ "ultima": "2026-12-11T22:26:53Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",

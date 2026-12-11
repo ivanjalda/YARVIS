@@ -31,13 +31,13 @@
   {
    "metrica": 4,
    "ok": true,
-   "t": "2026-12-11T22:25:46Z"
+   "t": "2026-12-11T22:27:18Z"
   }
  ],
  "metrica": 4,
  "metrica_que_mide": "ejecuciones de respaldo.yml en las últimas 24 h",
  "nombre": "respaldo_frecuencia",
  "ok": true,
- "segundos": 0.5,
- "ultima": "2026-12-11T22:25:46Z"
+ "segundos": 0.8,
+ "ultima": "2026-12-11T22:27:18Z"
 }
