@@ -1,6 +1,6 @@
 {
  "cada_horas": 6,
- "detalle": "1 de 150 motores tardan más de 60 s: ramas_viejas (110 s)",
+ "detalle": "1 de 150 motores tardan más de 60 s: ramas_viejas (120 s)",
  "funcion": "Lee los estados de los motores y avisa de los que tardan más de 60 segundos",
  "historial": [
   {
@@ -52,6 +52,11 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-11T15:09:30Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-11T22:25:38Z"
   }
  ],
  "metrica": 1,
@@ -59,5 +64,5 @@
  "nombre": "motores_lentos",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-11T15:09:30Z"
+ "ultima": "2026-12-11T22:25:38Z"
 }

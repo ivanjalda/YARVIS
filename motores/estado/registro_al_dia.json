@@ -77,12 +77,17 @@
    "metrica": 19,
    "ok": true,
    "t": "2026-12-11T15:12:06Z"
+  },
+  {
+   "metrica": 19,
+   "ok": true,
+   "t": "2026-12-11T22:25:46Z"
   }
  ],
  "metrica": 19,
  "metrica_que_mide": "negocios sin línea en las últimas 24 h",
  "nombre": "registro_al_dia",
  "ok": true,
- "segundos": 0.5,
- "ultima": "2026-12-11T15:12:06Z"
+ "segundos": 0.0,
+ "ultima": "2026-12-11T22:25:46Z"
 }
