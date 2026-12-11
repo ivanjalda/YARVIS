@@ -1,39 +1,23 @@
 {
- "autorizaciones_esperan:105": {
-  "primera": "2026-12-09T06:52:17Z",
-  "ultima": "2026-12-09T06:54:35Z"
- },
  "autorizaciones_esperan:170": {
   "primera": "2026-12-09T22:36:23Z",
   "ultima": "2026-12-09T22:36:23Z"
  },
  "autorizaciones_esperan:210": {
   "primera": "2026-12-10T11:22:55Z",
-  "ultima": "2026-12-11T04:34:40Z"
+  "ultima": "2026-12-11T22:09:24Z"
  },
  "cola_en_curso:32": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-11T04:34:40Z"
+  "ultima": "2026-12-11T22:09:24Z"
  },
  "cola_en_curso:37": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-11T04:34:40Z"
- },
- "director_viejo:DAZMOND": {
-  "primera": "2026-12-09T06:52:17Z",
-  "ultima": "2026-12-09T06:54:35Z"
+  "ultima": "2026-12-11T22:09:24Z"
  },
  "fallos_seguidos:Aprende-Idiomas|Motores extra": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-11T04:34:40Z"
- },
- "fallos_seguidos:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria": {
-  "primera": "2026-12-09T06:52:17Z",
-  "ultima": "2026-12-09T06:54:35Z"
- },
- "fallos_seguidos:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)": {
-  "primera": "2026-12-09T06:52:17Z",
-  "ultima": "2026-12-09T06:54:35Z"
+  "ultima": "2026-12-11T22:09:24Z"
  },
  "pr_viejas:11": {
   "primera": "2026-12-10T11:22:55Z",
@@ -42,6 +26,10 @@
  "pr_viejas:17": {
   "primera": "2026-12-11T04:34:40Z",
   "ultima": "2026-12-11T04:34:40Z"
+ },
+ "pr_viejas:36": {
+  "primera": "2026-12-11T22:09:24Z",
+  "ultima": "2026-12-11T22:09:24Z"
  },
  "pr_viejas:8": {
   "primera": "2026-12-09T22:36:23Z",
@@ -65,19 +53,15 @@
  },
  "redes_no_vigente:Aurora Alma": {
   "primera": "2026-12-10T11:22:55Z",
-  "ultima": "2026-12-11T04:34:40Z"
- },
- "redes_no_vigente:Aurora Alma,Equity Intrinsic,LotoPulse,Nexus Terminal,NichoP": {
-  "primera": "2026-12-09T06:52:17Z",
-  "ultima": "2026-12-09T06:54:35Z"
- },
- "respaldo_sin_revisar:1": {
-  "primera": "2026-12-09T06:52:17Z",
-  "ultima": "2026-12-09T06:54:35Z"
+  "ultima": "2026-12-11T22:09:24Z"
  },
  "respaldo_sin_revisar:11": {
   "primera": "2026-12-11T04:34:40Z",
   "ultima": "2026-12-11T04:34:40Z"
+ },
+ "respaldo_sin_revisar:13": {
+  "primera": "2026-12-11T22:09:24Z",
+  "ultima": "2026-12-11T22:09:24Z"
  },
  "respaldo_sin_revisar:5": {
   "primera": "2026-12-09T22:36:23Z",
@@ -87,6 +71,10 @@
   "primera": "2026-12-10T11:22:55Z",
   "ultima": "2026-12-10T11:22:55Z"
  },
+ "ruido_volumen:12": {
+  "primera": "2026-12-11T22:09:24Z",
+  "ultima": "2026-12-11T22:09:24Z"
+ },
  "ruido_volumen:3": {
   "primera": "2026-12-11T04:34:40Z",
   "ultima": "2026-12-11T04:34:40Z"
@@ -95,21 +83,9 @@
   "primera": "2026-12-10T11:22:55Z",
   "ultima": "2026-12-10T11:22:55Z"
  },
- "wf_cae:Aprende-Idiomas|.github/workflows/motores-extra.yml": {
-  "primera": "2026-12-09T06:52:17Z",
-  "ultima": "2026-12-09T06:52:17Z"
- },
  "wf_cae:Aprende-Idiomas|Motores extra": {
   "primera": "2026-12-09T22:36:23Z",
-  "ultima": "2026-12-09T22:36:23Z"
- },
- "wf_cae:DAZ-Premium-Fit-Performance|DAZ Redes · Publicación diaria": {
-  "primera": "2026-12-09T06:52:17Z",
-  "ultima": "2026-12-09T06:52:17Z"
- },
- "wf_cae:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria": {
-  "primera": "2026-12-09T06:52:17Z",
-  "ultima": "2026-12-09T06:52:17Z"
+  "ultima": "2026-12-11T22:09:24Z"
  },
  "wf_cae:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)": {
   "primera": "2026-12-09T06:52:17Z",
@@ -141,7 +117,7 @@
  },
  "wf_ok:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)": {
   "primera": "2026-12-09T22:36:23Z",
-  "ultima": "2026-12-09T22:36:23Z"
+  "ultima": "2026-12-11T22:09:24Z"
  },
  "wf_ok:sports-edge|Revision diaria": {
   "primera": "2026-12-10T11:22:55Z",
@@ -149,15 +125,15 @@
  },
  "workflow_lento:DAZ-Premium-Fit-Performance|DAZ Guardián (revisa, repara y relanza motores cada 2 horas)": {
   "primera": "2026-12-09T22:36:23Z",
-  "ultima": "2026-12-10T11:22:55Z"
+  "ultima": "2026-12-11T22:09:24Z"
  },
- "workflow_lento:EXAM-ANALITICS|Mantenimiento y mejora diaria": {
-  "primera": "2026-12-09T06:52:17Z",
-  "ultima": "2026-12-09T06:52:17Z"
+ "workflow_lento:EXAM-ANALITICS|Motor diario": {
+  "primera": "2026-12-11T22:09:24Z",
+  "ultima": "2026-12-11T22:09:24Z"
  },
- "workflow_lento:Negocios-An-lisis-y-Predicci-n|Motores diarios": {
-  "primera": "2026-12-09T06:52:17Z",
-  "ultima": "2026-12-09T06:52:17Z"
+ "workflow_lento:Vamont-Academy|Academia (copia de Shopify, cobros, ventas y web)": {
+  "primera": "2026-12-11T22:09:24Z",
+  "ultima": "2026-12-11T22:09:24Z"
  },
  "workflow_lento:dazmond-store|Motor diario DAZMOND": {
   "primera": "2026-12-11T04:34:40Z",
@@ -177,7 +153,7 @@
  },
  "workflow_lento:dazpremiumfit-store|Publicar en redes (Facebook, Instagram, Threads y TikTok)": {
   "primera": "2026-12-09T22:36:23Z",
-  "ultima": "2026-12-11T04:34:40Z"
+  "ultima": "2026-12-11T22:09:24Z"
  },
  "workflow_lento:dazpremiumfit-store|Tienda cada hora (bot, diseños, productos y pedidos)": {
   "primera": "2026-12-10T11:22:55Z",

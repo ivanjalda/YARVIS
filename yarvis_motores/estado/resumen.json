@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-11T04:34:40Z",
+ "actualizado": "2026-12-11T22:09:24Z",
  "errores_github": 31,
- "llamadas_github": 152,
+ "llamadas_github": 145,
  "motores": 20,
  "motores_lista": {
   "aprendizaje": {
    "metrica": 19,
    "ok": true,
-   "resumen": "19 motores con memoria; primeros en prioridad: DAZMOND, Study Analytic, Equity Intrinsic"
+   "resumen": "19 motores con memoria; primeros en prioridad: LinguaTurbo, Study Analytic, Equity Intrinsic"
   },
   "autorizaciones": {
    "metrica": 214,
    "ok": true,
-   "resumen": "214 autorizaciones numeradas y 135 líneas «También»; 5 nuevas desde la última vuelta"
+   "resumen": "214 autorizaciones numeradas y 135 líneas «También»; 0 nuevas desde la última vuelta"
   },
   "cola": {
    "metrica": 7,
@@ -25,9 +25,9 @@
    "resumen": "0 negocios sin punto propio en la cola; más cargados: Equity Intrinsic (7), RealTribu (7), LinguaTurbo (7)"
   },
   "commits_negocio": {
-   "metrica": 1488,
+   "metrica": 1486,
    "ok": true,
-   "resumen": "1488 commits en 7 días; 0 negocios sin cambios"
+   "resumen": "1486 commits en 7 días; 0 negocios sin cambios"
   },
   "directores": {
    "metrica": 0,
@@ -35,9 +35,9 @@
    "resumen": "0 directores sin actualizar a tiempo; 0 sin archivo de estado"
   },
   "duracion_workflows": {
-   "metrica": 9,
+   "metrica": 4,
    "ok": true,
-   "resumen": "9 procesos más lentos de lo normal de 132 medidos"
+   "resumen": "4 procesos más lentos de lo normal de 135 medidos"
   },
   "fallos_repetidos": {
    "metrica": 1,
@@ -50,9 +50,9 @@
    "resumen": "16 de 16 repos con inglés y español detectados"
   },
   "informe_yarvis": {
-   "metrica": 94,
+   "metrica": 92,
    "ok": true,
-   "resumen": "Informe escrito (94 líneas) en yarvis_motores/estado/INFORME.md"
+   "resumen": "Informe escrito (92 líneas) en yarvis_motores/estado/INFORME.md"
   },
   "issues": {
    "metrica": 1,
@@ -72,12 +72,12 @@
   "pr_abiertas": {
    "metrica": 48,
    "ok": true,
-   "resumen": "48 pull requests abiertas, 17 con más de 3 días"
+   "resumen": "48 pull requests abiertas, 36 con más de 3 días"
   },
   "propuestas_respaldo": {
-   "metrica": 11,
+   "metrica": 13,
    "ok": true,
-   "resumen": "11 propuestas pendientes de revisión de 16 guardadas"
+   "resumen": "13 propuestas pendientes de revisión de 18 guardadas"
   },
   "publicar_redes": {
    "metrica": 1,
@@ -102,9 +102,9 @@
   "telegram_ruido": {
    "metrica": 1,
    "ok": true,
-   "resumen": "0 avisos leídos en 232 estados; 0 repetidos 3+ veces; 39 envíos en 24 h"
+   "resumen": "0 avisos leídos en 314 estados; 0 repetidos 3+ veces; 122 envíos en 24 h"
   }
  },
  "ok": 20,
- "segundos": 18.7
+ "segundos": 17.1
 }
