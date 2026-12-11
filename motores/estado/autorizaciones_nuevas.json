@@ -22,6 +22,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T23:27:34Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-11T06:33:00Z"
   }
  ],
  "metrica": 0,
@@ -29,5 +34,5 @@
  "nombre": "autorizaciones_nuevas",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-10T23:27:34Z"
+ "ultima": "2026-12-11T06:33:00Z"
 }

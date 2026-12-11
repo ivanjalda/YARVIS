@@ -1,10 +1,9 @@
 {
  "fallos": {
-  "ivanjalda/Aprende-Idiomas|Motores extra": "https://github.com/ivanjalda/Aprende-Idiomas/actions/runs/48685170135",
   "ivanjalda/agente-tiendas|Auditoria de catalogo": "https://github.com/ivanjalda/agente-tiendas/actions/runs/47653066642",
-  "ivanjalda/agente-tiendas|Gestionar borradores": "https://github.com/ivanjalda/agente-tiendas/actions/runs/47643885782",
   "ivanjalda/agente-tiendas|Informe diario tienda": "https://github.com/ivanjalda/agente-tiendas/actions/runs/47667108232",
+  "ivanjalda/dazmond-store|Médico (mantenimiento cada hora) y mejora diaria": "https://github.com/ivanjalda/dazmond-store/actions/runs/48723440247",
   "ivanjalda/equity-intelligence|Mesa de las Leyendas (Legends Table)": "https://github.com/ivanjalda/equity-intelligence/actions/runs/48678629876"
  },
- "ultima": "2026-12-11T01:25:54Z"
+ "ultima": "2026-12-11T06:34:36Z"
 }
