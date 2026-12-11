@@ -1,0 +1,410 @@
+{
+ "firma": "a90804b300bd",
+ "ultima": "2026-12-11T15:07:51Z",
+ "vistos": {
+  "1": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Promozia"
+  },
+  "10": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí "
+  },
+  "100": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "DAZMOND"
+  },
+  "101": {
+   "desde": "2026-12-09T00:00:00Z",
+   "titulo": "URGENTE"
+  },
+  "102": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "DAZMOND"
+  },
+  "11": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Acceso del turno automático a ivanjalda/CEO-Community16 y a dazmond-st"
+  },
+  "12": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "LotoPulse"
+  },
+  "13": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Decisiones cortas (puntos 42–49) y limpieza de Shopify (punto 50)."
+  },
+  "14": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Aurora Alma"
+  },
+  "15": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "DAZMOND"
+  },
+  "16": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "DAZ Premium Fit"
+  },
+  "17": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "DAZMOND"
+  },
+  "18": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Agente-Tiendas"
+  },
+  "19": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Study Analytic"
+  },
+  "2": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Lo que hoy impide cobrar (apartado 1): PR #2 de SportEVLab, Merchant C"
+  },
+  "20": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Crear los bots que faltan con @BotFather → /newbot y pasarme cada toke"
+  },
+  "21": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Valmont"
+  },
+  "22": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "RealTribu"
+  },
+  "23": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Equity Intrinsic"
+  },
+  "24": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Encender los servicios gratis de Cloudflare (bots personales y chat de"
+  },
+  "25": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Claves que pegas tú en GitHub (yo te guío; nunca las escribo):"
+  },
+  "26": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "SportEVLab"
+  },
+  "27": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Valmont"
+  },
+  "28": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "TikTok automático"
+  },
+  "29": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Abrir las redes que faltan (tú pones contraseña, teléfono y código; bi"
+  },
+  "3": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Precios en dólares para EE. UU. (puntos 5, 34 y 87)."
+  },
+  "30": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Canales y grupos de Telegram"
+  },
+  "31": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Bing Webmaster Tools: importar desde Google en 1 clic para SportEVLab,"
+  },
+  "32": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Google Search Console (verificación con un registro en Cloudflare) par"
+  },
+  "33": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "VisaGlobo"
+  },
+  "34": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Amazon"
+  },
+  "35": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Amazon KDP (libros Kindle y papel)"
+  },
+  "36": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Bing Shopping de DAZMOND"
+  },
+  "37": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Plataformas donde está el cliente (fichas listas en noche/kits/):"
+  },
+  "38": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Listas de correo gratis en Brevo"
+  },
+  "39": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "LotoPulse"
+  },
+  "4": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Study Analytic"
+  },
+  "40": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "LinguaTurbo"
+  },
+  "41": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Agente-Tiendas"
+  },
+  "42": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "DAZ Performance"
+  },
+  "43": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "DAZ Performance"
+  },
+  "44": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Valmont"
+  },
+  "45": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "VisaGlobo"
+  },
+  "46": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Aurora Alma"
+  },
+  "47": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "SingVoz"
+  },
+  "48": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "SportEVLab"
+  },
+  "49": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "LotoPulse"
+  },
+  "5": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "LotoPulse: decidir la caja de 1,99 € (PR #13, punto 93) y «fusiona la "
+  },
+  "50": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Agente-Tiendas"
+  },
+  "51": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "DAZ Premium Fit"
+  },
+  "52": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "DAZ Premium Fit"
+  },
+  "53": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Almacén gratis de la analítica con permiso (sin él no se mide nada): u"
+  },
+  "54": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Tu chat privado de Telegram en cada negocio (para el botón «🚫 No publi"
+  },
+  "55": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Llave de Meta que no caduca (para publicar y medir qué funciona) en Eq"
+  },
+  "56": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Copia diaria de datos propios (usuarios de Firebase y listas de Brevo)"
+  },
+  "57": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "IA de respaldo en los negocios que hoy solo usan Gemini (todo lo que e"
+  },
+  "58": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Listas de Brevo de cada negocio para contar suscriptores: Valmont, Nic"
+  },
+  "59": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Borrar dos ramas sobrantes (no tienen nada útil): LotoLab «motores-vir"
+  },
+  "6": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Facebook: pasar el control de seguridad del perfil para seguir creando"
+  },
+  "60": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Aurora Alma"
+  },
+  "61": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Equity Intrinsic"
+  },
+  "62": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Equity Intrinsic"
+  },
+  "63": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "DAZ Premium Fit"
+  },
+  "64": {
+   "desde": "2026-12-08T00:00:00Z",
+   "titulo": "Promozia"
+  },
+  "65": {
+   "desde": "2026-12-09T00:00:00Z",
+   "titulo": "DAZ Premium Fit"
+  },
+  "67": {
+   "desde": "2026-12-08T00:00:00Z",
+   "titulo": "Promozia"
+  },
+  "68": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Promozia"
+  },
+  "69": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Valmont"
+  },
+  "7": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "SingVoz"
+  },
+  "70": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Google Search Console (amplía el punto 32): enviar el mapa del sitio d"
+  },
+  "71": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Instagram"
+  },
+  "72": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "LinguaTurbo"
+  },
+  "73": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Promozia"
+  },
+  "74": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "DAZ Premium Fit"
+  },
+  "75": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "DAZ Premium Fit"
+  },
+  "76": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Guardar en GitHub los arreglos de web que el control automático frenó "
+  },
+  "77": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "RealTribu"
+  },
+  "78": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "SingVoz"
+  },
+  "79": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Precios a probar según la competencia (noche/competencia.md y competen"
+  },
+  "8": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Precios iguales en web y pago: puntos 91, 5 y 89."
+  },
+  "80": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Quitar los anuncios cruzados (regla de no mezclar negocios): anuncio d"
+  },
+  "81": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Equity Intrinsic"
+  },
+  "82": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Valmont"
+  },
+  "83": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "DAZ Performance"
+  },
+  "84": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "SportEVLab"
+  },
+  "85": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "LotoPulse"
+  },
+  "86": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Clave de Stripe solo de lectura para YARVIS (el motor de ventas te avi"
+  },
+  "87": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "DAZ Performance"
+  },
+  "88": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Marcar «Enforce HTTPS» en GitHub Pages (que quien entre por http:// pa"
+  },
+  "89": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Nexus Terminal y SingVoz"
+  },
+  "9": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Seguridad urgente: PR #3 de Aurora Alma (punto 14)."
+  },
+  "90": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "6 páginas nombran otra marca (regla de no mezclar negocios): Equity In"
+  },
+  "91": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Nexus Terminal"
+  },
+  "92": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "DAZ Premium Fit"
+  },
+  "93": {
+   "desde": "2026-12-09T00:00:00Z",
+   "titulo": "LotoPulse"
+  },
+  "94": {
+   "desde": "2026-12-09T00:00:00Z",
+   "titulo": "✅ HECHO (fusionada 09/12 14:15) Study Analytic"
+  },
+  "95": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "LotoPulse"
+  },
+  "96": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "SingVoz"
+  },
+  "97": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "DAZ Performance"
+  },
+  "98": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "LotoPulse"
+  },
+  "99": {
+   "desde": "2026-12-11T15:07:51Z",
+   "titulo": "Study Analytic"
+  }
+ }
+}

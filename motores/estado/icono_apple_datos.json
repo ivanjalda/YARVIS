@@ -1,0 +1,10 @@
+{
+ "activos": [
+  "lotopulse.com|icono_apple",
+  "valmontco.com|icono_apple"
+ ],
+ "textos": {
+  "lotopulse.com|icono_apple": "La portada no declara el icono para móviles (apple-touch-icon); con él queda bonito al guardarla en la pantalla de inicio.",
+  "valmontco.com|icono_apple": "La portada no declara el icono para móviles (apple-touch-icon); con él queda bonito al guardarla en la pantalla de inicio."
+ }
+}

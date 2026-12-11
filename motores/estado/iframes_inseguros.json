@@ -12,6 +12,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T12:48:41Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-11T15:09:10Z"
   }
  ],
  "metrica": 0,
@@ -19,5 +24,5 @@
  "nombre": "iframes_inseguros",
  "ok": true,
  "segundos": 0.1,
- "ultima": "2026-12-10T12:48:41Z"
+ "ultima": "2026-12-11T15:09:10Z"
 }

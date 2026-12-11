@@ -17,6 +17,11 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-10T12:48:48Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-11T15:09:18Z"
   }
  ],
  "metrica": 1,
@@ -24,5 +29,5 @@
  "nombre": "issues_motores_viejas",
  "ok": true,
  "segundos": 0.2,
- "ultima": "2026-12-10T12:48:48Z"
+ "ultima": "2026-12-11T15:09:18Z"
 }

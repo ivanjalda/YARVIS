@@ -1,6 +1,6 @@
 {
  "cada_horas": 6,
- "detalle": "19 repos leídos, 1 problemas en sports-edge",
+ "detalle": "19 repos leídos, 0 problemas",
  "funcion": "Mira la última publicación de la web (GitHub Pages) de cada repo y avisa si terminó con error",
  "historial": [
   {
@@ -37,12 +37,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-11T06:33:44Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-11T15:09:35Z"
   }
  ],
- "metrica": 1,
+ "metrica": 0,
  "metrica_que_mide": "repos con la última publicación de Pages en error",
  "nombre": "pages_builds",
  "ok": true,
- "segundos": 2.0,
- "ultima": "2026-12-11T06:33:44Z"
+ "segundos": 0.9,
+ "ultima": "2026-12-11T15:09:35Z"
 }

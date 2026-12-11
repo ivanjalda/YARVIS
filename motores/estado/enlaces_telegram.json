@@ -17,6 +17,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T12:48:35Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-11T15:08:59Z"
   }
  ],
  "metrica": 0,
@@ -24,5 +29,5 @@
  "nombre": "enlaces_telegram",
  "ok": true,
  "segundos": 0.4,
- "ultima": "2026-12-10T12:48:35Z"
+ "ultima": "2026-12-11T15:08:59Z"
 }

@@ -27,6 +27,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T12:49:01Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-11T15:09:24Z"
   }
  ],
  "metrica": 0,
@@ -34,5 +39,5 @@
  "nombre": "lang_html",
  "ok": true,
  "segundos": 0.1,
- "ultima": "2026-12-10T12:49:01Z"
+ "ultima": "2026-12-11T15:09:24Z"
 }

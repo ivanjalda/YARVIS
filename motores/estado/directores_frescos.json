@@ -97,12 +97,17 @@
    "metrica": 18,
    "ok": true,
    "t": "2026-12-11T11:54:35Z"
+  },
+  {
+   "metrica": 18,
+   "ok": true,
+   "t": "2026-12-11T15:08:54Z"
   }
  ],
  "metrica": 18,
  "metrica_que_mide": "directores sin actualizar",
  "nombre": "directores_frescos",
  "ok": true,
- "segundos": 4.7,
- "ultima": "2026-12-11T11:54:35Z"
+ "segundos": 2.3,
+ "ultima": "2026-12-11T15:08:54Z"
 }

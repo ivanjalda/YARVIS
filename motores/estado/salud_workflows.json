@@ -112,12 +112,17 @@
    "metrica": 4,
    "ok": true,
    "t": "2026-12-11T11:54:59Z"
+  },
+  {
+   "metrica": 4,
+   "ok": true,
+   "t": "2026-12-11T15:12:25Z"
   }
  ],
  "metrica": 4,
  "metrica_que_mide": "workflows en fallo",
  "nombre": "salud_workflows",
  "ok": true,
- "segundos": 20.4,
- "ultima": "2026-12-11T11:54:59Z"
+ "segundos": 16.0,
+ "ultima": "2026-12-11T15:12:25Z"
 }

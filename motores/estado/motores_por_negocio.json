@@ -42,6 +42,11 @@
    "metrica": 6,
    "ok": true,
    "t": "2026-12-10T12:49:06Z"
+  },
+  {
+   "metrica": 6,
+   "ok": true,
+   "t": "2026-12-11T15:09:30Z"
   }
  ],
  "metrica": 6,
@@ -49,5 +54,5 @@
  "nombre": "motores_por_negocio",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-10T12:49:06Z"
+ "ultima": "2026-12-11T15:09:30Z"
 }

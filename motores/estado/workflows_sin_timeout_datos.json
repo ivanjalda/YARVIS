@@ -1,6 +1,5 @@
 {
  "activos": {
-  "CEO-Community16|wf:vigilante.yml": "El proceso vigilante.yml tiene tareas sin tiempo máximo (revisar).",
   "DAZ-Premium-Fit-Performance|wf:auto-audit-repair.yml": "El proceso auto-audit-repair.yml tiene tareas sin tiempo máximo (guardian).",
   "DAZ-Premium-Fit-Performance|wf:brand.yml": "El proceso brand.yml tiene tareas sin tiempo máximo (brand).",
   "DAZ-Premium-Fit-Performance|wf:conectar-bot.yml": "El proceso conectar-bot.yml tiene tareas sin tiempo máximo (conectar).",
@@ -66,7 +65,7 @@
   "nexus-market-scanner|wf:prueba-fuentes.yml": "El proceso prueba-fuentes.yml tiene tareas sin tiempo máximo (prueba).",
   "sports-edge|wf:engine.yml": "El proceso engine.yml tiene tareas sin tiempo máximo (run)."
  },
- "ultima": "2026-12-09T07:06:10Z",
+ "ultima": "2026-12-11T15:12:48Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",

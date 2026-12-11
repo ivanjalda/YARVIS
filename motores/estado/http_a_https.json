@@ -42,12 +42,17 @@
    "metrica": 6,
    "ok": true,
    "t": "2026-12-10T12:48:41Z"
+  },
+  {
+   "metrica": 6,
+   "ok": true,
+   "t": "2026-12-11T15:09:08Z"
   }
  ],
  "metrica": 6,
  "metrica_que_mide": "webs que no redirigen de http a https",
  "nombre": "http_a_https",
  "ok": true,
- "segundos": 0.3,
- "ultima": "2026-12-10T12:48:41Z"
+ "segundos": 4.2,
+ "ultima": "2026-12-11T15:09:08Z"
 }

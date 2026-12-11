@@ -17,12 +17,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-11T01:24:55Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-11T15:09:43Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "PR abiertas con conflictos",
  "nombre": "pr_con_conflicto",
  "ok": true,
- "segundos": 1.2,
- "ultima": "2026-12-11T01:24:55Z"
+ "segundos": 0.9,
+ "ultima": "2026-12-11T15:09:43Z"
 }

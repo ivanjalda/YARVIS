@@ -17,12 +17,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T12:48:33Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-11T15:08:56Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con enlaces externos rotos",
  "nombre": "enlaces_externos",
  "ok": true,
- "segundos": 1.7,
- "ultima": "2026-12-10T12:48:33Z"
+ "segundos": 1.8,
+ "ultima": "2026-12-11T15:08:56Z"
 }

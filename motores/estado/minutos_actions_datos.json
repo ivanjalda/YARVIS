@@ -1,11 +1,11 @@
 {
  "activos": {
-  "YARVIS|minutos": "Ha usado unos 1345 minutos de procesos en 24 h (límite de aviso 300); conviene ver qué proceso se repite.",
-  "dazmond-store|minutos": "Ha usado unos 703 minutos de procesos en 24 h (límite de aviso 300); conviene ver qué proceso se repite.",
-  "dazpremiumfit-store|minutos": "Ha usado unos 3440 minutos de procesos en 24 h (límite de aviso 300); conviene ver qué proceso se repite.",
-  "sports-edge|minutos": "Ha usado unos 1181 minutos de procesos en 24 h (límite de aviso 300); conviene ver qué proceso se repite."
+  "YARVIS|minutos": "Ha usado unos 1181 minutos de procesos en 24 h (límite de aviso 300); conviene ver qué proceso se repite.",
+  "dazmond-store|minutos": "Ha usado unos 646 minutos de procesos en 24 h (límite de aviso 300); conviene ver qué proceso se repite.",
+  "dazpremiumfit-store|minutos": "Ha usado unos 3513 minutos de procesos en 24 h (límite de aviso 300); conviene ver qué proceso se repite.",
+  "sports-edge|minutos": "Ha usado unos 1114 minutos de procesos en 24 h (límite de aviso 300); conviene ver qué proceso se repite."
  },
- "ultima": "2026-12-11T01:24:43Z",
+ "ultima": "2026-12-11T15:09:28Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",

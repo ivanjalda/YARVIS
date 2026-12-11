@@ -12,12 +12,17 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-10T12:49:09Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-11T15:09:34Z"
   }
  ],
  "metrica": 2,
  "metrica_que_mide": "webs con etiquetas Open Graph incompletas",
  "nombre": "og_completo",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-10T12:49:09Z"
+ "segundos": 0.8,
+ "ultima": "2026-12-11T15:09:34Z"
 }

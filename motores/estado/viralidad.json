@@ -42,12 +42,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T12:52:25Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-11T15:12:47Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "negocios con datos de viralidad suficientes",
  "nombre": "viralidad",
  "ok": true,
- "segundos": 1.1,
- "ultima": "2026-12-10T12:52:25Z"
+ "segundos": 1.6,
+ "ultima": "2026-12-11T15:12:47Z"
 }

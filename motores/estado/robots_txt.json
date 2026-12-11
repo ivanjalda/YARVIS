@@ -42,6 +42,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T12:51:43Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-11T15:12:08Z"
   }
  ],
  "metrica": 0,
@@ -49,5 +54,5 @@
  "nombre": "robots_txt",
  "ok": true,
  "segundos": 0.5,
- "ultima": "2026-12-10T12:51:43Z"
+ "ultima": "2026-12-11T15:12:08Z"
 }

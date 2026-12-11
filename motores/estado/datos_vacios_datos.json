@@ -1,0 +1,26 @@
+{
+ "activos": {
+  "EXAM-ANALITICS|data/fechas.json": "data/fechas.json está vacío; conviene revisar que la web tenga datos que mostrar.",
+  "Vamont-Academy|data/aprobaciones.json": "data/aprobaciones.json está vacío; conviene revisar que la web tenga datos que mostrar."
+ },
+ "ultima": "2026-12-11T15:08:51Z",
+ "vistos": [
+  "Aprende-Idiomas",
+  "DAZ-Premium-Fit-Performance",
+  "EXAM-ANALITICS",
+  "LotoLab",
+  "Negocios-An-lisis-y-Predicci-n",
+  "Psicologo-NO-TE-QUITES-LA-VIDA",
+  "Quedarpara.com",
+  "Rastreador-de-Precios",
+  "Talento-Vocal",
+  "Vamont-Academy",
+  "Visados",
+  "dazmond-store",
+  "dazpremiumfit-store",
+  "equity-intelligence",
+  "nexus-market-scanner",
+  "nexus-terminal",
+  "sports-edge"
+ ]
+}

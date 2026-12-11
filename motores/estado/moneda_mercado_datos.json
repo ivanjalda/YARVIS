@@ -1,0 +1,10 @@
+{
+ "activos": [
+  "nexusterminalalerts.com|euros",
+  "singvoz.com|euros"
+ ],
+ "textos": {
+  "nexusterminalalerts.com|euros": "En la versión en inglés los precios salen en € y no hay ninguno en $ (solo informo).",
+  "singvoz.com|euros": "En la versión en inglés los precios salen en € y no hay ninguno en $ (solo informo)."
+ }
+}

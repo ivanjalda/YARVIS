@@ -1,0 +1,8 @@
+{
+ "activos": [
+  "auroraalma.com|imagenes_sin_dimensiones"
+ ],
+ "textos": {
+  "auroraalma.com|imagenes_sin_dimensiones": "5 de 5 imágenes de la portada no traen width y height; ponerlos evita saltos al cargar."
+ }
+}

@@ -1,6 +1,6 @@
 {
  "cada_horas": 12,
- "detalle": "3 de 71 motores con la métrica más de 3 veces lo habitual: registro_al_dia (10 frente a 1), ramas_sin_pr (171 frente a 40), volumen_avisos (55 frente a 15)",
+ "detalle": "4 de 82 motores con la métrica más de 3 veces lo habitual: registro_al_dia (13 frente a 1), pr_abiertas (39 frente a 10), ramas_sin_pr (173 frente a 47.5), informe_ceo_fresco (18.1 frente a 5.1)",
  "funcion": "Lee los estados de los motores y avisa si la métrica de la última pasada es más de 3 veces la mediana de su historial",
  "historial": [
   {
@@ -17,12 +17,17 @@
    "metrica": 3,
    "ok": true,
    "t": "2026-12-11T01:24:40Z"
+  },
+  {
+   "metrica": 4,
+   "ok": true,
+   "t": "2026-12-11T15:09:26Z"
   }
  ],
- "metrica": 3,
+ "metrica": 4,
  "metrica_que_mide": "motores con la métrica disparada (más de 3 veces lo habitual)",
  "nombre": "metrica_anomala",
  "ok": true,
- "segundos": 0.0,
- "ultima": "2026-12-11T01:24:40Z"
+ "segundos": 0.8,
+ "ultima": "2026-12-11T15:09:26Z"
 }

@@ -52,12 +52,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-11T01:25:59Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-11T15:12:30Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "suscriptores totales",
  "nombre": "suscriptores",
  "ok": true,
- "segundos": 4.4,
- "ultima": "2026-12-11T01:25:59Z"
+ "segundos": 1.4,
+ "ultima": "2026-12-11T15:12:30Z"
 }

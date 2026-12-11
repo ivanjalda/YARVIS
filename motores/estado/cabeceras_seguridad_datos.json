@@ -1,0 +1,38 @@
+{
+ "activos": [
+  "auroraalma.com|gh_pages",
+  "dazmond.com|gh_pages",
+  "dazperformance.com|gh_pages",
+  "dazpremiumfit.com|gh_pages",
+  "equityintrinsic.com|gh_pages",
+  "linguaturbo.com|gh_pages",
+  "lotopulse.com|gh_pages",
+  "nexusterminalalerts.com|gh_pages",
+  "nichopro.com|gh_pages",
+  "promozia.com|gh_pages",
+  "realtribu.com|gh_pages",
+  "singvoz.com|gh_pages",
+  "sportevlab.com|gh_pages",
+  "studyanalytic.com|gh_pages",
+  "valmontco.com|gh_pages",
+  "visaglobo.com|gh_pages"
+ ],
+ "textos": {
+  "auroraalma.com|gh_pages": "Faltan cabeceras de seguridad (hsts, marcos, nosniff, referrer); GitHub Pages no deja ponerlas, hace falta Cloudflare delante. (solo informo)",
+  "dazmond.com|gh_pages": "Faltan cabeceras de seguridad (hsts, marcos, nosniff, referrer); GitHub Pages no deja ponerlas, hace falta Cloudflare delante. (solo informo)",
+  "dazperformance.com|gh_pages": "Faltan cabeceras de seguridad (hsts, marcos, nosniff, referrer); GitHub Pages no deja ponerlas, hace falta Cloudflare delante. (solo informo)",
+  "dazpremiumfit.com|gh_pages": "Faltan cabeceras de seguridad (hsts, marcos, nosniff, referrer); GitHub Pages no deja ponerlas, hace falta Cloudflare delante. (solo informo)",
+  "equityintrinsic.com|gh_pages": "Faltan cabeceras de seguridad (hsts, marcos, nosniff, referrer); GitHub Pages no deja ponerlas, hace falta Cloudflare delante. (solo informo)",
+  "linguaturbo.com|gh_pages": "Faltan cabeceras de seguridad (hsts, marcos, nosniff, referrer); GitHub Pages no deja ponerlas, hace falta Cloudflare delante. (solo informo)",
+  "lotopulse.com|gh_pages": "Faltan cabeceras de seguridad (hsts, marcos, nosniff, referrer); GitHub Pages no deja ponerlas, hace falta Cloudflare delante. (solo informo)",
+  "nexusterminalalerts.com|gh_pages": "Faltan cabeceras de seguridad (hsts, marcos, nosniff, referrer); GitHub Pages no deja ponerlas, hace falta Cloudflare delante. (solo informo)",
+  "nichopro.com|gh_pages": "Faltan cabeceras de seguridad (hsts, marcos, nosniff, referrer); GitHub Pages no deja ponerlas, hace falta Cloudflare delante. (solo informo)",
+  "promozia.com|gh_pages": "Faltan cabeceras de seguridad (hsts, marcos, nosniff, referrer); GitHub Pages no deja ponerlas, hace falta Cloudflare delante. (solo informo)",
+  "realtribu.com|gh_pages": "Faltan cabeceras de seguridad (hsts, marcos, nosniff, referrer); GitHub Pages no deja ponerlas, hace falta Cloudflare delante. (solo informo)",
+  "singvoz.com|gh_pages": "Faltan cabeceras de seguridad (hsts, marcos, nosniff, referrer); GitHub Pages no deja ponerlas, hace falta Cloudflare delante. (solo informo)",
+  "sportevlab.com|gh_pages": "Faltan cabeceras de seguridad (hsts, marcos, nosniff, referrer); GitHub Pages no deja ponerlas, hace falta Cloudflare delante. (solo informo)",
+  "studyanalytic.com|gh_pages": "Faltan cabeceras de seguridad (hsts, marcos, nosniff, referrer); GitHub Pages no deja ponerlas, hace falta Cloudflare delante. (solo informo)",
+  "valmontco.com|gh_pages": "Faltan cabeceras de seguridad (hsts, marcos, nosniff, referrer); GitHub Pages no deja ponerlas, hace falta Cloudflare delante. (solo informo)",
+  "visaglobo.com|gh_pages": "Faltan cabeceras de seguridad (hsts, marcos, nosniff, referrer); GitHub Pages no deja ponerlas, hace falta Cloudflare delante. (solo informo)"
+ }
+}

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T11:54:38Z",
+ "actualizado": "2026-12-11T15:12:08Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -77,7 +77,21 @@
    "negocio": "DAZMOND",
    "ruta": "noche/propuestas/2026-12-11/0102-dazmond-revision.md",
    "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-11",
+   "ia": "Cloudflare Workers AI/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "negocio": "RealTribu",
+   "ruta": "noche/propuestas/2026-12-11/1319-realtribu-revision.md",
+   "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-11",
+   "ia": "Cloudflare Workers AI/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "negocio": "SportEVLab",
+   "ruta": "noche/propuestas/2026-12-11/1557-sportevlab-revision.md",
+   "tarea": "revision"
   }
  ],
- "total": 11
+ "total": 13
 }

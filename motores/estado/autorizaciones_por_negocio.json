@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "213 puntos pendientes, 16 marcas con más de 10. Más puntos: DAZMOND (45), DAZ Premium Fit (35), SportEVLab (32), LotoPulse (31), SingVoz (28)",
+ "detalle": "214 puntos pendientes, 16 marcas con más de 10. Más puntos: DAZMOND (46), DAZ Premium Fit (36), SportEVLab (32), LotoPulse (31), SingVoz (29)",
  "funcion": "Cuenta los puntos de noche/autorizaciones.md que nombran cada marca y avisa si una pasa de 10 pendientes",
  "historial": [
   {
@@ -12,6 +12,11 @@
    "metrica": 16,
    "ok": true,
    "t": "2026-12-10T12:47:39Z"
+  },
+  {
+   "metrica": 16,
+   "ok": true,
+   "t": "2026-12-11T15:07:51Z"
   }
  ],
  "metrica": 16,
@@ -19,5 +24,5 @@
  "nombre": "autorizaciones_por_negocio",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-10T12:47:39Z"
+ "ultima": "2026-12-11T15:07:51Z"
 }

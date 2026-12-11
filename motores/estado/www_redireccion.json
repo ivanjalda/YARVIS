@@ -42,12 +42,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-10T12:52:26Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-11T15:12:48Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con www roto",
  "nombre": "www_redireccion",
  "ok": true,
- "segundos": 0.4,
- "ultima": "2026-12-10T12:52:26Z"
+ "segundos": 0.5,
+ "ultima": "2026-12-11T15:12:48Z"
 }

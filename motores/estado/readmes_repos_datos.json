@@ -1,0 +1,30 @@
+{
+ "activos": [
+  "Aprende-Idiomas|corto",
+  "DAZ-Premium-Fit-Performance|sin_readme",
+  "EXAM-ANALITICS|corto",
+  "LotoLab|corto",
+  "Quedarpara.com|corto",
+  "Vamont-Academy|sin_readme",
+  "dazmond-store|sin_readme",
+  "dazpremiumfit-store|corto",
+  "equity-intelligence|corto",
+  "nexus-market-scanner|sin_readme",
+  "nexus-terminal|sin_readme",
+  "sports-edge|corto"
+ ],
+ "textos": {
+  "Aprende-Idiomas|corto": "El README es muy corto (menos de 300 caracteres).",
+  "DAZ-Premium-Fit-Performance|sin_readme": "No tiene README.",
+  "EXAM-ANALITICS|corto": "El README es muy corto (menos de 300 caracteres).",
+  "LotoLab|corto": "El README es muy corto (menos de 300 caracteres).",
+  "Quedarpara.com|corto": "El README es muy corto (menos de 300 caracteres).",
+  "Vamont-Academy|sin_readme": "No tiene README.",
+  "dazmond-store|sin_readme": "No tiene README.",
+  "dazpremiumfit-store|corto": "El README es muy corto (menos de 300 caracteres).",
+  "equity-intelligence|corto": "El README es muy corto (menos de 300 caracteres).",
+  "nexus-market-scanner|sin_readme": "No tiene README.",
+  "nexus-terminal|sin_readme": "No tiene README.",
+  "sports-edge|corto": "El README es muy corto (menos de 300 caracteres)."
+ }
+}

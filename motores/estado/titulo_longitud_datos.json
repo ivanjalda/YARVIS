@@ -1,0 +1,16 @@
+{
+ "activos": [
+  "auroraalma.com|titulo_longitud",
+  "dazperformance.com|titulo_longitud",
+  "lotopulse.com|titulo_longitud",
+  "nexusterminalalerts.com|titulo_longitud",
+  "studyanalytic.com|titulo_longitud"
+ ],
+ "textos": {
+  "auroraalma.com|titulo_longitud": "El título de la portada tiene 73 caracteres; lo ideal es de 10 a 70 para que Google lo muestre entero.",
+  "dazperformance.com|titulo_longitud": "El título de la portada tiene 101 caracteres; lo ideal es de 10 a 70 para que Google lo muestre entero.",
+  "lotopulse.com|titulo_longitud": "El título de la portada tiene 89 caracteres; lo ideal es de 10 a 70 para que Google lo muestre entero.",
+  "nexusterminalalerts.com|titulo_longitud": "El título de la portada tiene 82 caracteres; lo ideal es de 10 a 70 para que Google lo muestre entero.",
+  "studyanalytic.com|titulo_longitud": "El título de la portada tiene 95 caracteres; lo ideal es de 10 a 70 para que Google lo muestre entero."
+ }
+}

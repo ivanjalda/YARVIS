@@ -1,0 +1,10 @@
+{
+ "activos": [
+  "nichopro.com|og_completo",
+  "valmontco.com|og_completo"
+ ],
+ "textos": {
+  "nichopro.com|og_completo": "A la portada le faltan estas etiquetas para compartir: og:url (la dirección).",
+  "valmontco.com|og_completo": "A la portada le faltan estas etiquetas para compartir: og:url (la dirección), og:type (el tipo de página)."
+ }
+}
