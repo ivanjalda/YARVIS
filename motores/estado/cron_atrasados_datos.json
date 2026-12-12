@@ -51,7 +51,7 @@
   "sports-edge|cron:mantenimiento.yml": "El proceso «Mantenimiento» debería correr cada 2 horas y lleva 14 horas sin hacerlo; conviene revisarlo.",
   "sports-edge|cron:resultados.yml": "El proceso «Resultados Telegram» debería correr cada hora y lleva 5 horas sin hacerlo; conviene revisarlo."
  },
- "ultima": "2026-12-12T14:11:26Z",
+ "ultima": "2026-12-12T14:13:09Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",
