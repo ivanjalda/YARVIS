@@ -22,12 +22,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-11T15:12:25Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-12T15:36:56Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs sin sección de suscripción a la vista",
  "nombre": "seccion_suscripcion",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-11T15:12:25Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-12T15:36:56Z"
 }

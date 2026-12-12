@@ -47,12 +47,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-11T15:12:48Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-12T15:37:06Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "workflows desactivados",
  "nombre": "workflows_desactivados",
  "ok": true,
- "segundos": 0.5,
- "ultima": "2026-12-11T15:12:48Z"
+ "segundos": 0.0,
+ "ultima": "2026-12-12T15:37:06Z"
 }

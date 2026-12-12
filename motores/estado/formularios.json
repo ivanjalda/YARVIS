@@ -47,12 +47,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-11T15:09:03Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-12T15:33:45Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "formularios rotos",
  "nombre": "formularios",
  "ok": true,
- "segundos": 0.3,
- "ultima": "2026-12-11T15:09:03Z"
+ "segundos": 1.0,
+ "ultima": "2026-12-12T15:33:45Z"
 }

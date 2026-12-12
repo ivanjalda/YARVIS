@@ -42,12 +42,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-11T15:09:37Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-12T15:34:20Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "imágenes de portada de más de 500 KB",
  "nombre": "peso_imagenes",
  "ok": true,
- "segundos": 0.4,
- "ultima": "2026-12-11T15:09:37Z"
+ "segundos": 0.5,
+ "ultima": "2026-12-12T15:34:20Z"
 }

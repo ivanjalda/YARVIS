@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "Última medida 0 frente a una mediana de 0 en 13 pasadas",
+ "detalle": "Última medida 0 frente a una mediana de 0 en 17 pasadas",
  "funcion": "Mira el estado del motor de velocidad y avisa si su última medida es más del doble de lo habitual (mediana)",
  "historial": [
   {
@@ -17,6 +17,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-11T15:09:24Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-12T15:34:04Z"
   }
  ],
  "metrica": 0,
@@ -24,5 +29,5 @@
  "nombre": "lentitud_tendencia",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-11T15:09:24Z"
+ "ultima": "2026-12-12T15:34:04Z"
 }

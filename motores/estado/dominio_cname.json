@@ -22,12 +22,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-11T15:08:54Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-12T15:33:37Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "negocios con dominio de Pages distinto",
  "nombre": "dominio_cname",
  "ok": true,
- "segundos": 0.5,
- "ultima": "2026-12-11T15:08:54Z"
+ "segundos": 0.6,
+ "ultima": "2026-12-12T15:33:37Z"
 }

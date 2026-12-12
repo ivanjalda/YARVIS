@@ -22,6 +22,11 @@
    "metrica": 64,
    "ok": true,
    "t": "2026-12-11T15:12:48Z"
+  },
+  {
+   "metrica": 64,
+   "ok": true,
+   "t": "2026-12-12T15:37:06Z"
   }
  ],
  "metrica": 64,
@@ -29,5 +34,5 @@
  "nombre": "workflows_sin_timeout",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-11T15:12:48Z"
+ "ultima": "2026-12-12T15:37:06Z"
 }

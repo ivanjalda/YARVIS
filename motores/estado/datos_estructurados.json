@@ -32,6 +32,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-11T15:08:34Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-12T15:33:28Z"
   }
  ],
  "metrica": 0,
@@ -39,5 +44,5 @@
  "nombre": "datos_estructurados",
  "ok": true,
  "segundos": 0.2,
- "ultima": "2026-12-11T15:08:34Z"
+ "ultima": "2026-12-12T15:33:28Z"
 }

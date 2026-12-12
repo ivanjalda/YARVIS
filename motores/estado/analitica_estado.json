@@ -47,12 +47,17 @@
    "metrica": 5,
    "ok": true,
    "t": "2026-12-11T15:07:41Z"
+  },
+  {
+   "metrica": 5,
+   "ok": true,
+   "t": "2026-12-12T15:33:16Z"
   }
  ],
  "metrica": 5,
  "metrica_que_mide": "webs con analítica cargada",
  "nombre": "analitica_estado",
  "ok": true,
- "segundos": 0.3,
- "ultima": "2026-12-11T15:07:41Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-12T15:33:16Z"
 }

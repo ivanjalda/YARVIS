@@ -32,12 +32,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-11T15:07:41Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-12T15:33:17Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con el año del copyright anticuado",
  "nombre": "ano_copyright",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-11T15:07:41Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-12T15:33:17Z"
 }

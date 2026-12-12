@@ -17,6 +17,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-11T15:07:50Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-12T15:33:22Z"
   }
  ],
  "metrica": 0,
@@ -24,5 +29,5 @@
  "nombre": "archivos_sensibles_web",
  "ok": true,
  "segundos": 2.0,
- "ultima": "2026-12-11T15:07:50Z"
+ "ultima": "2026-12-12T15:33:22Z"
 }
