@@ -42,6 +42,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-11T15:12:06Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-12T03:42:18Z"
   }
  ],
  "metrica": 0,
@@ -49,5 +54,5 @@
  "nombre": "registro_duplicados",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-11T15:12:06Z"
+ "ultima": "2026-12-12T03:42:18Z"
 }

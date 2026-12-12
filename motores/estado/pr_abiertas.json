@@ -1,6 +1,6 @@
 {
  "cada_horas": 12,
- "detalle": "48 PR abiertas, 47 esperan más de 2 días",
+ "detalle": "48 PR abiertas, 48 esperan más de 2 días",
  "funcion": "Cuenta las PR abiertas de todos los repos y cuántas esperan más de 2 días; resume solo si cambia la lista",
  "historial": [
   {
@@ -67,12 +67,17 @@
    "metrica": 47,
    "ok": true,
    "t": "2026-12-11T15:09:41Z"
+  },
+  {
+   "metrica": 48,
+   "ok": true,
+   "t": "2026-12-12T03:41:47Z"
   }
  ],
- "metrica": 47,
+ "metrica": 48,
  "metrica_que_mide": "PR esperando más de 2 días",
  "nombre": "pr_abiertas",
  "ok": true,
- "segundos": 3.9,
- "ultima": "2026-12-11T15:09:41Z"
+ "segundos": 5.1,
+ "ultima": "2026-12-12T03:41:47Z"
 }

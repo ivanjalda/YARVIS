@@ -1,8 +1,16 @@
 {
  "activos": {
-  "dazmond-store|sinturno": "No ha tenido ningún turno en las últimas 48 horas; conviene darle su turno."
+  "LotoLab|sinturno": "No ha tenido ningún turno en las últimas 48 horas; conviene darle su turno.",
+  "Quedarpara.com|sinturno": "No ha tenido ningún turno en las últimas 48 horas; conviene darle su turno.",
+  "Rastreador-de-Precios|sinturno": "No ha tenido ningún turno en las últimas 48 horas; conviene darle su turno.",
+  "Talento-Vocal|sinturno": "No ha tenido ningún turno en las últimas 48 horas; conviene darle su turno.",
+  "Visados|sinturno": "No ha tenido ningún turno en las últimas 48 horas; conviene darle su turno.",
+  "dazmond-store|sinturno": "No ha tenido ningún turno en las últimas 48 horas; conviene darle su turno.",
+  "dazpremiumfit-store|sinturno": "No ha tenido ningún turno en las últimas 48 horas; conviene darle su turno.",
+  "nexus-market-scanner|sinturno": "No ha tenido ningún turno en las últimas 48 horas; conviene darle su turno.",
+  "nexus-terminal|sinturno": "No ha tenido ningún turno en las últimas 48 horas; conviene darle su turno."
  },
- "ultima": "2026-12-11T15:09:33Z",
+ "ultima": "2026-12-12T03:41:37Z",
  "vistos": [
   "Aprende-Idiomas",
   "DAZ-Premium-Fit-Performance",

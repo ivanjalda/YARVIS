@@ -42,12 +42,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-11T15:09:30Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-12T03:41:37Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "motores intermitentes",
  "nombre": "motores_intermitentes",
  "ok": true,
- "segundos": 0.3,
- "ultima": "2026-12-11T15:09:30Z"
+ "segundos": 0.0,
+ "ultima": "2026-12-12T03:41:37Z"
 }

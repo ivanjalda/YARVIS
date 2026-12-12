@@ -1,6 +1,6 @@
 {
  "cada_horas": 12,
- "detalle": "2 automatizaciones vistas, 1 problemas",
+ "detalle": "2 automatizaciones vistas, 0 problemas",
  "funcion": "Lee yarvis/estado.json de agente-tiendas y avisa de automatizaciones que fallan o de un estado parado",
  "historial": [
   {
@@ -52,12 +52,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-11T15:07:16Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-12T03:40:35Z"
   }
  ],
- "metrica": 1,
+ "metrica": 0,
  "metrica_que_mide": "problemas del agente de tiendas",
  "nombre": "agente_tiendas",
  "ok": true,
- "segundos": 0.6,
- "ultima": "2026-12-11T15:07:16Z"
+ "segundos": 1.0,
+ "ultima": "2026-12-12T03:40:35Z"
 }

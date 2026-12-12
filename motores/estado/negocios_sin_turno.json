@@ -1,6 +1,6 @@
 {
  "cada_horas": 12,
- "detalle": "16 de 17 negocios con turno en 48 h; sin turno: DAZMOND",
+ "detalle": "8 de 17 negocios con turno en 48 h; sin turno: LotoPulse, RealTribu, Promozia, SingVoz, VisaGlobo, DAZMOND, DAZ Premium Fit, Nexus Market Scanner, Nexus Terminal",
  "funcion": "Busca cada negocio en los mensajes «Turno …» de los últimos cambios de YARVIS y avisa de los que llevan 48 h sin turno",
  "historial": [
   {
@@ -22,12 +22,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-11T15:09:33Z"
+  },
+  {
+   "metrica": 9,
+   "ok": true,
+   "t": "2026-12-12T03:41:41Z"
   }
  ],
- "metrica": 1,
+ "metrica": 9,
  "metrica_que_mide": "negocios sin ningún turno en 48 h",
  "nombre": "negocios_sin_turno",
  "ok": true,
- "segundos": 1.1,
- "ultima": "2026-12-11T15:09:33Z"
+ "segundos": 4.5,
+ "ultima": "2026-12-12T03:41:41Z"
 }
