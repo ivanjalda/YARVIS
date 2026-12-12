@@ -1,18 +1,18 @@
 {
  "activos": {
-  "ceo_motores|anomala": "«ceo_motores» ha medido 44 y lo habitual es 1.5 (más de 3 veces); conviene mirar qué ha cambiado.",
-  "pr_abiertas|anomala": "«pr_abiertas» ha medido 47 y lo habitual es 10 (más de 3 veces); conviene mirar qué ha cambiado.",
-  "ramas_sin_pr|anomala": "«ramas_sin_pr» ha medido 207 y lo habitual es 55 (más de 3 veces); conviene mirar qué ha cambiado.",
+  "ceo_motores|anomala": "«ceo_motores» ha medido 44 y lo habitual es 2 (más de 3 veces); conviene mirar qué ha cambiado.",
+  "pr_abiertas|anomala": "«pr_abiertas» ha medido 48 y lo habitual es 10 (más de 3 veces); conviene mirar qué ha cambiado.",
   "registro_al_dia|anomala": "«registro_al_dia» ha medido 19 y lo habitual es 1 (más de 3 veces); conviene mirar qué ha cambiado.",
-  "volumen_avisos|anomala": "«volumen_avisos» ha medido 141 y lo habitual es 40 (más de 3 veces); conviene mirar qué ha cambiado."
+  "volumen_avisos|anomala": "«volumen_avisos» ha medido 156 y lo habitual es 43.5 (más de 3 veces); conviene mirar qué ha cambiado."
  },
- "ultima": "2026-12-12T03:41:33Z",
+ "ultima": "2026-12-12T19:27:34Z",
  "vistos": [
   "404_personalizada",
   "agente_tiendas",
   "aislamiento_marcas",
   "analitica_estado",
   "ano_copyright",
+  "archivos_sensibles_repo",
   "autorizaciones",
   "autorizaciones_antiguas",
   "autorizaciones_nuevas",
@@ -24,6 +24,7 @@
   "ceo_sincronia",
   "certificados",
   "cola",
+  "cola_a_medias",
   "commits_pesados",
   "commits_recientes",
   "compartir",

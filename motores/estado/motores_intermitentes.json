@@ -1,6 +1,6 @@
 {
  "cada_horas": 12,
- "detalle": "1 de 150 motores intermitentes: tokens_caducados (4 cambios)",
+ "detalle": "1 de 150 motores intermitentes: tokens_caducados (3 cambios)",
  "funcion": "Avisa de los motores cuyas últimas 10 ejecuciones alternan entre bien y fallo 3 o más veces",
  "historial": [
   {
@@ -47,6 +47,11 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-12T03:41:37Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-12T19:27:38Z"
   }
  ],
  "metrica": 1,
@@ -54,5 +59,5 @@
  "nombre": "motores_intermitentes",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-12T03:41:37Z"
+ "ultima": "2026-12-12T19:27:38Z"
 }

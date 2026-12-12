@@ -1,6 +1,6 @@
 {
  "cada_horas": 12,
- "detalle": "8 repos de 20 leídos, 82 problemas en LotoLab, Negocios-An-lisis-y-Predicci-n, Psicologo-NO-TE-QUITES-LA-VIDA, Quedarpara.com, Rastreador-de-Precios, Talento-Vocal, Vamont-Academy, Visados",
+ "detalle": "8 repos de 20 leídos, 108 problemas en YARVIS, agente-tiendas, dazmond-store, dazpremiumfit-store, equity-intelligence, nexus-terminal, sports-edge",
  "funcion": "Busca ramas con cambios por delante de main que no tienen PR abierta (8 repos por pasada, rotando)",
  "historial": [
   {
@@ -47,12 +47,17 @@
    "metrica": 215,
    "ok": true,
    "t": "2026-12-12T03:42:18Z"
+  },
+  {
+   "metrica": 215,
+   "ok": true,
+   "t": "2026-12-12T19:28:18Z"
   }
  ],
  "metrica": 215,
  "metrica_que_mide": "ramas con cambios y sin PR abierta",
  "nombre": "ramas_sin_pr",
  "ok": true,
- "segundos": 29.0,
- "ultima": "2026-12-12T03:42:18Z"
+ "segundos": 27.7,
+ "ultima": "2026-12-12T19:28:18Z"
 }

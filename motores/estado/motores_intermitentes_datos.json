@@ -1,8 +1,8 @@
 {
  "activos": {
-  "tokens_caducados|intermitente": "tokens_caducados va y viene: ha alternado entre bien y fallo 4 veces en sus últimas 10 ejecuciones."
+  "tokens_caducados|intermitente": "tokens_caducados va y viene: ha alternado entre bien y fallo 3 veces en sus últimas 10 ejecuciones."
  },
- "ultima": "2026-12-12T03:41:37Z",
+ "ultima": "2026-12-12T19:27:38Z",
  "vistos": [
   "404_personalizada",
   "acciones_obsoletas",
