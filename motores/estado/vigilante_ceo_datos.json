@@ -1,8 +1,6 @@
 {
- "activos": {
-  "vigilante|parado": "El vigilante del CEO lleva 21 horas sin ejecutarse; conviene revisarlo."
- },
- "ultima": "2026-12-12T19:28:48Z",
+ "activos": {},
+ "ultima": "2026-12-12T22:42:05Z",
  "vistos": [
   "vigilante"
  ]

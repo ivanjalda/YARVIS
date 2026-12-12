@@ -1,9 +1,9 @@
 {
  "activos": {
-  "YARVIS|parado": "La última ejecución de respaldo.yml fue hace 6 horas (lo normal es menos de 6).",
-  "YARVIS|pocas": "respaldo.yml solo se ha ejecutado 3 vez(veces) en 24 h (lo normal es 6 o más); conviene revisar su horario."
+  "YARVIS|parado": "La última ejecución de respaldo.yml fue hace 15 horas (lo normal es menos de 6).",
+  "YARVIS|pocas": "respaldo.yml solo se ha ejecutado 2 vez(veces) en 24 h (lo normal es 6 o más); conviene revisar su horario."
  },
- "ultima": "2026-12-12T14:13:35Z",
+ "ultima": "2026-12-12T22:41:33Z",
  "vistos": [
   "YARVIS"
  ]
