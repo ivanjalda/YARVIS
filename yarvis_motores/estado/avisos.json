@@ -1,75 +1,61 @@
 {
- "actualizado": "2026-12-11T22:09:24Z",
+ "actualizado": "2026-12-12T11:54:01Z",
  "avisos": [
   {
-   "clave": "respaldo_sin_revisar:13",
-   "desde": "2026-12-11T22:09:24Z",
+   "clave": "cola_pendiente:38",
+   "desde": "2026-12-12T11:54:01Z",
+   "motor": "cola",
+   "nuevo": true,
+   "texto": "Cola: el punto 38 sigue pendiente desde hace 3 días."
+  },
+  {
+   "clave": "respaldo_sin_revisar:15",
+   "desde": "2026-12-12T11:54:01Z",
    "motor": "propuestas_respaldo",
    "nuevo": true,
-   "texto": "Hay 13 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 4 días."
+   "texto": "Hay 15 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 5 días."
   },
   {
-   "clave": "workflow_lento:Vamont-Academy|Academia (copia de Shopify, cobros, ventas y web)",
-   "desde": "2026-12-11T22:09:24Z",
+   "clave": "registro_parado",
+   "desde": "2026-12-12T11:54:01Z",
+   "motor": "registro_actividad",
+   "nuevo": true,
+   "texto": "El registro de la noche no tiene ninguna línea fechada de ayer ni de hoy: puede que el trabajo se haya parado."
+  },
+  {
+   "clave": "workflow_lento:dazpremiumfit-store|Motor diario DPF",
+   "desde": "2026-12-12T11:54:01Z",
    "motor": "duracion_workflows",
    "nuevo": true,
-   "texto": "Valmont: «Academia (copia de Shopify, cobros, ventas y web)» tarda 2.1 min y lo normal eran 1.0 min."
+   "texto": "DAZ Premium Fit: «Motor diario DPF» tarda 22.5 min y lo normal eran 11.5 min."
   },
   {
-   "clave": "workflow_lento:EXAM-ANALITICS|Motor diario",
-   "desde": "2026-12-11T22:09:24Z",
-   "motor": "duracion_workflows",
-   "nuevo": true,
-   "texto": "Study Analytic: «Motor diario» tarda 12.1 min y lo normal eran 4.0 min."
-  },
-  {
-   "clave": "pr_viejas:36",
-   "desde": "2026-12-11T22:09:24Z",
+   "clave": "pr_viejas:47",
+   "desde": "2026-12-12T11:54:01Z",
    "motor": "pr_abiertas",
    "nuevo": true,
-   "texto": "Hay 36 pull request(s) abiertas desde hace más de 3 días (la más antigua: DAZMOND #1, 5 días)."
+   "texto": "Hay 47 pull request(s) abiertas desde hace más de 3 días (la más antigua: DAZMOND #1, 5 días)."
   },
   {
-   "clave": "ruido_volumen:12",
-   "desde": "2026-12-11T22:09:24Z",
+   "clave": "ruido_volumen:14",
+   "desde": "2026-12-12T11:54:01Z",
    "motor": "telegram_ruido",
    "nuevo": true,
-   "texto": "Se enviaron 122 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
-  },
-  {
-   "clave": "wf_cae:Aprende-Idiomas|Motores extra",
-   "desde": "2026-12-09T22:36:23Z",
-   "motor": "salud_negocios",
-   "nuevo": false,
-   "texto": "LinguaTurbo: el proceso «Motores extra» ha fallado en su última vuelta."
-  },
-  {
-   "clave": "wf_ok:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)",
-   "desde": "2026-12-09T22:36:23Z",
-   "motor": "salud_negocios",
-   "nuevo": false,
-   "texto": "DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» vuelve a funcionar."
-  },
-  {
-   "clave": "workflow_lento:dazpremiumfit-store|Publicar en redes (Facebook, Instagram, Threads y TikTok)",
-   "desde": "2026-12-09T22:36:23Z",
-   "motor": "duracion_workflows",
-   "nuevo": false,
-   "texto": "DAZ Premium Fit: «Publicar en redes (Facebook, Instagram, Threads y TikTok)» tarda 3.1 min y lo normal eran 0.6 min."
+   "texto": "Se enviaron 142 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
   },
   {
    "clave": "workflow_lento:DAZ-Premium-Fit-Performance|DAZ Guardián (revisa, repara y relanza motores cada 2 horas)",
    "desde": "2026-12-09T22:36:23Z",
    "motor": "duracion_workflows",
    "nuevo": false,
-   "texto": "DAZ Performance: «DAZ Guardián (revisa, repara y relanza motores cada 2 horas)» tarda 2.9 min y lo normal eran 0.3 min."
+   "texto": "DAZ Performance: «DAZ Guardián (revisa, repara y relanza motores cada 2 horas)» tarda 3.0 min y lo normal eran 1.6 min."
   },
   {
    "clave": "autorizaciones_esperan:210",
    "desde": "2026-12-10T11:22:55Z",
    "motor": "autorizaciones",
    "nuevo": false,
-   "texto": "Esperan tu sí 214 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 2 días esperando."
+   "texto": "Esperan tu sí 214 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 3 días esperando."
   },
   {
    "clave": "redes_no_vigente:Aurora Alma",
@@ -83,7 +69,21 @@
    "desde": "2026-12-11T04:34:40Z",
    "motor": "cola",
    "nuevo": false,
-   "texto": "Cola: el punto 32 lleva más de 2 día(s) «en curso»; conviene revisar que alguien lo siga."
+   "texto": "Cola: el punto 32 lleva más de 3 día(s) «en curso»; conviene revisar que alguien lo siga."
+  },
+  {
+   "clave": "cola_en_curso:37",
+   "desde": "2026-12-11T04:34:40Z",
+   "motor": "cola",
+   "nuevo": false,
+   "texto": "Cola: el punto 37 lleva más de 3 día(s) «en curso»; conviene revisar que alguien lo siga."
+  },
+  {
+   "clave": "fallos_seguidos:Aprende-Idiomas|Motores extra",
+   "desde": "2026-12-11T04:34:40Z",
+   "motor": "fallos_repetidos",
+   "nuevo": false,
+   "texto": "LinguaTurbo: «Motores extra» lleva 12 fallos seguidos."
   }
  ],
  "nota": "Los avisos con nuevo=true no se han dado antes; el coordinador solo debe enviar esos. Texto en español sencillo, sin datos personales.",

@@ -1,6 +1,11 @@
 {
- "actualizado": "2026-12-11T22:09:24Z",
- "avisos": [],
+ "actualizado": "2026-12-12T11:54:00Z",
+ "avisos": [
+  [
+   "registro_parado",
+   "El registro de la noche no tiene ninguna línea fechada de ayer ni de hoy: puede que el trabajo se haya parado."
+  ]
+ ],
  "datos": {
   "lineas_sin_fecha": 104,
   "por_dia": {

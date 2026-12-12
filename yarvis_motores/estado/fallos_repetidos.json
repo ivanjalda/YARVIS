@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-11T22:09:24Z",
+ "actualizado": "2026-12-12T11:54:00Z",
  "avisos": [
   [
    "fallos_seguidos:Aprende-Idiomas|Motores extra",
-   "LinguaTurbo: «Motores extra» lleva 7 fallos seguidos."
+   "LinguaTurbo: «Motores extra» lleva 12 fallos seguidos."
   ]
  ],
  "datos": {
@@ -11,8 +11,8 @@
    {
     "negocio": "LinguaTurbo",
     "primer_fallo_visto": "2026-12-10T13:22:54Z",
-    "seguidos": 7,
-    "url": "https://github.com/ivanjalda/Aprende-Idiomas/actions/runs/48758412882",
+    "seguidos": 12,
+    "url": "https://github.com/ivanjalda/Aprende-Idiomas/actions/runs/48962566553",
     "workflow": "Motores extra"
    }
   ]

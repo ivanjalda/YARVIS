@@ -1,27 +1,23 @@
 {
- "autorizaciones_esperan:170": {
-  "primera": "2026-12-09T22:36:23Z",
-  "ultima": "2026-12-09T22:36:23Z"
- },
  "autorizaciones_esperan:210": {
   "primera": "2026-12-10T11:22:55Z",
-  "ultima": "2026-12-11T22:09:24Z"
+  "ultima": "2026-12-12T11:54:01Z"
  },
  "cola_en_curso:32": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-11T22:09:24Z"
+  "ultima": "2026-12-12T11:54:01Z"
  },
  "cola_en_curso:37": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-11T22:09:24Z"
+  "ultima": "2026-12-12T11:54:01Z"
+ },
+ "cola_pendiente:38": {
+  "primera": "2026-12-12T11:54:01Z",
+  "ultima": "2026-12-12T11:54:01Z"
  },
  "fallos_seguidos:Aprende-Idiomas|Motores extra": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-11T22:09:24Z"
- },
- "pr_viejas:11": {
-  "primera": "2026-12-10T11:22:55Z",
-  "ultima": "2026-12-10T11:22:55Z"
+  "ultima": "2026-12-12T11:54:01Z"
  },
  "pr_viejas:17": {
   "primera": "2026-12-11T04:34:40Z",
@@ -31,29 +27,17 @@
   "primera": "2026-12-11T22:09:24Z",
   "ultima": "2026-12-11T22:09:24Z"
  },
- "pr_viejas:8": {
-  "primera": "2026-12-09T22:36:23Z",
-  "ultima": "2026-12-09T22:36:23Z"
- },
- "redes_cambia:Equity Intrinsic:auto_con_veto": {
-  "primera": "2026-12-09T22:36:23Z",
-  "ultima": "2026-12-09T22:36:23Z"
- },
- "redes_cambia:Nexus Terminal:auto_con_veto": {
-  "primera": "2026-12-09T22:36:23Z",
-  "ultima": "2026-12-09T22:36:23Z"
- },
- "redes_cambia:RealTribu:auto_con_veto": {
-  "primera": "2026-12-09T22:36:23Z",
-  "ultima": "2026-12-09T22:36:23Z"
- },
- "redes_cambia:SportEVLab:auto_con_veto": {
-  "primera": "2026-12-09T22:36:23Z",
-  "ultima": "2026-12-09T22:36:23Z"
+ "pr_viejas:47": {
+  "primera": "2026-12-12T11:54:01Z",
+  "ultima": "2026-12-12T11:54:01Z"
  },
  "redes_no_vigente:Aurora Alma": {
   "primera": "2026-12-10T11:22:55Z",
-  "ultima": "2026-12-11T22:09:24Z"
+  "ultima": "2026-12-12T11:54:01Z"
+ },
+ "registro_parado": {
+  "primera": "2026-12-12T11:54:01Z",
+  "ultima": "2026-12-12T11:54:01Z"
  },
  "respaldo_sin_revisar:11": {
   "primera": "2026-12-11T04:34:40Z",
@@ -63,25 +47,21 @@
   "primera": "2026-12-11T22:09:24Z",
   "ultima": "2026-12-11T22:09:24Z"
  },
- "respaldo_sin_revisar:5": {
-  "primera": "2026-12-09T22:36:23Z",
-  "ultima": "2026-12-09T22:36:23Z"
- },
- "respaldo_sin_revisar:7": {
-  "primera": "2026-12-10T11:22:55Z",
-  "ultima": "2026-12-10T11:22:55Z"
+ "respaldo_sin_revisar:15": {
+  "primera": "2026-12-12T11:54:01Z",
+  "ultima": "2026-12-12T11:54:01Z"
  },
  "ruido_volumen:12": {
   "primera": "2026-12-11T22:09:24Z",
   "ultima": "2026-12-11T22:09:24Z"
  },
+ "ruido_volumen:14": {
+  "primera": "2026-12-12T11:54:01Z",
+  "ultima": "2026-12-12T11:54:01Z"
+ },
  "ruido_volumen:3": {
   "primera": "2026-12-11T04:34:40Z",
   "ultima": "2026-12-11T04:34:40Z"
- },
- "ruido_volumen:4": {
-  "primera": "2026-12-10T11:22:55Z",
-  "ultima": "2026-12-10T11:22:55Z"
  },
  "wf_cae:Aprende-Idiomas|Motores extra": {
   "primera": "2026-12-09T22:36:23Z",
@@ -95,10 +75,6 @@
   "primera": "2026-12-11T04:34:40Z",
   "ultima": "2026-12-11T04:34:40Z"
  },
- "wf_cae:sports-edge|Revision diaria": {
-  "primera": "2026-12-09T22:36:23Z",
-  "ultima": "2026-12-09T22:36:23Z"
- },
  "wf_ok:Aprende-Idiomas|.github/workflows/motores-extra.yml": {
   "primera": "2026-12-11T04:34:40Z",
   "ultima": "2026-12-11T04:34:40Z"
@@ -107,25 +83,13 @@
   "primera": "2026-12-11T04:34:40Z",
   "ultima": "2026-12-11T04:34:40Z"
  },
- "wf_ok:DAZ-Premium-Fit-Performance|DAZ Redes · Publicación diaria": {
-  "primera": "2026-12-09T22:36:23Z",
-  "ultima": "2026-12-09T22:36:23Z"
- },
- "wf_ok:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria": {
-  "primera": "2026-12-09T22:36:23Z",
-  "ultima": "2026-12-09T22:36:23Z"
- },
  "wf_ok:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)": {
   "primera": "2026-12-09T22:36:23Z",
   "ultima": "2026-12-11T22:09:24Z"
  },
- "wf_ok:sports-edge|Revision diaria": {
-  "primera": "2026-12-10T11:22:55Z",
-  "ultima": "2026-12-10T11:22:55Z"
- },
  "workflow_lento:DAZ-Premium-Fit-Performance|DAZ Guardián (revisa, repara y relanza motores cada 2 horas)": {
   "primera": "2026-12-09T22:36:23Z",
-  "ultima": "2026-12-11T22:09:24Z"
+  "ultima": "2026-12-12T11:54:01Z"
  },
  "workflow_lento:EXAM-ANALITICS|Motor diario": {
   "primera": "2026-12-11T22:09:24Z",
@@ -133,30 +97,26 @@
  },
  "workflow_lento:Vamont-Academy|Academia (copia de Shopify, cobros, ventas y web)": {
   "primera": "2026-12-11T22:09:24Z",
-  "ultima": "2026-12-11T22:09:24Z"
+  "ultima": "2026-12-12T11:54:01Z"
  },
  "workflow_lento:dazmond-store|Motor diario DAZMOND": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-11T04:34:40Z"
+  "ultima": "2026-12-12T11:54:01Z"
  },
  "workflow_lento:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria": {
   "primera": "2026-12-09T22:36:23Z",
   "ultima": "2026-12-11T04:34:40Z"
  },
- "workflow_lento:dazmond-store|Publicar la web": {
-  "primera": "2026-12-09T22:36:23Z",
-  "ultima": "2026-12-09T22:36:23Z"
- },
  "workflow_lento:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)": {
   "primera": "2026-12-10T11:22:55Z",
   "ultima": "2026-12-11T04:34:40Z"
  },
+ "workflow_lento:dazpremiumfit-store|Motor diario DPF": {
+  "primera": "2026-12-12T11:54:01Z",
+  "ultima": "2026-12-12T11:54:01Z"
+ },
  "workflow_lento:dazpremiumfit-store|Publicar en redes (Facebook, Instagram, Threads y TikTok)": {
   "primera": "2026-12-09T22:36:23Z",
   "ultima": "2026-12-11T22:09:24Z"
- },
- "workflow_lento:dazpremiumfit-store|Tienda cada hora (bot, diseños, productos y pedidos)": {
-  "primera": "2026-12-10T11:22:55Z",
-  "ultima": "2026-12-10T11:22:55Z"
  }
 }

@@ -1,35 +1,41 @@
 {
- "actualizado": "2026-12-11T22:09:24Z",
+ "actualizado": "2026-12-12T11:54:00Z",
  "avisos": [
   [
-   "workflow_lento:dazpremiumfit-store|Publicar en redes (Facebook, Instagram, Threads y TikTok)",
-   "DAZ Premium Fit: «Publicar en redes (Facebook, Instagram, Threads y TikTok)» tarda 3.1 min y lo normal eran 0.6 min."
+   "workflow_lento:dazmond-store|Motor diario DAZMOND",
+   "DAZMOND: «Motor diario DAZMOND» tarda 26.2 min y lo normal eran 12.1 min."
+  ],
+  [
+   "workflow_lento:dazpremiumfit-store|Motor diario DPF",
+   "DAZ Premium Fit: «Motor diario DPF» tarda 22.5 min y lo normal eran 11.5 min."
   ],
   [
    "workflow_lento:DAZ-Premium-Fit-Performance|DAZ Guardián (revisa, repara y relanza motores cada 2 horas)",
-   "DAZ Performance: «DAZ Guardián (revisa, repara y relanza motores cada 2 horas)» tarda 2.9 min y lo normal eran 0.3 min."
+   "DAZ Performance: «DAZ Guardián (revisa, repara y relanza motores cada 2 horas)» tarda 3.0 min y lo normal eran 1.6 min."
   ],
   [
    "workflow_lento:Vamont-Academy|Academia (copia de Shopify, cobros, ventas y web)",
    "Valmont: «Academia (copia de Shopify, cobros, ventas y web)» tarda 2.1 min y lo normal eran 1.0 min."
-  ],
-  [
-   "workflow_lento:EXAM-ANALITICS|Motor diario",
-   "Study Analytic: «Motor diario» tarda 12.1 min y lo normal eran 4.0 min."
   ]
  ],
  "datos": {
   "alargados": [
    {
-    "ahora_s": 187,
-    "negocio": "DAZ Premium Fit",
-    "normal_s": 36,
-    "workflow": "Publicar en redes (Facebook, Instagram, Threads y TikTok)"
+    "ahora_s": 1572,
+    "negocio": "DAZMOND",
+    "normal_s": 725,
+    "workflow": "Motor diario DAZMOND"
    },
    {
-    "ahora_s": 171,
+    "ahora_s": 1350,
+    "negocio": "DAZ Premium Fit",
+    "normal_s": 692,
+    "workflow": "Motor diario DPF"
+   },
+   {
+    "ahora_s": 181,
     "negocio": "DAZ Performance",
-    "normal_s": 17,
+    "normal_s": 94,
     "workflow": "DAZ Guardián (revisa, repara y relanza motores cada 2 horas)"
    },
    {
@@ -41,22 +47,23 @@
    {
     "ahora_s": 727,
     "negocio": "Study Analytic",
-    "normal_s": 242,
+    "normal_s": 250,
     "workflow": "Motor diario"
    }
   ],
-  "medidos": 135
+  "medidos": 136
  },
  "funcion": "Mide cuánto tarda cada proceso, guarda su tiempo normal y avisa de los que se alargan",
- "metrica": 4,
- "ms": 17,
+ "metrica": 5,
+ "ms": 16,
  "nombre": "duracion_workflows",
  "numero": 10,
  "ok": true,
- "resumen": "4 procesos más lentos de lo normal de 135 medidos",
+ "resumen": "5 procesos más lentos de lo normal de 136 medidos",
  "riesgo": {
   "DAZ Performance": 1,
   "DAZ Premium Fit": 1,
+  "DAZMOND": 1,
   "Study Analytic": 1,
   "Valmont": 1
  }

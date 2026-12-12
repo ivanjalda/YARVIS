@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-11T22:09:24Z",
+ "actualizado": "2026-12-12T11:54:01Z",
  "errores_github": 31,
- "llamadas_github": 145,
+ "llamadas_github": 146,
  "motores": 20,
  "motores_lista": {
   "aprendizaje": {
@@ -25,9 +25,9 @@
    "resumen": "0 negocios sin punto propio en la cola; más cargados: Equity Intrinsic (7), RealTribu (7), LinguaTurbo (7)"
   },
   "commits_negocio": {
-   "metrica": 1486,
+   "metrica": 1494,
    "ok": true,
-   "resumen": "1486 commits en 7 días; 0 negocios sin cambios"
+   "resumen": "1494 commits en 7 días; 0 negocios sin cambios"
   },
   "directores": {
    "metrica": 0,
@@ -35,9 +35,9 @@
    "resumen": "0 directores sin actualizar a tiempo; 0 sin archivo de estado"
   },
   "duracion_workflows": {
-   "metrica": 4,
+   "metrica": 5,
    "ok": true,
-   "resumen": "4 procesos más lentos de lo normal de 135 medidos"
+   "resumen": "5 procesos más lentos de lo normal de 136 medidos"
   },
   "fallos_repetidos": {
    "metrica": 1,
@@ -72,12 +72,12 @@
   "pr_abiertas": {
    "metrica": 48,
    "ok": true,
-   "resumen": "48 pull requests abiertas, 36 con más de 3 días"
+   "resumen": "48 pull requests abiertas, 47 con más de 3 días"
   },
   "propuestas_respaldo": {
-   "metrica": 13,
+   "metrica": 15,
    "ok": true,
-   "resumen": "13 propuestas pendientes de revisión de 18 guardadas"
+   "resumen": "15 propuestas pendientes de revisión de 20 guardadas"
   },
   "publicar_redes": {
    "metrica": 1,
@@ -92,7 +92,7 @@
   "salud_negocios": {
    "metrica": 2,
    "ok": true,
-   "resumen": "2 procesos en fallo de 151 revisados en 16 negocios"
+   "resumen": "2 procesos en fallo de 148 revisados en 16 negocios"
   },
   "secretos_faltantes": {
    "metrica": 178,
@@ -102,9 +102,9 @@
   "telegram_ruido": {
    "metrica": 1,
    "ok": true,
-   "resumen": "0 avisos leídos en 314 estados; 0 repetidos 3+ veces; 122 envíos en 24 h"
+   "resumen": "0 avisos leídos en 314 estados; 0 repetidos 3+ veces; 142 envíos en 24 h"
   }
  },
  "ok": 20,
- "segundos": 17.1
+ "segundos": 15.1
 }
