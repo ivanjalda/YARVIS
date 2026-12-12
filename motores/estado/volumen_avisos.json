@@ -1,6 +1,6 @@
 {
  "cada_horas": 6,
- "detalle": "141 avisos en las últimas 24 h (límite 25)",
+ "detalle": "159 avisos en las últimas 24 h (límite 25)",
  "funcion": "Cuenta los avisos de Telegram de las últimas 24 h y, si pasan de 25, pide agruparlos",
  "historial": [
   {
@@ -57,12 +57,17 @@
    "metrica": 141,
    "ok": true,
    "t": "2026-12-11T22:27:54Z"
+  },
+  {
+   "metrica": 159,
+   "ok": true,
+   "t": "2026-12-12T06:07:38Z"
   }
  ],
- "metrica": 141,
+ "metrica": 159,
  "metrica_que_mide": "avisos enviados en las últimas 24 h",
  "nombre": "volumen_avisos",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-11T22:27:54Z"
+ "ultima": "2026-12-12T06:07:38Z"
 }
