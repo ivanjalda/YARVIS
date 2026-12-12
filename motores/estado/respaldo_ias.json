@@ -1,6 +1,6 @@
 {
  "cada_horas": 6,
- "detalle": "último turno: success; respondió Cloudflare Workers AI; no respondieron: OpenRouter (modelo retirado), Gemini (sin conexión)",
+ "detalle": "último turno: success; respondió Groq",
  "funcion": "Mira el último turno de respaldo.yml: qué IA respondió y cuáles no (llave o modelo) en su cadena",
  "historial": [
   {
@@ -72,12 +72,17 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-12T06:07:10Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-12T14:12:02Z"
   }
  ],
- "metrica": 2,
+ "metrica": 0,
  "metrica_que_mide": "IAs de respaldo que no respondieron en el último turno",
  "nombre": "respaldo_ias",
  "ok": true,
- "segundos": 0.6,
- "ultima": "2026-12-12T06:07:10Z"
+ "segundos": 1.2,
+ "ultima": "2026-12-12T14:12:02Z"
 }
