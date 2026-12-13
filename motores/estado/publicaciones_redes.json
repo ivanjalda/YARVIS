@@ -91,13 +91,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-13T05:57:47Z"
+   "t": "2026-12-13T05:59:54Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "publicaciones salidas en 24 h",
  "nombre": "publicaciones_redes",
  "ok": true,
- "segundos": 18.2,
- "ultima": "2026-12-13T05:57:47Z"
+ "segundos": 18.1,
+ "ultima": "2026-12-13T05:59:54Z"
 }

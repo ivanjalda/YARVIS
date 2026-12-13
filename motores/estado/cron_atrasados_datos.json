@@ -26,15 +26,13 @@
   "dazpremiumfit-store|cron:bot-telegram.yml": "El proceso «Bot de Telegram (siempre escuchando)» debería correr cada hora y lleva 13 horas sin hacerlo; conviene revisarlo.",
   "dazpremiumfit-store|cron:medico-y-mejora.yml": "El proceso «Médico (mantenimiento cada hora) y mejora diaria» debería correr cada hora y lleva 10 horas sin hacerlo; conviene revisarlo.",
   "dazpremiumfit-store|cron:publicar-redes.yml": "El proceso «Publicar en redes (Facebook, Instagram, Threads y TikTok)» debería correr cada hora y lleva 7 horas sin hacerlo; conviene revisarlo.",
-  "equity-intelligence|cron:noticias.yml": "El proceso «Noticias de mercado» debería correr cada 3 horas y lleva 15 horas sin hacerlo; conviene revisarlo.",
   "equity-intelligence|cron:social-publicar.yml": "El proceso «Publicación en redes con veto de 2 horas» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
   "nexus-terminal|cron:kit-motores.yml": "El proceso «Kit de motores» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
   "sports-edge|cron:c16-publicar.yml": "El proceso «C16 revisar veto y publicar» debería correr cada hora y lleva 6 horas sin hacerlo; conviene revisarlo.",
-  "sports-edge|cron:director-yarvis.yml": "El proceso «Director (informa a YARVIS)» debería correr cada 3 horas y lleva 15 horas sin hacerlo; conviene revisarlo.",
   "sports-edge|cron:mantenimiento.yml": "El proceso «Mantenimiento» debería correr cada 2 horas y lleva 15 horas sin hacerlo; conviene revisarlo.",
   "sports-edge|cron:resultados.yml": "El proceso «Resultados Telegram» debería correr cada hora y lleva 4 horas sin hacerlo; conviene revisarlo."
  },
- "ultima": "2026-12-13T05:57:13Z",
+ "ultima": "2026-12-13T05:58:59Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",

@@ -101,13 +101,13 @@
   {
    "metrica": 18.0,
    "ok": true,
-   "t": "2026-12-13T05:58:07Z"
+   "t": "2026-12-13T06:00:16Z"
   }
  ],
  "metrica": 18.0,
  "metrica_que_mide": "horas desde el último cambio de una persona o de Claude",
  "nombre": "silencio_commits",
  "ok": true,
- "segundos": 0.6,
- "ultima": "2026-12-13T05:58:07Z"
+ "segundos": 0.5,
+ "ultima": "2026-12-13T06:00:16Z"
 }
