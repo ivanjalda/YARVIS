@@ -1,13 +1,9 @@
 {
- "actualizado": "2026-12-13T04:43:21Z",
+ "actualizado": "2026-12-13T20:06:12Z",
  "avisos": [
   [
    "workflow_lento:dazpremiumfit-store|Publicar en redes (Facebook, Instagram, Threads y TikTok)",
-   "DAZ Premium Fit: «Publicar en redes (Facebook, Instagram, Threads y TikTok)» tarda 2.8 min y lo normal eran 0.6 min."
-  ],
-  [
-   "workflow_lento:dazpremiumfit-store|Motor diario DPF",
-   "DAZ Premium Fit: «Motor diario DPF» tarda 23.2 min y lo normal eran 11.5 min."
+   "DAZ Premium Fit: «Publicar en redes (Facebook, Instagram, Threads y TikTok)» tarda 2.8 min y lo normal eran 0.7 min."
   ],
   [
    "workflow_lento:EXAM-ANALITICS|Motor diario",
@@ -19,14 +15,8 @@
    {
     "ahora_s": 167,
     "negocio": "DAZ Premium Fit",
-    "normal_s": 36,
+    "normal_s": 41,
     "workflow": "Publicar en redes (Facebook, Instagram, Threads y TikTok)"
-   },
-   {
-    "ahora_s": 1390,
-    "negocio": "DAZ Premium Fit",
-    "normal_s": 692,
-    "workflow": "Motor diario DPF"
    },
    {
     "ahora_s": 438,
@@ -35,17 +25,17 @@
     "workflow": "Motor diario"
    }
   ],
-  "medidos": 135
+  "medidos": 133
  },
  "funcion": "Mide cuánto tarda cada proceso, guarda su tiempo normal y avisa de los que se alargan",
- "metrica": 3,
- "ms": 11,
+ "metrica": 2,
+ "ms": 13,
  "nombre": "duracion_workflows",
  "numero": 10,
  "ok": true,
- "resumen": "3 procesos más lentos de lo normal de 135 medidos",
+ "resumen": "2 procesos más lentos de lo normal de 133 medidos",
  "riesgo": {
-  "DAZ Premium Fit": 2,
+  "DAZ Premium Fit": 1,
   "Study Analytic": 1
  }
 }

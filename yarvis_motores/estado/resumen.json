@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-13T04:43:21Z",
+ "actualizado": "2026-12-13T20:06:12Z",
  "errores_github": 31,
- "llamadas_github": 144,
+ "llamadas_github": 146,
  "motores": 20,
  "motores_lista": {
   "aprendizaje": {
@@ -25,9 +25,9 @@
    "resumen": "0 negocios sin punto propio en la cola; más cargados: Equity Intrinsic (7), RealTribu (7), LinguaTurbo (7)"
   },
   "commits_negocio": {
-   "metrica": 1498,
+   "metrica": 1494,
    "ok": true,
-   "resumen": "1498 commits en 7 días; 0 negocios sin cambios"
+   "resumen": "1494 commits en 7 días; 0 negocios sin cambios"
   },
   "directores": {
    "metrica": 0,
@@ -35,9 +35,9 @@
    "resumen": "0 directores sin actualizar a tiempo; 0 sin archivo de estado"
   },
   "duracion_workflows": {
-   "metrica": 3,
+   "metrica": 2,
    "ok": true,
-   "resumen": "3 procesos más lentos de lo normal de 135 medidos"
+   "resumen": "2 procesos más lentos de lo normal de 133 medidos"
   },
   "fallos_repetidos": {
    "metrica": 2,
@@ -50,9 +50,9 @@
    "resumen": "16 de 16 repos con inglés y español detectados"
   },
   "informe_yarvis": {
-   "metrica": 93,
+   "metrica": 92,
    "ok": true,
-   "resumen": "Informe escrito (93 líneas) en yarvis_motores/estado/INFORME.md"
+   "resumen": "Informe escrito (92 líneas) en yarvis_motores/estado/INFORME.md"
   },
   "issues": {
    "metrica": 1,
@@ -75,9 +75,9 @@
    "resumen": "48 pull requests abiertas, 48 con más de 3 días"
   },
   "propuestas_respaldo": {
-   "metrica": 17,
+   "metrica": 19,
    "ok": true,
-   "resumen": "17 propuestas pendientes de revisión de 22 guardadas"
+   "resumen": "19 propuestas pendientes de revisión de 24 guardadas"
   },
   "publicar_redes": {
    "metrica": 1,
@@ -102,9 +102,9 @@
   "telegram_ruido": {
    "metrica": 1,
    "ok": true,
-   "resumen": "0 avisos leídos en 314 estados; 0 repetidos 3+ veces; 55 envíos en 24 h"
+   "resumen": "0 avisos leídos en 314 estados; 0 repetidos 3+ veces; 60 envíos en 24 h"
   }
  },
  "ok": 20,
- "segundos": 13.3
+ "segundos": 10.4
 }

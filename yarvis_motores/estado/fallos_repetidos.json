@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T04:43:21Z",
+ "actualizado": "2026-12-13T20:06:12Z",
  "avisos": [
   [
    "fallos_seguidos:equity-intelligence|Mesa de las Leyendas (Legends Table)",
@@ -7,7 +7,7 @@
   ],
   [
    "fallos_seguidos:Aprende-Idiomas|Motores extra",
-   "LinguaTurbo: «Motores extra» lleva 16 fallos seguidos."
+   "LinguaTurbo: «Motores extra» lleva 17 fallos seguidos."
   ]
  ],
  "datos": {
@@ -21,9 +21,9 @@
    },
    {
     "negocio": "LinguaTurbo",
-    "primer_fallo_visto": "2026-12-10T13:22:54Z",
-    "seguidos": 16,
-    "url": "https://github.com/ivanjalda/Aprende-Idiomas/actions/runs/49044312708",
+    "primer_fallo_visto": "2026-12-10T22:30:33Z",
+    "seguidos": 17,
+    "url": "https://github.com/ivanjalda/Aprende-Idiomas/actions/runs/49085962502",
     "workflow": "Motores extra"
    }
   ]
