@@ -1,7 +1,7 @@
 {
  "errores_carga": [],
  "fallan": [],
- "fecha": "2026-12-13T00:07:11Z",
+ "fecha": "2026-12-13T00:41:44Z",
  "funcionando": 150,
  "motores": [
   {
@@ -818,10 +818,10 @@
   },
   {
    "funcion": "Mantiene respaldo/pendiente_revision.json con lo de las IA de respaldo sin revisar y avisa si algo salió sin revisión",
-   "metrica": 15,
+   "metrica": 17,
    "nombre": "revision_respaldo",
    "ok": true,
-   "ultima": "2026-12-12T22:41:34Z"
+   "ultima": "2026-12-13T00:41:42Z"
   },
   {
    "funcion": "Comprueba que cada web tiene robots.txt, que no bloquea todo a los buscadores y que enlaza un sitemap que responde",
@@ -881,10 +881,10 @@
   },
   {
    "funcion": "Cuenta las horas desde el último cambio de una persona o de Claude en YARVIS (sin contar robots) y avisa si pasan de 4",
-   "metrica": 10.7,
+   "metrica": 12.7,
    "nombre": "silencio_commits",
    "ok": true,
-   "ultima": "2026-12-12T22:41:52Z"
+   "ultima": "2026-12-13T00:41:43Z"
   },
   {
    "funcion": "Mira las fechas (lastmod) del sitemap.xml y avisa si la más reciente tiene más de 14 días (la web no se actualiza)",
@@ -975,7 +975,7 @@
    "metrica": 1,
    "nombre": "turnos_colgados",
    "ok": true,
-   "ultima": "2026-12-12T22:42:05Z"
+   "ultima": "2026-12-13T00:41:43Z"
   },
   {
    "funcion": "Mide cuánto tarda y pesa la portada de cada web; avisa si una se pone al menos el doble de lenta que su media",
@@ -1000,10 +1000,10 @@
   },
   {
    "funcion": "Comprueba que el vigilante del CEO corrió en las últimas 3 h y que su última ejecución no falló",
-   "metrica": 0,
+   "metrica": 1,
    "nombre": "vigilante_ceo",
    "ok": true,
-   "ultima": "2026-12-12T22:42:06Z"
+   "ultima": "2026-12-13T00:41:44Z"
   },
   {
    "funcion": "Lee data/viralidad.json de cada repo y resume el gancho, formato y hora que mejor funcionan y si hay datos suficientes",
