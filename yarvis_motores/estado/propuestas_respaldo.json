@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-12T11:54:00Z",
+ "actualizado": "2026-12-13T04:43:21Z",
  "avisos": [
   [
-   "respaldo_sin_revisar:15",
-   "Hay 15 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 5 días."
+   "respaldo_sin_revisar:17",
+   "Hay 17 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 6 días."
   ]
  ],
  "datos": {
@@ -13,9 +13,10 @@
    "2026-12-09": 6,
    "2026-12-10": 2,
    "2026-12-11": 4,
-   "2026-12-12": 2
+   "2026-12-12": 3,
+   "2026-12-13": 1
   },
-  "mas_antigua_horas": 131.9,
+  "mas_antigua_horas": 148.7,
   "pendientes": [
    "noche/propuestas/2026-12-07/0515-lotopulse-revision.md",
    "noche/propuestas/2026-12-09/0306-sportevlab-revision.md",
@@ -31,30 +32,34 @@
    "noche/propuestas/2026-12-11/1319-realtribu-revision.md",
    "noche/propuestas/2026-12-11/1557-sportevlab-revision.md",
    "noche/propuestas/2026-12-12/0708-dazmond-revision.md",
-   "noche/propuestas/2026-12-12/0840-dazmond-publicaciones.md"
+   "noche/propuestas/2026-12-12/0840-dazmond-publicaciones.md",
+   "noche/propuestas/2026-12-12/2343-singvoz-revision.md",
+   "noche/propuestas/2026-12-13/0100-study-analytic-revision.md"
   ],
   "por_negocio": {
    "DAZMOND": 3,
    "Equity Intrinsic": 1,
    "LotoPulse": 5,
    "RealTribu": 2,
+   "SingVoz": 1,
    "SportEVLab": 2,
-   "Study Analytic": 1,
+   "Study Analytic": 2,
    "VisaGlobo": 1
   }
  },
  "funcion": "Cuenta las propuestas que dejaron las IA de respaldo y siguen sin revisar por Claude, con su antigüedad",
- "metrica": 15,
+ "metrica": 17,
  "ms": 0,
  "nombre": "propuestas_respaldo",
  "numero": 7,
  "ok": true,
- "resumen": "15 propuestas pendientes de revisión de 20 guardadas",
+ "resumen": "17 propuestas pendientes de revisión de 22 guardadas",
  "riesgo": {
   "DAZMOND": 1,
   "Equity Intrinsic": 1,
   "LotoPulse": 1,
   "RealTribu": 1,
+  "SingVoz": 1,
   "SportEVLab": 1,
   "Study Analytic": 1,
   "VisaGlobo": 1

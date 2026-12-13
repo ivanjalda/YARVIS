@@ -1,54 +1,40 @@
 {
- "actualizado": "2026-12-12T11:54:01Z",
+ "actualizado": "2026-12-13T04:43:21Z",
  "avisos": [
   {
-   "clave": "cola_pendiente:38",
-   "desde": "2026-12-12T11:54:01Z",
-   "motor": "cola",
-   "nuevo": true,
-   "texto": "Cola: el punto 38 sigue pendiente desde hace 3 días."
-  },
-  {
-   "clave": "respaldo_sin_revisar:15",
-   "desde": "2026-12-12T11:54:01Z",
+   "clave": "respaldo_sin_revisar:17",
+   "desde": "2026-12-13T04:43:21Z",
    "motor": "propuestas_respaldo",
    "nuevo": true,
-   "texto": "Hay 15 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 5 días."
+   "texto": "Hay 17 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 6 días."
   },
   {
-   "clave": "registro_parado",
-   "desde": "2026-12-12T11:54:01Z",
-   "motor": "registro_actividad",
+   "clave": "fallos_seguidos:equity-intelligence|Mesa de las Leyendas (Legends Table)",
+   "desde": "2026-12-13T04:43:21Z",
+   "motor": "fallos_repetidos",
    "nuevo": true,
-   "texto": "El registro de la noche no tiene ninguna línea fechada de ayer ni de hoy: puede que el trabajo se haya parado."
+   "texto": "Equity Intrinsic: «Mesa de las Leyendas (Legends Table)» lleva 3 fallos seguidos."
   },
   {
-   "clave": "workflow_lento:dazpremiumfit-store|Motor diario DPF",
-   "desde": "2026-12-12T11:54:01Z",
-   "motor": "duracion_workflows",
-   "nuevo": true,
-   "texto": "DAZ Premium Fit: «Motor diario DPF» tarda 22.5 min y lo normal eran 11.5 min."
-  },
-  {
-   "clave": "pr_viejas:47",
-   "desde": "2026-12-12T11:54:01Z",
+   "clave": "pr_viejas:48",
+   "desde": "2026-12-13T04:43:21Z",
    "motor": "pr_abiertas",
    "nuevo": true,
-   "texto": "Hay 47 pull request(s) abiertas desde hace más de 3 días (la más antigua: DAZMOND #1, 5 días)."
+   "texto": "Hay 48 pull request(s) abiertas desde hace más de 3 días (la más antigua: DAZMOND #1, 6 días)."
   },
   {
-   "clave": "ruido_volumen:14",
-   "desde": "2026-12-12T11:54:01Z",
+   "clave": "ruido_volumen:5",
+   "desde": "2026-12-13T04:43:21Z",
    "motor": "telegram_ruido",
    "nuevo": true,
-   "texto": "Se enviaron 142 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
+   "texto": "Se enviaron 55 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
   },
   {
-   "clave": "workflow_lento:DAZ-Premium-Fit-Performance|DAZ Guardián (revisa, repara y relanza motores cada 2 horas)",
+   "clave": "workflow_lento:dazpremiumfit-store|Publicar en redes (Facebook, Instagram, Threads y TikTok)",
    "desde": "2026-12-09T22:36:23Z",
    "motor": "duracion_workflows",
    "nuevo": false,
-   "texto": "DAZ Performance: «DAZ Guardián (revisa, repara y relanza motores cada 2 horas)» tarda 3.0 min y lo normal eran 1.6 min."
+   "texto": "DAZ Premium Fit: «Publicar en redes (Facebook, Instagram, Threads y TikTok)» tarda 2.8 min y lo normal eran 0.6 min."
   },
   {
    "clave": "autorizaciones_esperan:210",
@@ -83,7 +69,21 @@
    "desde": "2026-12-11T04:34:40Z",
    "motor": "fallos_repetidos",
    "nuevo": false,
-   "texto": "LinguaTurbo: «Motores extra» lleva 12 fallos seguidos."
+   "texto": "LinguaTurbo: «Motores extra» lleva 16 fallos seguidos."
+  },
+  {
+   "clave": "workflow_lento:EXAM-ANALITICS|Motor diario",
+   "desde": "2026-12-11T22:09:24Z",
+   "motor": "duracion_workflows",
+   "nuevo": false,
+   "texto": "Study Analytic: «Motor diario» tarda 7.3 min y lo normal eran 4.3 min."
+  },
+  {
+   "clave": "cola_pendiente:38",
+   "desde": "2026-12-12T11:54:01Z",
+   "motor": "cola",
+   "nuevo": false,
+   "texto": "Cola: el punto 38 sigue pendiente desde hace 3 días."
   }
  ],
  "nota": "Los avisos con nuevo=true no se han dado antes; el coordinador solo debe enviar esos. Texto en español sencillo, sin datos personales.",
