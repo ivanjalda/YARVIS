@@ -1,6 +1,6 @@
 {
  "cada_horas": 12,
- "detalle": "48 PR abiertas, 0 revisadas ahora, 0 con conflicto",
+ "detalle": "48 PR abiertas, 20 revisadas ahora, 2 con conflicto: LotoLab#13, Quedarpara.com#2",
  "funcion": "Revisa (20 por pasada, rotando) las PR abiertas de los repos y avisa de las que tienen conflictos (dirty)",
  "historial": [
   {
@@ -39,15 +39,15 @@
    "t": "2026-12-13T09:46:56Z"
   },
   {
-   "metrica": 0,
+   "metrica": 2,
    "ok": true,
-   "t": "2026-12-13T21:44:26Z"
+   "t": "2026-12-13T21:47:14Z"
   }
  ],
- "metrica": 0,
+ "metrica": 2,
  "metrica_que_mide": "PR abiertas con conflictos",
  "nombre": "pr_con_conflicto",
  "ok": true,
- "segundos": 1.2,
- "ultima": "2026-12-13T21:44:26Z"
+ "segundos": 1.6,
+ "ultima": "2026-12-13T21:47:14Z"
 }

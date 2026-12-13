@@ -1,10 +1,13 @@
 {
- "activos": {},
+ "activos": {
+  "LotoLab|pr13": "La PR #13 «Portada: los resultados vuelven a cargar (sin caja» tiene conflictos con la rama principal; conviene ponerla al día.",
+  "Quedarpara.com|pr2": "La PR #2 «Captación EE. UU. y conversión: páginas de ciudad,» tiene conflictos con la rama principal; conviene ponerla al día."
+ },
  "cursor": [
   "Rastreador-de-Precios",
   5
  ],
- "ultima": "2026-12-13T21:44:26Z",
+ "ultima": "2026-12-13T21:47:13Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",

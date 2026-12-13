@@ -71,13 +71,13 @@
   {
    "metrica": 53,
    "ok": true,
-   "t": "2026-12-13T21:43:54Z"
+   "t": "2026-12-13T21:46:52Z"
   }
  ],
  "metrica": 53,
  "metrica_que_mide": "archivos de datos con más de 48 h sin actualizar",
  "nombre": "datos_frescos",
  "ok": true,
- "segundos": 9.2,
- "ultima": "2026-12-13T21:43:54Z"
+ "segundos": 5.0,
+ "ultima": "2026-12-13T21:46:52Z"
 }

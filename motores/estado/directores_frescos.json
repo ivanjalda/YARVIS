@@ -151,13 +151,13 @@
   {
    "metrica": 3,
    "ok": true,
-   "t": "2026-12-13T21:43:58Z"
+   "t": "2026-12-13T21:46:54Z"
   }
  ],
  "metrica": 3,
  "metrica_que_mide": "directores sin actualizar",
  "nombre": "directores_frescos",
  "ok": true,
- "segundos": 4.0,
- "ultima": "2026-12-13T21:43:58Z"
+ "segundos": 2.4,
+ "ultima": "2026-12-13T21:46:54Z"
 }
