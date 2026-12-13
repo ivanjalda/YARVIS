@@ -890,7 +890,7 @@ def borrador_ficha(web):
     html, _ = leer(repo, archivo)
     html = html or ""
     pagos = enlaces_pago_de(html)
-    pedido = f"""Analiza esta web de Community16 LLC y rellena su ficha de negocio con lo que VEAS en ella.
+    pedido = f"""Analiza esta web de Community16 LLC y rellena sus datos con lo que VEAS en ella.
 No inventes nada: si un dato no aparece, déjalo vacío ("" o []).
 Web: {web['repo']} ({web.get('descripcion', '')}) {web['url']}
 Enlaces de pago encontrados: {pagos}
@@ -2496,13 +2496,13 @@ def crear_web(p):
 {contexto()}
 {empresa_txt()}
 
-Crea una web completa y lista para publicar en GitHub Pages.
+Crea una web completa y lista para publicar en GitHub Pages con diseño moderno, ancho completo (100% responsive) y lista para móvil.
 Encargo: {p.get('instrucciones') or p.get('resumen')}
 
 Devuelve SOLO un JSON así:
 {{"archivos": [{{"ruta": "index.html", "contenido": "..."}}]}}
 Como máximo 6 archivos. Obligatorio index.html. Sin imágenes binarias (usa emojis, SVG o CSS).
-Incluye aviso-legal.html y privacidad.html con los datos de la empresa."""
+Incluye aviso-legal.html y privacidad.html en el pie con los datos de la empresa."""
     res = a_json(gemini(pedido, solo_json=True))
     archivos = [a for a in res.get("archivos", [])
                 if isinstance(a, dict) and a.get("ruta") and a.get("contenido")]
@@ -2560,7 +2560,7 @@ Este es el archivo "{archivo}" de la web "{repo}":
 =====
 {viejo}
 =====
-Cambio que hay que hacer: {p.get('instrucciones') or p.get('resumen')}
+Cambio que hay que hacer asegurando ancho completo y diseño móvil profesional: {p.get('instrucciones') or p.get('resumen')}
 
 Devuelve SOLO el archivo completo ya cambiado, de principio a fin, sin explicaciones.
 No quites nada que funcione y no tenga que ver con el cambio."""
@@ -3014,7 +3014,7 @@ Háblame normal, escribiendo o con notas de voz, por ejemplo:
 /ideas – ideas para ganar más
 /pendientes – vuelvo a enseñarte las ideas sin responder
 /webs – tus webs
-/estado – cómo van todas tus webs y tiendas, visitas y lo facturado
+/estado – cómo van todas nuevas y tiendas, visitas y facturación
 /vigia – compruebo ahora mismo que todo funciona
 /parte – parte semanal: ventas, mejoras y plan
 /aprende – analizo tus webs y te doy 3 tácticas nuevas
@@ -3067,7 +3067,7 @@ Háblame normal, escribiendo o con notas de voz, por ejemplo:
 /bienestar – tu semana
 /post – publicación nueva para redes
 
-📱 /panel – enlace a tu panel interactivo futurista (app web de alta tecnología)
+📱 /panel – enlace a tu panel interactivo futurista (app web de alta tecnología con ancho completo y ficha de proyectos detallada)
 
 Te contesto en un minuto como mucho."""
 
@@ -3390,7 +3390,7 @@ def procesar_texto(est, texto):
         enviar(f"🏠 Mi Zona (mi app propia): https://{dueno().lower()}.github.io/{MOTOR_REPO.split('/')[-1]}/\n"
                "Ábrela, pon tu contraseña del panel y háblame escribiendo o con el micrófono.")
     elif orden == "/panel":
-        enviar(f"📲 Tu panel interactivo futurista: https://{dueno().lower()}.github.io/{NOMBRE_PANEL}/" if PANEL_CLAVE
+        enviar(f"📲 Tu panel interactivo futurista (ancho completo): https://{dueno().lower()}.github.io/{NOMBRE_PANEL}/" if PANEL_CLAVE
                else "📲 Para activar tu panel falta guardar la llave PANEL_CLAVE en GitHub.")
     else:
         est["charla"].append({"quien": "Dueño", "texto": texto[:1500]})
