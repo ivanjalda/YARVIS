@@ -22,12 +22,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-12T15:33:46Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-13T16:28:23Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con la carpeta .git abierta",
  "nombre": "git_expuesto",
  "ok": true,
- "segundos": 0.9,
- "ultima": "2026-12-12T15:33:46Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-13T16:28:23Z"
 }

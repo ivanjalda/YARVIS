@@ -47,12 +47,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-12T15:33:44Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-13T16:28:22Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con fechas o años caducados en la portada",
  "nombre": "fechas_caducadas",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-12T15:33:44Z"
+ "segundos": 0.1,
+ "ultima": "2026-12-13T16:28:22Z"
 }

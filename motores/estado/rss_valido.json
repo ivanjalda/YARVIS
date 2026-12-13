@@ -27,12 +27,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-12T15:36:36Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-13T16:30:29Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con el feed RSS roto o vacío",
  "nombre": "rss_valido",
  "ok": true,
- "segundos": 0.5,
- "ultima": "2026-12-12T15:36:36Z"
+ "segundos": 0.2,
+ "ultima": "2026-12-13T16:30:29Z"
 }

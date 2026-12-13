@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "0 ramas viejas en 19 repos",
+ "detalle": "1 ramas viejas en 19 repos",
  "funcion": "Cuenta ramas distintas de main sin commits en 7 días y sin PR abierta (solo informa)",
  "historial": [
   {
@@ -62,12 +62,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-12T15:36:33Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-13T16:30:28Z"
   }
  ],
- "metrica": 0,
+ "metrica": 1,
  "metrica_que_mide": "ramas viejas en todos los repos",
  "nombre": "ramas_viejas",
  "ok": true,
- "segundos": 132.5,
- "ultima": "2026-12-12T15:36:33Z"
+ "segundos": 105.9,
+ "ultima": "2026-12-13T16:30:28Z"
 }

@@ -52,12 +52,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-12T15:34:04Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-13T16:28:34Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "kits con más de 14 días sin actualizar",
  "nombre": "kits_negocio",
  "ok": true,
- "segundos": 4.5,
- "ultima": "2026-12-12T15:34:04Z"
+ "segundos": 3.5,
+ "ultima": "2026-12-13T16:28:34Z"
 }

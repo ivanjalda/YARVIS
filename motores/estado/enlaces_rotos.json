@@ -62,12 +62,17 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-12T15:33:42Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-13T16:28:19Z"
   }
  ],
  "metrica": 2,
  "metrica_que_mide": "enlaces internos rotos",
  "nombre": "enlaces_rotos",
  "ok": true,
- "segundos": 3.3,
- "ultima": "2026-12-12T15:33:42Z"
+ "segundos": 1.8,
+ "ultima": "2026-12-13T16:28:19Z"
 }

@@ -47,12 +47,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-12T15:34:20Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-13T16:28:41Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "webs con precios distintos entre portada y página de precios",
  "nombre": "precios_coherentes",
  "ok": true,
- "segundos": 0.4,
- "ultima": "2026-12-12T15:34:20Z"
+ "segundos": 0.2,
+ "ultima": "2026-12-13T16:28:41Z"
 }

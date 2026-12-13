@@ -22,12 +22,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-12T15:33:26Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-13T16:28:06Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "webs que muestran el correo general como contacto",
  "nombre": "correo_contacto_marca",
  "ok": true,
- "segundos": 1.1,
- "ultima": "2026-12-12T15:33:26Z"
+ "segundos": 0.5,
+ "ultima": "2026-12-13T16:28:06Z"
 }

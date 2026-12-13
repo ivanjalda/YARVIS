@@ -22,12 +22,17 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-12T15:33:36Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-13T16:28:13Z"
   }
  ],
  "metrica": 2,
  "metrica_que_mide": "archivos JSON de data/ vacíos",
  "nombre": "datos_vacios",
  "ok": true,
- "segundos": 8.0,
- "ultima": "2026-12-12T15:33:36Z"
+ "segundos": 5.3,
+ "ultima": "2026-12-13T16:28:13Z"
 }
