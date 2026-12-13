@@ -52,6 +52,11 @@
    "metrica": 150,
    "ok": true,
    "t": "2026-12-13T06:00:29Z"
+  },
+  {
+   "metrica": 150,
+   "ok": true,
+   "t": "2026-12-13T13:19:38Z"
   }
  ],
  "metrica": 150,
@@ -59,5 +64,5 @@
  "nombre": "total_motores",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-13T06:00:29Z"
+ "ultima": "2026-12-13T13:19:38Z"
 }
