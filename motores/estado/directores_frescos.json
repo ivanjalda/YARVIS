@@ -137,12 +137,17 @@
    "metrica": 4,
    "ok": true,
    "t": "2026-12-13T05:59:10Z"
+  },
+  {
+   "metrica": 4,
+   "ok": true,
+   "t": "2026-12-13T09:46:34Z"
   }
  ],
  "metrica": 4,
  "metrica_que_mide": "directores sin actualizar",
  "nombre": "directores_frescos",
  "ok": true,
- "segundos": 3.9,
- "ultima": "2026-12-13T05:59:10Z"
+ "segundos": 3.5,
+ "ultima": "2026-12-13T09:46:34Z"
 }
