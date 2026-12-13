@@ -102,6 +102,11 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-12T22:41:19Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-13T05:57:26Z"
   }
  ],
  "metrica": 1,
@@ -109,5 +114,5 @@
  "nombre": "fallos_seguidos",
  "ok": true,
  "segundos": 2.7,
- "ultima": "2026-12-12T22:41:19Z"
+ "ultima": "2026-12-13T05:57:26Z"
 }
