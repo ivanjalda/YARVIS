@@ -4,11 +4,6 @@
  "funcion": "Mira los últimos 100 cambios de YARVIS y avisa de los turnos «en curso» que no se cerraron (publicados/revisado) en 2 h",
  "historial": [
   {
-   "metrica": 0,
-   "ok": false,
-   "t": "2026-12-10T07:26:16Z"
-  },
-  {
    "metrica": 1,
    "ok": true,
    "t": "2026-12-10T12:52:23Z"
@@ -152,6 +147,11 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-14T18:06:56Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-14T22:30:29Z"
   }
  ],
  "metrica": 1,
@@ -159,5 +159,5 @@
  "nombre": "turnos_colgados",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-14T18:06:56Z"
+ "ultima": "2026-12-14T22:30:29Z"
 }

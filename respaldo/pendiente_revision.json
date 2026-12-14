@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T18:06:30Z",
+ "actualizado": "2026-12-14T22:30:03Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -154,7 +154,14 @@
    "negocio": "LotoPulse",
    "ruta": "noche/propuestas/2026-12-14/1858-lotopulse-publicaciones.md",
    "tarea": "publicaciones"
+  },
+  {
+   "fecha": "2026-12-14",
+   "ia": "Gemini/gemini-flash-latest",
+   "negocio": "DAZ Performance",
+   "ruta": "noche/propuestas/2026-12-14/2326-daz-performance-revision.md",
+   "tarea": "revision"
   }
  ],
- "total": 22
+ "total": 23
 }
