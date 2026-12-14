@@ -1,7 +1,7 @@
 {
  "errores_carga": [],
  "fallan": [],
- "fecha": "2026-12-14T08:13:56Z",
+ "fecha": "2026-12-14T08:14:40Z",
  "funcionando": 150,
  "motores": [
   {
@@ -107,7 +107,7 @@
    "metrica": 0,
    "nombre": "autorizaciones_nuevas",
    "ok": true,
-   "ultima": "2026-12-14T08:13:30Z"
+   "ultima": "2026-12-14T08:14:12Z"
   },
   {
    "funcion": "Cuenta los puntos de noche/autorizaciones.md que nombran cada marca y avisa si una pasa de 10 pendientes",
@@ -163,7 +163,7 @@
    "metrica": 2,
    "nombre": "ceo_sincronia",
    "ok": true,
-   "ultima": "2026-12-14T08:13:30Z"
+   "ultima": "2026-12-14T08:14:13Z"
   },
   {
    "funcion": "Mide los días que quedan de certificado HTTPS de cada dominio y avisa si quedan menos de 14",
@@ -275,7 +275,7 @@
    "metrica": 18,
    "nombre": "directores_frescos",
    "ok": true,
-   "ultima": "2026-12-14T08:13:33Z"
+   "ultima": "2026-12-14T08:14:15Z"
   },
   {
    "funcion": "Calcula en qué porcentaje de las comprobaciones de los últimos 7 días respondieron todas las webs y avisa si baja del 95 %",
@@ -352,7 +352,7 @@
    "metrica": 1,
    "nombre": "fallos_seguidos",
    "ok": true,
-   "ultima": "2026-12-14T08:13:36Z"
+   "ultima": "2026-12-14T08:14:18Z"
   },
   {
    "funcion": "Comprueba que el favicon responde y que, si la web es instalable, su manifest responde y tiene nombre",
@@ -471,7 +471,7 @@
    "metrica": 12.1,
    "nombre": "informe_ceo_fresco",
    "ok": true,
-   "ultima": "2026-12-14T08:13:36Z"
+   "ultima": "2026-12-14T08:14:18Z"
   },
   {
    "funcion": "Comprueba que la versión /en/ de cada web (si existe) tiene su texto en inglés y no en español",
@@ -821,7 +821,7 @@
    "metrica": 21,
    "nombre": "revision_respaldo",
    "ok": true,
-   "ultima": "2026-12-14T08:13:36Z"
+   "ultima": "2026-12-14T08:14:18Z"
   },
   {
    "funcion": "Comprueba que cada web tiene robots.txt, que no bloquea todo a los buscadores y que enlaza un sitemap que responde",
@@ -842,7 +842,7 @@
    "metrica": 3,
    "nombre": "salud_workflows",
    "ok": true,
-   "ultima": "2026-12-14T08:13:53Z"
+   "ultima": "2026-12-14T08:14:37Z"
   },
   {
    "funcion": "Cuenta los scripts de otros dominios dentro de <head> sin async ni defer y avisa si hay más de 8 (frenan la carga)",
@@ -884,7 +884,7 @@
    "metrica": 1.2,
    "nombre": "silencio_commits",
    "ok": true,
-   "ultima": "2026-12-14T08:13:54Z"
+   "ultima": "2026-12-14T08:14:38Z"
   },
   {
    "funcion": "Mira las fechas (lastmod) del sitemap.xml y avisa si la más reciente tiene más de 14 días (la web no se actualiza)",
@@ -975,7 +975,7 @@
    "metrica": 1,
    "nombre": "turnos_colgados",
    "ok": true,
-   "ultima": "2026-12-14T08:13:54Z"
+   "ultima": "2026-12-14T08:14:38Z"
   },
   {
    "funcion": "Mide cuánto tarda y pesa la portada de cada web; avisa si una se pone al menos el doble de lenta que su media",
@@ -1003,7 +1003,7 @@
    "metrica": 1,
    "nombre": "vigilante_ceo",
    "ok": true,
-   "ultima": "2026-12-14T08:13:55Z"
+   "ultima": "2026-12-14T08:14:38Z"
   },
   {
    "funcion": "Lee data/viralidad.json de cada repo y resume el gancho, formato y hora que mejor funcionan y si hay datos suficientes",
@@ -1024,7 +1024,7 @@
    "metrica": 16,
    "nombre": "webs_vivas",
    "ok": true,
-   "ultima": "2026-12-14T08:13:56Z"
+   "ultima": "2026-12-14T08:14:40Z"
   },
   {
    "funcion": "Busca workflows en estado disabled_* en cada repo (GitHub los apaga tras 60 días sin actividad) y avisa de los nuevos",
