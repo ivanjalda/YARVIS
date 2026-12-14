@@ -4,11 +4,6 @@
  "funcion": "Mantiene respaldo/pendiente_revision.json con lo de las IA de respaldo sin revisar y avisa si algo salió sin revisión",
  "historial": [
   {
-   "metrica": 3,
-   "ok": true,
-   "t": "2026-12-09T15:25:53Z"
-  },
-  {
    "metrica": 5,
    "ok": true,
    "t": "2026-12-09T17:34:31Z"
@@ -152,6 +147,11 @@
    "metrica": 21,
    "ok": true,
    "t": "2026-12-14T05:08:23Z"
+  },
+  {
+   "metrica": 21,
+   "ok": true,
+   "t": "2026-12-14T08:13:36Z"
   }
  ],
  "metrica": 21,
@@ -159,5 +159,5 @@
  "nombre": "revision_respaldo",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-14T05:08:23Z"
+ "ultima": "2026-12-14T08:13:36Z"
 }
