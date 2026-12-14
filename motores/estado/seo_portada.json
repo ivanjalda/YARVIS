@@ -71,13 +71,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-14T18:02:29Z"
+   "t": "2026-12-14T18:06:52Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con algún fallo de SEO",
  "nombre": "seo_portada",
  "ok": true,
- "segundos": 0.6,
- "ultima": "2026-12-14T18:02:29Z"
+ "segundos": 0.2,
+ "ultima": "2026-12-14T18:06:52Z"
 }

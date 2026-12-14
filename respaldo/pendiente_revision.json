@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T18:02:02Z",
+ "actualizado": "2026-12-14T18:06:30Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -147,7 +147,14 @@
    "negocio": "SingVoz",
    "ruta": "noche/propuestas/2026-12-14/0559-singvoz-revision.md",
    "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-14",
+   "ia": "Groq/openai/gpt-oss-120b",
+   "negocio": "LotoPulse",
+   "ruta": "noche/propuestas/2026-12-14/1858-lotopulse-publicaciones.md",
+   "tarea": "publicaciones"
   }
  ],
- "total": 21
+ "total": 22
 }

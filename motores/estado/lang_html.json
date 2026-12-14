@@ -46,13 +46,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-14T17:58:43Z"
+   "t": "2026-12-14T18:04:35Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con el idioma de la página mal declarado",
  "nombre": "lang_html",
  "ok": true,
- "segundos": 0.4,
- "ultima": "2026-12-14T17:58:43Z"
+ "segundos": 0.2,
+ "ultima": "2026-12-14T18:04:35Z"
 }

@@ -46,13 +46,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-14T17:57:45Z"
+   "t": "2026-12-14T18:03:55Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con analítica sin señal de consentimiento",
  "nombre": "consentimiento_analitica",
  "ok": true,
- "segundos": 0.3,
- "ultima": "2026-12-14T17:57:45Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-14T18:03:55Z"
 }

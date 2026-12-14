@@ -31,13 +31,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-14T17:58:26Z"
+   "t": "2026-12-14T18:04:24Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con muchas imágenes sin carga diferida",
  "nombre": "imagenes_sin_lazy",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-14T17:58:26Z"
+ "segundos": 0.1,
+ "ultima": "2026-12-14T18:04:24Z"
 }

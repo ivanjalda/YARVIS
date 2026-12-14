@@ -31,7 +31,7 @@
   {
    "metrica": 100,
    "ok": true,
-   "t": "2026-12-14T17:58:03Z"
+   "t": "2026-12-14T18:04:09Z"
   }
  ],
  "metrica": 100,
@@ -39,5 +39,5 @@
  "nombre": "disponibilidad_7d",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-14T17:58:03Z"
+ "ultima": "2026-12-14T18:04:09Z"
 }
