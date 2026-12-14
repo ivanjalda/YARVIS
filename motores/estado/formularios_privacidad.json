@@ -27,12 +27,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-13T16:28:23Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-14T17:58:18Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con formularios de correo sin privacidad",
  "nombre": "formularios_privacidad",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-13T16:28:23Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-14T17:58:18Z"
 }

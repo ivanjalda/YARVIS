@@ -52,12 +52,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-13T16:30:46Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-14T18:02:27Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "scripts u hojas de estilo propios rotos",
  "nombre": "scripts_rotos",
  "ok": true,
- "segundos": 0.7,
- "ultima": "2026-12-13T16:30:46Z"
+ "segundos": 1.4,
+ "ultima": "2026-12-14T18:02:27Z"
 }

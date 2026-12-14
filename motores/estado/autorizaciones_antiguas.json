@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "6 de 101 puntos llevan más de 3 días",
+ "detalle": "101 de 101 puntos llevan más de 3 días",
  "funcion": "Avisa de los puntos de autorizaciones.md con más de 3 días sin resolver (resumen solo si cambia)",
  "historial": [
   {
@@ -52,12 +52,17 @@
    "metrica": 6,
    "ok": true,
    "t": "2026-12-13T16:28:04Z"
+  },
+  {
+   "metrica": 101,
+   "ok": true,
+   "t": "2026-12-14T17:57:42Z"
   }
  ],
- "metrica": 6,
+ "metrica": 101,
  "metrica_que_mide": "puntos de autorización con más de 3 días",
  "nombre": "autorizaciones_antiguas",
  "ok": true,
- "segundos": 0.0,
- "ultima": "2026-12-13T16:28:04Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-14T17:57:42Z"
 }

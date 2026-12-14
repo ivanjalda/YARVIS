@@ -57,12 +57,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-13T16:28:25Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-14T17:58:24Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs sin las dos versiones (inglés y español)",
  "nombre": "idiomas",
  "ok": true,
- "segundos": 0.3,
- "ultima": "2026-12-13T16:28:25Z"
+ "segundos": 0.8,
+ "ultima": "2026-12-14T17:58:24Z"
 }

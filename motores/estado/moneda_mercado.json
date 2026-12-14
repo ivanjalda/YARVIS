@@ -52,12 +52,17 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-13T16:28:34Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-14T17:58:45Z"
   }
  ],
  "metrica": 2,
  "metrica_que_mide": "webs cuya versión en inglés solo muestra precios en euros",
  "nombre": "moneda_mercado",
  "ok": true,
- "segundos": 0.3,
- "ultima": "2026-12-13T16:28:34Z"
+ "segundos": 0.6,
+ "ultima": "2026-12-14T17:58:45Z"
 }

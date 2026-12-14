@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "1 repos de más de 900 MB; el mayor es dazmond-store con 1118 MB",
+ "detalle": "1 repos de más de 900 MB; el mayor es dazmond-store con 1135 MB",
  "funcion": "Mide el tamaño de cada repo y su crecimiento diario; avisa si crece más de un 20 % en un día o pasa de 900 MB",
  "historial": [
   {
@@ -57,6 +57,11 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-13T16:30:52Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-14T18:02:36Z"
   }
  ],
  "metrica": 1,
@@ -64,5 +69,5 @@
  "nombre": "tamano_repos",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-13T16:30:52Z"
+ "ultima": "2026-12-14T18:02:36Z"
 }

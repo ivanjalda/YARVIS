@@ -6,11 +6,6 @@
   {
    "metrica": 2,
    "ok": true,
-   "t": "2026-12-09T05:24:09Z"
-  },
-  {
-   "metrica": 2,
-   "ok": true,
    "t": "2026-12-09T06:00:41Z"
   },
   {
@@ -152,6 +147,11 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-14T13:28:49Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-14T17:57:43Z"
   }
  ],
  "metrica": 2,
@@ -159,5 +159,5 @@
  "nombre": "ceo_sincronia",
  "ok": true,
  "segundos": 0.6,
- "ultima": "2026-12-14T13:28:49Z"
+ "ultima": "2026-12-14T17:57:43Z"
 }

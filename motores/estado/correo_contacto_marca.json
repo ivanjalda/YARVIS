@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "16 webs revisadas, 1 con fallos · auroraalma.com: correo_marca",
+ "detalle": "16 webs revisadas, 2 con fallos · auroraalma.com: correo_marca; nexusterminalalerts.com: correo_marca",
  "funcion": "Avisa si la portada o su página de contacto o legal muestran el correo general community16jalda@gmail.com en lugar del correo de la marca",
  "historial": [
   {
@@ -27,12 +27,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-13T16:28:06Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-14T17:57:47Z"
   }
  ],
- "metrica": 1,
+ "metrica": 2,
  "metrica_que_mide": "webs que muestran el correo general como contacto",
  "nombre": "correo_contacto_marca",
  "ok": true,
- "segundos": 0.5,
- "ultima": "2026-12-13T16:28:06Z"
+ "segundos": 1.8,
+ "ultima": "2026-12-14T17:57:47Z"
 }

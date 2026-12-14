@@ -27,12 +27,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-13T16:27:55Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-14T17:57:29Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "alertas altas o críticas abiertas",
  "nombre": "alertas_dependencias",
  "ok": true,
- "segundos": 0.6,
- "ultima": "2026-12-13T16:27:55Z"
+ "segundos": 1.1,
+ "ultima": "2026-12-14T17:57:29Z"
 }

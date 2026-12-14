@@ -27,12 +27,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-13T16:28:25Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-14T17:58:26Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "webs con muchas imágenes sin tamaño declarado",
  "nombre": "imagenes_sin_dimensiones",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-13T16:28:25Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-14T17:58:26Z"
 }

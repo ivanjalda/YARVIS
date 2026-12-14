@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "16 certificados leídos; el que antes caduca tiene 55 días",
+ "detalle": "16 certificados leídos; el que antes caduca tiene 54 días",
  "funcion": "Mide los días que quedan de certificado HTTPS de cada dominio y avisa si quedan menos de 14",
  "historial": [
   {
@@ -67,12 +67,17 @@
    "metrica": 55,
    "ok": true,
    "t": "2026-12-13T16:28:05Z"
+  },
+  {
+   "metrica": 54,
+   "ok": true,
+   "t": "2026-12-14T17:57:44Z"
   }
  ],
- "metrica": 55,
+ "metrica": 54,
  "metrica_que_mide": "días mínimos de certificado",
  "nombre": "certificados",
  "ok": true,
- "segundos": 0.5,
- "ultima": "2026-12-13T16:28:05Z"
+ "segundos": 1.0,
+ "ultima": "2026-12-14T17:57:44Z"
 }

@@ -27,12 +27,17 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-13T16:28:25Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-14T17:58:23Z"
   }
  ],
  "metrica": 2,
  "metrica_que_mide": "webs sin icono apple-touch-icon",
  "nombre": "icono_apple",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-13T16:28:25Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-14T17:58:23Z"
 }
