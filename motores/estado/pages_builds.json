@@ -82,12 +82,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-14T05:08:01Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-14T13:29:17Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "repos con la última publicación de Pages en error",
  "nombre": "pages_builds",
  "ok": true,
- "segundos": 0.9,
- "ultima": "2026-12-14T05:08:01Z"
+ "segundos": 0.6,
+ "ultima": "2026-12-14T13:29:17Z"
 }

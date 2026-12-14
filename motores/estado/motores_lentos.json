@@ -92,6 +92,11 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-14T05:08:01Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-14T13:29:16Z"
   }
  ],
  "metrica": 1,
@@ -99,5 +104,5 @@
  "nombre": "motores_lentos",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-14T05:08:01Z"
+ "ultima": "2026-12-14T13:29:16Z"
 }

@@ -1,13 +1,8 @@
 {
  "cada_horas": 2,
- "detalle": "Vigilante «CEO · vigilante de todos los negocios»: El vigilante del CEO lleva 14 horas sin ejecutarse; conviene revisarlo.",
+ "detalle": "Vigilante «CEO · vigilante de todos los negocios»: El vigilante del CEO lleva 17 horas sin ejecutarse; conviene revisarlo.",
  "funcion": "Comprueba que el vigilante del CEO corrió en las últimas 3 h y que su última ejecución no falló",
  "historial": [
-  {
-   "metrica": 1,
-   "ok": true,
-   "t": "2026-12-10T02:16:37Z"
-  },
   {
    "metrica": 1,
    "ok": true,
@@ -152,12 +147,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-14T10:41:08Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-14T13:30:05Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "problemas del vigilante del CEO",
  "nombre": "vigilante_ceo",
  "ok": true,
- "segundos": 0.9,
- "ultima": "2026-12-14T10:41:08Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-14T13:30:05Z"
 }
