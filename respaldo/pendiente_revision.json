@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T02:09:34Z",
+ "actualizado": "2026-12-14T05:08:23Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -133,7 +133,21 @@
    "negocio": "DAZMOND",
    "ruta": "noche/propuestas/2026-12-13/1417-dazmond-publicaciones.md",
    "tarea": "publicaciones"
+  },
+  {
+   "fecha": "2026-12-14",
+   "ia": "Gemini/gemini-flash-latest",
+   "negocio": "SportEVLab",
+   "ruta": "noche/propuestas/2026-12-14/0311-sportevlab-revision.md",
+   "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-14",
+   "ia": "Gemini/gemini-flash-latest",
+   "negocio": "SingVoz",
+   "ruta": "noche/propuestas/2026-12-14/0559-singvoz-revision.md",
+   "tarea": "revision"
   }
  ],
- "total": 19
+ "total": 21
 }

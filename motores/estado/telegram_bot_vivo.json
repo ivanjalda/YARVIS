@@ -77,12 +77,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-13T21:47:54Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-14T05:08:44Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "1 si el bot responde, 0 si la clave no vale",
  "nombre": "telegram_bot_vivo",
  "ok": true,
- "segundos": 0.3,
- "ultima": "2026-12-13T21:47:54Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-14T05:08:44Z"
 }

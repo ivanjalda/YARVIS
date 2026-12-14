@@ -1,13 +1,8 @@
 {
  "cada_horas": 3,
- "detalle": "15 directores al día, 4 sin actualizar",
+ "detalle": "1 directores al día, 18 sin actualizar",
  "funcion": "Lista los repos cuyo director lleva más de 6 h sin actualizar yarvis/estado.json o no lo tiene",
  "historial": [
-  {
-   "metrica": 17,
-   "ok": true,
-   "t": "2026-12-09T01:45:35Z"
-  },
   {
    "metrica": 7,
    "ok": true,
@@ -152,12 +147,17 @@
    "metrica": 4,
    "ok": true,
    "t": "2026-12-14T02:09:31Z"
+  },
+  {
+   "metrica": 18,
+   "ok": true,
+   "t": "2026-12-14T05:07:56Z"
   }
  ],
- "metrica": 4,
+ "metrica": 18,
  "metrica_que_mide": "directores sin actualizar",
  "nombre": "directores_frescos",
  "ok": true,
- "segundos": 3.5,
- "ultima": "2026-12-14T02:09:31Z"
+ "segundos": 4.0,
+ "ultima": "2026-12-14T05:07:56Z"
 }

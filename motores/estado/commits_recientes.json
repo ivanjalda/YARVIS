@@ -87,12 +87,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-13T21:46:32Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-14T05:07:29Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "repos de negocio sin commits en 48 h",
  "nombre": "commits_recientes",
  "ok": true,
- "segundos": 0.6,
- "ultima": "2026-12-13T21:46:32Z"
+ "segundos": 1.1,
+ "ultima": "2026-12-14T05:07:29Z"
 }
