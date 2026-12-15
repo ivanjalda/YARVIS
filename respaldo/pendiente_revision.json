@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T14:25:08Z",
+ "actualizado": "2026-12-15T21:01:31Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -161,7 +161,21 @@
    "negocio": "DAZ Performance",
    "ruta": "noche/propuestas/2026-12-14/2326-daz-performance-revision.md",
    "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-15",
+   "ia": "Cloudflare Workers AI/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "negocio": "Promozia",
+   "ruta": "noche/propuestas/2026-12-15/1525-promozia-revision.md",
+   "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-15",
+   "ia": "Cloudflare Workers AI/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "negocio": "NichoPro",
+   "ruta": "noche/propuestas/2026-12-15/1744-nichopro-revision.md",
+   "tarea": "revision"
   }
  ],
- "total": 23
+ "total": 25
 }
