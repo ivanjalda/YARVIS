@@ -619,3 +619,17 @@ Turno de las 18:15 del 15/12 (LotoPulse y RealTribu, publicados): **sin autoriza
 7. **Acceso del turno** a CEO-Community16 y a los dominios de las webs (Ajustes → Capacidades).
 8. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
 9. **103 · Aurora Alma solo con revisión** (seguridad, no ventas).
+
+Turno de las 19:15 del 15/12 (Nexus Terminal y Valmont, publicados): **sin autorizaciones nuevas**. Nexus Terminal: la web vuelve a enseñar el último cierre (estaba parada en el 11/12) y los anuncios de Valmont ya llevan a páginas que existen. Valmont: cada libro del método recomienda el siguiente paso, con su precio real.
+
+### Resumen para la mañana (turno 15/12 19:15) — por orden de ventas
+1. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos» (las suscripciones de Valmont siguen en «Próximamente» sin enlace de Stripe).
+2. **Promozia · altas de afiliados** (punto 9): sin etiqueta de Amazon Associates, sus visitas no dejan ni un dólar.
+3. **URGENTE · cupón CIRCULO10**: deja con pérdidas ~228 productos de DAZMOND y ~77 de DAZ Premium Fit; pausarlo o limitarlo.
+4. **URGENTE · Facebook**: pasar el control de seguridad (punto 101); mientras, DAZMOND no publica en Instagram ni Facebook.
+5. **Valmont · correos de interesados** (punto 82) y **precios tachados** (punto 69): dime qué lista de Brevo uso y qué hago con los tachados de 1.700 $.
+6. **Precios en dólares para EE. UU.** (puntos 5, 34 y 87).
+7. **Anuncios entre marcas** (puntos 80 y 90): Nexus sigue anunciando Valmont (ahora con enlaces que funcionan); di «déjalos» o «quítalos».
+8. **CEO** (104-109): bot de Telegram del CEO, llaves gratis del juez de fotos, Telegram de las 5 direcciones, Search Console y Cloudflare.
+9. **Acceso del turno** a CEO-Community16 y a los dominios de las webs (Ajustes → Capacidades).
+10. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
