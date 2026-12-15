@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Avisa de que la portada tiene testimonios, reseñas u opiniones para que una persona compruebe que son reales (solo informa)",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:25:57Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con testimonios o reseñas que revisar",
+ "nombre": "testimonios_revisar",
+ "ok": true,
+ "segundos": 0.1,
+ "ultima": "2026-12-15T16:25:57Z"
+}

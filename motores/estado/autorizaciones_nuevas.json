@@ -1,6 +1,6 @@
 {
  "cada_horas": 3,
- "detalle": "213 puntos pendientes en autorizaciones.md, 0 nuevos",
+ "detalle": "220 puntos pendientes en autorizaciones.md, 0 nuevos",
  "funcion": "Compara los puntos numerados de autorizaciones.md con los ya vistos y manda un aviso corto con los títulos de los nuevos",
  "historial": [
   {
@@ -137,6 +137,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-15T14:22:57Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:20:40Z"
   }
  ],
  "metrica": 0,
@@ -144,5 +149,5 @@
  "nombre": "autorizaciones_nuevas",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-15T14:22:57Z"
+ "ultima": "2026-12-15T16:20:40Z"
 }

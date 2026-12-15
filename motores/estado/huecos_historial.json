@@ -1,0 +1,18 @@
+{
+ "cada_horas": 12,
+ "detalle": "170 motores mirados, 4 con huecos largos: turnos_colgados (6 h), vigilante_ceo (6 h), silencio_commits (6 h), revision_respaldo (6 h)",
+ "funcion": "Mira el historial de cada motor y avisa si en 7 días hubo un hueco mayor de 3 veces su horario (mínimo 6 h)",
+ "historial": [
+  {
+   "metrica": 4,
+   "ok": true,
+   "t": "2026-12-15T16:22:26Z"
+  }
+ ],
+ "metrica": 4,
+ "metrica_que_mide": "motores con huecos en su historial",
+ "nombre": "huecos_historial",
+ "ok": true,
+ "segundos": 0.0,
+ "ultima": "2026-12-15T16:22:26Z"
+}

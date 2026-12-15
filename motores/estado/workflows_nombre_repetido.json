@@ -32,6 +32,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-14T18:06:59Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:26:12Z"
   }
  ],
  "metrica": 0,
@@ -39,5 +44,5 @@
  "nombre": "workflows_nombre_repetido",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-14T18:06:59Z"
+ "ultima": "2026-12-15T16:26:12Z"
 }

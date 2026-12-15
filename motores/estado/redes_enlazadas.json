@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 8 con fallos · equityintrinsic.com: sin_redes; linguaturbo.com: sin_redes; lotopulse.com: sin_redes; nexusterminalalerts.com: sin_redes; realtribu.com: sin_redes; singvoz.com: sin_redes; studyanalytic.com: sin_redes; visaglobo.com: sin_redes",
+ "funcion": "Comprueba que la portada enlaza al menos un perfil de redes sociales (Instagram, TikTok, Facebook, YouTube, Pinterest, X, Threads o LinkedIn)",
+ "historial": [
+  {
+   "metrica": 8,
+   "ok": true,
+   "t": "2026-12-15T16:25:28Z"
+  }
+ ],
+ "metrica": 8,
+ "metrica_que_mide": "webs sin ningún perfil social enlazado en la portada",
+ "nombre": "redes_enlazadas",
+ "ok": true,
+ "segundos": 1.0,
+ "ultima": "2026-12-15T16:25:28Z"
+}

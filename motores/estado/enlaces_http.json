@@ -32,6 +32,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-14T18:04:12Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:22:09Z"
   }
  ],
  "metrica": 0,
@@ -39,5 +44,5 @@
  "nombre": "enlaces_http",
  "ok": true,
  "segundos": 0.1,
- "ultima": "2026-12-14T18:04:12Z"
+ "ultima": "2026-12-15T16:22:09Z"
 }

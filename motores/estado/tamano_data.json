@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "20 repos leídos, 0 problemas",
+ "funcion": "Suma el tamaño de la carpeta data/ de cada repo y avisa si pasa de 200 MB",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:25:57Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "repos con data/ de más de 200 MB",
+ "nombre": "tamano_data",
+ "ok": true,
+ "segundos": 0.0,
+ "ultima": "2026-12-15T16:25:57Z"
+}

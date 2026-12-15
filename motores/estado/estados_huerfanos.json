@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "166 estados mirados, 0 sin motor",
+ "funcion": "Busca estados guardados de motores que ya no existen en la carpeta de motores (solo informa)",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:22:14Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "estados sin motor",
+ "nombre": "estados_huerfanos",
+ "ok": true,
+ "segundos": 0.0,
+ "ultima": "2026-12-15T16:22:14Z"
+}

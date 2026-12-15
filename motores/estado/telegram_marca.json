@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 1 con fallos · singvoz.com: tg:escch",
+ "funcion": "Informa si un enlace t.me de la portada no se parece al nombre de la marca (puede ser de otro negocio)",
+ "historial": [
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-15T16:25:57Z"
+  }
+ ],
+ "metrica": 1,
+ "metrica_que_mide": "enlaces de Telegram que no se parecen a la marca",
+ "nombre": "telegram_marca",
+ "ok": true,
+ "segundos": 0.1,
+ "ultima": "2026-12-15T16:25:57Z"
+}

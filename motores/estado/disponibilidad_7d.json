@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "100.0 % de 47 comprobaciones con todas las webs respondiendo en 7 días (límite 95 %)",
+ "detalle": "100.0 % de 54 comprobaciones con todas las webs respondiendo en 7 días (límite 95 %)",
  "funcion": "Calcula en qué porcentaje de las comprobaciones de los últimos 7 días respondieron todas las webs y avisa si baja del 95 %",
  "historial": [
   {
@@ -32,6 +32,11 @@
    "metrica": 100,
    "ok": true,
    "t": "2026-12-14T18:04:09Z"
+  },
+  {
+   "metrica": 100,
+   "ok": true,
+   "t": "2026-12-15T16:22:04Z"
   }
  ],
  "metrica": 100,
@@ -39,5 +44,5 @@
  "nombre": "disponibilidad_7d",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-14T18:04:09Z"
+ "ultima": "2026-12-15T16:22:04Z"
 }

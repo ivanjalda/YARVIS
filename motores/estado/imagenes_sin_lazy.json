@@ -32,6 +32,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-14T18:04:24Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:22:27Z"
   }
  ],
  "metrica": 0,
@@ -39,5 +44,5 @@
  "nombre": "imagenes_sin_lazy",
  "ok": true,
  "segundos": 0.1,
- "ultima": "2026-12-14T18:04:24Z"
+ "ultima": "2026-12-15T16:22:27Z"
 }

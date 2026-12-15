@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Comprueba que la portada se sirve comprimida (gzip o br) para que cargue más rápido",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:21:26Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs cuya portada se sirve sin comprimir",
+ "nombre": "compresion",
+ "ok": true,
+ "segundos": 0.5,
+ "ultima": "2026-12-15T16:21:26Z"
+}

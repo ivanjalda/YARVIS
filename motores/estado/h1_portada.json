@@ -37,12 +37,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-14T18:04:22Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:22:25Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs sin título principal (h1) en la portada",
  "nombre": "h1_portada",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-14T18:04:22Z"
+ "segundos": 0.1,
+ "ultima": "2026-12-15T16:22:25Z"
 }

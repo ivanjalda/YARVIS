@@ -32,6 +32,11 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-14T18:04:43Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-15T16:22:47Z"
   }
  ],
  "metrica": 2,
@@ -39,5 +44,5 @@
  "nombre": "og_completo",
  "ok": true,
  "segundos": 0.1,
- "ultima": "2026-12-14T18:04:43Z"
+ "ultima": "2026-12-15T16:22:47Z"
 }

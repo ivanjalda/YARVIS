@@ -1,0 +1,18 @@
+{
+ "cada_horas": 6,
+ "detalle": "20 repos leídos, 0 problemas",
+ "funcion": "Mira las ejecuciones de los últimos 7 días y marca los procesos que no pudieron arrancar (archivo de workflow inválido)",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:20:39Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "procesos que no arrancan",
+ "nombre": "arranques_fallidos",
+ "ok": true,
+ "segundos": 6.7,
+ "ultima": "2026-12-15T16:20:39Z"
+}

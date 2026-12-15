@@ -32,12 +32,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-14T18:04:43Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:22:46Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "repos con negocio.json que no coincide",
  "nombre": "negocio_json_coherente",
  "ok": true,
- "segundos": 2.5,
- "ultima": "2026-12-14T18:04:43Z"
+ "segundos": 2.2,
+ "ultima": "2026-12-15T16:22:46Z"
 }

@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Comprueba que, si la portada tiene enlaces de afiliado, ella o su aviso legal avisan de ello (afiliado, affiliate, comisión, commission)",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:20:41Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con enlaces de afiliado y sin aviso de afiliación",
+ "nombre": "aviso_afiliados",
+ "ok": true,
+ "segundos": 0.2,
+ "ultima": "2026-12-15T16:20:41Z"
+}

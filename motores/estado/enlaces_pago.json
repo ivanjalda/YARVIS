@@ -137,6 +137,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-15T14:24:12Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:22:10Z"
   }
  ],
  "metrica": 0,
@@ -144,5 +149,5 @@
  "nombre": "enlaces_pago",
  "ok": true,
  "segundos": 1.2,
- "ultima": "2026-12-15T14:24:12Z"
+ "ultima": "2026-12-15T16:22:10Z"
 }

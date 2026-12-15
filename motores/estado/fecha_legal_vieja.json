@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "15 webs revisadas, 0 con fallos; sin cargar: 1",
+ "funcion": "Avisa si el aviso legal o la privacidad enlazados dicen «actualizado», «updated» o «última» con un año anterior al año pasado",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:22:17Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con páginas legales de fecha antigua",
+ "nombre": "fecha_legal_vieja",
+ "ok": true,
+ "segundos": 0.2,
+ "ultima": "2026-12-15T16:22:17Z"
+}

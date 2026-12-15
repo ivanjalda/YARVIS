@@ -87,12 +87,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-15T14:22:50Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-15T16:19:56Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "problemas del agente de tiendas",
  "nombre": "agente_tiendas",
  "ok": true,
- "segundos": 0.8,
- "ultima": "2026-12-15T14:22:50Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-15T16:19:56Z"
 }

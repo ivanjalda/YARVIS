@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Avisa de los precios tachados de la portada para que una persona compruebe que el precio anterior es real (solo informa, no toca precios)",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:22:55Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con precios tachados que revisar",
+ "nombre": "precio_tachado",
+ "ok": true,
+ "segundos": 0.1,
+ "ultima": "2026-12-15T16:22:55Z"
+}

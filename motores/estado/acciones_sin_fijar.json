@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "20 repos leídos, 0 problemas",
+ "funcion": "Mira los procesos de cada repo y marca las acciones de terceros usadas con @main o @master en vez de una versión fija",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:19:55Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "procesos con acciones de terceros sin fijar",
+ "nombre": "acciones_sin_fijar",
+ "ok": true,
+ "segundos": 0.0,
+ "ultima": "2026-12-15T16:19:55Z"
+}

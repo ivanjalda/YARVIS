@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "20 repos leídos, 0 problemas",
+ "funcion": "Lee hasta 12 archivos .py de la raíz y de scripts/ o motores/ de cada repo y avisa de los que Python no puede entender",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:23:01Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "archivos Python con error de escritura",
+ "nombre": "python_compila",
+ "ok": true,
+ "segundos": 1.5,
+ "ultima": "2026-12-15T16:23:01Z"
+}

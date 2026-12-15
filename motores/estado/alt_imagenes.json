@@ -37,6 +37,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-14T18:03:41Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:20:23Z"
   }
  ],
  "metrica": 0,
@@ -44,5 +49,5 @@
  "nombre": "alt_imagenes",
  "ok": true,
  "segundos": 0.1,
- "ultima": "2026-12-14T18:03:41Z"
+ "ultima": "2026-12-15T16:20:23Z"
 }

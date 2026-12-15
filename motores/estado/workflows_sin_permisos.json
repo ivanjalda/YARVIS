@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "20 repos leídos, 11 problemas en DAZ-Premium-Fit-Performance, Quedarpara.com, YARVIS, dazpremiumfit-store, equity-intelligence, nexus-market-scanner, sports-edge",
+ "funcion": "Lee los procesos automáticos de cada repo e informa de los que no limitan sus permisos (bloque permissions)",
+ "historial": [
+  {
+   "metrica": 11,
+   "ok": true,
+   "t": "2026-12-15T16:26:12Z"
+  }
+ ],
+ "metrica": 11,
+ "metrica_que_mide": "procesos sin bloque permissions",
+ "nombre": "workflows_sin_permisos",
+ "ok": true,
+ "segundos": 0.0,
+ "ultima": "2026-12-15T16:26:12Z"
+}

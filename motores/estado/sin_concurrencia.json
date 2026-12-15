@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "20 repos leídos, 5 problemas en LotoLab, equity-intelligence, sports-edge",
+ "funcion": "Marca los procesos con horario que suben cambios con git push y no tienen concurrency, porque pueden chocar entre pasadas",
+ "historial": [
+  {
+   "metrica": 5,
+   "ok": true,
+   "t": "2026-12-15T16:25:52Z"
+  }
+ ],
+ "metrica": 5,
+ "metrica_que_mide": "procesos con horario y git push sin concurrency",
+ "nombre": "sin_concurrencia",
+ "ok": true,
+ "segundos": 0.0,
+ "ultima": "2026-12-15T16:25:52Z"
+}

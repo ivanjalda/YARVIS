@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Avisa si la portada muestra un teléfono de EE. UU. (+1) distinto del de la empresa (+1 505 437 5675); solo informa",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:25:57Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con teléfonos +1 distintos del de la empresa",
+ "nombre": "telefono_empresa",
+ "ok": true,
+ "segundos": 0.1,
+ "ultima": "2026-12-15T16:25:57Z"
+}

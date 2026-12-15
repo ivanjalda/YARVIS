@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Si la portada tiene más de 10 imágenes propias y menos del 10 % son webp o avif, lo comenta",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:22:26Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con casi todas las imágenes en formato antiguo",
+ "nombre": "imagenes_modernas",
+ "ok": true,
+ "segundos": 0.1,
+ "ultima": "2026-12-15T16:22:26Z"
+}

@@ -1,0 +1,18 @@
+{
+ "cada_horas": 12,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Si la portada enlaza /en/, comprueba que esa página responde en menos de 4 segundos (avisa si tarda dos pasadas seguidas)",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:25:58Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs cuya versión /en/ tarda más de 4 segundos",
+ "nombre": "tiempo_en",
+ "ok": true,
+ "segundos": 0.2,
+ "ultima": "2026-12-15T16:25:58Z"
+}

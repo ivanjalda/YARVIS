@@ -72,6 +72,11 @@
    "metrica": 101,
    "ok": true,
    "t": "2026-12-14T18:03:52Z"
+  },
+  {
+   "metrica": 101,
+   "ok": true,
+   "t": "2026-12-15T16:20:40Z"
   }
  ],
  "metrica": 101,
@@ -79,5 +84,5 @@
  "nombre": "autorizaciones",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-14T18:03:52Z"
+ "ultima": "2026-12-15T16:20:40Z"
 }

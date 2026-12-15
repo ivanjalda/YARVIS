@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Cuenta las imágenes, scripts y hojas de estilo de la portada y avisa si pasan de 150",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:22:47Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs cuya portada carga demasiados recursos",
+ "nombre": "numero_recursos",
+ "ok": true,
+ "segundos": 0.1,
+ "ultima": "2026-12-15T16:22:47Z"
+}

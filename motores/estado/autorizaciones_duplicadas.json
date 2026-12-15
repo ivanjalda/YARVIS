@@ -1,0 +1,18 @@
+{
+ "cada_horas": 12,
+ "detalle": "220 puntos pendientes, 18 títulos repetidos: Precios en dólares para EE. UU., Promozia · altas de afiliados, Google Search Console, Lo que hoy impide cobrar, Seguridad urgente, Una sola frase para lo ya probado, Dar acceso al turno automático, Webs, Precios iguales en web y pago, Una frase para lo ya probado, Acceso del turno automático, LotoPulse, portada rota, Fiscal, LotoPulse, Equity Intrinsi…",
+ "funcion": "Busca en autorizaciones.md puntos pendientes que repiten el mismo título en negrita (solo informa)",
+ "historial": [
+  {
+   "metrica": 18,
+   "ok": true,
+   "t": "2026-12-15T16:20:40Z"
+  }
+ ],
+ "metrica": 18,
+ "metrica_que_mide": "títulos repetidos en autorizaciones pendientes",
+ "nombre": "autorizaciones_duplicadas",
+ "ok": true,
+ "segundos": 0.0,
+ "ultima": "2026-12-15T16:20:40Z"
+}

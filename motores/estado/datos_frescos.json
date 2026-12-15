@@ -1,6 +1,6 @@
 {
  "cada_horas": 12,
- "detalle": "19 repos leídos, 53 archivos de datos parados",
+ "detalle": "19 repos leídos, 48 archivos de datos parados",
  "funcion": "Mira el último commit de cada data/*.json de los repos y avisa de los que llevan más de 48 h sin actualizarse",
  "historial": [
   {
@@ -87,12 +87,17 @@
    "metrica": 53,
    "ok": true,
    "t": "2026-12-15T14:24:06Z"
+  },
+  {
+   "metrica": 48,
+   "ok": true,
+   "t": "2026-12-15T16:21:52Z"
   }
  ],
- "metrica": 53,
+ "metrica": 48,
  "metrica_que_mide": "archivos de datos con más de 48 h sin actualizar",
  "nombre": "datos_frescos",
  "ok": true,
- "segundos": 11.8,
- "ultima": "2026-12-15T14:24:06Z"
+ "segundos": 7.0,
+ "ultima": "2026-12-15T16:21:52Z"
 }

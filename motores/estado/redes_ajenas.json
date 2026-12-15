@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Avisa con urgencia si la portada enlaza un perfil social o un Telegram que parece de otra marca del dueño (cada negocio con su identidad)",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:25:27Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs que enlazan perfiles de otra marca",
+ "nombre": "redes_ajenas",
+ "ok": true,
+ "segundos": 0.3,
+ "ultima": "2026-12-15T16:25:27Z"
+}

@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Suma lo que pesan los CSS y JS propios de la portada (hasta 15 archivos) y avisa si pasan de 1,5 MB",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:25:57Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs con CSS y JS propios demasiado pesados",
+ "nombre": "tamano_css_js",
+ "ok": true,
+ "segundos": 0.4,
+ "ultima": "2026-12-15T16:25:57Z"
+}

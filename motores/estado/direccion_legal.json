@@ -1,0 +1,18 @@
+{
+ "cada_horas": 24,
+ "detalle": "16 webs revisadas, 0 con fallos",
+ "funcion": "Informa si ni la portada ni el aviso legal o la privacidad muestran la dirección de Community16 LLC (Albuquerque, 4th St NW)",
+ "historial": [
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:22:01Z"
+  }
+ ],
+ "metrica": 0,
+ "metrica_que_mide": "webs sin la dirección legal visible",
+ "nombre": "direccion_legal",
+ "ok": true,
+ "segundos": 0.1,
+ "ultima": "2026-12-15T16:22:01Z"
+}

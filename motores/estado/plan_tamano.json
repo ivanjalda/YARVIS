@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "plan.md 232 KB (límite 300); autorizaciones.md 108 KB (límite 150)",
+ "detalle": "plan.md 238 KB (límite 300); autorizaciones.md 110 KB (límite 150)",
  "funcion": "Mide en KB plan.md (límite 300) y autorizaciones.md (límite 150) y avisa si crecen demasiado para archivar lo viejo",
  "historial": [
   {
@@ -32,6 +32,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-14T18:04:45Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T16:22:50Z"
   }
  ],
  "metrica": 0,
@@ -39,5 +44,5 @@
  "nombre": "plan_tamano",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-14T18:04:45Z"
+ "ultima": "2026-12-15T16:22:50Z"
 }
