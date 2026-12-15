@@ -569,3 +569,16 @@ Turno de las 14:15 del 10/12 (LinguaTurbo y Valmont, publicados): **sin autoriza
 
 - 10/12 · RealTribu: las páginas de planes y 54 páginas de ciudad enlazan tarjetas «Citas +18», y 27 páginas de ciudad llevan «citas» en el título. ¿Se quitan de los índices generales y se dejan solo en su sección? (parches listos en Quedarpara.com/propuestas/tribu_hubs_adultas_propuesta y tribu_titulos_ciudad_sin_citas). Seguridad: la guía de seguridad y los términos no dicen que nunca se comparte la ubicación exacta.
 - VisaGlobo · garantía «14 días o te devolvemos el dinero» en Premium para todos, no solo en la UE (quita el miedo a pagar a quien llega nuevo; hoy las condiciones solo prometen lo que exige la ley) · di «sí a la garantía de VisaGlobo» y la pongo en condiciones, portada y página de pago.
+
+Turno de las 16:15 del 15/12 (SportEVLab y DAZ Performance, publicados): **sin autorizaciones nuevas**. SportEVLab: el precio de Premium ya se lee en móviles con tema claro. DAZ Performance: los packs salen en formato inglés (€1.99/mo) para EE. UU.
+
+### Resumen para la mañana (turno 15/12 16:15) — por orden de ventas
+Sigue valiendo el resumen del 10/12 05:15 (más arriba), sin cambios desde entonces. Lo primero:
+1. **Promozia · altas de afiliados** (punto 9): sin etiqueta de Amazon Associates, sus visitas no dejan ni un dólar.
+2. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos».
+3. **URGENTE · cupón CIRCULO10** deja con pérdidas ~228 productos de DAZMOND y ~77 de DAZ Premium Fit: pausarlo o limitarlo.
+4. **URGENTE · Facebook**: pasar el control de seguridad; mientras tanto DAZMOND no publica en Instagram ni Facebook (punto 101).
+5. **Precios en dólares para EE. UU.** (puntos 5, 34 y 87): hoy DAZ Performance y SportEVLab cobran en euros a clientes de EE. UU.
+6. **Acceso del turno automático** a ivanjalda/CEO-Community16 (puntos 35, 36 y 38) y **permitir los dominios de las webs** en la red de Claude (Ajustes → Capacidades) para que el turno compruebe las webs en vivo.
+7. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
+
