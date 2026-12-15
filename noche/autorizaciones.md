@@ -651,3 +651,11 @@ Turno de las 20:15 del 15/12 (Equity Intrinsic y SingVoz, publicados): **sin aut
 10. **Acceso del turno** a CEO-Community16 y a los dominios de las webs (Ajustes → Capacidades).
 11. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
 
+
+### Resumen para la mañana (turno 15/12 21:15) — por orden de ventas
+Este turno (Promozia y Study Analytic) no añade autorizaciones nuevas: lo publicado solo toca la web y el motor de ofertas. La lista de la mañana sigue igual que la del turno de las 20:15, con dos recordatorios de estos negocios:
+1. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos» (incluye Promozia Premium).
+2. **Promozia · altas de afiliados** (punto 9): sus páginas de EE. UU. ya enseñan las ofertas del día con fecha real, pero sin etiqueta de Amazon Associates esas visitas no dejan ni un dólar.
+3. **URGENTE · cupón CIRCULO10** y **Facebook** (punto 101), como en el resumen anterior.
+4. **Study Analytic · lista de Brevo para las altas gratis** (punto 99) y **precio en dólares** (punto 34): la portada de EE. UU. ya explica Gratis o Premium, pero enseña «€5/month» y las altas gratis no te llegan.
+5. Una frase para lo ya probado: «fusiona todas las PR pendientes» (en Promozia, la PR #5 hace que las páginas de EE. UU. se renueven solas también para Google) y «sí al apartado 10 entero».
