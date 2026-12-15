@@ -635,3 +635,19 @@ Turno de las 19:15 del 15/12 (Nexus Terminal y Valmont, publicados): **sin autor
 8. **CEO** (104-109): bot de Telegram del CEO, llaves gratis del juez de fotos, Telegram de las 5 direcciones, Search Console y Cloudflare.
 9. **Acceso del turno** a CEO-Community16 y a los dominios de las webs (Ajustes → Capacidades).
 10. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
+
+Turno de las 20:15 del 15/12 (Equity Intrinsic y SingVoz, publicados): **sin autorizaciones nuevas**. Equity Intrinsic: la web vuelve a enseñar el último cierre (estaba parada en el 11/12) y las noticias ya no muestran cartas de consultorio. SingVoz: las canciones gratis del día ya explican qué añade PRO.
+
+### Resumen para la mañana (turno 15/12 20:15) — por orden de ventas
+1. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos» (Equity Intrinsic Premium sigue en lista de espera porque no tiene enlace de Stripe).
+2. **Promozia · altas de afiliados** (punto 9): sin etiqueta de Amazon Associates, sus visitas no dejan ni un dólar.
+3. **URGENTE · cupón CIRCULO10**: deja con pérdidas ~228 productos de DAZMOND y ~77 de DAZ Premium Fit; pausarlo o limitarlo.
+4. **URGENTE · Facebook**: pasar el control de seguridad (punto 101); mientras, DAZMOND no publica en Instagram ni Facebook.
+5. **SingVoz · código PRO en minutos** (punto 96): hoy quien paga espera horas su código; con tu token llegaría en minutos.
+6. **Valmont · correos de interesados** (punto 82) y **precios tachados** (punto 69).
+7. **Precios en dólares para EE. UU.** (puntos 5, 34 y 87): Equity Intrinsic y SingVoz enseñan sus precios en euros al cliente de EE. UU.
+8. **Anuncios entre marcas** (puntos 80 y 90): di «déjalos» o «quítalos».
+9. **CEO** (104-109): bot de Telegram del CEO, llaves gratis del juez de fotos, Telegram de las 5 direcciones, Search Console y Cloudflare.
+10. **Acceso del turno** a CEO-Community16 y a los dominios de las webs (Ajustes → Capacidades).
+11. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
+
