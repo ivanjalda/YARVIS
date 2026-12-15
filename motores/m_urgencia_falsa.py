@@ -9,7 +9,9 @@ METRICA = "webs con textos de urgencia que revisar"
 CADA_HORAS = 24
 TEXTO = re.compile(r"(?i)\bs[oó]lo\s+quedan\b|\bonly\s+\d+\s+(?:\w+\s+){0,2}left\b|\boferta\s+termina\s+en\b|\boffer\s+ends\s+in\b|\bsale\s+ends\s+in\b")
 CUENTA = re.compile(r"(?i)\b(?:hours|horas)\b")
-CONTEXTO = re.compile(r"(?i)countdown|cuenta\s+atr[aá]s|deadline|\b(?:ends|expires)\b|termina|expira|oferta|\boffer\b|\bsale\b")
+# Solo palabras que indican de verdad una cuenta atrás o un plazo (antes bastaba «oferta», «sale» o «termina»,
+# y cualquier página con un temporizador normal, p. ej. comprobar el inicio de sesión cada 0,5 s, salía marcada)
+CONTEXTO = re.compile(r"(?i)countdown|cuenta\s+atr[aá]s|deadline|\b(?:offer|sale|deal)\s+ends\b|\b(?:ends|expires)\s+in\b|\boferta\s+termina\b|\btermina\s+en\b|\bexpira\s+en\b")
 
 
 def analizar(n, html):

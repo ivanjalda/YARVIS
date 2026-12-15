@@ -258,6 +258,9 @@ class Reglas(Base):
         self.red.paginas = {}
         self.assertEqual(a(N, pag('<a href="https://otra.com/premium">P</a><a href="#premium">P</a>')), {})
         self.assertEqual(len(a(N, pag('<a href="/zona">Hazte Premium</a>'))), 1)
+        # href=\"/premium.html\" dentro de un texto de JavaScript: no es un enlace de la página
+        self.red.paginas = {}
+        self.assertEqual(a(N, pag('<script>var t={x:"<a href=\\"/premium.html\\">Premium</a>"};</script>')), {})
 
 
 class Carga(unittest.TestCase):
