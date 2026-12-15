@@ -606,3 +606,16 @@ Igual que el de las 16:15 (justo encima) y, además, al final: **103 · Aurora A
 **Buscadores y Cloudflare**
 108. **Google Search Console** (amplía los puntos 32 y 70) · en cada web, Sitemaps → enviar `sitemap.xml` y también `sitemap-c16.xml`.
 109. **Cloudflare** · en cada dominio, Security → Bots: comprueba que «Block AI bots» está apagado (si está encendido, los asistentes de IA no pueden leer ni recomendar las webs).
+
+Turno de las 18:15 del 15/12 (LotoPulse y RealTribu, publicados): **sin autorizaciones nuevas**. LotoPulse: las páginas «Premium» y «Crear cuenta» ya salen siempre en el idioma del visitante, aunque falle Firebase. RealTribu: el pie de la portada en inglés ya dice «A brand of Community16 LLC · Phone · Email».
+
+### Resumen para la mañana (turno 15/12 18:15) — por orden de ventas
+1. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos» (LotoPulse Premium sigue en lista de espera porque su enlace de Stripe no está en la web).
+2. **Promozia · altas de afiliados** (punto 9): sin etiqueta de Amazon Associates, sus visitas no dejan ni un dólar.
+3. **URGENTE · cupón CIRCULO10**: deja con pérdidas ~228 productos de DAZMOND y ~77 de DAZ Premium Fit; pausarlo o limitarlo.
+4. **URGENTE · Facebook**: pasar el control de seguridad (punto 101); mientras, DAZMOND no publica en Instagram ni Facebook.
+5. **Precios en dólares para EE. UU.** (puntos 5, 34 y 87).
+6. **CEO** (104-109): bot de Telegram del CEO, llaves gratis del juez de fotos, Telegram de las 5 direcciones, Search Console y Cloudflare.
+7. **Acceso del turno** a CEO-Community16 y a los dominios de las webs (Ajustes → Capacidades).
+8. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
+9. **103 · Aurora Alma solo con revisión** (seguridad, no ventas).
