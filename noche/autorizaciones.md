@@ -590,3 +590,19 @@ Turno de las 17:15 del 15/12 (Aurora Alma y DAZ Premium Fit, publicados): **1 au
 ### Resumen para la mañana (turno 15/12 17:15) — por orden de ventas
 Igual que el de las 16:15 (justo encima) y, además, al final: **103 · Aurora Alma solo con revisión** (seguridad, no ventas).
 
+
+## Turno del 15/12 por la tarde · CEO (puntos 35, 36, 38 y 42) — 6 cosas, todas gratis
+
+**Telegram del CEO**
+104. **Bot «Community16 CEO»** · en Telegram abre @BotFather → /newbot → nombre «Community16 CEO» → copia el token y pégalo en GitHub: ivanjalda/CEO-Community16 → Settings → Secrets and variables → Actions → New secret → nombre `CEO_TELEGRAM_TOKEN`. Después escribe «hola» al bot: te contesta en la siguiente vuelta. Si te responde «Este bot es privado. Tu número de chat es …», crea también el secreto `CEO_CHAT_ID` con ese número.
+
+**Llaves de IA gratis**
+105. **Juez de fotos de DAZ Premium Fit y DAZMOND** · en dazpremiumfit-store y en dazmond-store, crea los secretos gratis `GEMINI_API_KEY_2`, `GEMINI_API_KEY_3`, `GROQ_API_KEY` y `OPENROUTER_API_KEY` (las mismas llaves que ya usa YARVIS). Después, en cada tienda: Actions → `gate-producto.yml` → Run workflow → modo `catalogo`.
+
+**Direcciones C16**
+106. **Telegram en las 5 direcciones** · en C16-Operaciones-Finanzas, C16-Producto-Contenido, C16-Ecommerce-Marca, C16-Clientes-Comunidad y C16-Tecnologia-Innovacion, crea los secretos `TELEGRAM_BOT_TOKEN` y `TELEGRAM_CHAT_ID` (los mismos que ya tiene CEO-Community16).
+107. **Token de lectura del CEO a las 5 direcciones** · es el mismo aviso del 09/12 (más arriba) y sigue pendiente: al token fino `REGISTRO_TOKEN` de CEO-Community16 añádele lectura de contenido de los 5 repositorios C16-*.
+
+**Buscadores y Cloudflare**
+108. **Google Search Console** (amplía los puntos 32 y 70) · en cada web, Sitemaps → enviar `sitemap.xml` y también `sitemap-c16.xml`.
+109. **Cloudflare** · en cada dominio, Security → Bots: comprueba que «Block AI bots» está apagado (si está encendido, los asistentes de IA no pueden leer ni recomendar las webs).
