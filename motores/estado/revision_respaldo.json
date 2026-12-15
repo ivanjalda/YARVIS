@@ -151,7 +151,7 @@
   {
    "metrica": 23,
    "ok": true,
-   "t": "2026-12-15T05:15:45Z"
+   "t": "2026-12-15T05:17:30Z"
   }
  ],
  "metrica": 23,
@@ -159,5 +159,5 @@
  "nombre": "revision_respaldo",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-15T05:15:45Z"
+ "ultima": "2026-12-15T05:17:30Z"
 }

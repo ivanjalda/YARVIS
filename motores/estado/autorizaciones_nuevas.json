@@ -126,7 +126,7 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-15T05:14:47Z"
+   "t": "2026-12-15T05:16:40Z"
   }
  ],
  "metrica": 0,
@@ -134,5 +134,5 @@
  "nombre": "autorizaciones_nuevas",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-15T05:14:47Z"
+ "ultima": "2026-12-15T05:16:40Z"
 }

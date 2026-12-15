@@ -151,13 +151,13 @@
   {
    "metrica": 6.3,
    "ok": true,
-   "t": "2026-12-15T05:15:23Z"
+   "t": "2026-12-15T05:17:15Z"
   }
  ],
  "metrica": 6.3,
  "metrica_que_mide": "horas desde la última actualización del informe del CEO",
  "nombre": "informe_ceo_fresco",
  "ok": true,
- "segundos": 0.7,
- "ultima": "2026-12-15T05:15:23Z"
+ "segundos": 0.6,
+ "ultima": "2026-12-15T05:17:15Z"
 }
