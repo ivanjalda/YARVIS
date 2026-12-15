@@ -608,6 +608,9 @@ Igual que el de las 16:15 (justo encima) y, además, al final: **103 · Aurora A
 **Buscadores y Cloudflare**
 108. **Google Search Console** (amplía los puntos 32 y 70) · en cada web, Sitemaps → enviar `sitemap.xml` y también `sitemap-c16.xml`.
 109. **Cloudflare** · en cada dominio, Security → Bots: comprueba que «Block AI bots» está apagado (si está encendido, los asistentes de IA no pueden leer ni recomendar las webs).
+110. **Printify o InterestPrint (15/12)** · el motor de diseños de DAZ Premium Fit y DAZMOND sigue creando productos nuevos en Printify cada hora (también zapatillas). Tú pediste que las 300 prendas y las líneas de zapatos nuevas sean de InterestPrint. Una frase: «para Printify» o «deja Printify también».
+111. **InterestPrint · 3 claves** · en dazmond-store y dazpremiumfit-store, los secretos `INTERESTPRINT_APPKEY`, `INTERESTPRINT_APPSECRET` e `INTERESTPRINT_STOREID` (se piden a tu representante de InterestPrint). Con ellas los pedidos van solos a InterestPrint y se suben los 654 productos ya preparados en `designs/interestprint/` (30 al día por marca).
+112. **ORION · hecho (15/12 20:25)** · `CLOUDFLARE_API_TOKEN`, `ORION_SECRET` y `GEMINI_API_KEY` guardados y desplegado en https://orion-vida.pages.dev. Falta solo: Telegram de ORION (`TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`) y, si quieres respaldo, `GROQ_API_KEY` y `OPENROUTER_API_KEY`.
 
 Turno de las 18:15 del 15/12 (LotoPulse y RealTribu, publicados): **sin autorizaciones nuevas**. LotoPulse: las páginas «Premium» y «Crear cuenta» ya salen siempre en el idioma del visitante, aunque falle Firebase. RealTribu: el pie de la portada en inglés ya dice «A brand of Community16 LLC · Phone · Email».
 
