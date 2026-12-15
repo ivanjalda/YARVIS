@@ -1,8 +1,4 @@
 {
- "activos": [
-  "CEO-Community16|24h"
- ],
- "textos": {
-  "CEO-Community16|24h": "No tiene actividad (commits) en las últimas 24 h."
- }
+ "activos": [],
+ "textos": {}
 }
