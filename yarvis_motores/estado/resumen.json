@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-14T09:00:46Z",
+ "actualizado": "2026-12-15T06:51:24Z",
  "errores_github": 31,
- "llamadas_github": 144,
+ "llamadas_github": 146,
  "motores": 20,
  "motores_lista": {
   "aprendizaje": {
    "metrica": 19,
    "ok": true,
-   "resumen": "19 motores con memoria; primeros en prioridad: Equity Intrinsic, LinguaTurbo, RealTribu"
+   "resumen": "19 motores con memoria; primeros en prioridad: Equity Intrinsic, LinguaTurbo, DAZ Performance"
   },
   "autorizaciones": {
    "metrica": 214,
@@ -25,9 +25,9 @@
    "resumen": "0 negocios sin punto propio en la cola; más cargados: Equity Intrinsic (7), RealTribu (7), LinguaTurbo (7)"
   },
   "commits_negocio": {
-   "metrica": 1464,
+   "metrica": 1424,
    "ok": true,
-   "resumen": "1464 commits en 7 días; 0 negocios sin cambios"
+   "resumen": "1424 commits en 7 días; 0 negocios sin cambios"
   },
   "directores": {
    "metrica": 0,
@@ -37,7 +37,7 @@
   "duracion_workflows": {
    "metrica": 1,
    "ok": true,
-   "resumen": "1 procesos más lentos de lo normal de 135 medidos"
+   "resumen": "1 procesos más lentos de lo normal de 130 medidos"
   },
   "fallos_repetidos": {
    "metrica": 2,
@@ -75,9 +75,9 @@
    "resumen": "48 pull requests abiertas, 48 con más de 3 días"
   },
   "propuestas_respaldo": {
-   "metrica": 21,
+   "metrica": 23,
    "ok": true,
-   "resumen": "21 propuestas pendientes de revisión de 26 guardadas"
+   "resumen": "23 propuestas pendientes de revisión de 28 guardadas"
   },
   "publicar_redes": {
    "metrica": 1,
@@ -92,7 +92,7 @@
   "salud_negocios": {
    "metrica": 2,
    "ok": true,
-   "resumen": "2 procesos en fallo de 142 revisados en 16 negocios"
+   "resumen": "2 procesos en fallo de 154 revisados en 16 negocios"
   },
   "secretos_faltantes": {
    "metrica": 178,
@@ -102,9 +102,9 @@
   "telegram_ruido": {
    "metrica": 1,
    "ok": true,
-   "resumen": "0 avisos leídos en 314 estados; 0 repetidos 3+ veces; 58 envíos en 24 h"
+   "resumen": "0 avisos leídos en 314 estados; 0 repetidos 3+ veces; 68 envíos en 24 h"
   }
  },
  "ok": 20,
- "segundos": 14.0
+ "segundos": 12.6
 }

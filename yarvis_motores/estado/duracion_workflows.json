@@ -1,30 +1,30 @@
 {
- "actualizado": "2026-12-14T09:00:46Z",
+ "actualizado": "2026-12-15T06:51:24Z",
  "avisos": [
   [
-   "workflow_lento:dazpremiumfit-store|Publicar en redes (Facebook, Instagram, Threads y TikTok)",
-   "DAZ Premium Fit: «Publicar en redes (Facebook, Instagram, Threads y TikTok)» tarda 2.9 min y lo normal eran 0.8 min."
+   "workflow_lento:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria",
+   "DAZMOND: «Médico (mantenimiento cada hora) y mejora diaria» tarda 6.5 min y lo normal eran 4.1 min."
   ]
  ],
  "datos": {
   "alargados": [
    {
-    "ahora_s": 175,
-    "negocio": "DAZ Premium Fit",
-    "normal_s": 45,
-    "workflow": "Publicar en redes (Facebook, Instagram, Threads y TikTok)"
+    "ahora_s": 389,
+    "negocio": "DAZMOND",
+    "normal_s": 245,
+    "workflow": "Médico (mantenimiento cada hora) y mejora diaria"
    }
   ],
-  "medidos": 135
+  "medidos": 130
  },
  "funcion": "Mide cuánto tarda cada proceso, guarda su tiempo normal y avisa de los que se alargan",
  "metrica": 1,
- "ms": 15,
+ "ms": 11,
  "nombre": "duracion_workflows",
  "numero": 10,
  "ok": true,
- "resumen": "1 procesos más lentos de lo normal de 135 medidos",
+ "resumen": "1 procesos más lentos de lo normal de 130 medidos",
  "riesgo": {
-  "DAZ Premium Fit": 1
+  "DAZMOND": 1
  }
 }
