@@ -583,3 +583,10 @@ Sigue valiendo el resumen del 10/12 05:15 (más arriba), sin cambios desde enton
 6. **Acceso del turno automático** a ivanjalda/CEO-Community16 (puntos 35, 36 y 38) y **permitir los dominios de las webs** en la red de Claude (Ajustes → Capacidades) para que el turno compruebe las webs en vivo.
 7. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
 
+103. **Aurora Alma · ¿la «Mejora diaria» automática debe seguir cambiando su web?** · El 14/12 una de esas mejoras (hechas por IA sin revisión) dejó la portada sin chat ni detección de frases de riesgo durante más de un día. Ya está arreglado y el motor ahora descarta cualquier cambio que rompa la página, pero en una web de crisis lo más seguro es que nada se publique sin revisión. Qué ayuda: protege la confianza (y el futuro Premium) de Aurora. Qué tienes que hacer: responder «Aurora solo con revisión» (la mejora diaria deja de tocar su web y las propuestas pasan a revisión del turno) o «déjalo como está».
+
+Turno de las 17:15 del 15/12 (Aurora Alma y DAZ Premium Fit, publicados): **1 autorización nueva (103)**. Aurora Alma: chat y detección de crisis funcionando otra vez. DAZ Premium Fit: la ficha ya promete la misma fecha de entrega real que la portada (19 de enero para un pedido de hoy).
+
+### Resumen para la mañana (turno 15/12 17:15) — por orden de ventas
+Igual que el de las 16:15 (justo encima) y, además, al final: **103 · Aurora Alma solo con revisión** (seguridad, no ventas).
+
