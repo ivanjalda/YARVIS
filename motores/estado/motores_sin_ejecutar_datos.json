@@ -1,11 +1,6 @@
 {
- "activos": {
-  "revision_respaldo|parado": "«revision_respaldo» lleva 6 horas sin ejecutarse y le tocaba cada 2; conviene mirar que su proceso siga activo.",
-  "silencio_commits|parado": "«silencio_commits» lleva 6 horas sin ejecutarse y le tocaba cada 2; conviene mirar que su proceso siga activo.",
-  "turnos_colgados|parado": "«turnos_colgados» lleva 6 horas sin ejecutarse y le tocaba cada 2; conviene mirar que su proceso siga activo.",
-  "vigilante_ceo|parado": "«vigilante_ceo» lleva 6 horas sin ejecutarse y le tocaba cada 2; conviene mirar que su proceso siga activo."
- },
- "ultima": "2026-12-15T05:17:15Z",
+ "activos": {},
+ "ultima": "2026-12-15T14:24:26Z",
  "vistos": [
   "404_personalizada",
   "acciones_obsoletas",

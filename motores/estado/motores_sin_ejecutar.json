@@ -1,6 +1,6 @@
 {
  "cada_horas": 6,
- "detalle": "4 de 149 motores sin ejecutarse a su hora: revision_respaldo (6 h), silencio_commits (6 h), turnos_colgados (6 h), vigilante_ceo (6 h)",
+ "detalle": "0 de 149 motores sin ejecutarse a su hora",
  "funcion": "Mira cuándo se ejecutó cada motor por última vez y avisa si lleva más de 3 veces su intervalo (mínimo 6 horas) sin hacerlo",
  "historial": [
   {
@@ -82,12 +82,17 @@
    "metrica": 4,
    "ok": true,
    "t": "2026-12-15T05:17:16Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-15T14:24:26Z"
   }
  ],
- "metrica": 4,
+ "metrica": 0,
  "metrica_que_mide": "motores sin ejecutarse a su hora",
  "nombre": "motores_sin_ejecutar",
  "ok": true,
  "segundos": 0.4,
- "ultima": "2026-12-15T05:17:16Z"
+ "ultima": "2026-12-15T14:24:26Z"
 }

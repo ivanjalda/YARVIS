@@ -52,12 +52,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-15T00:00:07Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-15T14:24:23Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "motores con la métrica disparada (más de 3 veces lo habitual)",
  "nombre": "metrica_anomala",
  "ok": true,
- "segundos": 0.4,
- "ultima": "2026-12-15T00:00:07Z"
+ "segundos": 0.0,
+ "ultima": "2026-12-15T14:24:23Z"
 }
