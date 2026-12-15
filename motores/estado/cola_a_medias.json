@@ -47,12 +47,17 @@
    "metrica": 6,
    "ok": true,
    "t": "2026-12-14T10:39:41Z"
+  },
+  {
+   "metrica": 6,
+   "ok": true,
+   "t": "2026-12-14T23:59:35Z"
   }
  ],
  "metrica": 6,
  "metrica_que_mide": "tareas de la cola «a medias»",
  "nombre": "cola_a_medias",
  "ok": true,
- "segundos": 2.4,
- "ultima": "2026-12-14T10:39:41Z"
+ "segundos": 0.0,
+ "ultima": "2026-12-14T23:59:35Z"
 }
