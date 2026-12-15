@@ -816,9 +816,51 @@ def trozo_log(texto, maximo=9000):
     return trozo[-maximo:]
 
 
+def _fallos_js(texto, es_html=True):
+    """Cuenta los bloques de JavaScript con error de sintaxis (node --check).
+    Si node no está, devuelve None y no se bloquea nada."""
+    import shutil
+    import subprocess
+    import tempfile
+    if not shutil.which("node"):
+        return None
+    if es_html:
+        bloques = []
+        for m in re.finditer(r"<script(?![^>]*\bsrc=)([^>]*)>(.*?)</script>", texto, re.S | re.I):
+            attrs = m.group(1).lower()
+            if "json" in attrs or "module" in attrs or "template" in attrs:
+                continue
+            if m.group(2).strip():
+                bloques.append(m.group(2))
+    else:
+        bloques = [texto]
+    malos = 0
+    for b in bloques:
+        with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False, encoding="utf-8") as f:
+            f.write(b)
+            ruta = f.name
+        try:
+            r = subprocess.run(["node", "--check", ruta], capture_output=True, text=True, timeout=30)
+            if r.returncode:
+                malos += 1
+        except Exception:
+            return None
+        finally:
+            try:
+                os.remove(ruta)
+            except OSError:
+                pass
+    return malos
+
+
 def validar_cambio(archivo, viejo, nuevo):
     if not nuevo or not nuevo.strip():
         return "salió vacío"
+    if archivo.endswith((".html", ".htm", ".js")):
+        es_html = not archivo.endswith(".js")
+        antes, despues = _fallos_js(viejo, es_html), _fallos_js(nuevo, es_html)
+        if antes is not None and despues is not None and despues > antes:
+            return "rompía el JavaScript de la página (error de sintaxis)"
     if len(viejo) > 400 and len(nuevo) < len(viejo) * 0.6:
         return "salió cortado"
     if archivo.endswith(".py"):
