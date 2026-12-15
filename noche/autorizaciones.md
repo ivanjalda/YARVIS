@@ -611,6 +611,7 @@ Igual que el de las 16:15 (justo encima) y, además, al final: **103 · Aurora A
 110. **Printify o InterestPrint (15/12)** · el motor de diseños de DAZ Premium Fit y DAZMOND sigue creando productos nuevos en Printify cada hora (también zapatillas). Tú pediste que las 300 prendas y las líneas de zapatos nuevas sean de InterestPrint. Una frase: «para Printify» o «deja Printify también».
 111. **InterestPrint · 3 claves** · en dazmond-store y dazpremiumfit-store, los secretos `INTERESTPRINT_APPKEY`, `INTERESTPRINT_APPSECRET` e `INTERESTPRINT_STOREID` (se piden a tu representante de InterestPrint). Con ellas los pedidos van solos a InterestPrint y se suben los 654 productos ya preparados en `designs/interestprint/` (30 al día por marca).
 112. **ORION · hecho (15/12 20:25)** · `CLOUDFLARE_API_TOKEN`, `ORION_SECRET` y `GEMINI_API_KEY` guardados y desplegado en https://orion-vida.pages.dev. Falta solo: Telegram de ORION (`TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`) y, si quieres respaldo, `GROQ_API_KEY` y `OPENROUTER_API_KEY`.
+113. **SportEVLab · cuotas de casas de EE. UU. (15/12)** · qué hace falta: que el motor de cuotas pida también la región de EE. UU. de The Odds API (en `scripts/odds.py`, `REGION = "eu"` → `"us,eu"`). Por qué ayuda a vender: el cliente de EE. UU. vería la mejor cuota de DraftKings, FanDuel o BetMGM, que sí puede usar. Desde esta noche su web en inglés ya no nombra casas sin licencia allí y pone «a European sportsbook», lo que es honesto pero menos útil. Qué tienes que hacer: mirar en the-odds-api.com cuántas peticiones te quedan al mes, porque pedir dos regiones gasta más o menos el doble, y decir «sí a las cuotas de EE. UU.» (o «no, gasta demasiado»).
 
 Turno de las 18:15 del 15/12 (LotoPulse y RealTribu, publicados): **sin autorizaciones nuevas**. LotoPulse: las páginas «Premium» y «Crear cuenta» ya salen siempre en el idioma del visitante, aunque falle Firebase. RealTribu: el pie de la portada en inglés ya dice «A brand of Community16 LLC · Phone · Email».
 
@@ -670,3 +671,12 @@ Este turno (VisaGlobo y NichoPro) no añade autorizaciones nuevas: lo publicado 
 2. **NichoPro**: ya tiene su enlace de Stripe y la portada en inglés ahora sale bien en Google; faltan solo sus cuentas de redes y el precio en dólares para EE. UU. (hoy «€5/month»), como en los resúmenes anteriores.
 3. **URGENTE · cupón CIRCULO10** y **Facebook** (punto 101), como en el resumen de las 20:15.
 4. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
+
+
+### Resumen para la mañana (turno 15/12 23:15) — por orden de ventas
+Este turno (LinguaTurbo y SportEVLab) añade 1 autorización. La lista de la mañana sigue igual que la de las 20:15, con esto encima:
+1. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos».
+2. **SportEVLab · cuotas de casas de EE. UU.** (punto 113, nuevo): desde esta noche la web en inglés ya no manda a casas sin licencia en EE. UU. Con tu sí, enseñaría además la mejor cuota de DraftKings, FanDuel y las demás casas de allí. Antes mira cuántas peticiones te quedan en the-odds-api.com.
+3. **URGENTE · cupón CIRCULO10** y **Facebook** (punto 101), como en el resumen de las 20:15.
+4. **Precios en dólares para EE. UU.** (puntos 5, 34 y 87): LinguaTurbo y SportEVLab siguen enseñando euros («€5/month» en SportEVLab).
+5. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
