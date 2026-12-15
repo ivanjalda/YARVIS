@@ -227,6 +227,8 @@ class Reglas(Base):
         self.assertTrue(a(self.N, pag("<script>setInterval(tick,1000); var hours=12; // countdown</script>")))
         self.assertEqual(a(self.N, pag("<script>setInterval(reloj,1000); var hours=new Date().getHours();</script>")), {})
         self.assertEqual(a(self.N, pag("<p>Quedan pocas plazas en el curso</p>")), {})
+        # temporizador normal (comprobar la sesión) en una página que habla de ofertas y horas: no es cuenta atrás
+        self.assertEqual(a(self.N, pag("<script>var t=setInterval(function(){if(u)clearInterval(t)},500); var txt='oferta de 2 horas';</script>")), {})
 
     def test_reembolso_dudas(self):
         m = motor("reembolso_visible")

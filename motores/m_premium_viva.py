@@ -16,6 +16,8 @@ def analizar(n, html):
     base = webs.portada(n)
     vistas, candidatas = set(), []
     for href, texto, _ in webs2.enlaces(html):
+        if href.startswith("\\"):  # enlace escrito dentro de un texto de JavaScript (href=\"...\"): no es un enlace real de la página
+            continue
         if not (PALABRAS.search(href) or PALABRAS.search(texto)) or IMAGEN.search(href):
             continue
         u = webs2.absoluta(base, href)
