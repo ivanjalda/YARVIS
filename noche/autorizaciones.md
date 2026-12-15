@@ -1,5 +1,7 @@
 # Autorizaciones pendientes — una sola lista para hacerla de una vez
 
+> **15/12/2026 · Sesión de claves:** la lista maestra única está en `SESION_CLAVES.md` (versión 2) del repositorio privado del CEO: 53 bloques ordenados de más a menos ventas. Todos los puntos de claves, cuentas y llaves de esta lista están juntados allí, sin repetidos.
+
 Ordenada de mayor a menor impacto en ventas. Sin repetidos: lo que se hace igual en varios negocios va en una sola línea.
 Cada línea: **qué** · por qué ayuda a vender · **qué haces tú** (o la frase exacta que me dices).
 Lo que pide contraseña, código del móvil o captcha lo pones tú; el resto lo hago yo en tu Chrome.
