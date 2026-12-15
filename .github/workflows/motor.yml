@@ -13,6 +13,9 @@ concurrency:
   group: motor
   cancel-in-progress: false
 
+permissions:
+  contents: read
+
 jobs:
   motor:
     runs-on: ubuntu-latest

@@ -1,6 +1,13 @@
 name: Prueba
 on:
   workflow_dispatch:
+permissions:
+  contents: read
+
+concurrency:
+  group: prueba
+  cancel-in-progress: false
+
 jobs:
   prueba:
     runs-on: ubuntu-latest
