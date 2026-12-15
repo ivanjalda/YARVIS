@@ -1,7 +1,7 @@
 {
  "errores_carga": [],
  "fallan": [],
- "fecha": "2026-12-15T14:31:34Z",
+ "fecha": "2026-12-15T15:46:04Z",
  "funcionando": 150,
  "motores": [
   {
@@ -468,10 +468,10 @@
   },
   {
    "funcion": "Comprueba que el informe del CEO (estado/INFORME.md) se actualizó hace menos de 3 h; avisa si se queda viejo y si vuelve",
-   "metrica": 15.4,
+   "metrica": 0.5,
    "nombre": "informe_ceo_fresco",
    "ok": true,
-   "ultima": "2026-12-15T14:24:15Z"
+   "ultima": "2026-12-15T15:45:47Z"
   },
   {
    "funcion": "Comprueba que la versión /en/ de cada web (si existe) tiene su texto en inglés y no en español",
@@ -842,7 +842,7 @@
    "metrica": 2,
    "nombre": "salud_workflows",
    "ok": true,
-   "ultima": "2026-12-15T14:25:29Z"
+   "ultima": "2026-12-15T15:46:03Z"
   },
   {
    "funcion": "Cuenta los scripts de otros dominios dentro de <head> sin async ni defer y avisa si hay más de 8 (frenan la carga)",
@@ -1024,7 +1024,7 @@
    "metrica": 16,
    "nombre": "webs_vivas",
    "ok": true,
-   "ultima": "2026-12-15T14:25:45Z"
+   "ultima": "2026-12-15T15:46:04Z"
   },
   {
    "funcion": "Busca workflows en estado disabled_* en cada repo (GitHub los apaga tras 60 días sin actividad) y avisa de los nuevos",
