@@ -680,3 +680,11 @@ Este turno (LinguaTurbo y SportEVLab) añade 1 autorización. La lista de la ma�
 3. **URGENTE · cupón CIRCULO10** y **Facebook** (punto 101), como en el resumen de las 20:15.
 4. **Precios en dólares para EE. UU.** (puntos 5, 34 y 87): LinguaTurbo y SportEVLab siguen enseñando euros («€5/month» en SportEVLab).
 5. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
+
+### Resumen para la mañana (turno 16/12 01:15) — por orden de ventas
+Sin autorizaciones nuevas: DAZ Performance (página de pago en inglés) y DAZ Premium Fit (franja de garantías honesta y en inglés) quedaron publicados sin necesitar nada tuyo. Lo que más vende sigue igual que en el resumen de las 23:15:
+1. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos».
+2. **SportEVLab · cuotas de casas de EE. UU.** (punto 113).
+3. **URGENTE · cupón CIRCULO10** y **Facebook** (punto 101).
+4. **Precios en dólares para EE. UU.** (puntos 5, 34 y 87): DAZ Performance cobra en euros (la web ya avisa de que el banco lo convierte).
+5. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
