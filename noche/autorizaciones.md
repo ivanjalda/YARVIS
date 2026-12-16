@@ -707,3 +707,10 @@ Sin autorizaciones nuevas: Study Analytic (cada ficha de examen de EE. UU. enlaz
 3. **Study Analytic · lista de Brevo para las altas gratis** (punto 99) y **precio en dólares** (punto 34).
 4. **URGENTE · cupón CIRCULO10** y **Facebook** (punto 101).
 5. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
+
+### Resumen para la mañana (turno 16/12 06:15) — por orden de ventas
+Sin autorizaciones nuevas: LinguaTurbo (la portada ya no enseña una opinión de alumnos inventada ni una «garantía»; ahora explica en inglés y español qué tienes, con botones a test gratis y alta gratis) y SportEVLab (la página de pago Premium y 8 más con la pestaña en inglés para EE. UU.) quedaron publicados sin necesitar nada tuyo. Lo que más vende sigue igual:
+1. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos».
+2. **SportEVLab · cuotas de casas de EE. UU.** (punto 113) y **precios en dólares para EE. UU.** (puntos 5, 34 y 87): SportEVLab enseña «€5/month» y LinguaTurbo Premium sigue «próximamente».
+3. **URGENTE · cupón CIRCULO10** y **Facebook** (punto 101).
+4. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
