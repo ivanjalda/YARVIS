@@ -117,6 +117,11 @@
    "metrica": 67,
    "ok": true,
    "t": "2026-12-15T16:26:12Z"
+  },
+  {
+   "metrica": 67,
+   "ok": true,
+   "t": "2026-12-16T02:18:26Z"
   }
  ],
  "metrica": 67,
@@ -124,5 +129,5 @@
  "nombre": "volumen_avisos",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-15T16:26:12Z"
+ "ultima": "2026-12-16T02:18:26Z"
 }

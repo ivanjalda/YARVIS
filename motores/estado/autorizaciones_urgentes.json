@@ -1,6 +1,6 @@
 {
  "cada_horas": 6,
- "detalle": "18 de 220 puntos pendientes son urgentes (puntos 14, 2, 88, 3, 3, 93, 4, 4, 4, 4, 6, 7, 8, 8, 101)",
+ "detalle": "29 de 286 puntos pendientes son urgentes (puntos 14, 2, 88, 3, 3, 93, 4, 4, 4, 4, 6, 7, 8, 8, 101)",
  "funcion": "Cuenta los puntos pendientes de autorizaciones.md cuyo texto dice «urgente» y avisa solo de los nuevos",
  "historial": [
   {
@@ -92,6 +92,11 @@
    "metrica": 11,
    "ok": true,
    "t": "2026-12-15T16:20:40Z"
+  },
+  {
+   "metrica": 11,
+   "ok": true,
+   "t": "2026-12-16T02:16:50Z"
   }
  ],
  "metrica": 11,
@@ -99,5 +104,5 @@
  "nombre": "autorizaciones_urgentes",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-15T16:20:40Z"
+ "ultima": "2026-12-16T02:16:50Z"
 }
