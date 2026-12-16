@@ -722,3 +722,5 @@ Sin autorizaciones nuevas: DAZ Premium Fit (la «Selección de regalos» de la p
 3. **SportEVLab · cuotas de casas de EE. UU.** (punto 113) y **precios en dólares para EE. UU.** (puntos 5, 34 y 87).
 4. **URGENTE · cupón CIRCULO10** y **Facebook** (punto 101).
 5. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
+
+Turno de las 08:20 del 16/12 (Aurora Alma y LotoPulse, publicados): **sin autorizaciones nuevas**. Aurora Alma: revisión de seguridad sin problemas. LotoPulse: la página de México ya la ve Google y se llega desde la portada. Lo más útil para vender esta semana sigue siendo el enlace de pago de LotoPulse Premium (punto 4): la Lotería de Navidad es el 22/12.
