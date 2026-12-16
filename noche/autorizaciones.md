@@ -699,3 +699,11 @@ Sin autorizaciones nuevas: LotoPulse (guía de la Lotería de Navidad ES/EN, que
 4. **URGENTE · cupón CIRCULO10** y **Facebook** (punto 101).
 5. **Precios en dólares para EE. UU.** (puntos 5, 34 y 87).
 6. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
+
+### Resumen para la mañana (turno 16/12 04:23) — por orden de ventas
+Sin autorizaciones nuevas: Study Analytic (cada ficha de examen de EE. UU. enlaza ya a otros 6 exámenes) y Promozia (página «Last day to ship for Christmas 2026» con fechas oficiales de USPS y UPS, en inglés y español) quedaron publicados sin necesitar nada tuyo. Lo que más vende sigue igual:
+1. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos» (incluye Promozia Premium).
+2. **Promozia · etiqueta de Amazon Associates** (punto 9): esta semana llegan visitas por los envíos de Navidad; sin etiqueta, sus compras no dejan ni un dólar.
+3. **Study Analytic · lista de Brevo para las altas gratis** (punto 99) y **precio en dólares** (punto 34).
+4. **URGENTE · cupón CIRCULO10** y **Facebook** (punto 101).
+5. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
