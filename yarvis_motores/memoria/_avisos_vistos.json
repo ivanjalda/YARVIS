@@ -3,13 +3,17 @@
   "primera": "2026-12-10T11:22:55Z",
   "ultima": "2026-12-15T06:51:24Z"
  },
+ "autorizaciones_esperan:285": {
+  "primera": "2026-12-16T03:00:38Z",
+  "ultima": "2026-12-16T03:00:38Z"
+ },
  "cola_en_curso:32": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-15T06:51:24Z"
+  "ultima": "2026-12-16T03:00:38Z"
  },
  "cola_en_curso:37": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-15T06:51:24Z"
+  "ultima": "2026-12-16T03:00:38Z"
  },
  "cola_pendiente:38": {
   "primera": "2026-12-12T11:54:01Z",
@@ -17,7 +21,7 @@
  },
  "fallos_seguidos:Aprende-Idiomas|Motores extra": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-15T06:51:24Z"
+  "ultima": "2026-12-16T03:00:38Z"
  },
  "fallos_seguidos:equity-intelligence|Mesa de las Leyendas (Legends Table)": {
   "primera": "2026-12-13T04:43:21Z",
@@ -25,19 +29,15 @@
  },
  "pr_viejas:48": {
   "primera": "2026-12-13T04:43:21Z",
-  "ultima": "2026-12-15T06:51:24Z"
+  "ultima": "2026-12-16T03:00:38Z"
  },
  "redes_no_vigente:Aurora Alma": {
   "primera": "2026-12-10T11:22:55Z",
-  "ultima": "2026-12-15T06:51:24Z"
+  "ultima": "2026-12-16T03:00:38Z"
  },
  "registro_parado": {
   "primera": "2026-12-12T11:54:01Z",
   "ultima": "2026-12-15T06:51:24Z"
- },
- "respaldo_sin_revisar:19": {
-  "primera": "2026-12-13T20:06:12Z",
-  "ultima": "2026-12-13T20:06:12Z"
  },
  "respaldo_sin_revisar:21": {
   "primera": "2026-12-14T09:00:46Z",
@@ -47,17 +47,17 @@
   "primera": "2026-12-15T06:51:24Z",
   "ultima": "2026-12-15T06:51:24Z"
  },
+ "respaldo_sin_revisar:25": {
+  "primera": "2026-12-16T03:00:38Z",
+  "ultima": "2026-12-16T03:00:38Z"
+ },
  "ruido_volumen:5": {
   "primera": "2026-12-13T04:43:21Z",
   "ultima": "2026-12-14T09:00:46Z"
  },
  "ruido_volumen:6": {
   "primera": "2026-12-13T20:06:12Z",
-  "ultima": "2026-12-15T06:51:24Z"
- },
- "workflow_lento:EXAM-ANALITICS|Motor diario": {
-  "primera": "2026-12-11T22:09:24Z",
-  "ultima": "2026-12-13T20:06:12Z"
+  "ultima": "2026-12-16T03:00:38Z"
  },
  "workflow_lento:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria": {
   "primera": "2026-12-15T06:51:24Z",

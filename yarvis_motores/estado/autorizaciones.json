@@ -1,16 +1,16 @@
 {
- "actualizado": "2026-12-15T06:51:24Z",
+ "actualizado": "2026-12-16T03:00:34Z",
  "avisos": [
   [
-   "autorizaciones_esperan:210",
-   "Esperan tu sí 214 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 5 días esperando."
+   "autorizaciones_esperan:285",
+   "Esperan tu sí 287 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 6 días esperando."
   ]
  ],
  "datos": {
-  "mas_antigua_horas": 144.0,
+  "mas_antigua_horas": 164.1,
   "por_apartado": {
    "1. Lo que hoy impide cobrar o vender": 26,
-   "10. Para encender los motores nuevos (puntos 21, 24, 26 y 27": 48,
+   "10. Para encender los motores nuevos (puntos 21, 24, 26 y 27": 49,
    "11. De las revisiones de las webs (08/12)": 9,
    "12. De la noche del 08/12": 15,
    "2. Mejoras ya probadas que solo esperan tu sí (di «fusiona t": 8,
@@ -32,7 +32,7 @@
    "Turno de las 01:15 del 10/12 (DAZ Premium Fit y DAZ Performa": 12,
    "Turno de las 03:15 del 10/12 (RealTribu y SingVoz, publicado": 1,
    "Turno de las 04:15 del 10/12 (LotoPulse y Promozia, publicad": 13,
-   "Turno de las 05:15 del 10/12 (Equity Intrinsic publicado, St": 25,
+   "Turno de las 05:15 del 10/12 (Equity Intrinsic publicado, St": 33,
    "Turno de las 05:18 del 09/12 (DAZ Performance y Promozia, pu": 4,
    "Turno de las 08:15 del 09/12 (Equity Intrinsic y Nexus Termi": 1,
    "Turno de las 10:15 del 09/12 (DAZ Premium Fit y SportEVLab, ": 1,
@@ -46,34 +46,35 @@
    "Turno de las 19:15 del 09/12 (RealTribu y Nexus Terminal, pu": 1,
    "Turno de las 20:15 del 09/12 (SingVoz y Promozia, publicados": 11,
    "Turno de las 23:15 del 09/12 (NichoPro y LinguaTurbo, public": 11,
-   "Turno de noche (09/12 madrugada)": 2
+   "Turno de noche (09/12 madrugada)": 2,
+   "Turno del 15/12 por la tarde · CEO (puntos 35, 36, 38 y 42) ": 66
   },
   "por_negocio": {
-   "Aurora Alma": 18,
-   "DAZ Performance": 24,
-   "DAZ Premium Fit": 36,
-   "DAZMOND": 48,
-   "Equity Intrinsic": 20,
-   "LinguaTurbo": 17,
-   "LotoPulse": 24,
-   "Nexus Terminal": 20,
-   "NichoPro": 10,
-   "Promozia": 24,
+   "Aurora Alma": 20,
+   "DAZ Performance": 27,
+   "DAZ Premium Fit": 52,
+   "DAZMOND": 68,
+   "Equity Intrinsic": 21,
+   "LinguaTurbo": 18,
+   "LotoPulse": 25,
+   "Nexus Terminal": 21,
+   "NichoPro": 11,
+   "Promozia": 30,
    "RealTribu": 16,
-   "SingVoz": 21,
-   "SportEVLab": 28,
-   "Study Analytic": 19,
-   "Valmont": 20,
+   "SingVoz": 23,
+   "SportEVLab": 43,
+   "Study Analytic": 20,
+   "Valmont": 23,
    "VisaGlobo": 17
   }
  },
  "funcion": "Cuenta lo que espera el sí del dueño por apartado y mide cuánto lleva esperando cada cosa",
- "metrica": 214,
- "ms": 12,
+ "metrica": 287,
+ "ms": 20,
  "nombre": "autorizaciones",
  "numero": 6,
  "ok": true,
- "resumen": "214 autorizaciones numeradas y 135 líneas «También»; 0 nuevas desde la última vuelta",
+ "resumen": "287 autorizaciones numeradas y 137 líneas «También»; 43 nuevas desde la última vuelta",
  "riesgo": {
   "Aurora Alma": 3,
   "DAZ Performance": 3,

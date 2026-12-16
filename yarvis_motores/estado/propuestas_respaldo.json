@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-15T06:51:24Z",
+ "actualizado": "2026-12-16T03:00:34Z",
  "avisos": [
   [
-   "respaldo_sin_revisar:23",
-   "Hay 23 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 8 días."
+   "respaldo_sin_revisar:25",
+   "Hay 25 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 9 días."
   ]
  ],
  "datos": {
@@ -15,9 +15,10 @@
    "2026-12-11": 4,
    "2026-12-12": 3,
    "2026-12-13": 3,
-   "2026-12-14": 4
+   "2026-12-14": 4,
+   "2026-12-15": 2
   },
-  "mas_antigua_horas": 198.9,
+  "mas_antigua_horas": 219.0,
   "pendientes": [
    "noche/propuestas/2026-12-07/0515-lotopulse-revision.md",
    "noche/propuestas/2026-12-09/0306-sportevlab-revision.md",
@@ -41,13 +42,17 @@
    "noche/propuestas/2026-12-14/0311-sportevlab-revision.md",
    "noche/propuestas/2026-12-14/0559-singvoz-revision.md",
    "noche/propuestas/2026-12-14/1858-lotopulse-publicaciones.md",
-   "noche/propuestas/2026-12-14/2326-daz-performance-revision.md"
+   "noche/propuestas/2026-12-14/2326-daz-performance-revision.md",
+   "noche/propuestas/2026-12-15/1525-promozia-revision.md",
+   "noche/propuestas/2026-12-15/1744-nichopro-revision.md"
   ],
   "por_negocio": {
    "DAZ Performance": 1,
    "DAZMOND": 4,
    "Equity Intrinsic": 1,
    "LotoPulse": 7,
+   "NichoPro": 1,
+   "Promozia": 1,
    "RealTribu": 2,
    "SingVoz": 2,
    "SportEVLab": 3,
@@ -56,17 +61,19 @@
   }
  },
  "funcion": "Cuenta las propuestas que dejaron las IA de respaldo y siguen sin revisar por Claude, con su antigüedad",
- "metrica": 23,
- "ms": 0,
+ "metrica": 25,
+ "ms": 1,
  "nombre": "propuestas_respaldo",
  "numero": 7,
  "ok": true,
- "resumen": "23 propuestas pendientes de revisión de 28 guardadas",
+ "resumen": "25 propuestas pendientes de revisión de 30 guardadas",
  "riesgo": {
   "DAZ Performance": 1,
   "DAZMOND": 1,
   "Equity Intrinsic": 1,
   "LotoPulse": 1,
+  "NichoPro": 1,
+  "Promozia": 1,
   "RealTribu": 1,
   "SingVoz": 1,
   "SportEVLab": 1,

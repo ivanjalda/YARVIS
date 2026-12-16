@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-15T06:51:24Z",
+ "actualizado": "2026-12-16T03:00:34Z",
  "avisos": [],
  "datos": {
   "por_negocio": {
    "Aurora Alma": {
-    "abiertos": 6,
+    "abiertos": 2,
     "directos": [
      "16",
      "31",
@@ -29,7 +29,7 @@
     ]
    },
    "DAZ Performance": {
-    "abiertos": 6,
+    "abiertos": 2,
     "directos": [
      "0",
      "0c",
@@ -56,7 +56,7 @@
     ]
    },
    "DAZ Premium Fit": {
-    "abiertos": 6,
+    "abiertos": 2,
     "directos": [
      "0",
      "0b",
@@ -89,7 +89,7 @@
     ]
    },
    "DAZMOND": {
-    "abiertos": 6,
+    "abiertos": 2,
     "directos": [
      "0",
      "0b",
@@ -123,7 +123,7 @@
     ]
    },
    "Equity Intrinsic": {
-    "abiertos": 7,
+    "abiertos": 3,
     "directos": [
      "6",
      "29",
@@ -149,7 +149,7 @@
     ]
    },
    "LinguaTurbo": {
-    "abiertos": 7,
+    "abiertos": 3,
     "directos": [
      "13",
      "21",
@@ -175,7 +175,7 @@
     ]
    },
    "LotoPulse": {
-    "abiertos": 5,
+    "abiertos": 2,
     "directos": [
      "15",
      "32",
@@ -199,7 +199,7 @@
     ]
    },
    "Nexus Terminal": {
-    "abiertos": 6,
+    "abiertos": 2,
     "directos": [
      "5",
      "21",
@@ -226,7 +226,7 @@
     ]
    },
    "NichoPro": {
-    "abiertos": 6,
+    "abiertos": 2,
     "directos": [
      "12",
      "32",
@@ -250,7 +250,7 @@
     ]
    },
    "Promozia": {
-    "abiertos": 6,
+    "abiertos": 3,
     "directos": [
      "0",
      "11",
@@ -276,7 +276,7 @@
     ]
    },
    "RealTribu": {
-    "abiertos": 7,
+    "abiertos": 3,
     "directos": [
      "7",
      "31",
@@ -301,7 +301,7 @@
     ]
    },
    "SingVoz": {
-    "abiertos": 6,
+    "abiertos": 3,
     "directos": [
      "9",
      "31",
@@ -325,7 +325,7 @@
     ]
    },
    "SportEVLab": {
-    "abiertos": 6,
+    "abiertos": 3,
     "directos": [
      "8",
      "31",
@@ -350,7 +350,7 @@
     ]
    },
    "Study Analytic": {
-    "abiertos": 6,
+    "abiertos": 3,
     "directos": [
      "10",
      "21",
@@ -375,7 +375,7 @@
     ]
    },
    "Valmont": {
-    "abiertos": 6,
+    "abiertos": 2,
     "directos": [
      "0",
      "0c",
@@ -404,7 +404,7 @@
     ]
    },
    "VisaGlobo": {
-    "abiertos": 6,
+    "abiertos": 3,
     "directos": [
      "14",
      "21",
@@ -433,10 +433,10 @@
  },
  "funcion": "Reparte los puntos de la cola entre los 16 negocios (directos y generales) y marca los negocios sin atención",
  "metrica": 0,
- "ms": 4,
+ "ms": 7,
  "nombre": "cola_por_negocio",
  "numero": 5,
  "ok": true,
- "resumen": "0 negocios sin punto propio en la cola; más cargados: Equity Intrinsic (7), RealTribu (7), LinguaTurbo (7)",
+ "resumen": "0 negocios sin punto propio en la cola; más cargados: Equity Intrinsic (3), RealTribu (3), SportEVLab (3)",
  "riesgo": {}
 }

@@ -1,144 +1,144 @@
 {
- "actualizado": "2026-12-15T06:51:24Z",
+ "actualizado": "2026-12-16T03:00:34Z",
  "avisos": [],
  "datos": {
   "por_negocio": {
    "Aurora Alma": {
     "automaticos": 10,
-    "commits_7d": 27,
-    "horas_desde_ultimo": 5.4,
-    "personas_o_conversacion": 17,
-    "ritmo_normal_7d": 33.4,
-    "ultimo": "2026-12-15T01:27:44Z"
+    "commits_7d": 26,
+    "horas_desde_ultimo": 0.8,
+    "personas_o_conversacion": 16,
+    "ritmo_normal_7d": 31.9,
+    "ultimo": "2026-12-16T02:15:14Z"
    },
    "DAZ Performance": {
     "automaticos": 8,
     "commits_7d": 100,
-    "horas_desde_ultimo": 1.8,
+    "horas_desde_ultimo": 0.2,
     "personas_o_conversacion": 92,
     "ritmo_normal_7d": 100.0,
-    "ultimo": "2026-12-15T05:02:56Z"
+    "ultimo": "2026-12-16T02:50:38Z"
    },
    "DAZ Premium Fit": {
     "automaticos": 2,
     "commits_7d": 100,
-    "horas_desde_ultimo": 0.2,
+    "horas_desde_ultimo": 0.0,
     "personas_o_conversacion": 98,
     "ritmo_normal_7d": 100.0,
-    "ultimo": "2026-12-15T06:41:48Z"
+    "ultimo": "2026-12-16T02:59:09Z"
    },
    "DAZMOND": {
     "automaticos": 2,
     "commits_7d": 100,
-    "horas_desde_ultimo": 0.0,
+    "horas_desde_ultimo": 0.5,
     "personas_o_conversacion": 98,
     "ritmo_normal_7d": 100.0,
-    "ultimo": "2026-12-15T06:48:38Z"
+    "ultimo": "2026-12-16T02:28:39Z"
    },
    "Equity Intrinsic": {
     "automaticos": 54,
     "commits_7d": 100,
-    "horas_desde_ultimo": 0.0,
+    "horas_desde_ultimo": 0.3,
     "personas_o_conversacion": 46,
     "ritmo_normal_7d": 100.0,
-    "ultimo": "2026-12-15T06:50:38Z"
+    "ultimo": "2026-12-16T02:39:51Z"
    },
    "LinguaTurbo": {
     "automaticos": 62,
     "commits_7d": 100,
-    "horas_desde_ultimo": 1.9,
+    "horas_desde_ultimo": 0.8,
     "personas_o_conversacion": 38,
-    "ritmo_normal_7d": 98.6,
-    "ultimo": "2026-12-15T04:57:09Z"
+    "ritmo_normal_7d": 98.9,
+    "ultimo": "2026-12-16T02:14:20Z"
    },
    "LotoPulse": {
     "automaticos": 10,
-    "commits_7d": 99,
-    "horas_desde_ultimo": 1.9,
-    "personas_o_conversacion": 89,
-    "ritmo_normal_7d": 98.3,
-    "ultimo": "2026-12-15T04:58:12Z"
+    "commits_7d": 96,
+    "horas_desde_ultimo": 0.4,
+    "personas_o_conversacion": 86,
+    "ritmo_normal_7d": 97.8,
+    "ultimo": "2026-12-16T02:38:05Z"
    },
    "Nexus Terminal": {
-    "automaticos": 81,
+    "automaticos": 87,
     "commits_7d": 100,
-    "horas_desde_ultimo": 0.1,
-    "personas_o_conversacion": 19,
-    "ritmo_normal_7d": 96.8,
-    "ultimo": "2026-12-15T06:42:26Z"
+    "horas_desde_ultimo": 1.5,
+    "personas_o_conversacion": 13,
+    "ritmo_normal_7d": 97.4,
+    "ultimo": "2026-12-16T01:29:06Z"
    },
    "NichoPro": {
-    "automaticos": 16,
-    "commits_7d": 66,
-    "horas_desde_ultimo": 1.6,
-    "personas_o_conversacion": 50,
-    "ritmo_normal_7d": 74.8,
-    "ultimo": "2026-12-15T05:16:34Z"
+    "automaticos": 17,
+    "commits_7d": 59,
+    "horas_desde_ultimo": 0.4,
+    "personas_o_conversacion": 42,
+    "ritmo_normal_7d": 71.6,
+    "ultimo": "2026-12-16T02:38:44Z"
    },
    "Promozia": {
-    "automaticos": 27,
-    "commits_7d": 82,
-    "horas_desde_ultimo": 0.3,
-    "personas_o_conversacion": 55,
-    "ritmo_normal_7d": 94.4,
-    "ultimo": "2026-12-15T06:31:16Z"
+    "automaticos": 29,
+    "commits_7d": 85,
+    "horas_desde_ultimo": 1.5,
+    "personas_o_conversacion": 56,
+    "ritmo_normal_7d": 92.5,
+    "ultimo": "2026-12-16T01:30:02Z"
    },
    "RealTribu": {
-    "automaticos": 24,
-    "commits_7d": 72,
+    "automaticos": 25,
+    "commits_7d": 68,
     "horas_desde_ultimo": 1.5,
-    "personas_o_conversacion": 48,
-    "ritmo_normal_7d": 70.6,
-    "ultimo": "2026-12-15T05:19:30Z"
+    "personas_o_conversacion": 43,
+    "ritmo_normal_7d": 70.1,
+    "ultimo": "2026-12-16T01:29:53Z"
    },
    "SingVoz": {
-    "automaticos": 16,
-    "commits_7d": 100,
-    "horas_desde_ultimo": 1.3,
-    "personas_o_conversacion": 84,
-    "ritmo_normal_7d": 97.6,
-    "ultimo": "2026-12-15T05:34:23Z"
+    "automaticos": 17,
+    "commits_7d": 89,
+    "horas_desde_ultimo": 0.1,
+    "personas_o_conversacion": 72,
+    "ritmo_normal_7d": 95.9,
+    "ultimo": "2026-12-16T02:56:18Z"
    },
    "SportEVLab": {
-    "automaticos": 68,
+    "automaticos": 73,
     "commits_7d": 100,
-    "horas_desde_ultimo": 1.5,
-    "personas_o_conversacion": 32,
+    "horas_desde_ultimo": 0.1,
+    "personas_o_conversacion": 27,
     "ritmo_normal_7d": 100.0,
-    "ultimo": "2026-12-15T05:20:12Z"
+    "ultimo": "2026-12-16T02:57:34Z"
    },
    "Study Analytic": {
-    "automaticos": 34,
+    "automaticos": 35,
     "commits_7d": 78,
-    "horas_desde_ultimo": 2.8,
-    "personas_o_conversacion": 44,
-    "ritmo_normal_7d": 90.8,
-    "ultimo": "2026-12-15T04:04:48Z"
+    "horas_desde_ultimo": 1.4,
+    "personas_o_conversacion": 43,
+    "ritmo_normal_7d": 88.2,
+    "ultimo": "2026-12-16T01:36:15Z"
    },
    "Valmont": {
-    "automaticos": 68,
+    "automaticos": 74,
     "commits_7d": 100,
-    "horas_desde_ultimo": 1.4,
-    "personas_o_conversacion": 32,
+    "horas_desde_ultimo": 0.7,
+    "personas_o_conversacion": 26,
     "ritmo_normal_7d": 100.0,
-    "ultimo": "2026-12-15T05:25:37Z"
+    "ultimo": "2026-12-16T02:16:41Z"
    },
    "VisaGlobo": {
-    "automaticos": 31,
+    "automaticos": 35,
     "commits_7d": 100,
-    "horas_desde_ultimo": 2.8,
-    "personas_o_conversacion": 69,
-    "ritmo_normal_7d": 95.2,
-    "ultimo": "2026-12-15T04:04:45Z"
+    "horas_desde_ultimo": 0.6,
+    "personas_o_conversacion": 65,
+    "ritmo_normal_7d": 96.2,
+    "ultimo": "2026-12-16T02:23:16Z"
    }
   }
  },
  "funcion": "Cuenta commits de los últimos 7 días por negocio, quién los hace y aprende el ritmo normal de cada uno",
- "metrica": 1424,
+ "metrica": 1401,
  "ms": 1,
  "nombre": "commits_negocio",
  "numero": 11,
  "ok": true,
- "resumen": "1424 commits en 7 días; 0 negocios sin cambios",
+ "resumen": "1401 commits en 7 días; 0 negocios sin cambios",
  "riesgo": {}
 }

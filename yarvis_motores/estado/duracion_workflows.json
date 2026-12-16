@@ -1,30 +1,16 @@
 {
- "actualizado": "2026-12-15T06:51:24Z",
- "avisos": [
-  [
-   "workflow_lento:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria",
-   "DAZMOND: «Médico (mantenimiento cada hora) y mejora diaria» tarda 6.5 min y lo normal eran 4.1 min."
-  ]
- ],
+ "actualizado": "2026-12-16T03:00:34Z",
+ "avisos": [],
  "datos": {
-  "alargados": [
-   {
-    "ahora_s": 389,
-    "negocio": "DAZMOND",
-    "normal_s": 245,
-    "workflow": "Médico (mantenimiento cada hora) y mejora diaria"
-   }
-  ],
-  "medidos": 130
+  "alargados": [],
+  "medidos": 132
  },
  "funcion": "Mide cuánto tarda cada proceso, guarda su tiempo normal y avisa de los que se alargan",
- "metrica": 1,
- "ms": 11,
+ "metrica": 0,
+ "ms": 14,
  "nombre": "duracion_workflows",
  "numero": 10,
  "ok": true,
- "resumen": "1 procesos más lentos de lo normal de 130 medidos",
- "riesgo": {
-  "DAZMOND": 1
- }
+ "resumen": "0 procesos más lentos de lo normal de 132 medidos",
+ "riesgo": {}
 }

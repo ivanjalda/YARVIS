@@ -1,33 +1,33 @@
 {
- "actualizado": "2026-12-15T06:51:24Z",
+ "actualizado": "2026-12-16T03:00:38Z",
  "errores_github": 31,
- "llamadas_github": 146,
+ "llamadas_github": 186,
  "motores": 20,
  "motores_lista": {
   "aprendizaje": {
    "metrica": 19,
    "ok": true,
-   "resumen": "19 motores con memoria; primeros en prioridad: Equity Intrinsic, LinguaTurbo, DAZ Performance"
+   "resumen": "19 motores con memoria; primeros en prioridad: LinguaTurbo, Equity Intrinsic, DAZ Performance"
   },
   "autorizaciones": {
-   "metrica": 214,
+   "metrica": 287,
    "ok": true,
-   "resumen": "214 autorizaciones numeradas y 135 líneas «También»; 0 nuevas desde la última vuelta"
+   "resumen": "287 autorizaciones numeradas y 137 líneas «También»; 43 nuevas desde la última vuelta"
   },
   "cola": {
-   "metrica": 7,
+   "metrica": 3,
    "ok": true,
-   "resumen": "46 puntos: 4 a_medias, 2 en_curso, 1 espera, 38 hecho, 1 pendiente"
+   "resumen": "46 puntos: 1 a_medias, 2 en_curso, 1 espera, 42 hecho"
   },
   "cola_por_negocio": {
    "metrica": 0,
    "ok": true,
-   "resumen": "0 negocios sin punto propio en la cola; más cargados: Equity Intrinsic (7), RealTribu (7), LinguaTurbo (7)"
+   "resumen": "0 negocios sin punto propio en la cola; más cargados: Equity Intrinsic (3), RealTribu (3), SportEVLab (3)"
   },
   "commits_negocio": {
-   "metrica": 1424,
+   "metrica": 1401,
    "ok": true,
-   "resumen": "1424 commits en 7 días; 0 negocios sin cambios"
+   "resumen": "1401 commits en 7 días; 0 negocios sin cambios"
   },
   "directores": {
    "metrica": 0,
@@ -35,14 +35,14 @@
    "resumen": "0 directores sin actualizar a tiempo; 0 sin archivo de estado"
   },
   "duracion_workflows": {
-   "metrica": 1,
+   "metrica": 0,
    "ok": true,
-   "resumen": "1 procesos más lentos de lo normal de 130 medidos"
+   "resumen": "0 procesos más lentos de lo normal de 132 medidos"
   },
   "fallos_repetidos": {
-   "metrica": 2,
+   "metrica": 1,
    "ok": true,
-   "resumen": "2 procesos con 3+ fallos seguidos en 16 repos"
+   "resumen": "1 procesos con 3+ fallos seguidos en 16 repos"
   },
   "idiomas_webs": {
    "metrica": 0,
@@ -50,9 +50,9 @@
    "resumen": "16 de 16 repos con inglés y español detectados"
   },
   "informe_yarvis": {
-   "metrica": 91,
+   "metrica": 86,
    "ok": true,
-   "resumen": "Informe escrito (91 líneas) en yarvis_motores/estado/INFORME.md"
+   "resumen": "Informe escrito (86 líneas) en yarvis_motores/estado/INFORME.md"
   },
   "issues": {
    "metrica": 1,
@@ -70,14 +70,14 @@
    "resumen": "0 órdenes pendientes, 0 sin respuesta; 1 negocios con ordenes.json"
   },
   "pr_abiertas": {
-   "metrica": 48,
+   "metrica": 50,
    "ok": true,
-   "resumen": "48 pull requests abiertas, 48 con más de 3 días"
+   "resumen": "50 pull requests abiertas, 48 con más de 3 días"
   },
   "propuestas_respaldo": {
-   "metrica": 23,
+   "metrica": 25,
    "ok": true,
-   "resumen": "23 propuestas pendientes de revisión de 28 guardadas"
+   "resumen": "25 propuestas pendientes de revisión de 30 guardadas"
   },
   "publicar_redes": {
    "metrica": 1,
@@ -85,26 +85,26 @@
    "resumen": "publicar_redes: auto_con_veto ×15, pedir_permiso ×1"
   },
   "registro_actividad": {
-   "metrica": 271,
+   "metrica": 298,
    "ok": true,
-   "resumen": "271 líneas en el registro (0 fechadas hoy, 104 sin fecha); media 83.5/día; 0 negocios sin mención"
+   "resumen": "298 líneas en el registro (7 fechadas hoy, 104 sin fecha); media 48.5/día; 0 negocios sin mención"
   },
   "salud_negocios": {
    "metrica": 2,
    "ok": true,
-   "resumen": "2 procesos en fallo de 154 revisados en 16 negocios"
+   "resumen": "2 procesos en fallo de 175 revisados en 16 negocios"
   },
   "secretos_faltantes": {
-   "metrica": 178,
+   "metrica": 195,
    "ok": true,
-   "resumen": "72 nombres de secretos distintos en uso; 178 usos de secretos que constan como pendientes en autorizaciones.md"
+   "resumen": "72 nombres de secretos distintos en uso; 195 usos de secretos que constan como pendientes en autorizaciones.md"
   },
   "telegram_ruido": {
    "metrica": 1,
    "ok": true,
-   "resumen": "0 avisos leídos en 314 estados; 0 repetidos 3+ veces; 68 envíos en 24 h"
+   "resumen": "0 avisos leídos en 370 estados; 0 repetidos 3+ veces; 66 envíos en 24 h"
   }
  },
  "ok": 20,
- "segundos": 12.6
+ "segundos": 17.0
 }

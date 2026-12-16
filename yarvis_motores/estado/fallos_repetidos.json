@@ -1,42 +1,30 @@
 {
- "actualizado": "2026-12-15T06:51:24Z",
+ "actualizado": "2026-12-16T03:00:34Z",
  "avisos": [
   [
-   "fallos_seguidos:equity-intelligence|Mesa de las Leyendas (Legends Table)",
-   "Equity Intrinsic: «Mesa de las Leyendas (Legends Table)» lleva 3 fallos seguidos."
-  ],
-  [
    "fallos_seguidos:Aprende-Idiomas|Motores extra",
-   "LinguaTurbo: «Motores extra» lleva 19 fallos seguidos."
+   "LinguaTurbo: «Motores extra» lleva 17 fallos seguidos."
   ]
  ],
  "datos": {
   "repetidos": [
    {
-    "negocio": "Equity Intrinsic",
-    "primer_fallo_visto": "2026-12-12T23:04:31Z",
-    "seguidos": 3,
-    "url": "https://github.com/ivanjalda/equity-intelligence/actions/runs/49456170659",
-    "workflow": "Mesa de las Leyendas (Legends Table)"
-   },
-   {
     "negocio": "LinguaTurbo",
-    "primer_fallo_visto": "2026-12-12T00:40:37Z",
-    "seguidos": 19,
-    "url": "https://github.com/ivanjalda/Aprende-Idiomas/actions/runs/49458772998",
+    "primer_fallo_visto": "2026-12-13T00:11:57Z",
+    "seguidos": 17,
+    "url": "https://github.com/ivanjalda/Aprende-Idiomas/actions/runs/49699726442",
     "workflow": "Motores extra"
    }
   ]
  },
  "funcion": "Detecta procesos con 3+ fallos seguidos y recuerda desde cuándo fallan",
- "metrica": 2,
+ "metrica": 1,
  "ms": 1,
  "nombre": "fallos_repetidos",
  "numero": 9,
  "ok": true,
- "resumen": "2 procesos con 3+ fallos seguidos en 16 repos",
+ "resumen": "1 procesos con 3+ fallos seguidos en 16 repos",
  "riesgo": {
-  "Equity Intrinsic": 3,
   "LinguaTurbo": 3
  }
 }
