@@ -690,3 +690,12 @@ Sin autorizaciones nuevas: DAZ Performance (página de pago en inglés) y DAZ Pr
 5. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
 
 - **Agente-Tiendas · usar los títulos más largos que propone** (16/12) · el motor 139 propone títulos de hasta 150 caracteres para 1.038 productos de DAZMOND y 136 de DAZ Premium Fit (marca + nombre + género, color, material y tipo reales + palabras que se repiten en su sección de Amazon). Están en ganadores/motores/M139.json. Si dices «sí a los títulos largos», cada tienda los aplica en su propio catálogo con su botón «🚫» de siempre.
+
+### Resumen para la mañana (turno 16/12 02:15) — por orden de ventas
+Sin autorizaciones nuevas: LotoPulse (guía de la Lotería de Navidad ES/EN, que trae visitas esta semana y lleva a crear cuenta gratis) y RealTribu (Google ya sabe cuál es su portada en inglés) quedaron publicados sin necesitar nada tuyo. Lo que más vende sigue igual que en el resumen de las 23:15:
+1. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos».
+2. **LotoPulse sigue sin cobro**: Premium está en «lista de espera» (3 $ al mes propuesto, apartado de precios). Con tu sí al enlace de pago, la gente que llegue esta semana por la Navidad podría suscribirse ya.
+3. **SportEVLab · cuotas de casas de EE. UU.** (punto 113).
+4. **URGENTE · cupón CIRCULO10** y **Facebook** (punto 101).
+5. **Precios en dólares para EE. UU.** (puntos 5, 34 y 87).
+6. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
