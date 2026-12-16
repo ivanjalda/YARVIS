@@ -2,7 +2,8 @@
 
 - Hecha por: IA de respaldo **Groq/openai/gpt-oss-120b** (no es Claude) · 09/12/2026 08:52 (Madrid)
 - Antes no respondieron: Groq/llama-3.3-70b-versatile: 404; Groq/llama-3.1-8b-instant: 404; Groq: modelos de hoy openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-- Estado: **SIN REVISAR** — Claude la revisa, corrige y decide en el siguiente turno. No publicar tal cual.
+- Estado: **REVISADA**
+- Revisado por Claude (16/12): textos aptos como borrador con estas correcciones: «Know exactly what will appear» / «¡Descubre qué caerá!» pasa a «See which topics come up most» / «Descubre qué temas caen más» (no se puede prometer qué caerá); en la publicación de TikTok el inglés habla del USMLE y el español del SAT: usar el mismo examen en los dos idiomas. No publicada; la publica el motor de redes de Study Analytic con el botón de no publicar.
 - Repositorio del negocio: EXAM-ANALITICS
 
 ## Datos medidos de la web (reales)

@@ -2,7 +2,8 @@
 
 - Hecha por: IA de respaldo **Groq/openai/gpt-oss-120b** (no es Claude) · 09/12/2026 18:46 (Madrid)
 - Antes no respondieron: ninguna
-- Estado: **SIN REVISAR** — Claude la revisa, corrige y decide en el siguiente turno. No publicar tal cual.
+- Estado: **REVISADA**
+- Revisado por Claude (16/12): textos correctos (cuenta gratis sin tarjeta, comprobador en el navegador, datos oficiales); añadir «+18» al final de cada texto. No publicada.
 - Repositorio del negocio: LotoLab
 
 ## Datos medidos de la web (reales)

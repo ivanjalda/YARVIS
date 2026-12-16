@@ -2,7 +2,8 @@
 
 - Hecha por: IA de respaldo **Groq/openai/gpt-oss-120b** (no es Claude) · 14/12/2026 18:58 (Madrid)
 - Antes no respondieron: ninguna
-- Estado: **SIN REVISAR** — Claude la revisa, corrige y decide en el siguiente turno. No publicar tal cual.
+- Estado: **REVISADA**
+- Revisado por Claude (16/12): textos aptos con una corrección: «puedes guardar favoritas con una cuenta gratuita» es falso (favoritos es de Premium); cambiar por «crea tu cuenta gratis y recíbelas por correo» / «get them by email with a free account». Añadir «+18». No publicada.
 - Repositorio del negocio: LotoLab
 
 ## Datos medidos de la web (reales)

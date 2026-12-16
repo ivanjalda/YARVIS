@@ -2,7 +2,8 @@
 
 - Hecha por: IA de respaldo **Groq/openai/gpt-oss-120b** (no es Claude) · 09/12/2026 16:28 (Madrid)
 - Antes no respondieron: Groq/llama-3.3-70b-versatile: 404; Groq/llama-3.1-8b-instant: 404; Groq: modelos de hoy openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-- Estado: **SIN REVISAR** — Claude la revisa, corrige y decide en el siguiente turno. No publicar tal cual.
+- Estado: **REVISADA**
+- Revisado por Claude (16/12): textos aptos con correcciones: «find verified lawyers» / «abogados verificados» pasa a «lawyer directories» / «directorios de abogados» (la web tiene directorios, no verifica abogados); quitar #AskAnAttorney y #FreeLegalHelp / #AyudaLegalGratis (la web no da asesoría legal); «verified daily» pasa a «updated daily» / «actualizado a diario». No publicada.
 - Repositorio del negocio: Visados
 
 ## Datos medidos de la web (reales)

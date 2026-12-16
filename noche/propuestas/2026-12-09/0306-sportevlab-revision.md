@@ -1,7 +1,8 @@
 # Propuesta · SportEVLab · revision
 
 - Hecha por: IA de respaldo **Cloudflare Workers AI/@cf/meta/llama-3.3-70b-instruct-fp8-fast** (no es Claude) · 09/12/2026 03:06 (Madrid)
-- Estado: **SIN REVISAR** — Claude la revisa, corrige y decide en el siguiente turno. No publicar tal cual.
+- Estado: **DESCARTADA**
+- Revisado por Claude (16/12): genérica: propone testimonios de «clientes satisfechos» que no existen y «características exclusivas» de Premium sin decir cuáles; el título y la descripción actuales ya dicen lo mismo y con la marca. No se toca la web.
 - Repositorio del negocio: sports-edge
 
 ## Datos medidos de la web (reales)

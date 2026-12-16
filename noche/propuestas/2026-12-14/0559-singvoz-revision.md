@@ -2,7 +2,8 @@
 
 - Hecha por: IA de respaldo **Gemini/gemini-flash-latest** (no es Claude) · 14/12/2026 05:59 (Madrid)
 - Antes no respondieron: OpenRouter/openai/gpt-oss-120b:free: 404; OpenRouter/z-ai/glm-4.5-air:free: 404; OpenRouter/qwen/qwen3-next-80b-a3b-instruct:free: 404; OpenRouter: modelos de hoy meta/muse-ember-1.1:free, ~recursive/flint-latest:free, recursive/flint-v1.1:free; OpenRouter/meta/muse-ember-1.1:free: 503; OpenRouter/~recursive/flint-latest:free: respuesta vacía; OpenRouter/recursive/flint-v1.1:free: respuesta vacía
-- Estado: **SIN REVISAR** — Claude la revisa, corrige y decide en el siguiente turno. No publicar tal cual.
+- Estado: **DESCARTADA**
+- Revisado por Claude (16/12): misma falsa alarma del panel del dueño (está oculto a los visitantes) y una frase de privacidad («las grabaciones nunca salen de tu móvil») que no está comprobada. Borrador cortado. No se toca la web.
 - Repositorio del negocio: Talento-Vocal
 
 ## Datos medidos de la web (reales)

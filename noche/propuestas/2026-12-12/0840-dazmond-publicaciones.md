@@ -2,7 +2,8 @@
 
 - Hecha por: IA de respaldo **Groq/openai/gpt-oss-120b** (no es Claude) · 12/12/2026 08:40 (Madrid)
 - Antes no respondieron: ninguna
-- Estado: **SIN REVISAR** — Claude la revisa, corrige y decide en el siguiente turno. No publicar tal cual.
+- Estado: **REVISADA**
+- Revisado por Claude (16/12): textos aptos con correcciones: quitar «made in USA» / «se fabrica en EE. UU.» y «hecho a medida / custom-crafted» (las piezas son bajo pedido, no a medida ni fabricadas en EE. UU.: usar «made to order» / «bajo pedido»); quitar ventajas del Círculo que no existen («asesoría de estilo personalizada», «selecciones del editor»). Envío gratis con seguimiento en EE. UU. y pago seguro sí son ciertos. No publicada.
 - Repositorio del negocio: dazmond-store
 
 ## Datos medidos de la web (reales)

@@ -2,7 +2,8 @@
 
 - Hecha por: IA de respaldo **Gemini/gemini-flash-latest** (no es Claude) · 14/12/2026 03:11 (Madrid)
 - Antes no respondieron: OpenRouter/openai/gpt-oss-120b:free: 404; OpenRouter/z-ai/glm-4.5-air:free: 404; OpenRouter/qwen/qwen3-next-80b-a3b-instruct:free: 404; OpenRouter: modelos de hoy meta/muse-ember-1.1:free, ~recursive/flint-latest:free, recursive/flint-v1.1:free; OpenRouter/meta/muse-ember-1.1:free: respuesta vacía; OpenRouter/~recursive/flint-latest:free: respuesta vacía; OpenRouter/recursive/flint-v1.1:free: respuesta vacía
-- Estado: **SIN REVISAR** — Claude la revisa, corrige y decide en el siguiente turno. No publicar tal cual.
+- Estado: **REVISADA**
+- Revisado por Claude (16/12): buen borrador (cortado al final). Aprovechables los textos 1 a 3: «Empieza gratis con 3 deportes o accede a los 12 con Premium», «consulta nuestro historial público con cada acierto y cada fallo» y «Aprende el método: qué es el valor esperado». Lo del precio en euros va a la decisión de precios del dueño. Pendiente de que el director de SportEVLab lo aplique.
 - Repositorio del negocio: sports-edge
 
 ## Datos medidos de la web (reales)

@@ -2,7 +2,8 @@
 
 - Hecha por: IA de respaldo **Groq/openai/gpt-oss-120b** (no es Claude) · 11/12/2026 00:31 (Madrid)
 - Antes no respondieron: ninguna
-- Estado: **SIN REVISAR** — Claude la revisa, corrige y decide en el siguiente turno. No publicar tal cual.
+- Estado: **REVISADA**
+- Revisado por Claude (16/12): textos correctos y comprobados con la web (Premium: hasta 25 combinaciones, favoritos y CSV, sin precio). Añadir que Premium está en lista de espera y «+18». No publicada.
 - Repositorio del negocio: LotoLab
 
 ## Datos medidos de la web (reales)

@@ -2,7 +2,8 @@
 
 - Hecha por: IA de respaldo **Gemini/gemini-flash-latest** (no es Claude) · 14/12/2026 23:26 (Madrid)
 - Antes no respondieron: OpenRouter/openai/gpt-oss-120b:free: 404; OpenRouter/z-ai/glm-4.5-air:free: 404; OpenRouter/qwen/qwen3-next-80b-a3b-instruct:free: 404; OpenRouter: modelos de hoy meta/muse-ember-1.1:free, ~recursive/flint-latest:free, recursive/flint-v1.1:free; OpenRouter/meta/muse-ember-1.1:free: respuesta vacía; OpenRouter/~recursive/flint-latest:free: respuesta vacía; OpenRouter/recursive/flint-v1.1:free: respuesta vacía
-- Estado: **SIN REVISAR** — Claude la revisa, corrige y decide en el siguiente turno. No publicar tal cual.
+- Estado: **DESCARTADA**
+- Revisado por Claude (16/12): el punto 1 inventa cómo se cobra («cobro en euros con conversión a dólares»): nada de pagos sin el dueño. Borrador cortado. La idea del botón «Probar 7 días gratis · Sin tarjeta» solo vale si la prueba es de verdad sin tarjeta; queda como idea. No se toca la web.
 - Repositorio del negocio: DAZ-Premium-Fit-Performance
 
 ## Datos medidos de la web (reales)

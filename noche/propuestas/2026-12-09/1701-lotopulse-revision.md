@@ -2,7 +2,8 @@
 
 - Hecha por: IA de respaldo **Cloudflare Workers AI/@cf/meta/llama-3.3-70b-instruct-fp8-fast** (no es Claude) · 09/12/2026 17:01 (Madrid)
 - Antes no respondieron: OpenRouter/deepseek/deepseek-chat-v3-0324:free: 404; OpenRouter/qwen/qwen3-235b-a22b:free: 404; OpenRouter/meta-llama/llama-3.3-70b-instruct:free: 404; OpenRouter: modelos de hoy meta/muse-ember-1.1:free, ~recursive/flint-latest:free, recursive/flint-v1.1:free; OpenRouter/meta/muse-ember-1.1:free: respuesta vacía; OpenRouter/~recursive/flint-latest:free: respuesta vacía; OpenRouter/recursive/flint-v1.1:free: respuesta vacía; Gemini/gemini-flash-latest: 503; Gemini/gemini-2.5-flash: 404; Gemini/gemini-2.0-flash: 404; Gemini: modelos de hoy gemini-omni-1.2-flash, gemini-omni-1.1-flash, gemini-3.8-flash; Gemini/gemini-omni-1.2-flash: 429; Gemini/gemini-omni-1.1-flash: 429; Gemini/gemini-3.8-flash: 429
-- Estado: **SIN REVISAR** — Claude la revisa, corrige y decide en el siguiente turno. No publicar tal cual.
+- Estado: **DESCARTADA**
+- Revisado por Claude (16/12): promete «la ventaja en las loterías» y «aumenta tus posibilidades de ganar», cosa falsa y prohibida en una web de juego responsable; además inventa testimonios. La portada ya explica qué es y tiene «Crear cuenta gratis». No se toca la web.
 - Repositorio del negocio: LotoLab
 
 ## Datos medidos de la web (reales)

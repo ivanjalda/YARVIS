@@ -2,7 +2,8 @@
 
 - Hecha por: IA de respaldo **Groq/openai/gpt-oss-120b** (no es Claude) · 13/12/2026 14:17 (Madrid)
 - Antes no respondieron: ninguna
-- Estado: **SIN REVISAR** — Claude la revisa, corrige y decide en el siguiente turno. No publicar tal cual.
+- Estado: **REVISADA**
+- Revisado por Claude (16/12): textos aptos con las mismas correcciones que el borrador del 12/12: quitar «ajuste perfecto», «estilo exclusivo», «contacto directo con nuestro equipo de diseño» y «atención personalizada» (no existen); dejar «bajo pedido», envío gratis con seguimiento en EE. UU. y pago seguro. No publicada.
 - Repositorio del negocio: dazmond-store
 
 ## Datos medidos de la web (reales)

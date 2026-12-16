@@ -2,7 +2,8 @@
 
 - Hecha por: IA de respaldo **Groq/openai/gpt-oss-120b** (no es Claude) · 10/12/2026 06:56 (Madrid)
 - Antes no respondieron: ninguna
-- Estado: **SIN REVISAR** — Claude la revisa, corrige y decide en el siguiente turno. No publicar tal cual.
+- Estado: **REVISADA**
+- Revisado por Claude (16/12): textos aptos; las marcas ⚠️ sobran (hablan de precios de cierre de mercado, no de cobros). En inglés «Mesa de las Leyendas» debe ser «Legends Table»; «Join the Legends Table and access tutorials» pasa a «See how the great investors value companies at the Legends Table» (no hay tutoriales que «unirse»). No publicada.
 - Repositorio del negocio: equity-intelligence
 
 ## Datos medidos de la web (reales)

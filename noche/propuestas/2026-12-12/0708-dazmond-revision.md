@@ -2,7 +2,8 @@
 
 - Hecha por: IA de respaldo **Gemini/gemini-flash-latest** (no es Claude) · 12/12/2026 07:08 (Madrid)
 - Antes no respondieron: OpenRouter/openai/gpt-oss-120b:free: 404; OpenRouter/z-ai/glm-4.5-air:free: 404; OpenRouter/qwen/qwen3-next-80b-a3b-instruct:free: 404; OpenRouter: modelos de hoy meta/muse-ember-1.1:free, ~recursive/flint-latest:free, recursive/flint-v1.1:free; OpenRouter/meta/muse-ember-1.1:free: respuesta vacía; OpenRouter/~recursive/flint-latest:free: respuesta vacía; OpenRouter/recursive/flint-v1.1:free: respuesta vacía
-- Estado: **SIN REVISAR** — Claude la revisa, corrige y decide en el siguiente turno. No publicar tal cual.
+- Estado: **REVISADA**
+- Revisado por Claude (16/12): borrador cortado a mitad del punto 2. Aprovechable solo como idea para el director de DAZMOND: que la portada salga entera en el idioma elegido, sin mezclar inglés y español (a comprobar en navegador; la lectura automática ve los dos idiomas a la vez). Nada aplicado.
 - Repositorio del negocio: dazmond-store
 
 ## Datos medidos de la web (reales)

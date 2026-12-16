@@ -2,7 +2,8 @@
 
 - Hecha por: IA de respaldo **Groq/openai/gpt-oss-120b** (no es Claude) · 16/12/2026 08:09 (Madrid)
 - Antes no respondieron: ninguna
-- Estado: **SIN REVISAR** — Claude la revisa, corrige y decide en el siguiente turno. No publicar tal cual.
+- Estado: **REVISADA**
+- Revisado por Claude (16/12): publicaciones 1 y 2 correctas y comprobadas con la web (@valmont.investments, @elmetodovalmont, guías gratis, Zona Esparta, glosario). La 3 no se usa: habla de avisos legales y reembolsos y no vende nada. No publicada.
 - Repositorio del negocio: Vamont-Academy
 
 ## Datos medidos de la web (reales)

@@ -2,7 +2,8 @@
 
 - Hecha por: IA de respaldo **Groq/openai/gpt-oss-120b** (no es Claude) · 09/12/2026 18:47 (Madrid)
 - Antes no respondieron: ninguna
-- Estado: **SIN REVISAR** — Claude la revisa, corrige y decide en el siguiente turno. No publicar tal cual.
+- Estado: **REVISADA**
+- Revisado por Claude (16/12): textos correctos; corregido «Watch the stats live» / «Ve los datos aquí» por «See the stats» / «Mira las estadísticas» (no es un vídeo en directo); añadir «+18». No publicada.
 - Repositorio del negocio: LotoLab
 
 ## Datos medidos de la web (reales)
