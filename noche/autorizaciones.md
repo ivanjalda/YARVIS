@@ -714,3 +714,11 @@ Sin autorizaciones nuevas: LinguaTurbo (la portada ya no enseña una opinión de
 2. **SportEVLab · cuotas de casas de EE. UU.** (punto 113) y **precios en dólares para EE. UU.** (puntos 5, 34 y 87): SportEVLab enseña «€5/month» y LinguaTurbo Premium sigue «próximamente».
 3. **URGENTE · cupón CIRCULO10** y **Facebook** (punto 101).
 4. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
+
+### Resumen para la mañana (turno 16/12 07:15) — por orden de ventas
+Sin autorizaciones nuevas: DAZ Premium Fit (la «Selección de regalos» de la portada enseñaba 1 sola pieza; ahora 4, y la campaña tiene 24 regalos a la vista) quedó publicado sin necesitar nada tuyo. DAZ Performance: el bot en inglés para EE. UU. ya pide y enseña el peso en libras y los comandos en inglés; los mensajes diarios ya salen así, y el bot lo coge en cuanto se vuelva a subir worker.js, que ya está dentro del punto 24. Lo que más vende sigue igual:
+1. **Lo que hoy impide cobrar** (apartado 1): PR #2 de SportEVLab, Merchant Center de DAZMOND, tarjeta en wish4 de DAZ Premium Fit y «sí a todos los enlaces de pago nuevos».
+2. **«Sí a todos los servicios de Cloudflare»** (punto 24): entre otras cosas, vuelve a subir el bot de DAZ Performance con el arreglo de las libras.
+3. **SportEVLab · cuotas de casas de EE. UU.** (punto 113) y **precios en dólares para EE. UU.** (puntos 5, 34 y 87).
+4. **URGENTE · cupón CIRCULO10** y **Facebook** (punto 101).
+5. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
