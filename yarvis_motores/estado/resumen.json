@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-16T03:00:38Z",
+ "actualizado": "2026-12-16T14:38:19Z",
  "errores_github": 31,
- "llamadas_github": 186,
+ "llamadas_github": 159,
  "motores": 20,
  "motores_lista": {
   "aprendizaje": {
    "metrica": 19,
    "ok": true,
-   "resumen": "19 motores con memoria; primeros en prioridad: LinguaTurbo, Equity Intrinsic, DAZ Performance"
+   "resumen": "19 motores con memoria; primeros en prioridad: Equity Intrinsic, DAZMOND, DAZ Performance"
   },
   "autorizaciones": {
-   "metrica": 287,
+   "metrica": 301,
    "ok": true,
-   "resumen": "287 autorizaciones numeradas y 137 líneas «También»; 43 nuevas desde la última vuelta"
+   "resumen": "301 autorizaciones numeradas y 137 líneas «También»; 6 nuevas desde la última vuelta"
   },
   "cola": {
    "metrica": 3,
@@ -25,9 +25,9 @@
    "resumen": "0 negocios sin punto propio en la cola; más cargados: Equity Intrinsic (3), RealTribu (3), SportEVLab (3)"
   },
   "commits_negocio": {
-   "metrica": 1401,
+   "metrica": 1396,
    "ok": true,
-   "resumen": "1401 commits en 7 días; 0 negocios sin cambios"
+   "resumen": "1396 commits en 7 días; 0 negocios sin cambios"
   },
   "directores": {
    "metrica": 0,
@@ -35,14 +35,14 @@
    "resumen": "0 directores sin actualizar a tiempo; 0 sin archivo de estado"
   },
   "duracion_workflows": {
-   "metrica": 0,
+   "metrica": 4,
    "ok": true,
-   "resumen": "0 procesos más lentos de lo normal de 132 medidos"
+   "resumen": "4 procesos más lentos de lo normal de 137 medidos"
   },
   "fallos_repetidos": {
-   "metrica": 1,
+   "metrica": 0,
    "ok": true,
-   "resumen": "1 procesos con 3+ fallos seguidos en 16 repos"
+   "resumen": "0 procesos con 3+ fallos seguidos en 16 repos"
   },
   "idiomas_webs": {
    "metrica": 0,
@@ -50,9 +50,9 @@
    "resumen": "16 de 16 repos con inglés y español detectados"
   },
   "informe_yarvis": {
-   "metrica": 86,
+   "metrica": 88,
    "ok": true,
-   "resumen": "Informe escrito (86 líneas) en yarvis_motores/estado/INFORME.md"
+   "resumen": "Informe escrito (88 líneas) en yarvis_motores/estado/INFORME.md"
   },
   "issues": {
    "metrica": 1,
@@ -75,9 +75,9 @@
    "resumen": "50 pull requests abiertas, 48 con más de 3 días"
   },
   "propuestas_respaldo": {
-   "metrica": 25,
+   "metrica": 1,
    "ok": true,
-   "resumen": "25 propuestas pendientes de revisión de 30 guardadas"
+   "resumen": "1 propuestas pendientes de revisión de 32 guardadas"
   },
   "publicar_redes": {
    "metrica": 1,
@@ -85,14 +85,14 @@
    "resumen": "publicar_redes: auto_con_veto ×15, pedir_permiso ×1"
   },
   "registro_actividad": {
-   "metrica": 298,
+   "metrica": 313,
    "ok": true,
-   "resumen": "298 líneas en el registro (7 fechadas hoy, 104 sin fecha); media 48.5/día; 0 negocios sin mención"
+   "resumen": "313 líneas en el registro (22 fechadas hoy, 104 sin fecha); media 52.2/día; 0 negocios sin mención"
   },
   "salud_negocios": {
-   "metrica": 2,
+   "metrica": 1,
    "ok": true,
-   "resumen": "2 procesos en fallo de 175 revisados en 16 negocios"
+   "resumen": "1 procesos en fallo de 175 revisados en 16 negocios"
   },
   "secretos_faltantes": {
    "metrica": 195,
@@ -102,9 +102,9 @@
   "telegram_ruido": {
    "metrica": 1,
    "ok": true,
-   "resumen": "0 avisos leídos en 370 estados; 0 repetidos 3+ veces; 66 envíos en 24 h"
+   "resumen": "0 avisos leídos en 375 estados; 0 repetidos 3+ veces; 77 envíos en 24 h"
   }
  },
  "ok": 20,
- "segundos": 17.0
+ "segundos": 13.8
 }

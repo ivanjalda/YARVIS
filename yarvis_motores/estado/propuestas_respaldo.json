@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-16T03:00:34Z",
+ "actualizado": "2026-12-16T14:38:17Z",
  "avisos": [
   [
-   "respaldo_sin_revisar:25",
-   "Hay 25 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 9 días."
+   "respaldo_sin_revisar:1",
+   "Hay 1 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 9 días."
   ]
  ],
  "datos": {
@@ -16,68 +16,25 @@
    "2026-12-12": 3,
    "2026-12-13": 3,
    "2026-12-14": 4,
-   "2026-12-15": 2
+   "2026-12-15": 2,
+   "2026-12-16": 2
   },
-  "mas_antigua_horas": 219.0,
+  "mas_antigua_horas": 230.6,
   "pendientes": [
-   "noche/propuestas/2026-12-07/0515-lotopulse-revision.md",
-   "noche/propuestas/2026-12-09/0306-sportevlab-revision.md",
-   "noche/propuestas/2026-12-09/0852-study-analytic-publicaciones.md",
-   "noche/propuestas/2026-12-09/1628-visaglobo-publicaciones.md",
-   "noche/propuestas/2026-12-09/1701-lotopulse-revision.md",
-   "noche/propuestas/2026-12-09/1846-lotopulse-publicaciones.md",
-   "noche/propuestas/2026-12-09/1847-lotopulse-publicaciones.md",
-   "noche/propuestas/2026-12-10/0656-equity-intrinsic-publicaciones.md",
-   "noche/propuestas/2026-12-10/0714-realtribu-revision.md",
-   "noche/propuestas/2026-12-11/0031-lotopulse-publicaciones.md",
-   "noche/propuestas/2026-12-11/0102-dazmond-revision.md",
-   "noche/propuestas/2026-12-11/1319-realtribu-revision.md",
-   "noche/propuestas/2026-12-11/1557-sportevlab-revision.md",
-   "noche/propuestas/2026-12-12/0708-dazmond-revision.md",
-   "noche/propuestas/2026-12-12/0840-dazmond-publicaciones.md",
-   "noche/propuestas/2026-12-12/2343-singvoz-revision.md",
-   "noche/propuestas/2026-12-13/0100-study-analytic-revision.md",
-   "noche/propuestas/2026-12-13/1116-lotopulse-revision.md",
-   "noche/propuestas/2026-12-13/1417-dazmond-publicaciones.md",
-   "noche/propuestas/2026-12-14/0311-sportevlab-revision.md",
-   "noche/propuestas/2026-12-14/0559-singvoz-revision.md",
-   "noche/propuestas/2026-12-14/1858-lotopulse-publicaciones.md",
-   "noche/propuestas/2026-12-14/2326-daz-performance-revision.md",
-   "noche/propuestas/2026-12-15/1525-promozia-revision.md",
-   "noche/propuestas/2026-12-15/1744-nichopro-revision.md"
+   "noche/propuestas/2026-12-07/0515-lotopulse-revision.md"
   ],
   "por_negocio": {
-   "DAZ Performance": 1,
-   "DAZMOND": 4,
-   "Equity Intrinsic": 1,
-   "LotoPulse": 7,
-   "NichoPro": 1,
-   "Promozia": 1,
-   "RealTribu": 2,
-   "SingVoz": 2,
-   "SportEVLab": 3,
-   "Study Analytic": 2,
-   "VisaGlobo": 1
+   "LotoPulse": 1
   }
  },
  "funcion": "Cuenta las propuestas que dejaron las IA de respaldo y siguen sin revisar por Claude, con su antigüedad",
- "metrica": 25,
- "ms": 1,
+ "metrica": 1,
+ "ms": 0,
  "nombre": "propuestas_respaldo",
  "numero": 7,
  "ok": true,
- "resumen": "25 propuestas pendientes de revisión de 30 guardadas",
+ "resumen": "1 propuestas pendientes de revisión de 32 guardadas",
  "riesgo": {
-  "DAZ Performance": 1,
-  "DAZMOND": 1,
-  "Equity Intrinsic": 1,
-  "LotoPulse": 1,
-  "NichoPro": 1,
-  "Promozia": 1,
-  "RealTribu": 1,
-  "SingVoz": 1,
-  "SportEVLab": 1,
-  "Study Analytic": 1,
-  "VisaGlobo": 1
+  "LotoPulse": 1
  }
 }
