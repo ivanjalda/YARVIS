@@ -383,8 +383,11 @@ class Ocupado(RuntimeError):
     pass
 
 
-MODELOS_RESPALDO = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-2.5-flash-lite",
-                    "gemini-2.0-flash-lite", "gemini-flash-lite-latest"]
+# Comprobados en la documentación de Google el 16/12/2026 (los 2.0 están apagados y los 2.5 cerrados a cuentas nuevas).
+# GEMINI_MODELS (separados por comas) va siempre primero.
+MODELOS_RESPALDO = [m.strip() for m in os.environ.get("GEMINI_MODELS", "").split(",") if m.strip()] + [
+    "gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite", "gemini-flash-lite-latest",
+    "gemini-4-hydrogen", "gemini-3.8-flash", "gemini-2.5-flash-lite", "gemini-2.5-flash"]
 _MALOS = set()
 
 
@@ -516,7 +519,7 @@ def transcribir(file_id, tipo="audio/ogg"):
     return t.strip()
 
 
-VOCES_TTS = ["gemini-2.5-flash-preview-tts", "gemini-2.5-flash-tts", "gemini-2.5-pro-preview-tts"]
+VOCES_TTS = ["gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts", "gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"]
 
 
 def subir_tg(metodo, campos, campo_archivo, nombre, contenido, tipo):

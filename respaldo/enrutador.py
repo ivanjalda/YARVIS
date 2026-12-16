@@ -43,7 +43,8 @@ def _proveedores():
     return [
         ("Gemini", "GEMINI_API_KEY",
          "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
-         ["gemini-flash-latest", "gemini-2.5-flash", "gemini-2.0-flash"]),
+         [m.strip() for m in os.environ.get("GEMINI_MODELS", "").split(",") if m.strip()]
+         + ["gemini-flash-latest", "gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite", "gemini-flash-lite-latest"]),
         ("Cloudflare Workers AI", "CLOUDFLARE_AI_TOKEN",
          f"https://api.cloudflare.com/client/v4/accounts/{cf_cuenta}/ai/v1/chat/completions" if cf_cuenta else "",
          ["@cf/meta/llama-3.3-70b-instruct-fp8-fast", "@cf/meta/llama-3.1-8b-instruct"]),
