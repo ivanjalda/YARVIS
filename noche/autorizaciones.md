@@ -688,3 +688,5 @@ Sin autorizaciones nuevas: DAZ Performance (página de pago en inglés) y DAZ Pr
 3. **URGENTE · cupón CIRCULO10** y **Facebook** (punto 101).
 4. **Precios en dólares para EE. UU.** (puntos 5, 34 y 87): DAZ Performance cobra en euros (la web ya avisa de que el banco lo convierte).
 5. Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí al apartado 10 entero».
+
+- **Agente-Tiendas · usar los títulos más largos que propone** (16/12) · el motor 139 propone títulos de hasta 150 caracteres para 1.038 productos de DAZMOND y 136 de DAZ Premium Fit (marca + nombre + género, color, material y tipo reales + palabras que se repiten en su sección de Amazon). Están en ganadores/motores/M139.json. Si dices «sí a los títulos largos», cada tienda los aplica en su propio catálogo con su botón «🚫» de siempre.
