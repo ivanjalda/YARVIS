@@ -1,6 +1,6 @@
 {
  "cada_horas": 6,
- "detalle": "32 propuestas, 0 sin revisar con más de 48 h",
+ "detalle": "34 propuestas, 0 sin revisar con más de 48 h",
  "funcion": "Busca en noche/propuestas las que siguen «SIN REVISAR» pasadas 48 horas y avisa de las más viejas",
  "historial": [
   {
@@ -17,12 +17,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-16T12:50:15Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-16T19:03:36Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "propuestas sin revisar con más de 48 h",
  "nombre": "propuestas_viejas",
  "ok": true,
- "segundos": 0.3,
- "ultima": "2026-12-16T12:50:15Z"
+ "segundos": 0.0,
+ "ultima": "2026-12-16T19:03:36Z"
 }
