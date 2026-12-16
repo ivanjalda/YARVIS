@@ -97,12 +97,17 @@
    "metrica": 200,
    "ok": true,
    "t": "2026-12-16T02:20:21Z"
+  },
+  {
+   "metrica": 200,
+   "ok": true,
+   "t": "2026-12-16T12:49:06Z"
   }
  ],
  "metrica": 200,
  "metrica_que_mide": "motores cargados en la última pasada",
  "nombre": "total_motores",
  "ok": true,
- "segundos": 0.5,
- "ultima": "2026-12-16T02:20:21Z"
+ "segundos": 0.0,
+ "ultima": "2026-12-16T12:49:06Z"
 }

@@ -1,6 +1,6 @@
 {
  "cada_horas": 6,
- "detalle": "30 propuestas, 19 sin revisar con más de 48 h: noche/propuestas/2026-12-09/0306-sportevlab-revision.md, noche/propuestas/2026-12-09/0852-study-analytic-publicaciones.md, noche/propuestas/2026-12-09/1628-visaglobo-publicaciones.md, noche/propuestas/2026-12-09/1701-lotopulse-revision.md, noche/propuestas/2026-12-09/1846-lotopulse-publicaciones.md",
+ "detalle": "32 propuestas, 0 sin revisar con más de 48 h",
  "funcion": "Busca en noche/propuestas las que siguen «SIN REVISAR» pasadas 48 horas y avisa de las más viejas",
  "historial": [
   {
@@ -12,12 +12,17 @@
    "metrica": 19,
    "ok": true,
    "t": "2026-12-16T02:19:43Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-16T12:48:13Z"
   }
  ],
- "metrica": 19,
+ "metrica": 0,
  "metrica_que_mide": "propuestas sin revisar con más de 48 h",
  "nombre": "propuestas_viejas",
  "ok": true,
- "segundos": 0.0,
- "ultima": "2026-12-16T02:19:43Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-16T12:48:13Z"
 }

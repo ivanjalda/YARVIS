@@ -1,13 +1,8 @@
 {
  "cada_horas": 1,
- "detalle": "Informe del CEO actualizado hace 6.7 h (viejo)",
+ "detalle": "Informe del CEO actualizado hace 11.4 h (viejo)",
  "funcion": "Comprueba que el informe del CEO (estado/INFORME.md) se actualizó hace menos de 3 h; avisa si se queda viejo y si vuelve",
  "historial": [
-  {
-   "metrica": 17.4,
-   "ok": true,
-   "t": "2026-12-12T15:33:51Z"
-  },
   {
    "metrica": 21.3,
    "ok": true,
@@ -152,12 +147,17 @@
    "metrica": 6.7,
    "ok": true,
    "t": "2026-12-16T08:05:07Z"
+  },
+  {
+   "metrica": 11.4,
+   "ok": true,
+   "t": "2026-12-16T12:48:08Z"
   }
  ],
- "metrica": 6.7,
+ "metrica": 11.4,
  "metrica_que_mide": "horas desde la última actualización del informe del CEO",
  "nombre": "informe_ceo_fresco",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-16T08:05:07Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-16T12:48:08Z"
 }

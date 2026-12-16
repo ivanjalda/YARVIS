@@ -1,6 +1,6 @@
 {
  "cada_horas": 6,
- "detalle": "19 repos leídos, 0 problemas",
+ "detalle": "19 repos leídos, 2 problemas en Aprende-Idiomas, equity-intelligence",
  "funcion": "Mira la última publicación de la web (GitHub Pages) de cada repo y avisa si terminó con error",
  "historial": [
   {
@@ -112,12 +112,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-16T02:19:42Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-16T12:48:11Z"
   }
  ],
- "metrica": 0,
+ "metrica": 2,
  "metrica_que_mide": "repos con la última publicación de Pages en error",
  "nombre": "pages_builds",
  "ok": true,
- "segundos": 0.5,
- "ultima": "2026-12-16T02:19:42Z"
+ "segundos": 2.9,
+ "ultima": "2026-12-16T12:48:11Z"
 }

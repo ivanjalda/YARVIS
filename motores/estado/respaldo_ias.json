@@ -1,6 +1,6 @@
 {
  "cada_horas": 6,
- "detalle": "último turno: success; respondió Cloudflare Workers AI; no respondieron: OpenRouter (modelo retirado), Gemini (error 503)",
+ "detalle": "último turno: success; respondió Cloudflare Workers AI; no respondieron: OpenRouter (modelo retirado), Gemini (sin conexión)",
  "funcion": "Mira el último turno de respaldo.yml: qué IA respondió y cuáles no (llave o modelo) en su cadena",
  "historial": [
   {
@@ -132,12 +132,17 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-16T02:19:51Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-16T12:48:31Z"
   }
  ],
  "metrica": 2,
  "metrica_que_mide": "IAs de respaldo que no respondieron en el último turno",
  "nombre": "respaldo_ias",
  "ok": true,
- "segundos": 1.0,
- "ultima": "2026-12-16T02:19:51Z"
+ "segundos": 0.9,
+ "ultima": "2026-12-16T12:48:31Z"
 }
