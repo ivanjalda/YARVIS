@@ -1,6 +1,6 @@
 {
  "cada_horas": 12,
- "detalle": "45 motores del CEO, 2 sin estado o parados",
+ "detalle": "51 motores del CEO, 2 sin estado o parados",
  "funcion": "Lista los motores del CEO-Community16 y avisa de los que no dejan estado o lo tienen parado",
  "historial": [
   {
@@ -92,12 +92,17 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-15T16:20:49Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-16T04:17:17Z"
   }
  ],
  "metrica": 2,
  "metrica_que_mide": "motores del CEO sin estado o con estado parado",
  "nombre": "ceo_motores",
  "ok": true,
- "segundos": 7.6,
- "ultima": "2026-12-15T16:20:49Z"
+ "segundos": 10.0,
+ "ultima": "2026-12-16T04:17:17Z"
 }

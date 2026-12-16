@@ -6,11 +6,6 @@
   {
    "metrica": 1,
    "ok": true,
-   "t": "2026-12-11T15:12:44Z"
-  },
-  {
-   "metrica": 1,
-   "ok": true,
    "t": "2026-12-11T17:10:06Z"
   },
   {
@@ -152,6 +147,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-16T02:20:21Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-16T04:19:29Z"
   }
  ],
  "metrica": 0,
@@ -159,5 +159,5 @@
  "nombre": "turnos_colgados",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-16T02:20:21Z"
+ "ultima": "2026-12-16T04:19:29Z"
 }

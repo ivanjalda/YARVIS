@@ -1,6 +1,6 @@
 {
  "cada_horas": 12,
- "detalle": "6 de 46 tareas de la cola están a medias: 15, 31, 35, 36, 41, 42",
+ "detalle": "3 de 46 tareas de la cola están a medias: 15, 31, 41",
  "funcion": "Cuenta las tareas «a medias» de la tabla Cola de plan.md y avisa de las que llevan más de 3 días así",
  "historial": [
   {
@@ -62,12 +62,17 @@
    "metrica": 6,
    "ok": true,
    "t": "2026-12-15T16:21:10Z"
+  },
+  {
+   "metrica": 3,
+   "ok": true,
+   "t": "2026-12-16T04:17:28Z"
   }
  ],
- "metrica": 6,
+ "metrica": 3,
  "metrica_que_mide": "tareas de la cola «a medias»",
  "nombre": "cola_a_medias",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-15T16:21:10Z"
+ "ultima": "2026-12-16T04:17:28Z"
 }

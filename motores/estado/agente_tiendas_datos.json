@@ -1,8 +1,4 @@
 {
- "activos": [
-  "agente|estado_viejo"
- ],
- "textos": {
-  "agente|estado_viejo": "su estado no se actualiza desde hace más de 8 h."
- }
+ "activos": [],
+ "textos": {}
 }

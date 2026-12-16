@@ -1,0 +1,12 @@
+{
+ "activos": {
+  "yarvis|hueco:revision_respaldo": "revision_respaldo estuvo 6 horas sin ejecutarse entre dos pasadas; GitHub se saltó horarios.",
+  "yarvis|hueco:silencio_commits": "silencio_commits estuvo 6 horas sin ejecutarse entre dos pasadas; GitHub se saltó horarios.",
+  "yarvis|hueco:turnos_colgados": "turnos_colgados estuvo 6 horas sin ejecutarse entre dos pasadas; GitHub se saltó horarios.",
+  "yarvis|hueco:vigilante_ceo": "vigilante_ceo estuvo 6 horas sin ejecutarse entre dos pasadas; GitHub se saltó horarios."
+ },
+ "ultima": "2026-12-16T04:18:05Z",
+ "vistos": [
+  "yarvis"
+ ]
+}

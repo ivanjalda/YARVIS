@@ -1,6 +1,6 @@
 {
  "cada_horas": 12,
- "detalle": "50 PR abiertas, 1 revisadas ahora, 2 con conflicto: LotoLab#13, Quedarpara.com#2",
+ "detalle": "50 PR abiertas, 1 revisadas ahora, 3 con conflicto: EXAM-ANALITICS#2, LotoLab#13, Quedarpara.com#2",
  "funcion": "Revisa (20 por pasada, rotando) las PR abiertas de los repos y avisa de las que tienen conflictos (dirty)",
  "historial": [
   {
@@ -62,12 +62,17 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-15T16:22:55Z"
+  },
+  {
+   "metrica": 3,
+   "ok": true,
+   "t": "2026-12-16T04:18:34Z"
   }
  ],
- "metrica": 2,
+ "metrica": 3,
  "metrica_que_mide": "PR abiertas con conflictos",
  "nombre": "pr_con_conflicto",
  "ok": true,
- "segundos": 0.9,
- "ultima": "2026-12-15T16:22:55Z"
+ "segundos": 1.9,
+ "ultima": "2026-12-16T04:18:34Z"
 }

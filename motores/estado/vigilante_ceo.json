@@ -6,11 +6,6 @@
   {
    "metrica": 1,
    "ok": true,
-   "t": "2026-12-11T15:12:45Z"
-  },
-  {
-   "metrica": 1,
-   "ok": true,
    "t": "2026-12-11T17:10:07Z"
   },
   {
@@ -152,6 +147,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-16T02:20:22Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-16T04:19:30Z"
   }
  ],
  "metrica": 0,
@@ -159,5 +159,5 @@
  "nombre": "vigilante_ceo",
  "ok": true,
  "segundos": 0.8,
- "ultima": "2026-12-16T02:20:22Z"
+ "ultima": "2026-12-16T04:19:30Z"
 }

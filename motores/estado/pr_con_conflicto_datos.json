@@ -1,13 +1,14 @@
 {
  "activos": {
+  "EXAM-ANALITICS|pr2": "La PR #2 «Motores: total de preguntas, Telegram personal y n» tiene conflictos con la rama principal; conviene ponerla al día.",
   "LotoLab|pr13": "La PR #13 «Portada: los resultados vuelven a cargar (sin caja» tiene conflictos con la rama principal; conviene ponerla al día.",
   "Quedarpara.com|pr2": "La PR #2 «Captación EE. UU. y conversión: páginas de ciudad,» tiene conflictos con la rama principal; conviene ponerla al día."
  },
  "cursor": [
-  "Talento-Vocal",
-  10
+  "LotoLab",
+  13
  ],
- "ultima": "2026-12-15T14:24:37Z",
+ "ultima": "2026-12-16T04:18:34Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",
