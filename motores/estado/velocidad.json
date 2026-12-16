@@ -146,7 +146,7 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-16T02:18:25Z"
+   "t": "2026-12-16T02:20:22Z"
   }
  ],
  "metrica": 0,
@@ -154,5 +154,5 @@
  "nombre": "velocidad",
  "ok": true,
  "segundos": 0.3,
- "ultima": "2026-12-16T02:18:25Z"
+ "ultima": "2026-12-16T02:20:22Z"
 }

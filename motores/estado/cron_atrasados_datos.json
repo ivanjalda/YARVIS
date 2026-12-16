@@ -7,7 +7,6 @@
   "EXAM-ANALITICS|cron:director-yarvis.yml": "El proceso «Director (informa a YARVIS)» debería correr cada 3 horas y lleva 14 horas sin hacerlo; conviene revisarlo.",
   "EXAM-ANALITICS|cron:kit-guardian.yml": "El proceso «Guardián (relanza motores que fallaron)» debería correr cada 3 horas y lleva 10 horas sin hacerlo; conviene revisarlo.",
   "LotoLab|cron:director-yarvis.yml": "El proceso «Director (informa a YARVIS)» debería correr cada 3 horas y lleva 14 horas sin hacerlo; conviene revisarlo.",
-  "LotoLab|cron:publicar-redes.yml": "El proceso «Publicación en redes con veto de 2 horas (en seco hasta tener token)» debería correr cada hora y lleva 24 horas sin hacerlo; conviene revisarlo.",
   "Negocios-An-lisis-y-Predicci-n|cron:director-yarvis.yml": "El proceso «Director (informa a YARVIS)» debería correr cada 3 horas y lleva 14 horas sin hacerlo; conviene revisarlo.",
   "Negocios-An-lisis-y-Predicci-n|cron:noticias.yml": "El proceso «Noticias cada hora» debería correr cada hora y lleva 11 horas sin hacerlo; conviene revisarlo.",
   "Psicologo-NO-TE-QUITES-LA-VIDA|cron:director-yarvis.yml": "El proceso «Director (informa a YARVIS)» debería correr cada 3 horas y lleva 14 horas sin hacerlo; conviene revisarlo.",
@@ -36,7 +35,7 @@
   "dazmond-store|cron:tienda-cada-hora.yml": "El proceso «Tienda cada hora (bot, diseños, productos y pedidos)» debería correr cada hora y lleva 19 horas sin hacerlo; conviene revisarlo.",
   "dazpremiumfit-store|cron:bot-telegram.yml": "El proceso «Bot de Telegram (siempre escuchando)» debería correr cada hora y lleva 17 horas sin hacerlo; conviene revisarlo.",
   "dazpremiumfit-store|cron:director-yarvis.yml": "El proceso «Director (informa a YARVIS)» debería correr cada 3 horas y lleva 14 horas sin hacerlo; conviene revisarlo.",
-  "dazpremiumfit-store|cron:medico-y-mejora.yml": "El proceso «Médico (mantenimiento cada hora) y mejora diaria» debería correr cada hora y lleva 13 horas sin hacerlo; conviene revisarlo.",
+  "dazpremiumfit-store|cron:medico-y-mejora.yml": "El proceso «Médico (mantenimiento cada hora) y mejora diaria» debería correr cada hora y lleva 14 horas sin hacerlo; conviene revisarlo.",
   "dazpremiumfit-store|cron:publicar-redes.yml": "El proceso «Publicar en redes (Facebook, Instagram, Threads y TikTok)» debería correr cada hora y lleva 6 horas sin hacerlo; conviene revisarlo.",
   "equity-intelligence|cron:director-yarvis.yml": "El proceso «Director (informa a YARVIS)» debería correr cada 3 horas y lleva 14 horas sin hacerlo; conviene revisarlo.",
   "equity-intelligence|cron:noticias.yml": "El proceso «Noticias de mercado» debería correr cada 3 horas y lleva 14 horas sin hacerlo; conviene revisarlo.",
@@ -47,7 +46,7 @@
   "sports-edge|cron:premium.yml": "El proceso «Premium» debería correr cada hora y lleva 19 horas sin hacerlo; conviene revisarlo.",
   "sports-edge|cron:resultados.yml": "El proceso «Resultados Telegram» debería correr cada hora y lleva 4 horas sin hacerlo; conviene revisarlo."
  },
- "ultima": "2026-12-16T02:17:12Z",
+ "ultima": "2026-12-16T02:19:28Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",
