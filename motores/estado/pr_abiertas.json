@@ -112,12 +112,17 @@
    "metrica": 48,
    "ok": true,
    "t": "2026-12-16T04:18:31Z"
+  },
+  {
+   "metrica": 48,
+   "ok": true,
+   "t": "2026-12-16T18:22:40Z"
   }
  ],
  "metrica": 48,
  "metrica_que_mide": "PR esperando más de 2 días",
  "nombre": "pr_abiertas",
  "ok": true,
- "segundos": 6.6,
- "ultima": "2026-12-16T04:18:31Z"
+ "segundos": 3.8,
+ "ultima": "2026-12-16T18:22:40Z"
 }

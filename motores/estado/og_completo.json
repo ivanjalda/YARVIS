@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "16 webs revisadas, 2 con fallos · nichopro.com: og_completo; valmontco.com: og_completo",
+ "detalle": "16 webs revisadas, 1 con fallos · nichopro.com: og_completo",
  "funcion": "Comprueba que la portada tiene og:title, og:description, og:url y og:type para verse bien al compartirla",
  "historial": [
   {
@@ -37,12 +37,17 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-15T16:22:47Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-16T18:22:33Z"
   }
  ],
- "metrica": 2,
+ "metrica": 1,
  "metrica_que_mide": "webs con etiquetas Open Graph incompletas",
  "nombre": "og_completo",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-15T16:22:47Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-16T18:22:33Z"
 }

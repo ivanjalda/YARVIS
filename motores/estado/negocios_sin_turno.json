@@ -67,12 +67,17 @@
    "metrica": 10,
    "ok": true,
    "t": "2026-12-16T04:18:24Z"
+  },
+  {
+   "metrica": 10,
+   "ok": true,
+   "t": "2026-12-16T18:22:33Z"
   }
  ],
  "metrica": 10,
  "metrica_que_mide": "negocios sin ningún turno en 48 h",
  "nombre": "negocios_sin_turno",
  "ok": true,
- "segundos": 5.9,
- "ultima": "2026-12-16T04:18:24Z"
+ "segundos": 1.1,
+ "ultima": "2026-12-16T18:22:33Z"
 }

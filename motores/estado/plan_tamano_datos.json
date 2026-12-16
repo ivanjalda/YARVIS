@@ -1,6 +1,8 @@
 {
- "activos": {},
- "ultima": "2026-12-14T18:04:45Z",
+ "activos": {
+  "plan.md|grande": "pesa 300 KB y el límite cómodo es 300 KB; conviene archivar lo viejo en otro archivo."
+ },
+ "ultima": "2026-12-16T18:22:35Z",
  "vistos": [
   "autorizaciones.md",
   "plan.md"

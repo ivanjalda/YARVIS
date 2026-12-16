@@ -1,6 +1,6 @@
 {
  "cada_horas": 12,
- "detalle": "1 de 148 motores con la métrica más de 3 veces lo habitual: previsiones (13 frente a 1)",
+ "detalle": "1 de 151 motores con la métrica más de 3 veces lo habitual: previsiones (13 frente a 1)",
  "funcion": "Lee los estados de los motores y avisa si la métrica de la última pasada es más de 3 veces la mediana de su historial",
  "historial": [
   {
@@ -67,12 +67,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-16T04:18:14Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-16T18:22:23Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "motores con la métrica disparada (más de 3 veces lo habitual)",
  "nombre": "metrica_anomala",
  "ok": true,
- "segundos": 0.8,
- "ultima": "2026-12-16T04:18:14Z"
+ "segundos": 0.0,
+ "ultima": "2026-12-16T18:22:23Z"
 }

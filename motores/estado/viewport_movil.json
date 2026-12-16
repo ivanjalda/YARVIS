@@ -52,6 +52,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-15T16:26:10Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-16T18:26:14Z"
   }
  ],
  "metrica": 0,
@@ -59,5 +64,5 @@
  "nombre": "viewport_movil",
  "ok": true,
  "segundos": 0.1,
- "ultima": "2026-12-15T16:26:10Z"
+ "ultima": "2026-12-16T18:26:14Z"
 }

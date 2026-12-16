@@ -42,6 +42,11 @@
    "metrica": 6,
    "ok": true,
    "t": "2026-12-15T16:22:41Z"
+  },
+  {
+   "metrica": 6,
+   "ok": true,
+   "t": "2026-12-16T18:22:23Z"
   }
  ],
  "metrica": 6,
@@ -49,5 +54,5 @@
  "nombre": "meta_descripcion",
  "ok": true,
  "segundos": 0.1,
- "ultima": "2026-12-15T16:22:41Z"
+ "ultima": "2026-12-16T18:22:23Z"
 }

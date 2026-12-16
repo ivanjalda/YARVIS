@@ -2,7 +2,7 @@
  "activos": {
   "previsiones|anomala": "«previsiones» ha medido 13 y lo habitual es 1 (más de 3 veces); conviene mirar qué ha cambiado."
  },
- "ultima": "2026-12-16T04:18:13Z",
+ "ultima": "2026-12-16T18:22:23Z",
  "vistos": [
   "404_personalizada",
   "acciones_obsoletas",
@@ -30,6 +30,7 @@
   "certificados",
   "cola",
   "cola_a_medias",
+  "cola_runs_yarvis",
   "commits_pesados",
   "commits_recientes",
   "compartir",
@@ -39,6 +40,7 @@
   "correo_contacto_marca",
   "crecimiento_paginas",
   "cron_atrasados",
+  "cupo_github",
   "datos_estructurados",
   "datos_frescos",
   "datos_vacios",
@@ -96,6 +98,7 @@
   "pages_builds",
   "pages_https",
   "paginas_legales",
+  "pasada_tiempo_total",
   "peso_imagenes",
   "peso_portada",
   "plan_ceo_pendiente",

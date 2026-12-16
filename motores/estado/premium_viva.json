@@ -1,18 +1,23 @@
 {
  "cada_horas": 24,
- "detalle": "16 webs revisadas, 1 con fallos · lotopulse.com: premium:/\\",
+ "detalle": "16 webs revisadas, 0 con fallos",
  "funcion": "Comprueba que los enlaces de la portada a Premium, planes o suscripción (de la propia web) no dan error 404",
  "historial": [
   {
    "metrica": 1,
    "ok": true,
    "t": "2026-12-15T16:22:56Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-16T18:22:42Z"
   }
  ],
- "metrica": 1,
+ "metrica": 0,
  "metrica_que_mide": "enlaces de Premium o planes que dan 404",
  "nombre": "premium_viva",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-15T16:22:56Z"
+ "segundos": 0.1,
+ "ultima": "2026-12-16T18:22:42Z"
 }

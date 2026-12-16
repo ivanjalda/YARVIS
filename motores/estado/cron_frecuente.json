@@ -7,6 +7,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-15T16:21:44Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-16T18:21:29Z"
   }
  ],
  "metrica": 0,
@@ -14,5 +19,5 @@
  "nombre": "cron_frecuente",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-15T16:21:44Z"
+ "ultima": "2026-12-16T18:21:29Z"
 }

@@ -7,12 +7,17 @@
    "metrica": 8,
    "ok": true,
    "t": "2026-12-15T16:25:28Z"
+  },
+  {
+   "metrica": 8,
+   "ok": true,
+   "t": "2026-12-16T18:25:44Z"
   }
  ],
  "metrica": 8,
  "metrica_que_mide": "webs sin ningún perfil social enlazado en la portada",
  "nombre": "redes_enlazadas",
  "ok": true,
- "segundos": 1.0,
- "ultima": "2026-12-15T16:25:28Z"
+ "segundos": 3.2,
+ "ultima": "2026-12-16T18:25:44Z"
 }

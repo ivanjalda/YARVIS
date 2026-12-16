@@ -1,0 +1,10 @@
+{
+ "activos": [
+  "dazmond.com|botones",
+  "studyanalytic.com|botones"
+ ],
+ "textos": {
+  "dazmond.com|botones": "La portada tiene 8 botones o enlaces sin texto, aria-label ni title; ponerles nombre ayuda a quien usa lector de pantalla.",
+  "studyanalytic.com|botones": "La portada tiene 11 botones o enlaces sin texto, aria-label ni title; ponerles nombre ayuda a quien usa lector de pantalla."
+ }
+}

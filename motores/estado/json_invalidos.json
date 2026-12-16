@@ -37,12 +37,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-15T16:22:36Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-16T18:22:17Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "archivos JSON de data/ que no se pueden leer",
  "nombre": "json_invalidos",
  "ok": true,
- "segundos": 1.3,
- "ultima": "2026-12-15T16:22:36Z"
+ "segundos": 1.1,
+ "ultima": "2026-12-16T18:22:17Z"
 }

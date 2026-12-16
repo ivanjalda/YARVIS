@@ -42,6 +42,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-15T16:25:50Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-16T18:26:03Z"
   }
  ],
  "metrica": 0,
@@ -49,5 +54,5 @@
  "nombre": "seccion_suscripcion",
  "ok": true,
  "segundos": 0.1,
- "ultima": "2026-12-15T16:25:50Z"
+ "ultima": "2026-12-16T18:26:03Z"
 }

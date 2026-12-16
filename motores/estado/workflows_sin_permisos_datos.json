@@ -1,0 +1,35 @@
+{
+ "activos": {
+  "DAZ-Premium-Fit-Performance|perm:conectar-bot.yml": "El proceso conectar-bot.yml no limita sus permisos (falta el bloque permissions); añadirlo es una buena práctica de seguridad.",
+  "Quedarpara.com|perm:premium.yml": "El proceso premium.yml no limita sus permisos (falta el bloque permissions); añadirlo es una buena práctica de seguridad.",
+  "dazpremiumfit-store|perm:dpf-diario.yml": "El proceso dpf-diario.yml no limita sus permisos (falta el bloque permissions); añadirlo es una buena práctica de seguridad.",
+  "equity-intelligence|perm:market-data.yml": "El proceso market-data.yml no limita sus permisos (falta el bloque permissions); añadirlo es una buena práctica de seguridad.",
+  "nexus-market-scanner|perm:banco-pruebas-5.yml": "El proceso banco-pruebas-5.yml no limita sus permisos (falta el bloque permissions); añadirlo es una buena práctica de seguridad.",
+  "nexus-market-scanner|perm:prueba-fuentes.yml": "El proceso prueba-fuentes.yml no limita sus permisos (falta el bloque permissions); añadirlo es una buena práctica de seguridad.",
+  "sports-edge|perm:correo.yml": "El proceso correo.yml no limita sus permisos (falta el bloque permissions); añadirlo es una buena práctica de seguridad.",
+  "sports-edge|perm:telegram.yml": "El proceso telegram.yml no limita sus permisos (falta el bloque permissions); añadirlo es una buena práctica de seguridad."
+ },
+ "ultima": "2026-12-16T18:26:16Z",
+ "vistos": [
+  "Aprende-Idiomas",
+  "CEO-Community16",
+  "DAZ-Premium-Fit-Performance",
+  "EXAM-ANALITICS",
+  "LotoLab",
+  "Negocios-An-lisis-y-Predicci-n",
+  "Psicologo-NO-TE-QUITES-LA-VIDA",
+  "Quedarpara.com",
+  "Rastreador-de-Precios",
+  "Talento-Vocal",
+  "Vamont-Academy",
+  "Visados",
+  "YARVIS",
+  "agente-tiendas",
+  "dazmond-store",
+  "dazpremiumfit-store",
+  "equity-intelligence",
+  "nexus-market-scanner",
+  "nexus-terminal",
+  "sports-edge"
+ ]
+}

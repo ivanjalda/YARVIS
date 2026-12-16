@@ -1,18 +1,23 @@
 {
  "cada_horas": 24,
- "detalle": "16 webs revisadas, 5 con fallos · lotopulse.com: urgencia_cuenta; promozia.com: urgencia_cuenta; realtribu.com: urgencia_cuenta; singvoz.com: urgencia_cuenta; sportevlab.com: urgencia_cuenta",
+ "detalle": "16 webs revisadas, 1 con fallos · lotopulse.com: urgencia_cuenta",
  "funcion": "Avisa de textos de urgencia como «solo quedan», «only X left», «oferta termina en» o cuentas atrás para que una persona compruebe que son reales (solo informa)",
  "historial": [
   {
    "metrica": 5,
    "ok": true,
    "t": "2026-12-15T16:26:09Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-16T18:26:14Z"
   }
  ],
- "metrica": 5,
+ "metrica": 1,
  "metrica_que_mide": "webs con textos de urgencia que revisar",
  "nombre": "urgencia_falsa",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-15T16:26:09Z"
+ "segundos": 0.5,
+ "ultima": "2026-12-16T18:26:14Z"
 }

@@ -7,12 +7,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-15T16:25:51Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-16T18:26:08Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs cuya versión /en/ no enlaza de vuelta al español",
  "nombre": "selector_idioma",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-15T16:25:51Z"
+ "segundos": 0.5,
+ "ultima": "2026-12-16T18:26:08Z"
 }

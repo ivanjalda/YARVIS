@@ -37,12 +37,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-15T16:22:25Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-16T18:22:06Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con la base del HTML incompleta",
  "nombre": "html_basico",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-15T16:22:25Z"
+ "segundos": 0.2,
+ "ultima": "2026-12-16T18:22:06Z"
 }

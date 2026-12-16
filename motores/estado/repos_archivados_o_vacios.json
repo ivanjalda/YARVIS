@@ -42,6 +42,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-15T16:25:28Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-16T18:25:44Z"
   }
  ],
  "metrica": 0,
@@ -49,5 +54,5 @@
  "nombre": "repos_archivados_o_vacios",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-15T16:25:28Z"
+ "ultima": "2026-12-16T18:25:44Z"
 }

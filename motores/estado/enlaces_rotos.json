@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "222 enlaces revisados, 2 rotos",
+ "detalle": "236 enlaces revisados, 2 rotos",
  "funcion": "Revisa los enlaces internos de cada portada (máximo 60 por web) y detecta los que dan error 4xx/5xx",
  "historial": [
   {
@@ -77,12 +77,17 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-15T16:22:13Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-16T18:21:51Z"
   }
  ],
  "metrica": 2,
  "metrica_que_mide": "enlaces internos rotos",
  "nombre": "enlaces_rotos",
  "ok": true,
- "segundos": 2.3,
- "ultima": "2026-12-15T16:22:13Z"
+ "segundos": 2.2,
+ "ultima": "2026-12-16T18:21:51Z"
 }

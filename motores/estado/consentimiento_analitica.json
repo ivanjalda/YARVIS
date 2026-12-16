@@ -52,6 +52,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-15T16:21:26Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-16T18:21:27Z"
   }
  ],
  "metrica": 0,
@@ -59,5 +64,5 @@
  "nombre": "consentimiento_analitica",
  "ok": true,
  "segundos": 0.1,
- "ultima": "2026-12-15T16:21:26Z"
+ "ultima": "2026-12-16T18:21:27Z"
 }

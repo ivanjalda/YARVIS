@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "438 páginas revisadas, 4 con mezcla de marcas · equityintrinsic.com/privacidad.html (Nexus Terminal,Valmont); lotopulse.com/ (SportEVLab); nexusterminalalerts.com/en/ (Valmont); nexusterminalalerts.com/ (Valmont)",
+ "detalle": "441 páginas revisadas, 4 con mezcla de marcas · equityintrinsic.com/privacidad.html (Nexus Terminal,Valmont); lotopulse.com/ (SportEVLab); nexusterminalalerts.com/en/ (Valmont); nexusterminalalerts.com/ (Valmont)",
  "funcion": "Detecta nombres de otros negocios en las páginas de cada web (regla de no mezclar marcas)",
  "historial": [
   {
@@ -77,12 +77,17 @@
    "metrica": 4,
    "ok": true,
    "t": "2026-12-15T16:20:22Z"
+  },
+  {
+   "metrica": 4,
+   "ok": true,
+   "t": "2026-12-16T18:20:41Z"
   }
  ],
  "metrica": 4,
  "metrica_que_mide": "páginas con mezcla de marcas",
  "nombre": "aislamiento_marcas",
  "ok": true,
- "segundos": 26.2,
- "ultima": "2026-12-15T16:20:22Z"
+ "segundos": 22.9,
+ "ultima": "2026-12-16T18:20:41Z"
 }

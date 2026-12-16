@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "16 de 16 sitemaps leídos, 7296 URLs en total",
+ "detalle": "16 de 16 sitemaps leídos, 7416 URLs en total",
  "funcion": "Comprueba el sitemap.xml de cada web, cuenta sus URLs, guarda la serie y avisa si baja más de un 20 %",
  "historial": [
   {
@@ -77,12 +77,17 @@
    "metrica": 7296,
    "ok": true,
    "t": "2026-12-15T16:25:54Z"
+  },
+  {
+   "metrica": 7416,
+   "ok": true,
+   "t": "2026-12-16T18:26:10Z"
   }
  ],
- "metrica": 7296,
+ "metrica": 7416,
  "metrica_que_mide": "URLs totales en sitemaps",
  "nombre": "sitemaps",
  "ok": true,
- "segundos": 0.6,
- "ultima": "2026-12-15T16:25:54Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-16T18:26:10Z"
 }

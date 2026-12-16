@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "16 webs revisadas, 2 con fallos · nexusterminalalerts.com: euros; singvoz.com: euros",
+ "detalle": "16 webs revisadas, 4 con fallos · nexusterminalalerts.com: euros; realtribu.com: euros; singvoz.com: euros; studyanalytic.com: euros",
  "funcion": "Comprueba que la versión en inglés de cada web (mercado EE. UU.) muestra los precios en $ y no solo en € (solo informa)",
  "historial": [
   {
@@ -62,12 +62,17 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-15T16:22:44Z"
+  },
+  {
+   "metrica": 4,
+   "ok": true,
+   "t": "2026-12-16T18:22:27Z"
   }
  ],
- "metrica": 2,
+ "metrica": 4,
  "metrica_que_mide": "webs cuya versión en inglés solo muestra precios en euros",
  "nombre": "moneda_mercado",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-15T16:22:44Z"
+ "segundos": 1.0,
+ "ultima": "2026-12-16T18:22:27Z"
 }

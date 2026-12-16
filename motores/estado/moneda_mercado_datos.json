@@ -1,10 +1,14 @@
 {
  "activos": [
   "nexusterminalalerts.com|euros",
-  "singvoz.com|euros"
+  "realtribu.com|euros",
+  "singvoz.com|euros",
+  "studyanalytic.com|euros"
  ],
  "textos": {
   "nexusterminalalerts.com|euros": "En la versión en inglés los precios salen en € y no hay ninguno en $ (solo informo).",
-  "singvoz.com|euros": "En la versión en inglés los precios salen en € y no hay ninguno en $ (solo informo)."
+  "realtribu.com|euros": "En la versión en inglés los precios salen en € y no hay ninguno en $ (solo informo).",
+  "singvoz.com|euros": "En la versión en inglés los precios salen en € y no hay ninguno en $ (solo informo).",
+  "studyanalytic.com|euros": "En la versión en inglés los precios salen en € y no hay ninguno en $ (solo informo)."
  }
 }

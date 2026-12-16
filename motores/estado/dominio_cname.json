@@ -42,6 +42,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-15T16:22:05Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-16T18:21:47Z"
   }
  ],
  "metrica": 0,
@@ -49,5 +54,5 @@
  "nombre": "dominio_cname",
  "ok": true,
  "segundos": 0.5,
- "ultima": "2026-12-15T16:22:05Z"
+ "ultima": "2026-12-16T18:21:47Z"
 }
