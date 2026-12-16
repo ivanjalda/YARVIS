@@ -320,7 +320,7 @@ function pintarMenu() {
   const it = (id, ico, nom, extra = "") => `<button class="item ${vista === id || (vista === "chat" && canal === id) ? "on" : ""}" data-ir="${esc(id)}"><span class="ico">${ico}</span><span class="nom">${esc(nom)}</span>${extra}</button>`;
   const nl = c => noLeidos[c] ? `<span class="badge">${noLeidos[c]}</span>` : "";
   let h = it("mundo", "🌌", "Mundo Yarvis") + it("centro", "🌍", "Centro de mando") + it("general", "💬", "Hablar con Yarvis", nl("general"));
-  h += `<div class="grupo"><span>Personal</span></div>` + it("mentor", "🧭", "Mi mentor", nl("mentor")) + it("noticias", "📰", "Noticias") + it("aprende", "📚", "Aprendizaje");
+  // Secciones personales (Mi mentor, Noticias, Aprendizaje) retiradas de YARVIS: ahora viven en ORION (asistente personal). YARVIS es solo negocios.
   h += `<div class="grupo"><span>Tus webs</span><span>${webs().length}</span></div>`;
   webs().forEach(w => {
     const i = infoWeb(w.repo);
