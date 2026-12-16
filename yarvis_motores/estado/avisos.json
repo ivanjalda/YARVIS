@@ -1,68 +1,26 @@
 {
- "actualizado": "2026-12-16T14:38:19Z",
+ "actualizado": "2026-12-16T22:41:46Z",
  "avisos": [
   {
-   "clave": "wf_cae:equity-intelligence|Revisión automática de datos y cálculos",
-   "desde": "2026-12-16T14:38:19Z",
+   "clave": "wf_cae:equity-intelligence|Mesa de las Leyendas (Legends Table)",
+   "desde": "2026-12-16T22:41:46Z",
    "motor": "salud_negocios",
    "nuevo": true,
-   "texto": "Equity Intrinsic: el proceso «Revisión automática de datos y cálculos» ha fallado en su última vuelta."
+   "texto": "Equity Intrinsic: el proceso «Mesa de las Leyendas (Legends Table)» ha fallado en su última vuelta."
   },
   {
-   "clave": "wf_ok:Aprende-Idiomas|Motores extra",
-   "desde": "2026-12-16T14:38:19Z",
-   "motor": "salud_negocios",
-   "nuevo": true,
-   "texto": "LinguaTurbo: «Motores extra» vuelve a funcionar."
-  },
-  {
-   "clave": "wf_ok:equity-intelligence|Mesa de las Leyendas (Legends Table)",
-   "desde": "2026-12-16T14:38:19Z",
-   "motor": "salud_negocios",
-   "nuevo": true,
-   "texto": "Equity Intrinsic: «Mesa de las Leyendas (Legends Table)» vuelve a funcionar."
-  },
-  {
-   "clave": "autorizaciones_esperan:300",
-   "desde": "2026-12-16T14:38:19Z",
-   "motor": "autorizaciones",
-   "nuevo": true,
-   "texto": "Esperan tu sí 301 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 7 días esperando."
-  },
-  {
-   "clave": "respaldo_sin_revisar:1",
-   "desde": "2026-12-16T14:38:19Z",
-   "motor": "propuestas_respaldo",
-   "nuevo": true,
-   "texto": "Hay 1 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 9 días."
-  },
-  {
-   "clave": "workflow_lento:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)",
-   "desde": "2026-12-16T14:38:19Z",
+   "clave": "workflow_lento:equity-intelligence|Compras de directivos (formulario 4)",
+   "desde": "2026-12-16T22:41:46Z",
    "motor": "duracion_workflows",
    "nuevo": true,
-   "texto": "DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 39.4 min y lo normal eran 10.4 min."
+   "texto": "Equity Intrinsic: «Compras de directivos (formulario 4)» tarda 4.8 min y lo normal eran 0.3 min."
   },
   {
-   "clave": "workflow_lento:dazpremiumfit-store|Tienda cada hora (bot, diseños, productos y pedidos)",
-   "desde": "2026-12-16T14:38:19Z",
-   "motor": "duracion_workflows",
-   "nuevo": true,
-   "texto": "DAZ Premium Fit: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 47.0 min y lo normal eran 12.3 min."
-  },
-  {
-   "clave": "workflow_lento:dazpremiumfit-store|Motor diario DPF",
-   "desde": "2026-12-16T14:38:19Z",
-   "motor": "duracion_workflows",
-   "nuevo": true,
-   "texto": "DAZ Premium Fit: «Motor diario DPF» tarda 17.4 min y lo normal eran 11.5 min."
-  },
-  {
-   "clave": "ruido_volumen:7",
-   "desde": "2026-12-16T14:38:19Z",
+   "clave": "ruido_volumen:14",
+   "desde": "2026-12-16T22:41:46Z",
    "motor": "telegram_ruido",
    "nuevo": true,
-   "texto": "Se enviaron 77 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
+   "texto": "Se enviaron 146 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
   },
   {
    "clave": "redes_no_vigente:Aurora Alma",
@@ -84,8 +42,50 @@
    "motor": "cola",
    "nuevo": false,
    "texto": "Cola: el punto 37 lleva más de 7 día(s) «en curso»; conviene revisar que alguien lo siga."
+  },
+  {
+   "clave": "pr_viejas:48",
+   "desde": "2026-12-13T04:43:21Z",
+   "motor": "pr_abiertas",
+   "nuevo": false,
+   "texto": "Hay 48 pull request(s) abiertas desde hace más de 3 días (la más antigua: DAZMOND #1, 10 días)."
+  },
+  {
+   "clave": "autorizaciones_esperan:300",
+   "desde": "2026-12-16T14:38:19Z",
+   "motor": "autorizaciones",
+   "nuevo": false,
+   "texto": "Esperan tu sí 301 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 7 días esperando."
+  },
+  {
+   "clave": "respaldo_sin_revisar:1",
+   "desde": "2026-12-16T14:38:19Z",
+   "motor": "propuestas_respaldo",
+   "nuevo": false,
+   "texto": "Hay 1 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 9 días."
+  },
+  {
+   "clave": "workflow_lento:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)",
+   "desde": "2026-12-16T14:38:19Z",
+   "motor": "duracion_workflows",
+   "nuevo": false,
+   "texto": "DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 114.1 min y lo normal eran 10.4 min."
+  },
+  {
+   "clave": "workflow_lento:dazpremiumfit-store|Tienda cada hora (bot, diseños, productos y pedidos)",
+   "desde": "2026-12-16T14:38:19Z",
+   "motor": "duracion_workflows",
+   "nuevo": false,
+   "texto": "DAZ Premium Fit: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 53.0 min y lo normal eran 13.4 min."
+  },
+  {
+   "clave": "workflow_lento:dazpremiumfit-store|Motor diario DPF",
+   "desde": "2026-12-16T14:38:19Z",
+   "motor": "duracion_workflows",
+   "nuevo": false,
+   "texto": "DAZ Premium Fit: «Motor diario DPF» tarda 21.8 min y lo normal eran 11.5 min."
   }
  ],
  "nota": "Los avisos con nuevo=true no se han dado antes; el coordinador solo debe enviar esos. Texto en español sencillo, sin datos personales.",
- "total_activos": 14
+ "total_activos": 12
 }

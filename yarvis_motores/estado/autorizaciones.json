@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T14:38:17Z",
+ "actualizado": "2026-12-16T22:41:45Z",
  "avisos": [
   [
    "autorizaciones_esperan:300",
@@ -7,7 +7,7 @@
   ]
  ],
  "datos": {
-  "mas_antigua_horas": 175.8,
+  "mas_antigua_horas": 183.8,
   "por_apartado": {
    "1. Lo que hoy impide cobrar o vender": 26,
    "10. Para encender los motores nuevos (puntos 21, 24, 26 y 27": 49,
@@ -47,12 +47,12 @@
    "Turno de las 20:15 del 09/12 (SingVoz y Promozia, publicados": 11,
    "Turno de las 23:15 del 09/12 (NichoPro y LinguaTurbo, public": 11,
    "Turno de noche (09/12 madrugada)": 2,
-   "Turno del 15/12 por la tarde · CEO (puntos 35, 36, 38 y 42) ": 80
+   "Turno del 15/12 por la tarde · CEO (puntos 35, 36, 38 y 42) ": 81
   },
   "por_negocio": {
    "Aurora Alma": 20,
    "DAZ Performance": 28,
-   "DAZ Premium Fit": 55,
+   "DAZ Premium Fit": 56,
    "DAZMOND": 71,
    "Equity Intrinsic": 21,
    "LinguaTurbo": 18,
@@ -70,11 +70,11 @@
  },
  "funcion": "Cuenta lo que espera el sí del dueño por apartado y mide cuánto lleva esperando cada cosa",
  "metrica": 301,
- "ms": 20,
+ "ms": 13,
  "nombre": "autorizaciones",
  "numero": 6,
  "ok": true,
- "resumen": "301 autorizaciones numeradas y 137 líneas «También»; 6 nuevas desde la última vuelta",
+ "resumen": "301 autorizaciones numeradas y 138 líneas «También»; 1 nuevas desde la última vuelta",
  "riesgo": {
   "Aurora Alma": 3,
   "DAZ Performance": 3,
