@@ -116,13 +116,13 @@
   {
    "metrica": 23,
    "ok": true,
-   "t": "2026-12-16T12:47:59Z"
+   "t": "2026-12-16T12:50:08Z"
   }
  ],
  "metrica": 23,
  "metrica_que_mide": "procesos programados atrasados",
  "nombre": "cron_atrasados",
  "ok": true,
- "segundos": 26.0,
- "ultima": "2026-12-16T12:47:59Z"
+ "segundos": 17.5,
+ "ultima": "2026-12-16T12:50:08Z"
 }

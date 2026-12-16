@@ -151,13 +151,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-16T12:49:06Z"
+   "t": "2026-12-16T12:50:49Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs lentas (más de 3 segundos)",
  "nombre": "velocidad",
  "ok": true,
- "segundos": 0.3,
- "ultima": "2026-12-16T12:49:06Z"
+ "segundos": 0.2,
+ "ultima": "2026-12-16T12:50:49Z"
 }

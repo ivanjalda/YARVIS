@@ -21,10 +21,10 @@
   "dazpremiumfit-store|cron:medico-y-mejora.yml": "El proceso «Médico (mantenimiento cada hora) y mejora diaria» debería correr cada hora y lleva 6 horas sin hacerlo; conviene revisarlo.",
   "dazpremiumfit-store|cron:tienda-cada-hora.yml": "El proceso «Tienda cada hora (bot, diseños, productos y pedidos)» debería correr cada hora y lleva 11 horas sin hacerlo; conviene revisarlo.",
   "nexus-terminal|cron:kit-motores.yml": "El proceso «Kit de motores» debería correr cada hora y lleva 9 horas sin hacerlo; conviene revisarlo.",
-  "sports-edge|cron:c16-publicar.yml": "El proceso «C16 revisar veto y publicar» debería correr cada hora y lleva 5 horas sin hacerlo; conviene revisarlo.",
+  "sports-edge|cron:c16-publicar.yml": "El proceso «C16 revisar veto y publicar» debería correr cada hora y lleva 6 horas sin hacerlo; conviene revisarlo.",
   "sports-edge|cron:premium.yml": "El proceso «Premium» debería correr cada hora y lleva 9 horas sin hacerlo; conviene revisarlo."
  },
- "ultima": "2026-12-16T12:47:56Z",
+ "ultima": "2026-12-16T12:50:05Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",

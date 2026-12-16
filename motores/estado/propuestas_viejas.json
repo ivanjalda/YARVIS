@@ -16,13 +16,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-16T12:48:13Z"
+   "t": "2026-12-16T12:50:15Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "propuestas sin revisar con más de 48 h",
  "nombre": "propuestas_viejas",
  "ok": true,
- "segundos": 0.4,
- "ultima": "2026-12-16T12:48:13Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-16T12:50:15Z"
 }
