@@ -770,3 +770,6 @@ Sin autorizaciones nuevas. Promozia: todas las páginas con enlaces a tiendas ya
 
 ## Turno de las 06:13 del 17/12 (LotoPulse y Equity Intrinsic, publicados)
 Sin autorizaciones nuevas. LotoPulse: los resultados de Bonoloto, El Gordo, EuroDreams y Lototurf vuelven a salir al día. Equity Intrinsic: página nueva «Margen de seguridad» que invita a crear la cuenta gratis. Lo que más ayudaría a cobrar en los dos sigue siendo el mismo paso: crear el enlace de pago de Premium (punto 4); en LotoPulse conviene antes del 22/12, por las visitas de la Lotería de Navidad.
+
+## Turno de las 11:13 del 17/12 (DAZ Performance y LinguaTurbo, publicados)
+Sin autorizaciones nuevas. DAZ Performance: dos páginas nuevas en inglés para EE. UU. («calorie deficit» y «pre-workout caffeine») que llevan a la prueba gratis de 7 días. LinguaTurbo: guía nueva del examen AP de español con el formato que estrena en mayo de 2027, para institutos de EE. UU. Lo que más ayudaría a cobrar en LinguaTurbo sigue siendo el enlace de pago de Premium (punto 4).
