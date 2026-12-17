@@ -807,3 +807,6 @@ Además, sin permisos: NichoPro tiene página nueva «Wyoming o Nuevo México: q
 **Amazon**
 - Afiliados: el dueño aclaró que quiere publicar/vender lo SUYO (libros y guías en KDP, productos), no recomendar productos de otros. Los libros ya están publicados en KDP. Las guías con fotos se pueden publicar en KDP (cada una: archivo + portada + precio, que decide el dueño).
 - Cuenta de vendedor (Seller): limitada porque la tarjeta (acabada en 8022) no se pudo cobrar. Arreglar la tarjeta = acción del dueño; no se toca ningún pago.
+
+## Turno de las 23:13 del 17/12 (Study Analytic y SingVoz, publicados)
+Sin autorizaciones nuevas. Study Analytic: guía nueva del examen de enfermería de EE. UU. (NCLEX-RN 2026) en inglés y español, con lo que pesa cada tema según el plan oficial y el botón de cuenta gratis y Premium. SingVoz: en el móvil, la oferta PRO de las canciones ya se ve sin bajar. Para que decidas cuando puedas (no es urgente): las 1.072 canciones de SingVoz usan solo 72 letras distintas; conviene que cada canción tenga su letra propia antes de presumir de «más de 1000 canciones originales». Lo que más ayudaría a cobrar sigue siendo el punto 4 (enlaces de pago) y el 5 (precios en dólares).
