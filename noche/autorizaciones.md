@@ -776,3 +776,6 @@ Sin autorizaciones nuevas. DAZ Performance: dos páginas nuevas en inglés para 
 
 ## Turno de las 12:13 del 17/12 (NichoPro y DAZ Premium Fit, publicados)
 Sin autorizaciones nuevas. NichoPro: dos guías nuevas, «LLC en Wyoming paso a paso» y «LLC en Nuevo México paso a paso», en inglés y español, con los costes oficiales y botones de alta gratis y Premium. DAZ Premium Fit: el pie de la portada ya lleva a las búsquedas y a la tienda en español. Lo que más ayudaría a vender en DAZ Premium Fit sigue siendo lo del punto 1 (lo que hoy impide cobrar o vender).
+
+## Turno de las 13:13 del 17/12 (Equity Intrinsic y LotoPulse, publicados)
+Sin autorizaciones nuevas. Equity Intrinsic: página nueva «Grandes fondos 13F» (inglés y español) con lo que tienen, compran y venden Buffett, Dalio, Tepper y otros 20 fondos, y al lado el margen de seguridad de nuestro modelo y el botón de cuenta gratis. LotoPulse: el visitante de España ya puede comprobar su boleto de La Primitiva, Bonoloto y Euromillones (antes el botón «¿He ganado?» solo servía para EE. UU.). Lo que más ayudaría a cobrar en los dos sigue siendo el enlace de pago de Premium (punto 4).
