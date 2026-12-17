@@ -743,3 +743,13 @@ Turno de las 23:13 del 16/12 (Equity Intrinsic y RealTribu, publicados): **sin a
 
 ## Turno de las 01:13 del 17/12 (Nexus Terminal y Study Analytic, publicados)
 Sin autorizaciones nuevas. Study Analytic: el mapa del sitio vuelve a tener las 50 páginas de EE. UU. (ya no hace falta la PR #7 para eso; la PR #7 sigue valiendo por sus motores) y hay página nueva de simulacros oficiales gratis en inglés y español. Nexus Terminal: la portada en inglés ya tiene preguntas frecuentes y el pie de la portada en español enseña contacto@nexusterminalalerts.com en vez de tu Gmail.
+
+## YARVIS · nombres del panel y web de voz repetida (conversación, 17/12 01:50)
+El dueño vio en el panel nombres antiguos y una web repetida. Diagnóstico:
+- El panel muestra algunos negocios con el nombre del **repositorio** en vez del de **marca**: «Vamont Academy» (es **Valmont**), «Visados» (es **VisaGlobo**), «Talento Vocal» (es **SingVoz**). La lista maestra de YARVIS (negocios.py) ya tiene los nombres correctos; el panel coge el nombre de cada repo. Esto lo arreglo con prueba antes de subir (solo YARVIS, no toca negocios ni cobros): **no necesita tu permiso**.
+- Web repetida: existe un repositorio viejo **vocal-dna-studio** además de **Talento-Vocal** (el repo real de SingVoz), así que SingVoz aparece dos veces. Comprobado: los dos existen en tu GitHub.
+
+**Necesita tu permiso (borrar o archivar un repositorio no tiene vuelta atrás). Qué haces tú — di una de estas:**
+- «archiva vocal-dna-studio» → se oculta pero se puede recuperar (recomendado).
+- «borra vocal-dna-studio» → desaparece para siempre.
+- «que YARVIS lo ignore» → no se borra nada; YARVIS deja de listarlo (reversible, lo hago yo).
