@@ -773,3 +773,6 @@ Sin autorizaciones nuevas. LotoPulse: los resultados de Bonoloto, El Gordo, Euro
 
 ## Turno de las 11:13 del 17/12 (DAZ Performance y LinguaTurbo, publicados)
 Sin autorizaciones nuevas. DAZ Performance: dos páginas nuevas en inglés para EE. UU. («calorie deficit» y «pre-workout caffeine») que llevan a la prueba gratis de 7 días. LinguaTurbo: guía nueva del examen AP de español con el formato que estrena en mayo de 2027, para institutos de EE. UU. Lo que más ayudaría a cobrar en LinguaTurbo sigue siendo el enlace de pago de Premium (punto 4).
+
+## Turno de las 12:13 del 17/12 (NichoPro y DAZ Premium Fit, publicados)
+Sin autorizaciones nuevas. NichoPro: dos guías nuevas, «LLC en Wyoming paso a paso» y «LLC en Nuevo México paso a paso», en inglés y español, con los costes oficiales y botones de alta gratis y Premium. DAZ Premium Fit: el pie de la portada ya lleva a las búsquedas y a la tienda en español. Lo que más ayudaría a vender en DAZ Premium Fit sigue siendo lo del punto 1 (lo que hoy impide cobrar o vender).
