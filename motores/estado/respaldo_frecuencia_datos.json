@@ -1,8 +1,6 @@
 {
- "activos": {
-  "YARVIS|pocas": "respaldo.yml solo se ha ejecutado 4 vez(veces) en 24 h (lo normal es 6 o más); conviene revisar su horario."
- },
- "ultima": "2026-12-16T19:03:55Z",
+ "activos": {},
+ "ultima": "2026-12-17T01:02:47Z",
  "vistos": [
   "YARVIS"
  ]

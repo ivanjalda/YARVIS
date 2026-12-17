@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T23:00:37Z",
+ "actualizado": "2026-12-17T01:02:49Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -21,7 +21,21 @@
    "negocio": "Study Analytic",
    "ruta": "noche/propuestas/2026-12-16/1954-study-analytic-revision.md",
    "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-17",
+   "ia": "Gemini/gemini-flash-latest",
+   "negocio": "LinguaTurbo",
+   "ruta": "noche/propuestas/2026-12-17/0136-linguaturbo-revision.md",
+   "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-17",
+   "ia": "Gemini/gemini-flash-latest",
+   "negocio": "LinguaTurbo",
+   "ruta": "noche/propuestas/2026-12-17/0154-linguaturbo-revision.md",
+   "tarea": "revision"
   }
  ],
- "total": 3
+ "total": 5
 }

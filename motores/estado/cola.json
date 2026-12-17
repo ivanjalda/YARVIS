@@ -4,11 +4,6 @@
  "funcion": "Cuenta pendiente, en curso y hecho de la cola y avisa de tareas en curso paradas más de 12 h",
  "historial": [
   {
-   "metrica": 7,
-   "ok": true,
-   "t": "2026-12-08T20:47:11Z"
-  },
-  {
    "metrica": 10,
    "ok": true,
    "t": "2026-12-09T04:03:09Z"
@@ -152,6 +147,11 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-16T19:02:54Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-17T01:01:57Z"
   }
  ],
  "metrica": 2,
@@ -159,5 +159,5 @@
  "nombre": "cola",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-16T19:02:54Z"
+ "ultima": "2026-12-17T01:01:57Z"
 }
