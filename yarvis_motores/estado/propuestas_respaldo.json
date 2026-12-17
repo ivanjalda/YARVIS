@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T03:21:08Z",
+ "actualizado": "2026-12-17T10:13:43Z",
  "avisos": [
   [
    "respaldo_sin_revisar:5",
@@ -18,9 +18,9 @@
    "2026-12-14": 4,
    "2026-12-15": 2,
    "2026-12-16": 4,
-   "2026-12-17": 2
+   "2026-12-17": 4
   },
-  "mas_antigua_horas": 243.4,
+  "mas_antigua_horas": 250.2,
   "pendientes": [
    "noche/propuestas/2026-12-07/0515-lotopulse-revision.md",
    "noche/propuestas/2026-12-16/1922-study-analytic-revision.md",
@@ -40,7 +40,7 @@
  "nombre": "propuestas_respaldo",
  "numero": 7,
  "ok": true,
- "resumen": "5 propuestas pendientes de revisión de 36 guardadas",
+ "resumen": "5 propuestas pendientes de revisión de 38 guardadas",
  "riesgo": {
   "LinguaTurbo": 1,
   "LotoPulse": 1,

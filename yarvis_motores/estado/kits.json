@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T03:21:08Z",
+ "actualizado": "2026-12-17T10:13:43Z",
  "avisos": [],
  "datos": {
   "pocas_plataformas": [],
@@ -421,7 +421,7 @@
  },
  "funcion": "Dice qué negocios tienen kit de empresa en noche/kits y qué plataformas prepara cada uno",
  "metrica": 0,
- "ms": 38,
+ "ms": 41,
  "nombre": "kits",
  "numero": 16,
  "ok": true,

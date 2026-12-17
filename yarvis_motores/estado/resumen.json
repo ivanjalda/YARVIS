@@ -1,33 +1,33 @@
 {
- "actualizado": "2026-12-17T03:21:09Z",
+ "actualizado": "2026-12-17T10:13:43Z",
  "errores_github": 31,
- "llamadas_github": 149,
+ "llamadas_github": 147,
  "motores": 20,
  "motores_lista": {
   "aprendizaje": {
    "metrica": 19,
    "ok": true,
-   "resumen": "19 motores con memoria; primeros en prioridad: Equity Intrinsic, Study Analytic, LinguaTurbo"
+   "resumen": "19 motores con memoria; primeros en prioridad: Equity Intrinsic, Study Analytic, LotoPulse"
   },
   "autorizaciones": {
    "metrica": 301,
    "ok": true,
-   "resumen": "301 autorizaciones numeradas y 147 líneas «También»; 9 nuevas desde la última vuelta"
+   "resumen": "301 autorizaciones numeradas y 147 líneas «También»; 0 nuevas desde la última vuelta"
   },
   "cola": {
-   "metrica": 5,
+   "metrica": 3,
    "ok": true,
-   "resumen": "46 puntos: 1 a_medias, 4 en_curso, 1 espera, 40 hecho"
+   "resumen": "46 puntos: 1 a_medias, 2 en_curso, 1 espera, 42 hecho"
   },
   "cola_por_negocio": {
    "metrica": 0,
    "ok": true,
-   "resumen": "0 negocios sin punto propio en la cola; más cargados: LinguaTurbo (4), DAZ Performance (3), Equity Intrinsic (3)"
+   "resumen": "0 negocios sin punto propio en la cola; más cargados: Equity Intrinsic (3), RealTribu (3), SportEVLab (3)"
   },
   "commits_negocio": {
-   "metrica": 1403,
+   "metrica": 1392,
    "ok": true,
-   "resumen": "1403 commits en 7 días; 0 negocios sin cambios"
+   "resumen": "1392 commits en 7 días; 0 negocios sin cambios"
   },
   "directores": {
    "metrica": 0,
@@ -70,14 +70,14 @@
    "resumen": "0 órdenes pendientes, 0 sin respuesta; 1 negocios con ordenes.json"
   },
   "pr_abiertas": {
-   "metrica": 51,
+   "metrica": 50,
    "ok": true,
-   "resumen": "51 pull requests abiertas, 48 con más de 3 días"
+   "resumen": "50 pull requests abiertas, 48 con más de 3 días"
   },
   "propuestas_respaldo": {
    "metrica": 5,
    "ok": true,
-   "resumen": "5 propuestas pendientes de revisión de 36 guardadas"
+   "resumen": "5 propuestas pendientes de revisión de 38 guardadas"
   },
   "publicar_redes": {
    "metrica": 1,
@@ -85,14 +85,14 @@
    "resumen": "publicar_redes: auto_con_veto ×15, pedir_permiso ×1"
   },
   "registro_actividad": {
-   "metrica": 326,
+   "metrica": 333,
    "ok": true,
-   "resumen": "326 líneas en el registro (5 fechadas hoy, 104 sin fecha); media 44.4/día; 0 negocios sin mención"
+   "resumen": "333 líneas en el registro (12 fechadas hoy, 104 sin fecha); media 45.8/día; 0 negocios sin mención"
   },
   "salud_negocios": {
-   "metrica": 3,
+   "metrica": 2,
    "ok": true,
-   "resumen": "3 procesos en fallo de 180 revisados en 16 negocios"
+   "resumen": "2 procesos en fallo de 177 revisados en 16 negocios"
   },
   "secretos_faltantes": {
    "metrica": 199,
@@ -102,9 +102,9 @@
   "telegram_ruido": {
    "metrica": 1,
    "ok": true,
-   "resumen": "0 avisos leídos en 414 estados; 0 repetidos 3+ veces; 148 envíos en 24 h"
+   "resumen": "0 avisos leídos en 414 estados; 0 repetidos 3+ veces; 135 envíos en 24 h"
   }
  },
  "ok": 20,
- "segundos": 13.7
+ "segundos": 12.1
 }

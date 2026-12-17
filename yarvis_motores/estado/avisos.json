@@ -1,26 +1,12 @@
 {
- "actualizado": "2026-12-17T03:21:09Z",
+ "actualizado": "2026-12-17T10:13:43Z",
  "avisos": [
   {
-   "clave": "wf_cae:Aprende-Idiomas|Motores extra",
-   "desde": "2026-12-17T03:21:09Z",
-   "motor": "salud_negocios",
+   "clave": "ruido_volumen:13",
+   "desde": "2026-12-17T10:13:43Z",
+   "motor": "telegram_ruido",
    "nuevo": true,
-   "texto": "LinguaTurbo: el proceso «Motores extra» ha fallado en su última vuelta."
-  },
-  {
-   "clave": "respaldo_sin_revisar:5",
-   "desde": "2026-12-17T03:21:09Z",
-   "motor": "propuestas_respaldo",
-   "nuevo": true,
-   "texto": "Hay 5 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 10 días."
-  },
-  {
-   "clave": "workflow_lento:dazpremiumfit-store|Publicar en redes (Facebook, Instagram, Threads y TikTok)",
-   "desde": "2026-12-17T03:21:09Z",
-   "motor": "duracion_workflows",
-   "nuevo": true,
-   "texto": "DAZ Premium Fit: «Publicar en redes (Facebook, Instagram, Threads y TikTok)» tarda 7.9 min y lo normal eran 2.8 min."
+   "texto": "Se enviaron 135 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
   },
   {
    "clave": "redes_no_vigente:Aurora Alma",
@@ -34,14 +20,14 @@
    "desde": "2026-12-11T04:34:40Z",
    "motor": "cola",
    "nuevo": false,
-   "texto": "Cola: el punto 32 lleva más de 7 día(s) «en curso»; conviene revisar que alguien lo siga."
+   "texto": "Cola: el punto 32 lleva más de 8 día(s) «en curso»; conviene revisar que alguien lo siga."
   },
   {
    "clave": "cola_en_curso:37",
    "desde": "2026-12-11T04:34:40Z",
    "motor": "cola",
    "nuevo": false,
-   "texto": "Cola: el punto 37 lleva más de 7 día(s) «en curso»; conviene revisar que alguien lo siga."
+   "texto": "Cola: el punto 37 lleva más de 8 día(s) «en curso»; conviene revisar que alguien lo siga."
   },
   {
    "clave": "pr_viejas:48",
@@ -51,39 +37,53 @@
    "texto": "Hay 48 pull request(s) abiertas desde hace más de 3 días (la más antigua: DAZMOND #1, 10 días)."
   },
   {
-   "clave": "workflow_lento:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria",
-   "desde": "2026-12-15T06:51:24Z",
-   "motor": "duracion_workflows",
+   "clave": "wf_ok:Aprende-Idiomas|Motores extra",
+   "desde": "2026-12-16T14:38:19Z",
+   "motor": "salud_negocios",
    "nuevo": false,
-   "texto": "DAZMOND: «Médico (mantenimiento cada hora) y mejora diaria» tarda 24.5 min y lo normal eran 4.7 min."
+   "texto": "LinguaTurbo: «Motores extra» vuelve a funcionar."
   },
   {
    "clave": "autorizaciones_esperan:300",
    "desde": "2026-12-16T14:38:19Z",
    "motor": "autorizaciones",
    "nuevo": false,
-   "texto": "Esperan tu sí 301 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 7 días esperando."
+   "texto": "Esperan tu sí 301 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 8 días esperando."
   },
   {
    "clave": "workflow_lento:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)",
    "desde": "2026-12-16T14:38:19Z",
    "motor": "duracion_workflows",
    "nuevo": false,
-   "texto": "DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 124.7 min y lo normal eran 11.3 min."
+   "texto": "DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 38.5 min y lo normal eran 11.3 min."
   },
   {
    "clave": "workflow_lento:dazpremiumfit-store|Tienda cada hora (bot, diseños, productos y pedidos)",
    "desde": "2026-12-16T14:38:19Z",
    "motor": "duracion_workflows",
    "nuevo": false,
-   "texto": "DAZ Premium Fit: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 76.8 min y lo normal eran 13.5 min."
+   "texto": "DAZ Premium Fit: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 51.9 min y lo normal eran 14.3 min."
   },
   {
-   "clave": "ruido_volumen:14",
+   "clave": "workflow_lento:equity-intelligence|Compras de directivos (formulario 4)",
    "desde": "2026-12-16T22:41:46Z",
-   "motor": "telegram_ruido",
+   "motor": "duracion_workflows",
    "nuevo": false,
-   "texto": "Se enviaron 148 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
+   "texto": "Equity Intrinsic: «Compras de directivos (formulario 4)» tarda 4.8 min y lo normal eran 0.3 min."
+  },
+  {
+   "clave": "respaldo_sin_revisar:5",
+   "desde": "2026-12-17T03:21:09Z",
+   "motor": "propuestas_respaldo",
+   "nuevo": false,
+   "texto": "Hay 5 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 10 días."
+  },
+  {
+   "clave": "workflow_lento:dazpremiumfit-store|Publicar en redes (Facebook, Instagram, Threads y TikTok)",
+   "desde": "2026-12-17T03:21:09Z",
+   "motor": "duracion_workflows",
+   "nuevo": false,
+   "texto": "DAZ Premium Fit: «Publicar en redes (Facebook, Instagram, Threads y TikTok)» tarda 8.0 min y lo normal eran 2.8 min."
   }
  ],
  "nota": "Los avisos con nuevo=true no se han dado antes; el coordinador solo debe enviar esos. Texto en español sencillo, sin datos personales.",
