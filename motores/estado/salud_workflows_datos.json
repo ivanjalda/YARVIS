@@ -1,8 +1,9 @@
 {
  "fallos": {
+  "ivanjalda/Aprende-Idiomas|Motores extra": "https://github.com/ivanjalda/Aprende-Idiomas/actions/runs/49947859823",
   "ivanjalda/equity-intelligence|Mesa de las Leyendas (Legends Table)": "https://github.com/ivanjalda/equity-intelligence/actions/runs/49865473955",
   "ivanjalda/equity-intelligence|Revisión automática de datos y cálculos": "https://github.com/ivanjalda/equity-intelligence/actions/runs/49896190768",
   "ivanjalda/nexus-market-scanner|Vigilante de la web": "https://github.com/ivanjalda/nexus-market-scanner/actions/runs/49880868321"
  },
- "ultima": "2026-12-17T00:35:47Z"
+ "ultima": "2026-12-17T03:00:15Z"
 }

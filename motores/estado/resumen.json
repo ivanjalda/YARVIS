@@ -1,7 +1,7 @@
 {
  "errores_carga": [],
  "fallan": [],
- "fecha": "2026-12-17T01:03:06Z",
+ "fecha": "2026-12-17T03:00:20Z",
  "funcionando": 200,
  "motores": [
   {
@@ -135,7 +135,7 @@
    "metrica": 0,
    "nombre": "autorizaciones_nuevas",
    "ok": true,
-   "ultima": "2026-12-16T23:00:26Z"
+   "ultima": "2026-12-17T02:59:47Z"
   },
   {
    "funcion": "Cuenta los puntos de noche/autorizaciones.md que nombran cada marca y avisa si una pasa de 10 pendientes",
@@ -212,7 +212,7 @@
    "metrica": 2,
    "nombre": "ceo_sincronia",
    "ok": true,
-   "ultima": "2026-12-16T23:00:27Z"
+   "ultima": "2026-12-17T02:59:47Z"
   },
   {
    "funcion": "Mide los días que quedan de certificado HTTPS de cada dominio y avisa si quedan menos de 14",
@@ -258,10 +258,10 @@
   },
   {
    "funcion": "Cuenta las ejecuciones de YARVIS en cola o en marcha y avisa si hay más de 4 a la vez",
-   "metrica": 4,
+   "metrica": 3,
    "nombre": "cola_runs_yarvis",
    "ok": true,
-   "ultima": "2026-12-17T01:01:58Z"
+   "ultima": "2026-12-17T02:59:48Z"
   },
   {
    "funcion": "Mira los commits de las últimas 24 h y avisa de archivos nuevos de más de 10 MB",
@@ -349,10 +349,10 @@
   },
   {
    "funcion": "Mira cuántas consultas le quedan al cupo de GitHub y avisa si quedan menos de 500",
-   "metrica": 4359,
+   "metrica": 4541,
    "nombre": "cupo_github",
    "ok": true,
-   "ultima": "2026-12-17T01:02:26Z"
+   "ultima": "2026-12-17T02:59:48Z"
   },
   {
    "funcion": "Comprueba que la portada tiene datos estructurados para Google (ld+json) y que se pueden leer sin errores",
@@ -387,7 +387,7 @@
    "metrica": 3,
    "nombre": "directores_frescos",
    "ok": true,
-   "ultima": "2026-12-16T23:00:33Z"
+   "ultima": "2026-12-17T02:59:53Z"
   },
   {
    "funcion": "Calcula en qué porcentaje de las comprobaciones de los últimos 7 días respondieron todas las webs y avisa si baja del 95 %",
@@ -471,7 +471,7 @@
    "metrica": 0,
    "nombre": "fallos_seguidos",
    "ok": true,
-   "ultima": "2026-12-16T23:00:36Z"
+   "ultima": "2026-12-17T02:59:56Z"
   },
   {
    "funcion": "Comprueba que el favicon responde y que, si la web es instalable, su manifest responde y tiene nombre",
@@ -622,10 +622,10 @@
   },
   {
    "funcion": "Comprueba que el informe del CEO (estado/INFORME.md) se actualizó hace menos de 3 h; avisa si se queda viejo y si vuelve",
-   "metrica": 1.1,
+   "metrica": 3.5,
    "nombre": "informe_ceo_fresco",
    "ok": true,
-   "ultima": "2026-12-17T00:35:29Z"
+   "ultima": "2026-12-17T02:59:56Z"
   },
   {
    "funcion": "Comprueba que la versión /en/ de cada web (si existe) tiene su texto en inglés y no en español",
@@ -832,10 +832,10 @@
   },
   {
    "funcion": "Suma los segundos de los motores ejecutados en las últimas 2 h y avisa si pasan de 40 minutos (el límite es 55)",
-   "metrica": 1.0,
+   "metrica": 1.4,
    "nombre": "pasada_tiempo_total",
    "ok": true,
-   "ultima": "2026-12-17T01:02:28Z"
+   "ultima": "2026-12-17T02:59:56Z"
   },
   {
    "funcion": "Si la portada enlaza /en/ y carga, avisa si su HTML pasa de 500 KB",
@@ -1080,7 +1080,7 @@
    "metrica": 5,
    "nombre": "revision_respaldo",
    "ok": true,
-   "ultima": "2026-12-17T01:02:49Z"
+   "ultima": "2026-12-17T02:59:56Z"
   },
   {
    "funcion": "Comprueba que cada web tiene robots.txt, que no bloquea todo a los buscadores y que enlaza un sitemap que responde",
@@ -1098,10 +1098,10 @@
   },
   {
    "funcion": "Mira la última ejecución de cada workflow de cada repo y avisa de fallos nuevos y de los que se arreglan",
-   "metrica": 3,
+   "metrica": 4,
    "nombre": "salud_workflows",
    "ok": true,
-   "ultima": "2026-12-17T00:35:47Z"
+   "ultima": "2026-12-17T03:00:16Z"
   },
   {
    "funcion": "Comprueba que el JSON-LD de organización o tienda de la portada (Organization, OnlineStore, Store, WebSite) tiene un name que se parece a la marca",
@@ -1164,7 +1164,7 @@
    "metrica": 0.1,
    "nombre": "silencio_commits",
    "ok": true,
-   "ultima": "2026-12-17T01:02:49Z"
+   "ultima": "2026-12-17T03:00:16Z"
   },
   {
    "funcion": "Marca los procesos con horario que suben cambios con git push y no tienen concurrency, porque pueden chocar entre pasadas",
@@ -1311,7 +1311,7 @@
    "metrica": 0,
    "nombre": "turnos_colgados",
    "ok": true,
-   "ultima": "2026-12-17T01:03:05Z"
+   "ultima": "2026-12-17T03:00:16Z"
   },
   {
    "funcion": "Avisa de textos de urgencia como «solo quedan», «only X left», «oferta termina en» o cuentas atrás para que una persona compruebe que son reales (solo informa)",
@@ -1343,10 +1343,10 @@
   },
   {
    "funcion": "Comprueba que el vigilante del CEO corrió en las últimas 3 h y que su última ejecución no falló",
-   "metrica": 0,
+   "metrica": 1,
    "nombre": "vigilante_ceo",
    "ok": true,
-   "ultima": "2026-12-17T01:03:06Z"
+   "ultima": "2026-12-17T03:00:17Z"
   },
   {
    "funcion": "Lee data/viralidad.json de cada repo y resume el gancho, formato y hora que mejor funcionan y si hay datos suficientes",
@@ -1367,7 +1367,7 @@
    "metrica": 16,
    "nombre": "webs_vivas",
    "ok": true,
-   "ultima": "2026-12-17T00:35:49Z"
+   "ultima": "2026-12-17T03:00:20Z"
   },
   {
    "funcion": "Busca workflows en estado disabled_* en cada repo (GitHub los apaga tras 60 días sin actividad) y avisa de los nuevos",
