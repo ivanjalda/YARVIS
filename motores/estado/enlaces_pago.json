@@ -151,13 +151,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-17T13:30:55Z"
+   "t": "2026-12-17T13:33:41Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "enlaces de pago rotos",
  "nombre": "enlaces_pago",
  "ok": true,
- "segundos": 1.2,
- "ultima": "2026-12-17T13:30:55Z"
+ "segundos": 0.8,
+ "ultima": "2026-12-17T13:33:41Z"
 }

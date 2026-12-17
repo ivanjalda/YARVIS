@@ -21,7 +21,7 @@
   "equity-intelligence|cron:social-publicar.yml": "El proceso «Publicación en redes con veto de 2 horas» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
   "sports-edge|cron:resultados.yml": "El proceso «Resultados Telegram» debería correr cada hora y lleva 4 horas sin hacerlo; conviene revisarlo."
  },
- "ultima": "2026-12-17T13:30:49Z",
+ "ultima": "2026-12-17T13:33:34Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",

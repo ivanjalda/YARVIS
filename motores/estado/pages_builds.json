@@ -136,13 +136,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-17T13:30:59Z"
+   "t": "2026-12-17T13:33:43Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "repos con la última publicación de Pages en error",
  "nombre": "pages_builds",
  "ok": true,
- "segundos": 0.9,
- "ultima": "2026-12-17T13:30:59Z"
+ "segundos": 0.7,
+ "ultima": "2026-12-17T13:33:43Z"
 }

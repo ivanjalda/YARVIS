@@ -151,13 +151,13 @@
   {
    "metrica": 16,
    "ok": true,
-   "t": "2026-12-17T13:30:54Z"
+   "t": "2026-12-17T13:33:40Z"
   }
  ],
  "metrica": 16,
  "metrica_que_mide": "dominios que resuelven",
  "nombre": "dns",
  "ok": true,
- "segundos": 0.4,
- "ultima": "2026-12-17T13:30:54Z"
+ "segundos": 0.0,
+ "ultima": "2026-12-17T13:33:40Z"
 }
