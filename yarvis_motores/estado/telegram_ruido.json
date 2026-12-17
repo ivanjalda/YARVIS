@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-17T10:13:43Z",
+ "actualizado": "2026-12-17T16:43:52Z",
  "avisos": [
   [
    "ruido_volumen:13",
-   "Se enviaron 135 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
+   "Se enviaron 136 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
   ]
  ],
  "datos": {
-  "envios_24h": 135,
+  "envios_24h": 136,
   "repetidos": {}
  },
  "funcion": "Detecta avisos repetidos en los estados de los negocios y de YARVIS y demasiados envíos en 24 h",
  "metrica": 1,
- "ms": 17,
+ "ms": 13,
  "nombre": "telegram_ruido",
  "numero": 14,
  "ok": true,
- "resumen": "0 avisos leídos en 414 estados; 0 repetidos 3+ veces; 135 envíos en 24 h",
+ "resumen": "0 avisos leídos en 414 estados; 0 repetidos 3+ veces; 136 envíos en 24 h",
  "riesgo": {}
 }

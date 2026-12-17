@@ -5,15 +5,15 @@
  },
  "autorizaciones_esperan:300": {
   "primera": "2026-12-16T14:38:19Z",
-  "ultima": "2026-12-17T10:13:43Z"
+  "ultima": "2026-12-17T16:43:54Z"
  },
  "cola_en_curso:32": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-17T10:13:43Z"
+  "ultima": "2026-12-17T16:43:54Z"
  },
  "cola_en_curso:37": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-17T10:13:43Z"
+  "ultima": "2026-12-17T16:43:54Z"
  },
  "fallos_seguidos:Aprende-Idiomas|Motores extra": {
   "primera": "2026-12-11T04:34:40Z",
@@ -21,11 +21,11 @@
  },
  "pr_viejas:48": {
   "primera": "2026-12-13T04:43:21Z",
-  "ultima": "2026-12-17T10:13:43Z"
+  "ultima": "2026-12-17T16:43:54Z"
  },
  "redes_no_vigente:Aurora Alma": {
   "primera": "2026-12-10T11:22:55Z",
-  "ultima": "2026-12-17T10:13:43Z"
+  "ultima": "2026-12-17T16:43:54Z"
  },
  "respaldo_sin_revisar:1": {
   "primera": "2026-12-16T14:38:19Z",
@@ -39,9 +39,13 @@
   "primera": "2026-12-17T03:21:09Z",
   "ultima": "2026-12-17T10:13:43Z"
  },
+ "respaldo_sin_revisar:7": {
+  "primera": "2026-12-17T16:43:54Z",
+  "ultima": "2026-12-17T16:43:54Z"
+ },
  "ruido_volumen:13": {
   "primera": "2026-12-17T10:13:43Z",
-  "ultima": "2026-12-17T10:13:43Z"
+  "ultima": "2026-12-17T16:43:54Z"
  },
  "ruido_volumen:14": {
   "primera": "2026-12-16T22:41:46Z",
@@ -75,17 +79,21 @@
   "primera": "2026-12-16T14:38:19Z",
   "ultima": "2026-12-16T14:38:19Z"
  },
+ "workflow_lento:EXAM-ANALITICS|Mantenimiento y mejora diaria": {
+  "primera": "2026-12-17T16:43:54Z",
+  "ultima": "2026-12-17T16:43:54Z"
+ },
  "workflow_lento:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria": {
   "primera": "2026-12-15T06:51:24Z",
   "ultima": "2026-12-17T03:21:09Z"
  },
  "workflow_lento:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)": {
   "primera": "2026-12-16T14:38:19Z",
-  "ultima": "2026-12-17T10:13:43Z"
+  "ultima": "2026-12-17T16:43:54Z"
  },
  "workflow_lento:dazpremiumfit-store|Motor diario DPF": {
   "primera": "2026-12-16T14:38:19Z",
-  "ultima": "2026-12-16T22:41:46Z"
+  "ultima": "2026-12-17T16:43:54Z"
  },
  "workflow_lento:dazpremiumfit-store|Publicar en redes (Facebook, Instagram, Threads y TikTok)": {
   "primera": "2026-12-17T03:21:09Z",
@@ -93,7 +101,7 @@
  },
  "workflow_lento:dazpremiumfit-store|Tienda cada hora (bot, diseños, productos y pedidos)": {
   "primera": "2026-12-16T14:38:19Z",
-  "ultima": "2026-12-17T10:13:43Z"
+  "ultima": "2026-12-17T16:43:54Z"
  },
  "workflow_lento:equity-intelligence|Compras de directivos (formulario 4)": {
   "primera": "2026-12-16T22:41:46Z",
