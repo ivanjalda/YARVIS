@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T19:16:16Z",
+ "actualizado": "2026-12-17T21:58:36Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -63,7 +63,21 @@
    "negocio": "Nexus Terminal",
    "ruta": "noche/propuestas/2026-12-17/1601-nexus-terminal-publicaciones.md",
    "tarea": "publicaciones"
+  },
+  {
+   "fecha": "2026-12-17",
+   "ia": "Groq/openai/gpt-oss-120b",
+   "negocio": "RealTribu",
+   "ruta": "noche/propuestas/2026-12-17/2017-realtribu-publicaciones.md",
+   "tarea": "publicaciones"
+  },
+  {
+   "fecha": "2026-12-17",
+   "ia": "Groq/openai/gpt-oss-120b",
+   "negocio": "RealTribu",
+   "ruta": "noche/propuestas/2026-12-17/2042-realtribu-publicaciones.md",
+   "tarea": "publicaciones"
   }
  ],
- "total": 9
+ "total": 11
 }
