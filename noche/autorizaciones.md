@@ -767,3 +767,6 @@ El resto de nombres candidatos comprobados (omnicast-studio, smart-deal-radar, e
 
 ## Turno de las 02:15 del 17/12 (Promozia y NichoPro, publicados)
 Sin autorizaciones nuevas. Promozia: todas las páginas con enlaces a tiendas ya llevan el aviso de afiliación que Amazon Associates pide para aprobar la web, así que el punto 9 (darte de alta en Amazon Afiliados con info@promozia.com y pegar la etiqueta) ya no tiene ese obstáculo; cuando pongas la etiqueta, la frase oficial de Amazon aparece sola. NichoPro: sus guías principales ya salen en Google como «2027», justo para quien decide emprender en Año Nuevo.
+
+## Turno de las 06:13 del 17/12 (LotoPulse y Equity Intrinsic, publicados)
+Sin autorizaciones nuevas. LotoPulse: los resultados de Bonoloto, El Gordo, EuroDreams y Lototurf vuelven a salir al día. Equity Intrinsic: página nueva «Margen de seguridad» que invita a crear la cuenta gratis. Lo que más ayudaría a cobrar en los dos sigue siendo el mismo paso: crear el enlace de pago de Premium (punto 4); en LotoPulse conviene antes del 22/12, por las visitas de la Lotería de Navidad.
