@@ -1,6 +1,6 @@
 {
  "cada_horas": 6,
- "detalle": "7 ejecuciones de respaldo.yml en YARVIS en 24 h (mínimo 6); la última hace 0.0 h",
+ "detalle": "6 ejecuciones de respaldo.yml en YARVIS en 24 h (mínimo 6); la última hace 6.3 h",
  "funcion": "Cuenta las ejecuciones de respaldo.yml de YARVIS en 24 h y avisa si son menos de 6 o si la última tiene más de 6 h",
  "historial": [
   {
@@ -117,12 +117,17 @@
    "metrica": 7,
    "ok": true,
    "t": "2026-12-17T07:13:51Z"
+  },
+  {
+   "metrica": 6,
+   "ok": true,
+   "t": "2026-12-17T13:31:22Z"
   }
  ],
- "metrica": 7,
+ "metrica": 6,
  "metrica_que_mide": "ejecuciones de respaldo.yml en las últimas 24 h",
  "nombre": "respaldo_frecuencia",
  "ok": true,
- "segundos": 0.4,
- "ultima": "2026-12-17T07:13:51Z"
+ "segundos": 0.9,
+ "ultima": "2026-12-17T13:31:22Z"
 }
