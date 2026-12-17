@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T13:34:04Z",
+ "actualizado": "2026-12-17T17:11:34Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -49,7 +49,21 @@
    "negocio": "DAZMOND",
    "ruta": "noche/propuestas/2026-12-17/0812-dazmond-publicaciones.md",
    "tarea": "publicaciones"
+  },
+  {
+   "fecha": "2026-12-17",
+   "ia": "Groq/openai/gpt-oss-120b",
+   "negocio": "Valmont & Co.",
+   "ruta": "noche/propuestas/2026-12-17/1444-valmont-co-publicaciones.md",
+   "tarea": "publicaciones"
+  },
+  {
+   "fecha": "2026-12-17",
+   "ia": "Groq/openai/gpt-oss-120b",
+   "negocio": "Nexus Terminal",
+   "ruta": "noche/propuestas/2026-12-17/1601-nexus-terminal-publicaciones.md",
+   "tarea": "publicaciones"
   }
  ],
- "total": 7
+ "total": 9
 }
