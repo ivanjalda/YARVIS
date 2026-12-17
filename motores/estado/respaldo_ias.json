@@ -1,6 +1,6 @@
 {
  "cada_horas": 6,
- "detalle": "último turno: success; respondió Gemini; no respondieron: OpenRouter (modelo retirado)",
+ "detalle": "último turno: success; respondió Groq",
  "funcion": "Mira el último turno de respaldo.yml: qué IA respondió y cuáles no (llave o modelo) en su cadena",
  "historial": [
   {
@@ -147,12 +147,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-17T01:02:49Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-17T07:13:52Z"
   }
  ],
- "metrica": 1,
+ "metrica": 0,
  "metrica_que_mide": "IAs de respaldo que no respondieron en el último turno",
  "nombre": "respaldo_ias",
  "ok": true,
- "segundos": 1.0,
- "ultima": "2026-12-17T01:02:49Z"
+ "segundos": 1.3,
+ "ultima": "2026-12-17T07:13:52Z"
 }
