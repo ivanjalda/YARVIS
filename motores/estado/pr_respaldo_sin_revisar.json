@@ -147,6 +147,11 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-17T13:33:43Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-17T19:43:56Z"
   }
  ],
  "metrica": 1,
@@ -154,5 +159,5 @@
  "nombre": "pr_respaldo_sin_revisar",
  "ok": true,
  "segundos": 0.8,
- "ultima": "2026-12-17T13:33:43Z"
+ "ultima": "2026-12-17T19:43:56Z"
 }

@@ -1,8 +1,8 @@
 {
  "activos": {
-  "ramas_viejas|lento": "ramas_viejas tarda 136 segundos en ejecutarse; conviene aligerarlo."
+  "ramas_viejas|lento": "ramas_viejas tarda 113 segundos en ejecutarse; conviene aligerarlo."
  },
- "ultima": "2026-12-17T13:33:42Z",
+ "ultima": "2026-12-17T19:43:55Z",
  "vistos": [
   "404_personalizada",
   "acciones_obsoletas",

@@ -26,7 +26,7 @@
   },
   "ivanjalda/Talento-Vocal": {
    "avisado": true,
-   "espera": 8,
+   "espera": 9,
    "h24": 0,
    "primera_vista": "2026-12-10T02:15:11Z",
    "ultima_pub": "",
@@ -34,7 +34,7 @@
   },
   "ivanjalda/nexus-terminal": {
    "avisado": true,
-   "espera": 7,
+   "espera": 8,
    "h24": 0,
    "primera_vista": "2026-12-10T02:15:11Z",
    "ultima_pub": "",
@@ -42,12 +42,12 @@
   },
   "ivanjalda/sports-edge": {
    "avisado": true,
-   "espera": 8,
+   "espera": 9,
    "h24": 0,
    "primera_vista": "2026-12-10T02:15:11Z",
    "ultima_pub": "",
    "vetadas": 0
   }
  },
- "ultima": "2026-12-17T13:33:59Z"
+ "ultima": "2026-12-17T19:44:14Z"
 }
