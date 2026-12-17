@@ -1,42 +1,48 @@
 {
- "actualizado": "2026-12-16T22:41:45Z",
+ "actualizado": "2026-12-17T03:21:08Z",
  "avisos": [
   [
+   "workflow_lento:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria",
+   "DAZMOND: «Médico (mantenimiento cada hora) y mejora diaria» tarda 24.5 min y lo normal eran 4.7 min."
+  ],
+  [
    "workflow_lento:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)",
-   "DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 114.1 min y lo normal eran 10.4 min."
+   "DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 124.7 min y lo normal eran 11.3 min."
+  ],
+  [
+   "workflow_lento:dazpremiumfit-store|Publicar en redes (Facebook, Instagram, Threads y TikTok)",
+   "DAZ Premium Fit: «Publicar en redes (Facebook, Instagram, Threads y TikTok)» tarda 7.9 min y lo normal eran 2.8 min."
   ],
   [
    "workflow_lento:dazpremiumfit-store|Tienda cada hora (bot, diseños, productos y pedidos)",
-   "DAZ Premium Fit: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 53.0 min y lo normal eran 13.4 min."
-  ],
-  [
-   "workflow_lento:dazpremiumfit-store|Motor diario DPF",
-   "DAZ Premium Fit: «Motor diario DPF» tarda 21.8 min y lo normal eran 11.5 min."
-  ],
-  [
-   "workflow_lento:equity-intelligence|Compras de directivos (formulario 4)",
-   "Equity Intrinsic: «Compras de directivos (formulario 4)» tarda 4.8 min y lo normal eran 0.3 min."
+   "DAZ Premium Fit: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 76.8 min y lo normal eran 13.5 min."
   ]
  ],
  "datos": {
   "alargados": [
    {
-    "ahora_s": 6848,
+    "ahora_s": 1468,
     "negocio": "DAZMOND",
-    "normal_s": 624,
+    "normal_s": 280,
+    "workflow": "Médico (mantenimiento cada hora) y mejora diaria"
+   },
+   {
+    "ahora_s": 7482,
+    "negocio": "DAZMOND",
+    "normal_s": 678,
     "workflow": "Tienda cada hora (bot, diseños, productos y pedidos)"
    },
    {
-    "ahora_s": 3183,
+    "ahora_s": 476,
     "negocio": "DAZ Premium Fit",
-    "normal_s": 802,
-    "workflow": "Tienda cada hora (bot, diseños, productos y pedidos)"
+    "normal_s": 168,
+    "workflow": "Publicar en redes (Facebook, Instagram, Threads y TikTok)"
    },
    {
-    "ahora_s": 1309,
+    "ahora_s": 4610,
     "negocio": "DAZ Premium Fit",
-    "normal_s": 692,
-    "workflow": "Motor diario DPF"
+    "normal_s": 810,
+    "workflow": "Tienda cada hora (bot, diseños, productos y pedidos)"
    },
    {
     "ahora_s": 290,
@@ -53,13 +59,13 @@
    {
     "ahora_s": 686,
     "negocio": "Study Analytic",
-    "normal_s": 400,
+    "normal_s": 438,
     "workflow": "Motor diario"
    },
    {
     "ahora_s": 461,
     "negocio": "NichoPro",
-    "normal_s": 195,
+    "normal_s": 193,
     "workflow": "Motores diarios"
    },
    {
@@ -69,18 +75,18 @@
     "workflow": "Actualizar datos LotoLab"
    }
   ],
-  "medidos": 156
+  "medidos": 153
  },
  "funcion": "Mide cuánto tarda cada proceso, guarda su tiempo normal y avisa de los que se alargan",
- "metrica": 8,
- "ms": 9,
+ "metrica": 9,
+ "ms": 16,
  "nombre": "duracion_workflows",
  "numero": 10,
  "ok": true,
- "resumen": "8 procesos más lentos de lo normal de 156 medidos",
+ "resumen": "9 procesos más lentos de lo normal de 153 medidos",
  "riesgo": {
   "DAZ Premium Fit": 2,
-  "DAZMOND": 1,
+  "DAZMOND": 2,
   "Equity Intrinsic": 2,
   "LotoPulse": 1,
   "NichoPro": 1,

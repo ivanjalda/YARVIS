@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-16T22:41:45Z",
+ "actualizado": "2026-12-17T03:21:08Z",
  "avisos": [
   [
-   "respaldo_sin_revisar:1",
-   "Hay 1 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 9 días."
+   "respaldo_sin_revisar:5",
+   "Hay 5 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 10 días."
   ]
  ],
  "datos": {
@@ -17,24 +17,33 @@
    "2026-12-13": 3,
    "2026-12-14": 4,
    "2026-12-15": 2,
-   "2026-12-16": 4
+   "2026-12-16": 4,
+   "2026-12-17": 2
   },
-  "mas_antigua_horas": 238.7,
+  "mas_antigua_horas": 243.4,
   "pendientes": [
-   "noche/propuestas/2026-12-07/0515-lotopulse-revision.md"
+   "noche/propuestas/2026-12-07/0515-lotopulse-revision.md",
+   "noche/propuestas/2026-12-16/1922-study-analytic-revision.md",
+   "noche/propuestas/2026-12-16/1954-study-analytic-revision.md",
+   "noche/propuestas/2026-12-17/0136-linguaturbo-revision.md",
+   "noche/propuestas/2026-12-17/0154-linguaturbo-revision.md"
   ],
   "por_negocio": {
-   "LotoPulse": 1
+   "LinguaTurbo": 2,
+   "LotoPulse": 1,
+   "Study Analytic": 2
   }
  },
  "funcion": "Cuenta las propuestas que dejaron las IA de respaldo y siguen sin revisar por Claude, con su antigüedad",
- "metrica": 1,
+ "metrica": 5,
  "ms": 0,
  "nombre": "propuestas_respaldo",
  "numero": 7,
  "ok": true,
- "resumen": "1 propuestas pendientes de revisión de 34 guardadas",
+ "resumen": "5 propuestas pendientes de revisión de 36 guardadas",
  "riesgo": {
-  "LotoPulse": 1
+  "LinguaTurbo": 1,
+  "LotoPulse": 1,
+  "Study Analytic": 1
  }
 }

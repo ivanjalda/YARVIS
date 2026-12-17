@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T22:41:45Z",
+ "actualizado": "2026-12-17T03:21:08Z",
  "avisos": [],
  "datos": {
   "lineas_sin_fecha": 104,
@@ -7,7 +7,8 @@
    "2026-12-09": 127,
    "2026-12-10": 40,
    "2026-12-15": 20,
-   "2026-12-16": 30
+   "2026-12-16": 30,
+   "2026-12-17": 5
   },
   "por_negocio": {
    "Aurora Alma": 9,
@@ -17,24 +18,24 @@
    "Equity Intrinsic": 17,
    "LinguaTurbo": 15,
    "LotoPulse": 13,
-   "Nexus Terminal": 8,
-   "NichoPro": 10,
-   "Promozia": 17,
+   "Nexus Terminal": 9,
+   "NichoPro": 12,
+   "Promozia": 18,
    "RealTribu": 18,
-   "SingVoz": 16,
-   "SportEVLab": 16,
+   "SingVoz": 17,
+   "SportEVLab": 17,
    "Study Analytic": 12,
-   "Valmont": 15,
-   "VisaGlobo": 24
+   "Valmont": 16,
+   "VisaGlobo": 25
   },
   "sin_mencion": []
  },
  "funcion": "Cuenta las líneas del registro por día y negocio y aprende cuántas escribe cada día normalmente",
- "metrica": 321,
- "ms": 3,
+ "metrica": 326,
+ "ms": 5,
  "nombre": "registro_actividad",
  "numero": 8,
  "ok": true,
- "resumen": "321 líneas en el registro (30 fechadas hoy, 104 sin fecha); media 54.2/día; 0 negocios sin mención",
+ "resumen": "326 líneas en el registro (5 fechadas hoy, 104 sin fecha); media 44.4/día; 0 negocios sin mención",
  "riesgo": {}
 }

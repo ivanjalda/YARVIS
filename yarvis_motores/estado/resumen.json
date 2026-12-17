@@ -1,33 +1,33 @@
 {
- "actualizado": "2026-12-16T22:41:46Z",
+ "actualizado": "2026-12-17T03:21:09Z",
  "errores_github": 31,
- "llamadas_github": 153,
+ "llamadas_github": 149,
  "motores": 20,
  "motores_lista": {
   "aprendizaje": {
    "metrica": 19,
    "ok": true,
-   "resumen": "19 motores con memoria; primeros en prioridad: Equity Intrinsic, Study Analytic, LotoPulse"
+   "resumen": "19 motores con memoria; primeros en prioridad: Equity Intrinsic, Study Analytic, LinguaTurbo"
   },
   "autorizaciones": {
    "metrica": 301,
    "ok": true,
-   "resumen": "301 autorizaciones numeradas y 138 líneas «También»; 1 nuevas desde la última vuelta"
+   "resumen": "301 autorizaciones numeradas y 147 líneas «También»; 9 nuevas desde la última vuelta"
   },
   "cola": {
-   "metrica": 3,
+   "metrica": 5,
    "ok": true,
-   "resumen": "46 puntos: 1 a_medias, 2 en_curso, 1 espera, 42 hecho"
+   "resumen": "46 puntos: 1 a_medias, 4 en_curso, 1 espera, 40 hecho"
   },
   "cola_por_negocio": {
    "metrica": 0,
    "ok": true,
-   "resumen": "0 negocios sin punto propio en la cola; más cargados: Equity Intrinsic (3), RealTribu (3), SportEVLab (3)"
+   "resumen": "0 negocios sin punto propio en la cola; más cargados: LinguaTurbo (4), DAZ Performance (3), Equity Intrinsic (3)"
   },
   "commits_negocio": {
-   "metrica": 1392,
+   "metrica": 1403,
    "ok": true,
-   "resumen": "1392 commits en 7 días; 0 negocios sin cambios"
+   "resumen": "1403 commits en 7 días; 0 negocios sin cambios"
   },
   "directores": {
    "metrica": 0,
@@ -35,9 +35,9 @@
    "resumen": "0 directores sin actualizar a tiempo; 0 sin archivo de estado"
   },
   "duracion_workflows": {
-   "metrica": 8,
+   "metrica": 9,
    "ok": true,
-   "resumen": "8 procesos más lentos de lo normal de 156 medidos"
+   "resumen": "9 procesos más lentos de lo normal de 153 medidos"
   },
   "fallos_repetidos": {
    "metrica": 0,
@@ -70,14 +70,14 @@
    "resumen": "0 órdenes pendientes, 0 sin respuesta; 1 negocios con ordenes.json"
   },
   "pr_abiertas": {
-   "metrica": 50,
+   "metrica": 51,
    "ok": true,
-   "resumen": "50 pull requests abiertas, 48 con más de 3 días"
+   "resumen": "51 pull requests abiertas, 48 con más de 3 días"
   },
   "propuestas_respaldo": {
-   "metrica": 1,
+   "metrica": 5,
    "ok": true,
-   "resumen": "1 propuestas pendientes de revisión de 34 guardadas"
+   "resumen": "5 propuestas pendientes de revisión de 36 guardadas"
   },
   "publicar_redes": {
    "metrica": 1,
@@ -85,14 +85,14 @@
    "resumen": "publicar_redes: auto_con_veto ×15, pedir_permiso ×1"
   },
   "registro_actividad": {
-   "metrica": 321,
+   "metrica": 326,
    "ok": true,
-   "resumen": "321 líneas en el registro (30 fechadas hoy, 104 sin fecha); media 54.2/día; 0 negocios sin mención"
+   "resumen": "326 líneas en el registro (5 fechadas hoy, 104 sin fecha); media 44.4/día; 0 negocios sin mención"
   },
   "salud_negocios": {
-   "metrica": 2,
+   "metrica": 3,
    "ok": true,
-   "resumen": "2 procesos en fallo de 182 revisados en 16 negocios"
+   "resumen": "3 procesos en fallo de 180 revisados en 16 negocios"
   },
   "secretos_faltantes": {
    "metrica": 199,
@@ -102,9 +102,9 @@
   "telegram_ruido": {
    "metrica": 1,
    "ok": true,
-   "resumen": "0 avisos leídos en 414 estados; 0 repetidos 3+ veces; 146 envíos en 24 h"
+   "resumen": "0 avisos leídos en 414 estados; 0 repetidos 3+ veces; 148 envíos en 24 h"
   }
  },
  "ok": 20,
- "segundos": 12.9
+ "segundos": 13.7
 }

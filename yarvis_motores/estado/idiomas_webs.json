@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T22:41:46Z",
+ "actualizado": "2026-12-17T03:21:09Z",
  "avisos": [],
  "datos": {
   "por_negocio": {
@@ -24,7 +24,7 @@
     "hreflang_en_portada": true,
     "lang_portada": "en",
     "paginas_en": 0,
-    "paginas_es": 11,
+    "paginas_es": 10,
     "portada": "index.html"
    },
    "DAZMOND": {
@@ -71,8 +71,8 @@
     "dos_idiomas": true,
     "hreflang_en_portada": true,
     "lang_portada": "es",
-    "paginas_en": 404,
-    "paginas_es": 7,
+    "paginas_en": 417,
+    "paginas_es": 8,
     "portada": "index.html"
    },
    "Promozia": {
@@ -135,7 +135,7 @@
  },
  "funcion": "Comprueba carpetas /en/ y /es/, hreflang y lang en la portada de cada repo",
  "metrica": 0,
- "ms": 667,
+ "ms": 1162,
  "nombre": "idiomas_webs",
  "numero": 18,
  "ok": true,

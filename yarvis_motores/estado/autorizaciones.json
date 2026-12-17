@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T22:41:45Z",
+ "actualizado": "2026-12-17T03:21:08Z",
  "avisos": [
   [
    "autorizaciones_esperan:300",
@@ -7,7 +7,7 @@
   ]
  ],
  "datos": {
-  "mas_antigua_horas": 183.8,
+  "mas_antigua_horas": 188.5,
   "por_apartado": {
    "1. Lo que hoy impide cobrar o vender": 26,
    "10. Para encender los motores nuevos (puntos 21, 24, 26 y 27": 49,
@@ -47,7 +47,8 @@
    "Turno de las 20:15 del 09/12 (SingVoz y Promozia, publicados": 11,
    "Turno de las 23:15 del 09/12 (NichoPro y LinguaTurbo, public": 11,
    "Turno de noche (09/12 madrugada)": 2,
-   "Turno del 15/12 por la tarde · CEO (puntos 35, 36, 38 y 42) ": 81
+   "Turno del 15/12 por la tarde · CEO (puntos 35, 36, 38 y 42) ": 81,
+   "YARVIS · nombres del panel y web de voz repetida (conversaci": 9
   },
   "por_negocio": {
    "Aurora Alma": 20,
@@ -61,20 +62,20 @@
    "NichoPro": 11,
    "Promozia": 31,
    "RealTribu": 16,
-   "SingVoz": 23,
+   "SingVoz": 24,
    "SportEVLab": 48,
    "Study Analytic": 21,
-   "Valmont": 23,
-   "VisaGlobo": 17
+   "Valmont": 24,
+   "VisaGlobo": 18
   }
  },
  "funcion": "Cuenta lo que espera el sí del dueño por apartado y mide cuánto lleva esperando cada cosa",
  "metrica": 301,
- "ms": 13,
+ "ms": 24,
  "nombre": "autorizaciones",
  "numero": 6,
  "ok": true,
- "resumen": "301 autorizaciones numeradas y 138 líneas «También»; 1 nuevas desde la última vuelta",
+ "resumen": "301 autorizaciones numeradas y 147 líneas «También»; 9 nuevas desde la última vuelta",
  "riesgo": {
   "Aurora Alma": 3,
   "DAZ Performance": 3,
