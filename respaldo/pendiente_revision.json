@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T06:32:30Z",
+ "actualizado": "2026-12-17T10:54:18Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -35,7 +35,21 @@
    "negocio": "LinguaTurbo",
    "ruta": "noche/propuestas/2026-12-17/0154-linguaturbo-revision.md",
    "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-17",
+   "ia": "Gemini/gemini-3.5-flash-lite",
+   "negocio": "DAZMOND",
+   "ruta": "noche/propuestas/2026-12-17/0734-dazmond-revision.md",
+   "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-17",
+   "ia": "Groq/openai/gpt-oss-120b",
+   "negocio": "DAZMOND",
+   "ruta": "noche/propuestas/2026-12-17/0812-dazmond-publicaciones.md",
+   "tarea": "publicaciones"
   }
  ],
- "total": 5
+ "total": 7
 }
