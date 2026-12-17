@@ -101,13 +101,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-17T18:49:18Z"
+   "t": "2026-12-17T18:58:29Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "puntos pendientes del plan del CEO",
  "nombre": "plan_ceo_pendiente",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-17T18:49:18Z"
+ "segundos": 0.1,
+ "ultima": "2026-12-17T18:58:29Z"
 }

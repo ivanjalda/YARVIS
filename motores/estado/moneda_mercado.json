@@ -71,13 +71,13 @@
   {
    "metrica": 4,
    "ok": true,
-   "t": "2026-12-17T18:49:02Z"
+   "t": "2026-12-17T18:58:16Z"
   }
  ],
  "metrica": 4,
  "metrica_que_mide": "webs cuya versión en inglés solo muestra precios en euros",
  "nombre": "moneda_mercado",
  "ok": true,
- "segundos": 0.4,
- "ultima": "2026-12-17T18:49:02Z"
+ "segundos": 0.2,
+ "ultima": "2026-12-17T18:58:16Z"
 }

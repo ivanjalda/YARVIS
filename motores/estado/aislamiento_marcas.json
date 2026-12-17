@@ -86,13 +86,13 @@
   {
    "metrica": 4,
    "ok": true,
-   "t": "2026-12-17T18:46:29Z"
+   "t": "2026-12-17T18:56:02Z"
   }
  ],
  "metrica": 4,
  "metrica_que_mide": "páginas con mezcla de marcas",
  "nombre": "aislamiento_marcas",
  "ok": true,
- "segundos": 29.2,
- "ultima": "2026-12-17T18:46:29Z"
+ "segundos": 26.8,
+ "ultima": "2026-12-17T18:56:02Z"
 }

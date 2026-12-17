@@ -1,14 +1,18 @@
 {
  "activos": {
   "EXAM-ANALITICS|pr2": "La PR #2 «Motores: total de preguntas, Telegram personal y n» tiene conflictos con la rama principal; conviene ponerla al día.",
+  "EXAM-ANALITICS|pr7": "La PR #7 «Motores: 10 motores medibles, vigía de horarios y » tiene conflictos con la rama principal; conviene ponerla al día.",
   "LotoLab|pr13": "La PR #13 «Portada: los resultados vuelven a cargar (sin caja» tiene conflictos con la rama principal; conviene ponerla al día.",
-  "Quedarpara.com|pr2": "La PR #2 «Captación EE. UU. y conversión: páginas de ciudad,» tiene conflictos con la rama principal; conviene ponerla al día."
+  "Quedarpara.com|pr2": "La PR #2 «Captación EE. UU. y conversión: páginas de ciudad,» tiene conflictos con la rama principal; conviene ponerla al día.",
+  "Quedarpara.com|pr9": "La PR #9 «Motores de moderación, activación y SEO técnico» tiene conflictos con la rama principal; conviene ponerla al día.",
+  "sports-edge|pr13": "La PR #13 «Motores nuevos: calibración de probabilidades y en» tiene conflictos con la rama principal; conviene ponerla al día.",
+  "sports-edge|pr14": "La PR #14 «Acciones de GitHub al día (checkout v7, setup-pyth» tiene conflictos con la rama principal; conviene ponerla al día."
  },
  "cursor": [
   "Quedarpara.com",
   12
  ],
- "ultima": "2026-12-17T18:49:27Z",
+ "ultima": "2026-12-17T18:58:34Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",

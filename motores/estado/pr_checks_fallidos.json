@@ -81,13 +81,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-17T18:49:25Z"
+   "t": "2026-12-17T18:58:33Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "PR abiertas con comprobaciones fallidas",
  "nombre": "pr_checks_fallidos",
  "ok": true,
- "segundos": 1.4,
- "ultima": "2026-12-17T18:49:25Z"
+ "segundos": 1.1,
+ "ultima": "2026-12-17T18:58:33Z"
 }

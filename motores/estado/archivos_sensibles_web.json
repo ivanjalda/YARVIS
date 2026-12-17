@@ -46,13 +46,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-17T18:46:41Z"
+   "t": "2026-12-17T18:56:09Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con archivos sensibles a la vista",
  "nombre": "archivos_sensibles_web",
  "ok": true,
- "segundos": 2.4,
- "ultima": "2026-12-17T18:46:41Z"
+ "segundos": 2.1,
+ "ultima": "2026-12-17T18:56:09Z"
 }

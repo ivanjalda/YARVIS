@@ -46,13 +46,13 @@
   {
    "metrica": 11,
    "ok": true,
-   "t": "2026-12-17T18:46:43Z"
+   "t": "2026-12-17T18:56:19Z"
   }
  ],
  "metrica": 11,
  "metrica_que_mide": "avisos enviados 3 o más días distintos",
  "nombre": "avisos_repetidos",
  "ok": true,
- "segundos": 0.4,
- "ultima": "2026-12-17T18:46:43Z"
+ "segundos": 0.7,
+ "ultima": "2026-12-17T18:56:19Z"
 }

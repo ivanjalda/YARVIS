@@ -1,9 +1,10 @@
 {
  "activos": {
+  "directores_frescos|anomala": "«directores_frescos» ha medido 16 y lo habitual es 4 (más de 3 veces); conviene mirar qué ha cambiado.",
   "enlaces_rotos|anomala": "«enlaces_rotos» ha medido 4 y lo habitual es 1 (más de 3 veces); conviene mirar qué ha cambiado.",
   "previsiones|anomala": "«previsiones» ha medido 13 y lo habitual es 1 (más de 3 veces); conviene mirar qué ha cambiado."
  },
- "ultima": "2026-12-17T18:48:57Z",
+ "ultima": "2026-12-17T18:58:12Z",
  "vistos": [
   "404_personalizada",
   "acciones_obsoletas",

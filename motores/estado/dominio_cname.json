@@ -51,13 +51,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-17T18:48:12Z"
+   "t": "2026-12-17T18:57:27Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "negocios con dominio de Pages distinto",
  "nombre": "dominio_cname",
  "ok": true,
- "segundos": 0.9,
- "ultima": "2026-12-17T18:48:12Z"
+ "segundos": 0.5,
+ "ultima": "2026-12-17T18:57:27Z"
 }

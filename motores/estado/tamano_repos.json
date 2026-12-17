@@ -76,7 +76,7 @@
   {
    "metrica": 1,
    "ok": true,
-   "t": "2026-12-17T18:54:48Z"
+   "t": "2026-12-17T19:01:36Z"
   }
  ],
  "metrica": 1,
@@ -84,5 +84,5 @@
  "nombre": "tamano_repos",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-17T18:54:48Z"
+ "ultima": "2026-12-17T19:01:36Z"
 }

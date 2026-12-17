@@ -46,13 +46,13 @@
   {
    "metrica": 5,
    "ok": true,
-   "t": "2026-12-17T18:54:49Z"
+   "t": "2026-12-17T19:01:37Z"
   }
  ],
  "metrica": 5,
  "metrica_que_mide": "webs con el título de la portada demasiado corto o largo",
  "nombre": "titulo_longitud",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-17T18:54:49Z"
+ "segundos": 0.1,
+ "ultima": "2026-12-17T19:01:37Z"
 }

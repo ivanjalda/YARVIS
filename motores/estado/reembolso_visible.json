@@ -16,13 +16,13 @@
   {
    "metrica": 1,
    "ok": true,
-   "t": "2026-12-17T18:54:17Z"
+   "t": "2026-12-17T19:01:08Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "webs con pago y sin devoluciones a la vista",
  "nombre": "reembolso_visible",
  "ok": true,
- "segundos": 2.0,
- "ultima": "2026-12-17T18:54:17Z"
+ "segundos": 0.8,
+ "ultima": "2026-12-17T19:01:08Z"
 }

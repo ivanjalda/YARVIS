@@ -76,13 +76,13 @@
   {
    "metrica": 6,
    "ok": true,
-   "t": "2026-12-17T18:48:35Z"
+   "t": "2026-12-17T18:57:51Z"
   }
  ],
  "metrica": 6,
  "metrica_que_mide": "webs que no redirigen de http a https",
  "nombre": "http_a_https",
  "ok": true,
- "segundos": 0.6,
- "ultima": "2026-12-17T18:48:35Z"
+ "segundos": 0.5,
+ "ultima": "2026-12-17T18:57:51Z"
 }

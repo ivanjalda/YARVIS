@@ -46,13 +46,13 @@
   {
    "metrica": 6,
    "ok": true,
-   "t": "2026-12-17T18:49:15Z"
+   "t": "2026-12-17T18:58:27Z"
   }
  ],
  "metrica": 6,
  "metrica_que_mide": "webs con dominio propio sin HTTPS obligatorio",
  "nombre": "pages_https",
  "ok": true,
- "segundos": 0.3,
- "ultima": "2026-12-17T18:49:15Z"
+ "segundos": 0.2,
+ "ultima": "2026-12-17T18:58:27Z"
 }

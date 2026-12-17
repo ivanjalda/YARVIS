@@ -16,13 +16,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-17T18:49:27Z"
+   "t": "2026-12-17T18:58:36Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con precios tachados que revisar",
  "nombre": "precio_tachado",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-17T18:49:27Z"
+ "segundos": 0.1,
+ "ultima": "2026-12-17T18:58:36Z"
 }

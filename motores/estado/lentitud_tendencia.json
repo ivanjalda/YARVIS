@@ -46,7 +46,7 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-17T18:48:56Z"
+   "t": "2026-12-17T18:58:11Z"
   }
  ],
  "metrica": 0,
@@ -54,5 +54,5 @@
  "nombre": "lentitud_tendencia",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-17T18:48:56Z"
+ "ultima": "2026-12-17T18:58:11Z"
 }

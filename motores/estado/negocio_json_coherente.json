@@ -46,13 +46,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-17T18:49:10Z"
+   "t": "2026-12-17T18:58:22Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "repos con negocio.json que no coincide",
  "nombre": "negocio_json_coherente",
  "ok": true,
- "segundos": 2.8,
- "ultima": "2026-12-17T18:49:10Z"
+ "segundos": 2.3,
+ "ultima": "2026-12-17T18:58:22Z"
 }
