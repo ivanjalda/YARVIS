@@ -72,6 +72,11 @@
    "metrica": 3,
    "ok": true,
    "t": "2026-12-16T18:21:11Z"
+  },
+  {
+   "metrica": 3,
+   "ok": true,
+   "t": "2026-12-17T06:31:15Z"
   }
  ],
  "metrica": 3,
@@ -79,5 +84,5 @@
  "nombre": "cola_a_medias",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-16T18:21:11Z"
+ "ultima": "2026-12-17T06:31:15Z"
 }

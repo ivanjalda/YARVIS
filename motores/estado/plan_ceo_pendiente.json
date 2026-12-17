@@ -92,6 +92,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-16T18:22:35Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-17T06:32:03Z"
   }
  ],
  "metrica": 0,
@@ -99,5 +104,5 @@
  "nombre": "plan_ceo_pendiente",
  "ok": true,
  "segundos": 0.2,
- "ultima": "2026-12-16T18:22:35Z"
+ "ultima": "2026-12-17T06:32:03Z"
 }

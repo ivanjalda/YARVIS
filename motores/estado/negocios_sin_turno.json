@@ -72,6 +72,11 @@
    "metrica": 10,
    "ok": true,
    "t": "2026-12-16T18:22:33Z"
+  },
+  {
+   "metrica": 10,
+   "ok": true,
+   "t": "2026-12-17T06:32:03Z"
   }
  ],
  "metrica": 10,
@@ -79,5 +84,5 @@
  "nombre": "negocios_sin_turno",
  "ok": true,
  "segundos": 1.1,
- "ultima": "2026-12-16T18:22:33Z"
+ "ultima": "2026-12-17T06:32:03Z"
 }

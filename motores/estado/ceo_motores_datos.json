@@ -1,10 +1,12 @@
 {
  "activos": [
   "ceo|sin_ejecutar",
-  "ceo|sin_supervision_direcciones"
+  "ceo|sin_supervision_direcciones",
+  "ceo|viejo_informe_diario"
  ],
  "textos": {
   "ceo|sin_ejecutar": "el motor «ejecutar» no deja estado en estado/ejecutar.json.",
-  "ceo|sin_supervision_direcciones": "el motor «supervision_direcciones» no deja estado en estado/supervision_direcciones.json."
+  "ceo|sin_supervision_direcciones": "el motor «supervision_direcciones» no deja estado en estado/supervision_direcciones.json.",
+  "ceo|viejo_informe_diario": "el motor «informe_diario» no actualiza su estado desde hace más de 36 h."
  }
 }
