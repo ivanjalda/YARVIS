@@ -764,3 +764,6 @@ Comprobando nombres uno a uno (la API para listar todos está limitada en esta s
 - «déjalo» → no se toca.
 
 El resto de nombres candidatos comprobados (omnicast-studio, smart-deal-radar, exam-analytics-hub, global-visa-hub, promozia, valmont-academy, dazmond…) **no existen como repos**, así que no hay más duplicados por ahí.
+
+## Turno de las 02:15 del 17/12 (Promozia y NichoPro, publicados)
+Sin autorizaciones nuevas. Promozia: todas las páginas con enlaces a tiendas ya llevan el aviso de afiliación que Amazon Associates pide para aprobar la web, así que el punto 9 (darte de alta en Amazon Afiliados con info@promozia.com y pegar la etiqueta) ya no tiene ese obstáculo; cuando pongas la etiqueta, la frase oficial de Amazon aparece sola. NichoPro: sus guías principales ya salen en Google como «2027», justo para quien decide emprender en Año Nuevo.
