@@ -1,6 +1,8 @@
 {
- "activos": {},
- "ultima": "2026-12-17T13:33:41Z",
+ "activos": {
+  "informe|viejo": "El informe del CEO lleva 3 horas sin actualizarse; conviene mirar si el CEO sigue trabajando."
+ },
+ "ultima": "2026-12-17T15:02:42Z",
  "vistos": [
   "informe"
  ]
