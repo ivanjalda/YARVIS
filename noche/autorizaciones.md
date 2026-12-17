@@ -787,3 +787,23 @@ Sin autorizaciones nuevas de dinero ni cuentas. SportEVLab: los diarios de pron�
 1 autorización nueva:
 - **NichoPro · poner a la venta la guía en PDF «Cómo abrir una LLC en EE. UU. siendo extranjero»** · qué hace falta: darla de alta como producto en Gumroad o Payhip (alta gratis, solo cobran comisión al vender) y elegir su precio · por qué ayuda a vender: la guía ya está hecha en inglés y español (7 capítulos: LLC para extranjeros, mejor estado, Wyoming o Nuevo México, paso a paso de cada uno, Florida y Amazon) y se rehace sola el día 1 de cada mes con los datos oficiales; hoy no se vende en ningún sitio · qué tienes que hacer tú: 1) decir el precio; 2) abrir Gumroad o Payhip con info@nichopro.com; 3) descargar el PDF desde GitHub (repositorio Negocios-An-lisis-y-Predicci-n → Actions → «Guía LLC en PDF» → Run workflow → al terminar, «Artifacts») y subirlo. Con eso el turno puede poner el botón de compra en las guías de la web.
 Además, sin permisos: NichoPro tiene página nueva «Wyoming o Nuevo México: qué cuesta cada LLC» (inglés y español). Equity Intrinsic tiene página nueva «Compras de directivos» con las compras reales que comunican a la SEC los directivos de las empresas que analizamos, y botón de cuenta gratis.
+
+
+## Estado claves y redes (conversación con el dueño, 17/12 22:15)
+
+**Meta (Instagram + Facebook) — plantilla hecha ✅**
+- Creada la app de Meta "Community16 Social" (App ID 1917818759255032, modo desarrollo). Un solo token cubre TODAS las páginas actuales y futuras: la parte difícil queda hecha una vez para todas las marcas.
+- DAZ Premium Fit conectada de punta a punta: Página de Facebook (id 1604609416059180) enlazada al Instagram @dazperformance.oficial (IG id 17841472488971113).
+- Secretos guardados en el repo DAZ-Premium-Fit-Performance: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN (token de larga duración, caduca 15/02/2027).
+
+**Meta — pendiente (necesita permiso/acción del dueño)**
+- Faltan 7 marcas que publican en Meta: Aprende-Idiomas (LinguaTurbo), EXAM-ANALITICS (Study Analytic), Quedarpara.com (RealTribu), Talento-Vocal (SingVoz), Visados (VisaGlobo), nexus-terminal, sports-edge.
+- Esas marcas NO tienen Instagram todavía. Hay que crear cada Instagram + Página de Facebook y enlazarlos. Crear muchas cuentas de golpe la misma noche hace que Meta las suspenda (le pasó a DAZMOND), así que se harán de 1-2 al día. Cada enlace pide la contraseña de Instagram (la pone el dueño).
+
+**YARVIS — nombres del panel**
+- PR #24 abierto: el panel muestra el nombre de marca (SingVoz, Promozia, Valmont, Study Analytic...) en vez del nombre del repositorio. Solo visualización, sin tocar datos. Pendiente: revisar y hacer merge.
+- Repo duplicado vocal-dna-studio (misma marca que SingVoz/Talento-Vocal): archivarlo es irreversible → queda a la espera del visto bueno del dueño.
+
+**Amazon**
+- Afiliados: el dueño aclaró que quiere publicar/vender lo SUYO (libros y guías en KDP, productos), no recomendar productos de otros. Los libros ya están publicados en KDP. Las guías con fotos se pueden publicar en KDP (cada una: archivo + portada + precio, que decide el dueño).
+- Cuenta de vendedor (Seller): limitada porque la tarjeta (acabada en 8022) no se pudo cobrar. Arreglar la tarjeta = acción del dueño; no se toca ningún pago.
