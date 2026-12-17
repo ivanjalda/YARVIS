@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-17T16:43:52Z",
+ "actualizado": "2026-12-17T21:23:04Z",
  "avisos": [
   [
-   "respaldo_sin_revisar:7",
-   "Hay 7 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 10 días."
+   "respaldo_sin_revisar:9",
+   "Hay 9 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 10 días."
   ]
  ],
  "datos": {
@@ -18,9 +18,9 @@
    "2026-12-14": 4,
    "2026-12-15": 2,
    "2026-12-16": 4,
-   "2026-12-17": 6
+   "2026-12-17": 8
   },
-  "mas_antigua_horas": 256.7,
+  "mas_antigua_horas": 261.4,
   "pendientes": [
    "noche/propuestas/2026-12-07/0515-lotopulse-revision.md",
    "noche/propuestas/2026-12-16/1922-study-analytic-revision.md",
@@ -28,26 +28,32 @@
    "noche/propuestas/2026-12-17/0136-linguaturbo-revision.md",
    "noche/propuestas/2026-12-17/0154-linguaturbo-revision.md",
    "noche/propuestas/2026-12-17/0734-dazmond-revision.md",
-   "noche/propuestas/2026-12-17/0812-dazmond-publicaciones.md"
+   "noche/propuestas/2026-12-17/0812-dazmond-publicaciones.md",
+   "noche/propuestas/2026-12-17/1444-valmont-co-publicaciones.md",
+   "noche/propuestas/2026-12-17/1601-nexus-terminal-publicaciones.md"
   ],
   "por_negocio": {
    "DAZMOND": 2,
    "LinguaTurbo": 2,
    "LotoPulse": 1,
-   "Study Analytic": 2
+   "Nexus Terminal": 1,
+   "Study Analytic": 2,
+   "Valmont": 1
   }
  },
  "funcion": "Cuenta las propuestas que dejaron las IA de respaldo y siguen sin revisar por Claude, con su antigüedad",
- "metrica": 7,
+ "metrica": 9,
  "ms": 0,
  "nombre": "propuestas_respaldo",
  "numero": 7,
  "ok": true,
- "resumen": "7 propuestas pendientes de revisión de 40 guardadas",
+ "resumen": "9 propuestas pendientes de revisión de 42 guardadas",
  "riesgo": {
   "DAZMOND": 1,
   "LinguaTurbo": 1,
   "LotoPulse": 1,
-  "Study Analytic": 1
+  "Nexus Terminal": 1,
+  "Study Analytic": 1,
+  "Valmont": 1
  }
 }
