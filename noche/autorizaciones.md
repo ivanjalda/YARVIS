@@ -753,3 +753,14 @@ El dueño vio en el panel nombres antiguos y una web repetida. Diagnóstico:
 - «archiva vocal-dna-studio» → se oculta pero se puede recuperar (recomendado).
 - «borra vocal-dna-studio» → desaparece para siempre.
 - «que YARVIS lo ignore» → no se borra nada; YARVIS deja de listarlo (reversible, lo hago yo).
+
+### Revisión de repositorios por nombre (conversación, 17/12 02:08)
+Comprobando nombres uno a uno (la API para listar todos está limitada en esta sesión), aparece otro repositorio viejo además de vocal-dna-studio:
+- **motor** → es el **nombre antiguo de YARVIS** (YARVIS antes se llamaba «motor»). Parece que quedó ahí tras el cambio de nombre. El YARVIS que funciona es el repo **YARVIS**; «motor» no se usa.
+
+**Necesita tu permiso (igual que el otro). Qué haces tú — di una de estas para cada uno (vocal-dna-studio y motor):**
+- «archiva» → se oculta y se puede recuperar (recomendado para los dos).
+- «borra» → desaparece para siempre.
+- «déjalo» → no se toca.
+
+El resto de nombres candidatos comprobados (omnicast-studio, smart-deal-radar, exam-analytics-hub, global-visa-hub, promozia, valmont-academy, dazmond…) **no existen como repos**, así que no hay más duplicados por ahí.
