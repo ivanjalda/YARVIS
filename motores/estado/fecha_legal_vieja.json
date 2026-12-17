@@ -12,12 +12,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-16T18:21:55Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-17T18:48:24Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con páginas legales de fecha antigua",
  "nombre": "fecha_legal_vieja",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-16T18:21:55Z"
+ "segundos": 0.6,
+ "ultima": "2026-12-17T18:48:24Z"
 }

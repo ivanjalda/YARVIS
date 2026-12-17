@@ -1,6 +1,6 @@
 {
  "cada_horas": 12,
- "detalle": "7 de 17 negocios con turno en 48 h; sin turno: LinguaTurbo, DAZ Performance, Study Analytic, NichoPro, Aurora Alma, Promozia, VisaGlobo, DAZMOND, DAZ Premium Fit, SportEVLab",
+ "detalle": "2 de 17 negocios con turno en 48 h; sin turno: LinguaTurbo, DAZ Performance, Study Analytic, LotoPulse, NichoPro, Aurora Alma, RealTribu, Promozia, Valmont, VisaGlobo, DAZMOND, DAZ Premium Fit, Nexus Market Scanner, Nexus Terminal, SportEVLab",
  "funcion": "Busca cada negocio en los mensajes «Turno …» de los últimos cambios de YARVIS y avisa de los que llevan 48 h sin turno",
  "historial": [
   {
@@ -77,12 +77,17 @@
    "metrica": 10,
    "ok": true,
    "t": "2026-12-17T06:32:03Z"
+  },
+  {
+   "metrica": 15,
+   "ok": true,
+   "t": "2026-12-17T18:49:14Z"
   }
  ],
- "metrica": 10,
+ "metrica": 15,
  "metrica_que_mide": "negocios sin ningún turno en 48 h",
  "nombre": "negocios_sin_turno",
  "ok": true,
- "segundos": 1.1,
- "ultima": "2026-12-17T06:32:03Z"
+ "segundos": 3.7,
+ "ultima": "2026-12-17T18:49:14Z"
 }

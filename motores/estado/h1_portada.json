@@ -47,6 +47,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-16T18:22:06Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-17T18:48:34Z"
   }
  ],
  "metrica": 0,
@@ -54,5 +59,5 @@
  "nombre": "h1_portada",
  "ok": true,
  "segundos": 0.2,
- "ultima": "2026-12-16T18:22:06Z"
+ "ultima": "2026-12-17T18:48:34Z"
 }

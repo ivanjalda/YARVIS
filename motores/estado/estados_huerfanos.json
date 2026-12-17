@@ -12,6 +12,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-16T18:21:54Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-17T18:48:20Z"
   }
  ],
  "metrica": 0,
@@ -19,5 +24,5 @@
  "nombre": "estados_huerfanos",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-16T18:21:54Z"
+ "ultima": "2026-12-17T18:48:20Z"
 }

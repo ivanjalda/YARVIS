@@ -72,12 +72,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-16T18:22:34Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-17T18:49:16Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "webs con problemas en sus páginas legales",
  "nombre": "paginas_legales",
  "ok": true,
- "segundos": 0.5,
- "ultima": "2026-12-16T18:22:34Z"
+ "segundos": 1.0,
+ "ultima": "2026-12-17T18:49:16Z"
 }

@@ -42,12 +42,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-16T18:20:18Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-17T18:45:59Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "procesos con acciones antiguas",
  "nombre": "acciones_obsoletas",
  "ok": true,
- "segundos": 7.0,
- "ultima": "2026-12-16T18:20:18Z"
+ "segundos": 10.5,
+ "ultima": "2026-12-17T18:45:59Z"
 }

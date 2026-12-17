@@ -47,12 +47,17 @@
    "metrica": 6,
    "ok": true,
    "t": "2026-12-16T18:22:23Z"
+  },
+  {
+   "metrica": 6,
+   "ok": true,
+   "t": "2026-12-17T18:48:57Z"
   }
  ],
  "metrica": 6,
  "metrica_que_mide": "webs con la descripción ausente o de longitud mala",
  "nombre": "meta_descripcion",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-16T18:22:23Z"
+ "segundos": 0.2,
+ "ultima": "2026-12-17T18:48:57Z"
 }

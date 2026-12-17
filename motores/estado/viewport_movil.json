@@ -57,12 +57,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-16T18:26:14Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-17T18:54:50Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs sin viewport para móvil",
  "nombre": "viewport_movil",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-16T18:26:14Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-17T18:54:50Z"
 }

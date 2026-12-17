@@ -67,12 +67,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-16T18:22:26Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-17T18:49:02Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "recursos http:// en portadas https",
  "nombre": "mixed_content",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-16T18:22:26Z"
+ "segundos": 0.2,
+ "ultima": "2026-12-17T18:49:02Z"
 }

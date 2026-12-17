@@ -22,6 +22,11 @@
    "metrica": 4,
    "ok": true,
    "t": "2026-12-17T06:31:50Z"
+  },
+  {
+   "metrica": 4,
+   "ok": true,
+   "t": "2026-12-17T18:48:35Z"
   }
  ],
  "metrica": 4,
@@ -29,5 +34,5 @@
  "nombre": "huecos_historial",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-17T06:31:50Z"
+ "ultima": "2026-12-17T18:48:35Z"
 }

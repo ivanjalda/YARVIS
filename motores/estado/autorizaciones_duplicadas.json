@@ -22,6 +22,11 @@
    "metrica": 26,
    "ok": true,
    "t": "2026-12-17T06:30:56Z"
+  },
+  {
+   "metrica": 26,
+   "ok": true,
+   "t": "2026-12-17T18:46:42Z"
   }
  ],
  "metrica": 26,
@@ -29,5 +34,5 @@
  "nombre": "autorizaciones_duplicadas",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-17T06:30:56Z"
+ "ultima": "2026-12-17T18:46:42Z"
 }

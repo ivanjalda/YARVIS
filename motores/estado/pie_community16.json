@@ -12,12 +12,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-16T18:22:35Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-17T18:49:17Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs que no nombran a Community16 en la portada ni en su aviso legal",
  "nombre": "pie_community16",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-16T18:22:35Z"
+ "segundos": 0.2,
+ "ultima": "2026-12-17T18:49:17Z"
 }

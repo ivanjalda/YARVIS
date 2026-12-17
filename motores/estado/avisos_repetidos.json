@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "6 de 474 avisos se han enviado 3 o más días distintos: 365d6380 (4 días), 4e662b56 (4 días), 5ca4cb30 (4 días), 616024ab (4 días), 3acf46f9 (3 días)",
+ "detalle": "11 de 592 avisos se han enviado 3 o más días distintos: 4e662b56 (5 días), 616024ab (5 días), 365d6380 (4 días), 400dcc3b (4 días), 5ca4cb30 (4 días)",
  "funcion": "Mira el registro de avisos de Telegram y señala los que se han enviado 3 o más días distintos, para agruparlos o arreglar su causa",
  "historial": [
   {
@@ -42,12 +42,17 @@
    "metrica": 6,
    "ok": true,
    "t": "2026-12-16T18:20:53Z"
+  },
+  {
+   "metrica": 11,
+   "ok": true,
+   "t": "2026-12-17T18:46:43Z"
   }
  ],
- "metrica": 6,
+ "metrica": 11,
  "metrica_que_mide": "avisos enviados 3 o más días distintos",
  "nombre": "avisos_repetidos",
  "ok": true,
- "segundos": 0.3,
- "ultima": "2026-12-16T18:20:53Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-17T18:46:43Z"
 }

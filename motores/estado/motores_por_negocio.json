@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "4 negocios por debajo de 10 motores de 19 revisados. Más bajos: agente-tiendas (2), CEO-Community16 (3), Psicologo-NO-TE-QUITES-LA-VIDA (5), Aprende-Idiomas (8)",
+ "detalle": "4 negocios por debajo de 10 motores de 19 revisados. Más bajos: agente-tiendas (2), CEO-Community16 (3), Psicologo-NO-TE-QUITES-LA-VIDA (6), Aprende-Idiomas (8)",
  "funcion": "Cuenta los workflows activos de cada repo frente al objetivo (mínimo 10, después 50) y avisa cuando uno cruza el 10",
  "historial": [
   {
@@ -72,12 +72,17 @@
    "metrica": 4,
    "ok": true,
    "t": "2026-12-16T18:22:30Z"
+  },
+  {
+   "metrica": 4,
+   "ok": true,
+   "t": "2026-12-17T18:49:07Z"
   }
  ],
  "metrica": 4,
  "metrica_que_mide": "negocios por debajo de 10 motores",
  "nombre": "motores_por_negocio",
  "ok": true,
- "segundos": 3.5,
- "ultima": "2026-12-16T18:22:30Z"
+ "segundos": 4.9,
+ "ultima": "2026-12-17T18:49:07Z"
 }

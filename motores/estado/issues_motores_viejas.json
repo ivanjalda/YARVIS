@@ -47,12 +47,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-16T18:22:16Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-17T18:48:48Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "issues de motores con más de 7 días",
  "nombre": "issues_motores_viejas",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-16T18:22:16Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-17T18:48:48Z"
 }
