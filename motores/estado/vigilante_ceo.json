@@ -4,11 +4,6 @@
  "funcion": "Comprueba que el vigilante del CEO corrió en las últimas 3 h y que su última ejecución no falló",
  "historial": [
   {
-   "metrica": 1,
-   "ok": true,
-   "t": "2026-12-13T16:30:54Z"
-  },
-  {
    "metrica": 0,
    "ok": true,
    "t": "2026-12-13T21:48:07Z"
@@ -152,12 +147,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-17T21:58:56Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-18T00:02:05Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "problemas del vigilante del CEO",
  "nombre": "vigilante_ceo",
  "ok": true,
- "segundos": 1.1,
- "ultima": "2026-12-17T21:58:56Z"
+ "segundos": 0.6,
+ "ultima": "2026-12-18T00:02:05Z"
 }
