@@ -76,3 +76,8 @@ Regla: cada proveedor que fabrica y envía cobra al dueño por pedido → necesi
 - `[VERIFICAR/TÚ]` **InterestPrint** (ropa): comprobar que tiene tarjeta o saldo. El 18/12 aparecía SESIÓN CERRADA en el navegador → verificar cuando Iván inicie sesión.
 - `[VERIFICAR]` **Printful** y **Printify** (si las tiendas los usan para fabricar): comprobar su método de pago igual.
 - `[EQUIPO]` El motor de VIGILANCIA debe comprobar solo que CADA proveedor de fabricación tiene método de pago válido y avisar si falta, para que no se descubra con un pedido real.
+
+### Actualización 18/12 15:20 — pago a proveedores de ROPA (PRIORIDAD MÁXIMA)
+- Iván inició sesión en InterestPrint; aun así, su panel NO muestra claramente si hay tarjeta/saldo para pagar los pedidos. NO confirmado → tratarlo como posible mismo problema que tenía wish4.
+- Pendiente DEFINITIVO: (1) identificar qué proveedor de ropa usa cada tienda (DPF = InterestPrint; DAZMOND = ¿Printify/otro? confirmar en el repo), (2) ver EXACTAMENTE cómo paga cada tienda a su proveedor al llegar un pedido (tarjeta guardada, saldo/wallet, o pago por pedido), (3) dar a Iván un SÍ/NO claro por proveedor. El motor de vigilancia debe comprobarlo solo a partir de ahora.
+- Suplementos (wish4): ✅ seguro (tarjeta puesta hoy). Esto es solo la ropa.
