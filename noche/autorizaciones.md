@@ -945,3 +945,18 @@ Todo lo demás está hecho y funciona solo: portada de coaching EN/ES con el pla
 9. **«Programa DAZ 12 semanas»** en Hotmart, Gumroad y Payhip (punto 32; alta gratis, solo comisión al vender; propuesta 19,99 $) · di «sí al programa DAZ 12 semanas».
 10. **Dos dudas cortas**: ¿quito los enlaces a la tienda DAZ Premium Fit que quedan en páginas y mensajes? («quítalos» o «déjalos», punto 42) y ¿hay un 5.º plan en Stripe? (punto 43; en el repositorio hay 4).
 Ya no hace falta: la parte de DAZ Performance del punto 76 (Instagram en todas las páginas e idioma para Google) quedó hecha y en vivo el 08/12 y el 15/12.
+
+## SingVoz · lista única de lo que te toca, en orden (18/12/2026 ~16:10, sustituye a las sueltas de arriba)
+Todo lo demás está hecho y funciona solo: canciones nuevas cada día, biblioteca de 1.000 canciones, escáner, karaoke, estudio, DJ, coach, discográficas, asistente ES/EN, portada en inglés para EE. UU., 16 guías y 26 páginas de búsqueda, 150 motores en verde y cobro PRO con Stripe.
+1. **Código PRO en minutos** (punto 96, lo que más evita reembolsos): crea en GitHub (Settings → Developer settings → Fine-grained tokens) un token solo para Talento-Vocal con permiso «Actions: read and write» y di «sí al aviso rápido de SingVoz».
+2. **Precio PRO** (puntos 5, 34, 79 y 89): propuesta 7,99 $/mes o 49,99 $/año (6,99 € / 44,99 € en Europa) con 7 días gratis, y en dólares en la versión inglesa · di «sí al precio nuevo de SingVoz» o el que prefieras. Nada se toca en Stripe sin tu sí.
+3. **Fusionar las 4 mejoras, ya al día y sin choques** (puntos 13 y 78): #6 (la publicación del día con su imagen y textos reales + competencia diaria con mejora comprobada), #2 (16 guías renovadas cada día), #8 (repara a diario los datos para Google), #10 (tiempo máximo en 3 tareas) · di «fusiona las PR 2, 6, 8 y 10 de SingVoz».
+4. **Cambiar el nombre del producto en Stripe** de «Talento Vocal PRO» a «SingVoz PRO» con el logo nuevo (punto 31): el cliente ve hoy el nombre antiguo al pagar · di «sí al nombre de SingVoz en Stripe».
+5. **Redes con social@singvoz.com** (puntos 54, 55 y 88): TikTok, YouTube y Pinterest (con singvoz.com/feed.xml), tu chat privado de Telegram para el botón «🚫 No publicar» y la llave de Meta que no caduca. Tú pones contraseña y código; textos, imágenes y usuarios (@singvoz) en noche/kits/singvoz.md.
+6. **Servicios gratis de Cloudflare de SingVoz** (puntos 24 y 53): chat de la web → tu Telegram y analítica con permiso · di «sí a los servicios de Cloudflare de SingVoz».
+7. **Bing y Google** (puntos 31 y 70): importar singvoz.com en Bing Webmaster desde Google con 1 clic y reenviar el mapa del sitio en Search Console.
+8. **Plataformas donde está el cliente** (puntos 32 y 113): Product Hunt, AlternativeTo y SaaSHub (fichas listas) y la guía «Canta mejor en 30 días» (9,99 $) en Gumroad, Payhip y Hotmart · di «sí a la guía de SingVoz».
+9. **Canal privado PRO de Telegram** (punto 30): créalo y añade el bot como administrador.
+10. **Archivar la web vieja vocal-dna-studio** (punto 115): GitHub → vocal-dna-studio → Settings → Archive (no se borra nada; solo deja de salir repetida).
+11. **Opcional · apps en Google Play (25 $ una vez) y App Store (99 $/año)** (punto 47): solo si decides pagarlas; la web ya se instala como app gratis.
+
