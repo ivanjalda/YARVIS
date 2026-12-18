@@ -69,3 +69,10 @@ El equipo mantiene este listado al día en cada turno.
 ## 9. 🖨️ InterestPrint — estado real
 - La máquina AUTOMÁTICA funciona: crea modelos nuevos solos los lunes y jueves y sube a la tienda los aprobados. ✅
 - A medias: los 16 diseños nuevos que hizo Claude (8 DAZMOND + 8 DPF) están en 2 PR sin fusionar; además InterestPrint NO tiene forma automática de crear el producto, así que esos productos hay que montarlos a mano en su panel (o dejarlos para la tanda de los lunes/jueves). `[TÚ/EQUIPO]` revisar y decidir.
+
+## 10. 💳 Métodos de pago de los PROVEEDORES de fabricación (clave para poder SERVIR pedidos)
+Regla: cada proveedor que fabrica y envía cobra al dueño por pedido → necesita tarjeta o saldo, o el pedido NO se puede servir (mismo problema que tenía wish4).
+- ✅ **wish4 / Productifi** (suplementos DPF): tarjeta añadida y predeterminada el 18/12 (Mastercard ••3012, cuenta americana de Iván; la española daba error por ser cargo de EE. UU.).
+- `[VERIFICAR/TÚ]` **InterestPrint** (ropa): comprobar que tiene tarjeta o saldo. El 18/12 aparecía SESIÓN CERRADA en el navegador → verificar cuando Iván inicie sesión.
+- `[VERIFICAR]` **Printful** y **Printify** (si las tiendas los usan para fabricar): comprobar su método de pago igual.
+- `[EQUIPO]` El motor de VIGILANCIA debe comprobar solo que CADA proveedor de fabricación tiene método de pago válido y avisar si falta, para que no se descubra con un pedido real.
