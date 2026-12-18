@@ -13,6 +13,8 @@ Revisada el 07/12/2026 a las 04:30.
 
 ## 1. Lo que hoy impide cobrar o vender
 
+120. **🔴 URGENTE · DAZ Premium Fit · Facebook e Instagram sin publicar desde el 10/12.** Meta responde «la cuenta no es un usuario confirmado» y la página de DPF (id 1491111907418427) sale como «contenido no disponible». La cuenta de Facebook abierta en Chrome no administra esa página (administra ivan.vigo e ivanjaldafitness), así que la página depende de otra cuenta de Facebook que Facebook ha frenado hasta verificarla. Lo que tienes que hacer tú: 1) entra en Facebook con la cuenta que creó la página de DPF y sigue los pasos de verificación que te pida (código o documento); 2) dime «ya está» y yo vuelvo a unir Instagram @dpf_dazpremiumfit a la página y renuevo la llave META_PAGE_TOKEN que no caduca. Threads sigue publicando sin problema.
+
 1. **SportEVLab · fusionar la PR #2** (ivanjalda/sports-edge#2) · desde el 4/12 los canales de Telegram reciben los pronósticos de la mañana una y otra vez cada 10 minutos y eso espanta suscriptores · di «fusiona la PR 2 de SportEVLab».
 2. **DAZMOND · arreglar Google Merchant Center** · ahora Google no enseña ningún producto · di «arregla Merchant Center de DAZMOND»: (1) desconectar la app de la tienda Shopify antigua (2.615 productos rechazados), (2) quitar PayPal de los métodos de pago, (3) envío gratis, origen New Mexico y EE. UU., (4) la misma política de devoluciones que la web, (5) pedir la revisión.
 3. **DAZ Premium Fit · tarjeta en wish4 → Billing** · sin ella, cuando alguien compre un suplemento no se puede pedir al proveedor (solo se cobra cuando hay venta) · añádela tú en wish4 → Billing.
