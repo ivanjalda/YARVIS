@@ -878,3 +878,15 @@ ARREGLO (lo hace el equipo, no Iván):
 (a) **Motor de «vigilancia de presencia de marca»**: cada día revisa cada red de cada marca (¿llena? ¿ordenada? ¿con logo? ¿pública? ¿enlace a la web? ¿aparece en búsquedas?) y avisa al equipo y al Telegram de Iván cuando algo falle.
 (b) **Meta-motor «¿los motores corren de verdad?»**: comprueba que los motores de cada web se ejecutan (no solo que el workflow esté verde) y avisa si alguno lleva días sin correr.
 Objetivo: que estos fallos los cace el equipo solo. Añadir ambos a plan.md como motores nuevos prioritarios.
+
+## NichoPro · lista única de lo que te toca, en orden (18/12/2026, sustituye a las sueltas de arriba)
+Todo lo demás ya está hecho y funciona solo. Cuando te pongas, hazlo de uno en uno; Claude te guía en cada paso.
+1. **Claves para que Premium se entregue solo** (lo más urgente: hoy se puede cobrar, pero el informe diario no sale): en GitHub → Negocios-An-lisis-y-Predicci-n → Settings → Secrets → Actions, pega `BREVO_API_KEY`, `BREVO_SENDER` (= info@nichopro.com o community16jalda@gmail.com, que ya está verificado) y `STRIPE_KEY` (clave restringida de solo lectura).
+2. **Vender la guía en PDF** (ya hecha, EN/ES, 9 capítulos con 5 estados): alta gratis en Gumroad o Payhip y tu sí al precio (propuesta 14,99 $).
+3. **Precios nuevos** (estudio con 7 competidores reales): Premium 19 $/mes o 149 $/año y Pro 49 $/mes o 399 $/año; di «sí a los precios de NichoPro» y creo los enlaces de Stripe contigo. De paso, renombrar el producto «Predecir Negocios Premium» → «NichoPro Premium».
+4. **Bot de Telegram** con @BotFather → /newbot «NichoPro» y pasar el token; y tu número de chat como secreto `TELEGRAM_OWNER_CHAT` (te llegan los avisos y el botón «🚫 No publicar»).
+5. **Servidor gratis de Cloudflare** (enciende de golpe: Telegram personal de cada suscriptor, registro gratis con correo, asistente Nico con IA, analítica anónima y boletín semanal): di «sí al servidor de NichoPro»; después secretos `LEADS_URL` y `ANALITICA_CLAVE`.
+6. **«Enforce HTTPS»** en GitHub → Negocios-An-lisis-y-Predicci-n → Settings → Pages (una casilla).
+7. **Google Search Console y Bing** con nichopro.com (verificación en Cloudflare y enviar el mapa del sitio; Bing se importa desde Google en 1 clic).
+8. **Redes con social@nichopro.com**: Instagram, Facebook (tras pasar tú el control de seguridad de Facebook), TikTok, YouTube, Pinterest y X; fichas listas en noche/kits/nichopro-plataformas.md.
+9. **Plataformas**: Product Hunt, Indie Hackers, AlternativeTo, SaaSHub, G2, Capterra y Medium (textos listos en el mismo archivo).
