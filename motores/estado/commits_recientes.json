@@ -6,11 +6,6 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-09T06:14:32Z"
-  },
-  {
-   "metrica": 0,
-   "ok": true,
    "t": "2026-12-09T06:57:46Z"
   },
   {
@@ -152,12 +147,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-18T02:40:31Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-18T08:45:10Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "repos de negocio sin commits en 48 h",
  "nombre": "commits_recientes",
  "ok": true,
- "segundos": 1.4,
- "ultima": "2026-12-18T02:40:31Z"
+ "segundos": 1.1,
+ "ultima": "2026-12-18T08:45:10Z"
 }
