@@ -4,11 +4,6 @@
  "funcion": "Mira el último turno de respaldo.yml: qué IA respondió y cuáles no (llave o modelo) en su cadena",
  "historial": [
   {
-   "metrica": 1,
-   "ok": true,
-   "t": "2026-12-09T07:02:27Z"
-  },
-  {
    "metrica": 0,
    "ok": false,
    "t": "2026-12-09T15:25:53Z"
@@ -152,12 +147,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-18T08:46:01Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-18T14:57:03Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "IAs de respaldo que no respondieron en el último turno",
  "nombre": "respaldo_ias",
  "ok": true,
- "segundos": 0.9,
- "ultima": "2026-12-18T08:46:01Z"
+ "segundos": 1.0,
+ "ultima": "2026-12-18T14:57:03Z"
 }

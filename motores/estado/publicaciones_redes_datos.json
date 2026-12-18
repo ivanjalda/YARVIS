@@ -2,7 +2,7 @@
  "repos": {
   "ivanjalda/Aprende-Idiomas": {
    "avisado": true,
-   "espera": 9,
+   "espera": 10,
    "h24": 0,
    "primera_vista": "2026-12-10T02:15:11Z",
    "ultima_pub": "",
@@ -10,7 +10,7 @@
   },
   "ivanjalda/EXAM-ANALITICS": {
    "avisado": true,
-   "espera": 17,
+   "espera": 18,
    "h24": 0,
    "primera_vista": "2026-12-10T02:15:11Z",
    "ultima_pub": "",
@@ -26,7 +26,7 @@
   },
   "ivanjalda/Talento-Vocal": {
    "avisado": true,
-   "espera": 9,
+   "espera": 10,
    "h24": 0,
    "primera_vista": "2026-12-10T02:15:11Z",
    "ultima_pub": "",
@@ -34,7 +34,7 @@
   },
   "ivanjalda/nexus-terminal": {
    "avisado": true,
-   "espera": 8,
+   "espera": 9,
    "h24": 0,
    "primera_vista": "2026-12-10T02:15:11Z",
    "ultima_pub": "",
@@ -42,12 +42,12 @@
   },
   "ivanjalda/sports-edge": {
    "avisado": true,
-   "espera": 9,
+   "espera": 10,
    "h24": 0,
    "primera_vista": "2026-12-10T02:15:11Z",
    "ultima_pub": "",
    "vetadas": 0
   }
  },
- "ultima": "2026-12-18T08:46:00Z"
+ "ultima": "2026-12-18T14:57:01Z"
 }

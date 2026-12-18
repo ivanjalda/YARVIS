@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T10:10:18Z",
+ "actualizado": "2026-12-18T14:57:03Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -112,7 +112,14 @@
    "negocio": "LotoPulse",
    "ruta": "noche/propuestas/2026-12-18/1102-lotopulse-revision.md",
    "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-18",
+   "ia": "Groq/openai/gpt-oss-120b",
+   "negocio": "LotoPulse",
+   "ruta": "noche/propuestas/2026-12-18/1220-lotopulse-publicaciones.md",
+   "tarea": "publicaciones"
   }
  ],
- "total": 16
+ "total": 17
 }

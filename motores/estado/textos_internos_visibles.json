@@ -127,6 +127,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-18T02:41:48Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-18T14:57:28Z"
   }
  ],
  "metrica": 0,
@@ -134,5 +139,5 @@
  "nombre": "textos_internos_visibles",
  "ok": true,
  "segundos": 0.6,
- "ultima": "2026-12-18T02:41:48Z"
+ "ultima": "2026-12-18T14:57:28Z"
 }

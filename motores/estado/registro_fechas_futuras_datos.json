@@ -1,6 +1,10 @@
 {
- "activos": {},
- "ultima": "2026-12-18T08:46:00Z",
+ "activos": {
+  "yarvis|fut:18121630promoziaconversacionsinpuntosnuevosenlalistalas10mej": "Una línea del registro de la noche tiene la fecha 18/12 16:30, más adelante que la hora de Madrid; revisa los relojes.",
+  "yarvis|fut:18121635turnoprogramadocolasinpendientevueltaavalmontyequity": "Una línea del registro de la noche tiene la fecha 18/12 16:35, más adelante que la hora de Madrid; revisa los relojes.",
+  "yarvis|fut:18121650dazperformanceconversacionsinpuntosnuevosenlalistahe": "Una línea del registro de la noche tiene la fecha 18/12 16:50, más adelante que la hora de Madrid; revisa los relojes."
+ },
+ "ultima": "2026-12-18T14:57:01Z",
  "vistos": [
   "yarvis"
  ]

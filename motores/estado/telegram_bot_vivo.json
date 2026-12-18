@@ -6,11 +6,6 @@
   {
    "metrica": 1,
    "ok": true,
-   "t": "2026-12-09T07:05:58Z"
-  },
-  {
-   "metrica": 1,
-   "ok": true,
    "t": "2026-12-09T15:25:55Z"
   },
   {
@@ -152,12 +147,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-18T08:46:02Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-18T14:57:28Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "1 si el bot responde, 0 si la clave no vale",
  "nombre": "telegram_bot_vivo",
  "ok": true,
- "segundos": 0.5,
- "ultima": "2026-12-18T08:46:02Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-18T14:57:28Z"
 }

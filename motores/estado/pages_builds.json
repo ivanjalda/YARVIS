@@ -5,11 +5,6 @@
  "historial": [
   {
    "metrica": 0,
-   "ok": true,
-   "t": "2026-12-09T07:05:54Z"
-  },
-  {
-   "metrica": 0,
    "ok": false,
    "t": "2026-12-09T15:25:51Z"
   },
@@ -152,12 +147,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-18T08:45:43Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-18T14:56:42Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "repos con la última publicación de Pages en error",
  "nombre": "pages_builds",
  "ok": true,
- "segundos": 0.7,
- "ultima": "2026-12-18T08:45:43Z"
+ "segundos": 0.9,
+ "ultima": "2026-12-18T14:56:42Z"
 }
