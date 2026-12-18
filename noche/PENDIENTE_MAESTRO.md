@@ -19,6 +19,7 @@ El equipo mantiene este listado al día en cada turno.
 - `[TÚ]` DAZMOND · encender correo «pedido recibido» (probado, apagado). DPF · aviso de envío de Printify.
 - `[TÚ/EQUIPO]` Decidir precios de Premium de cada web (hay estudio de competencia en `noche/competencia.md`): muchos están demasiado bajos.
 - `[TÚ]` Precios en dólares para el cliente de EE. UU.
+- `[TÚ]` NichoPro · Premium ya cobra (5 €/mes) pero el informe diario no sale hasta poner `BREVO_API_KEY`, `BREVO_SENDER` y `STRIPE_KEY` (solo lectura); y su guía en PDF está lista para Gumroad/Payhip. Sus 9 pasos, en orden, al final de `autorizaciones.md` («NichoPro · lista única»).
 
 ## 2. 🔑 CLAVES Y TOKENS (una sola sesión saca casi todos)
 - `[TÚ]` @BotFather: crear bots que faltan (Study Analytic, Promozia, LotoPulse, Equity Intrinsic…) y pasarme cada token; renovar el de Valmont (da error 401).
