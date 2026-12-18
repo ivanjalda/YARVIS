@@ -31,6 +31,7 @@ Nombre de usuario propuesto en todas: **realtribu** (si está cogido: **realtrib
 
 **Biografía (ES):** Gente real. Planes reales. 🎉 Encuentra gente de tu ciudad para correr, cenar, salir o conocer a alguien. 51 países. Gratis 👉 realtribu.com
 **Biography (EN):** Real people. Real plans. 🎉 Find people in your city to run, eat out, party or meet someone. 51 countries. Free 👉 realtribu.com
+**Enlace de la biografía de Instagram (desde 18/12/2026):** https://realtribu.com/instagram.html?utm_source=instagram&utm_medium=social&utm_campaign=bio (en inglés: https://realtribu.com/en/instagram.html?utm_source=instagram&utm_medium=social&utm_campaign=bio). Es la página pensada para quien llega desde Instagram.
 **Foto de perfil:** `logo-512.png` del repositorio. **Portada:** `og.png` del repositorio.
 
 ## Plataformas y buscadores
