@@ -810,3 +810,6 @@ Además, sin permisos: NichoPro tiene página nueva «Wyoming o Nuevo México: q
 
 ## Turno de las 23:13 del 17/12 (Study Analytic y SingVoz, publicados)
 Sin autorizaciones nuevas. Study Analytic: guía nueva del examen de enfermería de EE. UU. (NCLEX-RN 2026) en inglés y español, con lo que pesa cada tema según el plan oficial y el botón de cuenta gratis y Premium. SingVoz: en el móvil, la oferta PRO de las canciones ya se ve sin bajar. Para que decidas cuando puedas (no es urgente): las 1.072 canciones de SingVoz usan solo 72 letras distintas; conviene que cada canción tenga su letra propia antes de presumir de «más de 1000 canciones originales». Lo que más ayudaría a cobrar sigue siendo el punto 4 (enlaces de pago) y el 5 (precios en dólares).
+
+## Turno de las 05:13 del 18/12 (LotoPulse y Nexus Terminal, publicados)
+Sin autorizaciones nuevas. Lo que más ayuda a vender ahora en estos dos: **LotoPulse · enlace de pago de Premium (punto 4)** antes del martes 22/12, porque la calculadora y la guía de la Lotería de Navidad van a traer muchas visitas ese día y hoy nadie puede pagar Premium; y **Nexus Terminal · precio en la misma moneda que Stripe (punto 91)**.
