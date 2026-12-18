@@ -97,12 +97,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-18T08:04:16Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-18T20:47:43Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "archivos pesados nuevos (más de 10 MB)",
  "nombre": "commits_pesados",
  "ok": true,
- "segundos": 22.1,
- "ultima": "2026-12-18T08:04:16Z"
+ "segundos": 18.6,
+ "ultima": "2026-12-18T20:47:43Z"
 }

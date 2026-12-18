@@ -1,10 +1,12 @@
 {
  "activos": {
-  "enlaces_rotos|anomala": "«enlaces_rotos» ha medido 4 y lo habitual es 1 (más de 3 veces); conviene mirar qué ha cambiado.",
+  "autorizaciones_antiguas|anomala": "«autorizaciones_antiguas» ha medido 96 y lo habitual es 1 (más de 3 veces); conviene mirar qué ha cambiado.",
+  "pasada_tiempo_total|anomala": "«pasada_tiempo_total» ha medido 3 y lo habitual es 0.65 (más de 3 veces); conviene mirar qué ha cambiado.",
   "pr_con_conflicto|anomala": "«pr_con_conflicto» ha medido 7 y lo habitual es 2 (más de 3 veces); conviene mirar qué ha cambiado.",
-  "previsiones|anomala": "«previsiones» ha medido 13 y lo habitual es 1 (más de 3 veces); conviene mirar qué ha cambiado."
+  "previsiones|anomala": "«previsiones» ha medido 13 y lo habitual es 1 (más de 3 veces); conviene mirar qué ha cambiado.",
+  "silencio_commits|anomala": "«silencio_commits» ha medido 2.1 y lo habitual es 0.3 (más de 3 veces); conviene mirar qué ha cambiado."
  },
- "ultima": "2026-12-18T08:04:36Z",
+ "ultima": "2026-12-18T20:48:02Z",
  "vistos": [
   "404_personalizada",
   "acciones_obsoletas",
@@ -149,6 +151,7 @@
   "telegram_bot_vivo",
   "textos_de_relleno",
   "textos_internos_visibles",
+  "tiempo_en",
   "titulo_longitud",
   "titulos_duplicados",
   "tokens_caducados",

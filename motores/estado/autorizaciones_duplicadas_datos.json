@@ -9,10 +9,12 @@
   "yarvis|dup:facebook": "Los puntos 5, 6 de autorizaciones tienen el mismo título «Facebook»; conviene dejar uno solo.",
   "yarvis|dup:fiscal": "Los puntos 7, 7, 7, 9, 10, 11 de autorizaciones tienen el mismo título «Fiscal»; conviene dejar uno solo.",
   "yarvis|dup:google_search_console": "Los puntos 32, 70, 108 de autorizaciones tienen el mismo título «Google Search Console»; conviene dejar uno solo.",
+  "yarvis|dup:google_search_console_y_bing": "Los puntos 7, 7, 6 de autorizaciones tienen el mismo título «Google Search Console y Bing»; conviene dejar uno solo.",
   "yarvis|dup:lo_que_hoy_impide_cobrar": "Los puntos 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 de autorizaciones tienen el mismo título «Lo que hoy impide cobrar»; conviene dejar uno solo.",
   "yarvis|dup:lotopulse": "Los puntos 1, 1, 3, 4, 4, 4, 5 de autorizaciones tienen el mismo título «LotoPulse»; conviene dejar uno solo.",
   "yarvis|dup:lotopulse_info": "Los puntos 11, 12 de autorizaciones tienen el mismo título «LotoPulse · info@»; conviene dejar uno solo.",
   "yarvis|dup:lotopulse_portada_rota": "Los puntos 1, 1 de autorizaciones tienen el mismo título «LotoPulse, portada rota»; conviene dejar uno solo.",
+  "yarvis|dup:plataformas_donde_esta_el_cliente": "Los puntos 37, 8 de autorizaciones tienen el mismo título «Plataformas donde está el cliente»; conviene dejar uno solo.",
   "yarvis|dup:precios_en_dolares_para_ee_uu": "Los puntos 5, 3, 3, 3, 3, 5, 5, 6, 7, 4, 4, 5 de autorizaciones tienen el mismo título «Precios en dólares para EE. UU.»; conviene dejar uno solo.",
   "yarvis|dup:precios_iguales_en_web_y_pago": "Los puntos 2, 3, 3, 3, 3, 5, 6, 7, 7, 8 de autorizaciones tienen el mismo título «Precios iguales en web y pago»; conviene dejar uno solo.",
   "yarvis|dup:promozia_altas_de_afiliados": "Los puntos 9, 8, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2 de autorizaciones tienen el mismo título «Promozia · altas de afiliados»; conviene dejar uno solo.",
@@ -27,7 +29,7 @@
   "yarvis|dup:valmont_correos_de_interesados": "Los puntos 5, 6 de autorizaciones tienen el mismo título «Valmont · correos de interesados»; conviene dejar uno solo.",
   "yarvis|dup:webs": "Los puntos 5, 6 de autorizaciones tienen el mismo título «Webs»; conviene dejar uno solo."
  },
- "ultima": "2026-12-18T08:03:35Z",
+ "ultima": "2026-12-18T20:47:07Z",
  "vistos": [
   "yarvis"
  ]
