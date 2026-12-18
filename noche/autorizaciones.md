@@ -902,3 +902,18 @@ Iván confirma estos precios. Claude crea los enlaces de pago en Stripe y los co
 - LinguaTurbo Premium — 12,99 $/mes (+ anual 89 $)
 - DAZMOND «Círculo Privé» — DESCARTADO por ahora (DAZMOND es tienda de ropa, no suscripción; revisar en el futuro como club VIP con ventaja clara).
 Tarea Claude: crear los 7 enlaces, conectarlos al botón Premium de cada web, comprobar que cada uno abre y cobra el precio correcto, y avisar. Marca estos planes como «activar Premium solo al pagar» (punto 7).
+
+## SportEVLab · lista única de lo que te toca, en orden (18/12/2026 ~16:00, sustituye a las sueltas de arriba)
+Todo lo demás está hecho y funciona solo (pronósticos, Diario ES/EN, páginas de búsqueda, asistente, revisión y mejora diarias). Cuando te pongas, de uno en uno; Claude te guía en cada paso.
+1. **Fusionar la propuesta de cambio #2** (lo más urgente): corta los pronósticos de la mañana que llegan repetidos cada 10 minutos a @sportevlab y @sportevlab_en desde el 04/12 (comprobado hoy en prueba en seco: la web actual se rompe, la #2 pasa) · di «fusiona la PR 2 de SportEVLab».
+2. **Fusionar la #3** · Telegram personal de cada suscriptor (gratis 3 pronósticos, Premium todos), lista privada de socios y aviso a tu Telegram de cada alta y baja; también el asistente que habla como un profesional ES/EN.
+3. **Precio en dólares para EE. UU.** · hoy la web enseña «€5/month» al cliente de EE. UU.; propuesta (estudio con 5 competidores reales: Action Network 24,99 $, Dimers 29,99 $, Lines.com 29,95 $, ScoresAndStats 45 $, tips.gg 15,99 $): Premium 14,99 $/mes o 99 $/año con 7 días gratis · di «sí al precio de SportEVLab» y creo el enlace de Stripe contigo (nada se toca sin tu sí).
+4. **Fusionar el resto de propuestas, ya al día y sin choques**: #4 (un solo publicador en Facebook e Instagram con tu botón «🚫 No publicar»), #5 (avisar a Bing de las páginas de búsqueda), #9 (estudio diario de la competencia → «Lo más buscado hoy»), #12 (embudo de ventas en tu panel), #13 (calibración pública de las probabilidades y vigilancia de enlaces rotos), #14 (acciones de GitHub al día) y #27 (página del valor esperado con calculadora) · di «fusiona las PR de SportEVLab».
+5. **Activar tu Telegram personal** en sportevlab.com/cuenta.html (después de la #3): ahí te llegan altas, bajas y el botón «🚫 No publicar».
+6. **Cuotas de casas de EE. UU.** (DraftKings, FanDuel, BetMGM): mira en the-odds-api.com cuántas peticiones te quedan al mes (pedir EE. UU. gasta el doble) y di «sí a las cuotas de EE. UU.» o «no, gasta demasiado».
+7. **Meta**: unir Instagram @sportevlab con la página de Facebook «Sport EV Lab» (app de Instagram → Editar perfil → Página) y pegar la llave que no caduca `META_PAGE_TOKEN` en GitHub → sports-edge → Settings → Secrets (te lo preparo en Chrome).
+8. **Redes nuevas con contacto@sportevlab.com**: TikTok, YouTube, Pinterest y X (tú pones contraseña y código; textos y logo listos en noche/kits/sportevlab.md).
+9. **Bing Webmaster**: importar desde Google en 1 clic (Google Search Console ya está verificado).
+10. **Plataformas de suscripciones**: Whop (la más usada en EE. UU. para pronósticos), Product Hunt, AlternativeTo, SaaSHub, Indie Hackers, Substack, Medium y directorios de Telegram (fichas listas en noche/kits/sportevlab.md).
+11. **Servicios gratis de Cloudflare** (chat de la web → tu Telegram, analítica con permiso) · di «sí a los servicios de Cloudflare de SportEVLab».
+12. **IVA de la Unión Europea** en la suscripción: pregúntalo a tu gestor (solo afecta a clientes de la UE).
