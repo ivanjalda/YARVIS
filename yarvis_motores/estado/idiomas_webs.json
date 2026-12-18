@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T19:03:39Z",
+ "actualizado": "2026-12-18T22:54:23Z",
  "avisos": [],
  "datos": {
   "por_negocio": {
@@ -48,7 +48,7 @@
     "hreflang_en_portada": true,
     "lang_portada": "en",
     "paginas_en": 55,
-    "paginas_es": 50,
+    "paginas_es": 55,
     "portada": "index.html"
    },
    "LotoPulse": {
@@ -71,7 +71,7 @@
     "dos_idiomas": true,
     "hreflang_en_portada": true,
     "lang_portada": "es",
-    "paginas_en": 462,
+    "paginas_en": 474,
     "paginas_es": 17,
     "portada": "index.html"
    },
@@ -135,7 +135,7 @@
  },
  "funcion": "Comprueba carpetas /en/ y /es/, hreflang y lang en la portada de cada repo",
  "metrica": 0,
- "ms": 600,
+ "ms": 13,
  "nombre": "idiomas_webs",
  "numero": 18,
  "ok": true,

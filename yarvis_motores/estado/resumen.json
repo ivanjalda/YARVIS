@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-18T19:03:39Z",
+ "actualizado": "2026-12-18T22:54:23Z",
  "errores_github": 31,
- "llamadas_github": 149,
+ "llamadas_github": 144,
  "motores": 20,
  "motores_lista": {
   "aprendizaje": {
@@ -12,7 +12,7 @@
   "autorizaciones": {
    "metrica": 370,
    "ok": true,
-   "resumen": "370 autorizaciones numeradas y 174 líneas «También»; 58 nuevas desde la última vuelta"
+   "resumen": "370 autorizaciones numeradas y 174 líneas «También»; 0 nuevas desde la última vuelta"
   },
   "cola": {
    "metrica": 4,
@@ -25,9 +25,9 @@
    "resumen": "0 negocios sin punto propio en la cola; más cargados: LinguaTurbo (4), Equity Intrinsic (3), RealTribu (3)"
   },
   "commits_negocio": {
-   "metrica": 1485,
+   "metrica": 1489,
    "ok": true,
-   "resumen": "1485 commits en 7 días; 0 negocios sin cambios"
+   "resumen": "1489 commits en 7 días; 0 negocios sin cambios"
   },
   "directores": {
    "metrica": 0,
@@ -35,9 +35,9 @@
    "resumen": "0 directores sin actualizar a tiempo; 0 sin archivo de estado"
   },
   "duracion_workflows": {
-   "metrica": 6,
+   "metrica": 3,
    "ok": true,
-   "resumen": "6 procesos más lentos de lo normal de 155 medidos"
+   "resumen": "3 procesos más lentos de lo normal de 154 medidos"
   },
   "fallos_repetidos": {
    "metrica": 0,
@@ -50,9 +50,9 @@
    "resumen": "16 de 16 repos con inglés y español detectados"
   },
   "informe_yarvis": {
-   "metrica": 85,
+   "metrica": 84,
    "ok": true,
-   "resumen": "Informe escrito (85 líneas) en yarvis_motores/estado/INFORME.md"
+   "resumen": "Informe escrito (84 líneas) en yarvis_motores/estado/INFORME.md"
   },
   "issues": {
    "metrica": 1,
@@ -75,9 +75,9 @@
    "resumen": "54 pull requests abiertas, 48 con más de 3 días"
   },
   "propuestas_respaldo": {
-   "metrica": 19,
+   "metrica": 21,
    "ok": true,
-   "resumen": "19 propuestas pendientes de revisión de 50 guardadas"
+   "resumen": "21 propuestas pendientes de revisión de 52 guardadas"
   },
   "publicar_redes": {
    "metrica": 1,
@@ -92,7 +92,7 @@
   "salud_negocios": {
    "metrica": 2,
    "ok": true,
-   "resumen": "2 procesos en fallo de 167 revisados en 16 negocios"
+   "resumen": "2 procesos en fallo de 168 revisados en 16 negocios"
   },
   "secretos_faltantes": {
    "metrica": 210,
@@ -102,9 +102,9 @@
   "telegram_ruido": {
    "metrica": 1,
    "ok": true,
-   "resumen": "0 avisos leídos en 414 estados; 0 repetidos 3+ veces; 60 envíos en 24 h"
+   "resumen": "0 avisos leídos en 414 estados; 0 repetidos 3+ veces; 97 envíos en 24 h"
   }
  },
  "ok": 20,
- "segundos": 12.6
+ "segundos": 12.5
 }

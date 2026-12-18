@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-18T19:03:38Z",
+ "actualizado": "2026-12-18T22:54:23Z",
  "avisos": [],
  "datos": {
   "repetidos": []
  },
  "funcion": "Detecta procesos con 3+ fallos seguidos y recuerda desde cuándo fallan",
  "metrica": 0,
- "ms": 2,
+ "ms": 1,
  "nombre": "fallos_repetidos",
  "numero": 9,
  "ok": true,

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T19:03:38Z",
+ "actualizado": "2026-12-18T22:54:23Z",
  "avisos": [
   [
    "autorizaciones_esperan:370",
@@ -7,7 +7,7 @@
   ]
  ],
  "datos": {
-  "mas_antigua_horas": 228.2,
+  "mas_antigua_horas": 232.0,
   "por_apartado": {
    "1. Lo que hoy impide cobrar o vender": 27,
    "10. Para encender los motores nuevos (puntos 21, 24, 26 y 27": 49,
@@ -87,11 +87,11 @@
  },
  "funcion": "Cuenta lo que espera el sí del dueño por apartado y mide cuánto lleva esperando cada cosa",
  "metrica": 370,
- "ms": 23,
+ "ms": 31,
  "nombre": "autorizaciones",
  "numero": 6,
  "ok": true,
- "resumen": "370 autorizaciones numeradas y 174 líneas «También»; 58 nuevas desde la última vuelta",
+ "resumen": "370 autorizaciones numeradas y 174 líneas «También»; 0 nuevas desde la última vuelta",
  "riesgo": {
   "Aurora Alma": 3,
   "DAZ Performance": 3,

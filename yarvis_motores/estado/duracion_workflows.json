@@ -1,77 +1,52 @@
 {
- "actualizado": "2026-12-18T19:03:38Z",
+ "actualizado": "2026-12-18T22:54:23Z",
  "avisos": [
   [
-   "workflow_lento:dazpremiumfit-store|Tienda cada hora (bot, diseños, productos y pedidos)",
-   "DAZ Premium Fit: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 109.5 min y lo normal eran 55.8 min."
-  ],
-  [
    "workflow_lento:DAZ-Premium-Fit-Performance|DAZ Guardián (revisa, repara y relanza motores cada 2 horas)",
-   "DAZ Performance: «DAZ Guardián (revisa, repara y relanza motores cada 2 horas)» tarda 1.7 min y lo normal eran 0.3 min."
-  ],
-  [
-   "workflow_lento:Vamont-Academy|Motores del equipo Bóveda (una pasada diaria, ventas y calidad)",
-   "Valmont: «Motores del equipo Bóveda (una pasada diaria, ventas y calidad)» tarda 1.8 min y lo normal eran 0.7 min."
+   "DAZ Performance: «DAZ Guardián (revisa, repara y relanza motores cada 2 horas)» tarda 1.7 min y lo normal eran 0.4 min."
   ],
   [
    "workflow_lento:equity-intelligence|Compras de directivos (formulario 4)",
    "Equity Intrinsic: «Compras de directivos (formulario 4)» tarda 2.3 min y lo normal eran 0.3 min."
+  ],
+  [
+   "workflow_lento:Negocios-An-lisis-y-Predicci-n|Motores diarios",
+   "NichoPro: «Motores diarios» tarda 17.2 min y lo normal eran 5.3 min."
   ]
  ],
  "datos": {
   "alargados": [
    {
-    "ahora_s": 6572,
-    "negocio": "DAZ Premium Fit",
-    "normal_s": 3346,
-    "workflow": "Tienda cada hora (bot, diseños, productos y pedidos)"
-   },
-   {
     "ahora_s": 102,
     "negocio": "DAZ Performance",
-    "normal_s": 20,
+    "normal_s": 23,
     "workflow": "DAZ Guardián (revisa, repara y relanza motores cada 2 horas)"
-   },
-   {
-    "ahora_s": 107,
-    "negocio": "Valmont",
-    "normal_s": 44,
-    "workflow": "Motores del equipo Bóveda (una pasada diaria, ventas y calidad)"
    },
    {
     "ahora_s": 138,
     "negocio": "Equity Intrinsic",
-    "normal_s": 19,
+    "normal_s": 21,
     "workflow": "Compras de directivos (formulario 4)"
    },
    {
     "ahora_s": 1034,
     "negocio": "NichoPro",
-    "normal_s": 178,
+    "normal_s": 320,
     "workflow": "Motores diarios"
-   },
-   {
-    "ahora_s": 82,
-    "negocio": "LotoPulse",
-    "normal_s": 19,
-    "workflow": "Mejora diaria LotoPulse"
    }
   ],
-  "medidos": 155
+  "medidos": 154
  },
  "funcion": "Mide cuánto tarda cada proceso, guarda su tiempo normal y avisa de los que se alargan",
- "metrica": 6,
- "ms": 14,
+ "metrica": 3,
+ "ms": 18,
  "nombre": "duracion_workflows",
  "numero": 10,
  "ok": true,
- "resumen": "6 procesos más lentos de lo normal de 155 medidos",
+ "resumen": "3 procesos más lentos de lo normal de 154 medidos",
  "riesgo": {
   "DAZ Performance": 1,
-  "DAZ Premium Fit": 1,
   "Equity Intrinsic": 1,
-  "LotoPulse": 1,
-  "NichoPro": 1,
-  "Valmont": 1
+  "NichoPro": 1
  }
 }
