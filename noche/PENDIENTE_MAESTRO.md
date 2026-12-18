@@ -141,3 +141,7 @@ Objetivo: que los pedidos de ropa de DPF por Printify/Printful salgan 100% solos
 - Confirmar con un pedido de prueba. Borrar tiendas muertas: DAZMond duplicada y Dynamitedaz (en Printify y Printful).
 - Iván cree que ambas marcas figuran en InterestPrint: `[VERIFICAR]` confirmar DAZMOND + DPF en InterestPrint.
 - Claude hace TODO lo técnico (secretos, config, prueba); Iván solo entra y copia los 2 tokens.
+
+### ✅ 18/12 15:58 — Motor de vigilancia de pedidos DPF (hecho, en PR)
+- `scripts/vigilante_pedidos.py` nuevo en dazpremiumfit-store (PR #60, SIN fusionar): cada hora avisa al Telegram SOLO si hay problema y agrupado (sin datos personales): (1) falta alguna llave de proveedor, (2) la tienda de Printify/Printful no existe/está inactiva o sigue en Shopify o hay varias «daz» sin PRINTIFY_SHOP_ID fijado, (3) pedido pagado en Stripe >2 h sin enviar al taller, (4) el motor horario lleva >6 h sin correr. py_compile OK, prueba en seco OK.
+- `[TÚ/EQUIPO]` revisar y fusionar PR #60 (https://github.com/ivanjalda/dazpremiumfit-store/pull/60). AVISO del subagente: la lógica no se probó contra Printify/Printful/Stripe reales (sin llaves aquí) y el nombre del campo «sales_channel» es una suposición: mirar el primer aviso real. Igual para DAZMOND (dazmond-store): hacerle su propio motor de vigilancia.
