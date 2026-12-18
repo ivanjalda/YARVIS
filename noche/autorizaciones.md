@@ -111,7 +111,7 @@ Revisada el 07/12/2026 a las 04:30.
     - VisaGlobo: Substack, Product Hunt, LinkedIn y Quora.
     - LinguaTurbo: Gumroad o Payhip, Teachers Pay Teachers, podcast en Spotify y Apple, AlternativeTo, Product Hunt y SaaSHub.
     - SingVoz y LotoPulse: Product Hunt, AlternativeTo y SaaSHub.
-38. **Listas de correo gratis en Brevo** · DAZ Premium Fit (vuelve a conectar Brevo en los conectores de Claude con el permiso de formularios), Valmont y Aurora Alma · di «sí a las listas de Brevo».
+38. **Listas de correo gratis en Brevo** · DAZ Premium Fit (vuelve a conectar Brevo en los conectores de Claude con el permiso de formularios), Valmont y Aurora Alma · di «sí a las listas de Brevo». · 🔴 18/12 (DPF): comprobado que hoy cada correo que un cliente escribe en «Join» de dazpremiumfit.com se pierde (recibe su código CIRCULO10, pero el correo no se guarda en ningún sitio). En cuanto haya formulario, pongo su dirección en config.json → newsletter.brevo_form_url_en/_es y empieza a guardarse solo.
 39. **LotoPulse · reglas de Firebase** para favoritos y lista de espera · abre Firebase → lotopulse → Firestore → Reglas y te doy el texto.
 40. **LinguaTurbo · «Entrar con Google»** · di «crea el acceso con Google de LinguaTurbo» con tu sesión de Google abierta.
 41. **Agente-Tiendas · fuentes nuevas de demanda** · abrir AliExpress Portals y TikTok for Developers a nombre de Community16 LLC.
