@@ -827,3 +827,6 @@ Sin autorizaciones nuevas. Lo que más ayuda a vender ahora en estos dos: **Loto
 
 ## Turno de las 10:13 del 18/12 (Valmont y Equity Intrinsic, publicados)
 Sin autorizaciones nuevas. Valmont tiene una guía nueva para el ahorrador de EE. UU. sobre cómo protegerse de la inflación, con botones a sus guías de pago; Equity Intrinsic tiene «Análisis fundamental para principiantes» con un ejemplo real de Apple que lleva al alta gratis y a la lista de espera de Premium. Lo que más acercaría a las dos a cobrar sigue siendo el punto 4 (enlaces de pago de «EL PULSO» e «INSIDER» de Valmont y de Equity Intrinsic Premium).
+
+## Turno de las 11:13 del 18/12 (LotoPulse y Nexus Terminal, publicados)
+Sin autorizaciones nuevas. LotoPulse tiene ya el comprobador de la Lotería de Navidad: la gente guarda sus décimos y el martes 22 ve si tienen premio y cuánto le queda, con el botón de cuenta gratis y Premium al lado. Ese día va a ser el de más visitas del año, así que lo que más ayudaría a cobrar es el **punto 4 (enlace de pago de Premium de LotoPulse)** antes del martes. Nexus Terminal: encabezados de 12 páginas ordenados para Google; sigue pendiente de ti el **punto 91** (precio en la misma moneda que Stripe en inglés).
