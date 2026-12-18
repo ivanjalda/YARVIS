@@ -857,3 +857,13 @@ Sin autorizaciones nuevas. DAZ Performance tiene una guía nueva en inglés para
 **PRIORIDAD PARA LOS TURNOS — «lo que se ve de cada web en Google» (orden de Iván 18/12):** para CADA web, revisar y dejar perfecto lo que ve el cliente en Google y al compartir el enlace: (1) título, (2) descripción, (3) imagen de vista previa (og:image) CON la marca, y (4) favicon = logo de la marca. Es lo primero que ve la gente; tiene que verse profesional y con el logo. No necesita permiso del dueño; es trabajo de los turnos, una web por vuelta, y se anota en plan.md.
 
 **Pinterest — ordenar, no abrir (nota de Iván):** las marcas YA están en Pinterest pero DESORDENADO. Pendiente: revisar el Pinterest de cada marca (DAZMOND, DAZ Performance, DPF, Valmont…) y ordenarlo (tableros con nombre y portada, pines en su sitio, perfil con logo y enlace a la web). Para pines automáticos diarios con veto sigue pendiente crear la app gratuita de Pinterest (autorización 52, DPF). Apuntado para hacerlo contigo cuando digas.
+
+## Revisión de Pinterest hecha por Claude (18/12 ~14:30) — qué se ve hoy
+
+Sesión de Chrome abierta en la cuenta "DAZMOND & Co.". Conclusión: SÍ figuráis y hay público, pero los perfiles están casi vacíos y la presentación es desigual.
+- **DAZMOND & Co.** (pinterest.com/community16jalda) · 871 visitas/mes (¡el que más!) pero el perfil está VACÍO: 0 tableros y 0 pines propios, el usuario es genérico «community16jalda» (no de marca) y la bio sin rellenar. La gente llega y no ve nada → es el que más desaprovechamos. ARREGLAR: usuario de marca (p. ej. dazmondco), bio y portada con logo, y llenarlo de tableros + pines.
+- **DAZ Premium Fit** (pinterest.com/dazpremiumfit) · perfil BIEN (nombre, bio en inglés con Immortal Warrior/Tough Bitch, envío gratis, enlace) pero 0 pines todavía (esperando que Pinterest apruebe el catálogo, autorización 52).
+- **DAZ Performance** (pinterest.com/dazperformance) · BIEN de base: buena bio con enlace, 1 tablero «Entrenamiento y nutrición» (14 pines), 20 visitas/mes. Falta: más tableros por temas (entreno, nutrición, suplementos, rutinas).
+- **Nexus Terminal y SportEVLab** · no revisados (cuentas aparte con otro correo); pendientes de mirar.
+
+**Lo que necesita un TOKEN de Iván:** crear la app gratuita de Pinterest (developers.pinterest.com) para publicar pines automáticos diarios con veto en todas las marcas → sin eso, los perfiles siguen vacíos aunque tengan visitas. Es EL paso que de verdad convierte las visitas en ventas. El resto (arreglar usuario/bio/portada de DAZMOND, crear tableros ordenados) lo hace Claude en la sesión abierta.
