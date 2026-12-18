@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T02:41:21Z",
+ "actualizado": "2026-12-18T05:11:45Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -91,7 +91,21 @@
    "negocio": "SingVoz",
    "ruta": "noche/propuestas/2026-12-18/0036-singvoz-publicaciones.md",
    "tarea": "publicaciones"
+  },
+  {
+   "fecha": "2026-12-18",
+   "ia": "Gemini/gemini-3.1-flash-lite",
+   "negocio": "Promozia",
+   "ruta": "noche/propuestas/2026-12-18/0342-promozia-revision.md",
+   "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-18",
+   "ia": "Groq/openai/gpt-oss-120b",
+   "negocio": "NichoPro",
+   "ruta": "noche/propuestas/2026-12-18/0610-nichopro-publicaciones.md",
+   "tarea": "publicaciones"
   }
  ],
- "total": 13
+ "total": 15
 }

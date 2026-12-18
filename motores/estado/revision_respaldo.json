@@ -1,13 +1,8 @@
 {
  "cada_horas": 2,
- "detalle": "13 sin revisar de 44 propuestas de respaldo",
+ "detalle": "15 sin revisar de 46 propuestas de respaldo",
  "funcion": "Mantiene respaldo/pendiente_revision.json con lo de las IA de respaldo sin revisar y avisa si algo salió sin revisión",
  "historial": [
-  {
-   "metrica": 19,
-   "ok": true,
-   "t": "2026-12-14T02:09:34Z"
-  },
   {
    "metrica": 21,
    "ok": true,
@@ -152,12 +147,17 @@
    "metrica": 13,
    "ok": true,
    "t": "2026-12-18T02:41:21Z"
+  },
+  {
+   "metrica": 15,
+   "ok": true,
+   "t": "2026-12-18T05:11:45Z"
   }
  ],
- "metrica": 13,
+ "metrica": 15,
  "metrica_que_mide": "propuestas de IA de respaldo pendientes de revisar",
  "nombre": "revision_respaldo",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-18T02:41:21Z"
+ "ultima": "2026-12-18T05:11:45Z"
 }
