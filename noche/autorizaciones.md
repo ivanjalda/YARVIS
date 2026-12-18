@@ -960,3 +960,14 @@ Todo lo demás está hecho y funciona solo: canciones nuevas cada día, bibliote
 10. **Archivar la web vieja vocal-dna-studio** (punto 115): GitHub → vocal-dna-studio → Settings → Archive (no se borra nada; solo deja de salir repetida).
 11. **Opcional · apps en Google Play (25 $ una vez) y App Store (99 $/año)** (punto 47): solo si decides pagarlas; la web ya se instala como app gratis.
 
+
+## Valmont · lista única de lo que te toca, en orden (18/12/2026 ~16:00, sustituye a las sueltas de arriba)
+Todo lo demás de Valmont ya está hecho y funciona solo (156 motores, web, Google, revisión diaria con avisos). Cuando te pongas, de uno en uno; Claude te guía en cada paso.
+1. **Llave nueva de Meta** (punto 121) · lo más urgente: desde el 09/12 las publicaciones no salen en Facebook ni en Instagram. Con la app «Community16 Social» sacas la llave de la página «Valmont & Co.» y la pegas en Vamont-Academy → Settings → Secrets → META_PAGE_TOKEN.
+2. **Correos de interesados con «primer capítulo gratis»** (puntos 82, 58 y 5) · di «créala» para la lista de Brevo de Valmont y se monta el regalo a cambio del correo con 3 correos de bienvenida.
+3. **Precios tachados** (punto 69) · en EE. UU. pueden verse como publicidad engañosa si nunca se cobraron · di «quita los precios tachados de Valmont» o dime el precio real anterior.
+4. **Arreglos de web frenados por el control automático** (punto 76, incluye el idioma para Google en Valmont) · di «sí a los arreglos de web».
+5. **Threads y TikTok** (punto 27) · permiso de Threads en Meta y aprobación de la app de TikTok, en sus pantallas, cuando digas.
+6. **Biografía de Instagram en español e inglés** (punto 71) · hoy está solo en inglés · di «iguala las biografías».
+7. **Anuncios de Nexus y Equity en Valmont** (punto 44) · siguen quitados por la regla de no mezclar negocios; solo si tú quieres que vuelvan.
+Ya resuelto, no hace falta hacer nada: punto 21 (token de Telegram de Valmont: funciona desde el 08/12, el asistente responde cada hora).
