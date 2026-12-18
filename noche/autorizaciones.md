@@ -824,3 +824,6 @@ Sin autorizaciones nuevas. Lo que más ayuda a vender ahora en estos dos: **Loto
 
 117. **LinguaTurbo · fusionar el PR #34 (guía Cambridge B1 Preliminary)** tras comprobar el formato del examen con la web oficial · la guía está hecha y probada, pero marcada «verificado: false» porque el entorno no dejó abrir cambridgeenglish.org (faltan minutos de Listening y duración total, no se inventaron) · di «comprueba y fusiona el PR 34 de LinguaTurbo».
 118. **Permitir a la sesión de noche el acceso a webs oficiales de exámenes (cambridgeenglish.org, wikipedia.org y similares)** para poder verificar los datos de las guías sin depender de la memoria · lo activa Iván en claude.ai → Ajustes → Capacidades → dominios permitidos.
+
+## Turno de las 10:13 del 18/12 (Valmont y Equity Intrinsic, publicados)
+Sin autorizaciones nuevas. Valmont tiene una guía nueva para el ahorrador de EE. UU. sobre cómo protegerse de la inflación, con botones a sus guías de pago; Equity Intrinsic tiene «Análisis fundamental para principiantes» con un ejemplo real de Apple que lleva al alta gratis y a la lista de espera de Premium. Lo que más acercaría a las dos a cobrar sigue siendo el punto 4 (enlaces de pago de «EL PULSO» e «INSIDER» de Valmont y de Equity Intrinsic Premium).
