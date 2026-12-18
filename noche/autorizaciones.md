@@ -917,3 +917,17 @@ Todo lo demás está hecho y funciona solo (pronósticos, Diario ES/EN, páginas
 10. **Plataformas de suscripciones**: Whop (la más usada en EE. UU. para pronósticos), Product Hunt, AlternativeTo, SaaSHub, Indie Hackers, Substack, Medium y directorios de Telegram (fichas listas en noche/kits/sportevlab.md).
 11. **Servicios gratis de Cloudflare** (chat de la web → tu Telegram, analítica con permiso) · di «sí a los servicios de Cloudflare de SportEVLab».
 12. **IVA de la Unión Europea** en la suscripción: pregúntalo a tu gestor (solo afecta a clientes de la UE).
+
+## Promozia · lista única de lo que te toca, en orden (18/12/2026 ~16:30, sustituye a las sueltas de arriba)
+Todo lo demás está hecho y funciona solo: ofertas, cupones y muestras gratis cada día de EE. UU. y España, páginas de búsqueda, noticias, asistente Zia, motores de revisión y aviso diario a Google y Bing. Cuando te pongas, de uno en uno; Claude te guía en cada paso.
+1. **Altas de afiliados** (punto 9, lo que más dinero trae): Amazon Associates EE. UU. y Amazon Afiliados España con info@promozia.com (y después eBay Partner Network, Awin y Booking). Pásame cada etiqueta y la pongo yo en data/affiliate.json: desde ese momento cada compra desde Promozia deja comisión.
+2. **Fusionar las mejoras, ya al día y sin choques**, en este orden: #5 (páginas de EE. UU. y España que se renuevan solas), #35 (12 páginas de España por tienda), #6 («Comparar precio en Amazon»), #11 (estudio diario de la competencia), #13 (6 motores que arreglan los datos solos), #15 (noticias de España sin las de Latinoamérica), #16 (precio más bajo visto en cada oferta) y por último #14 (alertas con precio máximo; lleva dentro el cobro de Premium #10 y Zia con IA #12) · di «fusiona las de Promozia».
+3. **Precio de Premium** (punto 67): propuesta 7,99 $/mes o 69 $/año (7,49 €/mes o 64 €/año en España), con 7 días de prueba · di «sí al precio de Promozia» o el que prefieras. Con tu sí, y avisándote antes, preparo el producto en Stripe.
+4. **Crear el bot de Telegram** (punto 20): en Telegram, @BotFather → /newbot → nombre «Promozia Alerts», usuario promozia_bot; pásame el token. Textos y comandos listos en noche/kits/promozia.md.
+5. **Servicios gratis de Cloudflare de Promozia** (puntos 24 y 53): alertas personales del bot, chat de la web a tu Telegram, IA gratis de Zia y analítica con permiso · di «sí a los servicios de Cloudflare de Promozia».
+6. **Marcar «Enforce HTTPS»** (punto 88): GitHub → Rastreador-de-Precios → Settings → Pages → casilla «Enforce HTTPS».
+7. **Google Search Console y Bing** (puntos 31, 32 y 70): verificar promozia.com en Search Console, enviar los mapas del sitio y después importar en Bing con 1 clic.
+8. **Redes y plataformas con social@promozia.com** (punto 68): Instagram @promozia.deals, Facebook, TikTok, YouTube @promozia, Pinterest, X, Product Hunt, AlternativeTo… (tú pones contraseña y código; fichas listas en noche/kits/promozia.md, «Vuelta 3»).
+9. **Lista de Brevo de Promozia** (punto 58) · di cuál es o «créala».
+10. **Opcional · Google Play y Microsoft Store**: la web ya se puede instalar como app; Google Play cobra una cuota única de alta, así que solo con tu sí.
+
