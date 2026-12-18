@@ -813,3 +813,9 @@ Sin autorizaciones nuevas. Study Analytic: guía nueva del examen de enfermería
 
 ## Turno de las 05:13 del 18/12 (LotoPulse y Nexus Terminal, publicados)
 Sin autorizaciones nuevas. Lo que más ayuda a vender ahora en estos dos: **LotoPulse · enlace de pago de Premium (punto 4)** antes del martes 22/12, porque la calculadora y la guía de la Lotería de Navidad van a traer muchas visitas ese día y hoy nadie puede pagar Premium; y **Nexus Terminal · precio en la misma moneda que Stripe (punto 91)**.
+
+## Añadido por el CEO (turno conversación, 18/12 ~05:50)
+
+114. **DAZMOND y DAZ Premium Fit · 16 diseños nuevos listos para imprimir** · suben el catálogo y dan producto nuevo que vender · están en el paquete entregado al dueño (ZIP «Disenos_DAZMOND_DPF_18dic»). Para venderlos hay que **crear cada producto en InterestPrint** (panel manual, no hay API) y **enlazar el cobro en Stripe**. Di «sí a crear los productos nuevos de DAZMOND y DAZ Premium Fit» y se hace con el dueño (él aprueba Stripe). DAZMOND: diamante + frases de millonario en inglés. DAZ Premium Fit: tigre + frases fuertes. Sin mezclar entre marcas.
+115. **Archivar la web duplicada vocal-dna-studio** (duplica a SingVoz/Talento-Vocal y ensucia el panel) · no se pudo por API (GitHub bloquea ajustes de repo por esta vía) · el dueño la archiva en GitHub (Settings → Archive) o dice «archiva vocal-dna-studio en mi Chrome».
+116. **ORION · conectar las redes personales del dueño** · ORION debe publicar la marca personal Ivan J. Valmont · la app de Meta «Community16 Social» es de la cuenta de marca (Daz PremiumFit) y la cuenta personal no está dentro; hay que meterla en la app (sesión limpia, 2 min) para Instagram+Facebook, y luego permisos propios de Threads, TikTok y YouTube. El Instagram @ivanjvalmont ya quedó aceptado como evaluador de la app.
