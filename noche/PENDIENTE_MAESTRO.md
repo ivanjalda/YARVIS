@@ -123,3 +123,13 @@ Confirmado leyendo el montaje de la tienda:
 - Regla de pedidos: InterestPrint son los ÚNICOS pedidos manuales (los hace Iván). TODO lo demás (Printify/Printful/wish4) = 100% automático, sin depender de que Iván mire el móvil.
 - Los pedidos de InterestPrint deben avisarse con un mensaje DEDICADO y separado («📦 Pedido de InterestPrint para hacer», con todos los datos del pedido y dirección), por el Telegram de YARVIS Y también por ORION, para que NO se pierdan entre cientos de mensajes. `[EQUIPO]` mejorar order_router + bots para este aviso distinto y agrupado.
 - Pendiente real (prioridad): activar la tienda API de DPF en Printify/Printful para que esos pedidos sí salgan solos.
+
+## VisaGlobo — lo que falta (al día 18/12 16:00; el resto lo hace el equipo)
+- `[TÚ]` Encender su bot y su servidor gratis en Cloudflare (alta, Telegram personal de cada suscriptor, chat con IA y cobro automático ya programados y probados; solo falta encenderlos) · está en el punto de Cloudflare de arriba.
+- `[TÚ]` Su enlace de pago de Premium en Stripe (ya está en la lista de los 7) y elegir precio: propuesta 12,99 $/mes, 99 $/año y Plus 24,99 $ (hoy 5 €).
+- `[TÚ]` Decidir la garantía «14 días o te devolvemos el dinero» para todos (sube ventas; hoy solo lo que exige la ley).
+- `[TÚ]` @BotFather: su bot de Telegram entra en la misma sesión que los demás.
+- `[TÚ]` Clave gratis de Gemini como secreto de ivanjalda/Visados (la misma sesión que las otras).
+- `[TÚ]` Comprobar en Search Console y Bing que visaglobo.com está dado de alta (lo hago yo contigo en un minuto si no lo está).
+- `[TÚ]` Abrir sus redes con social@visaglobo.com (usuario visaglobo.oficial) y Hotmart/Gumroad para sus 6 guías PDF (fichas listas en noche/kits/visaglobo.md).
+- `[EQUIPO]` Cargar el boletín de visas de enero de 2027 en cuanto lo publique EE. UU. (aún no ha salido).
