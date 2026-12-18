@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T08:05:31Z",
+ "actualizado": "2026-12-18T10:10:18Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -105,7 +105,14 @@
    "negocio": "NichoPro",
    "ruta": "noche/propuestas/2026-12-18/0610-nichopro-publicaciones.md",
    "tarea": "publicaciones"
+  },
+  {
+   "fecha": "2026-12-18",
+   "ia": "Gemini/gemini-3.1-flash-lite",
+   "negocio": "LotoPulse",
+   "ruta": "noche/propuestas/2026-12-18/1102-lotopulse-revision.md",
+   "tarea": "revision"
   }
  ],
- "total": 15
+ "total": 16
 }
