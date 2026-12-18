@@ -931,3 +931,17 @@ Todo lo demás está hecho y funciona solo: ofertas, cupones y muestras gratis c
 9. **Lista de Brevo de Promozia** (punto 58) · di cuál es o «créala».
 10. **Opcional · Google Play y Microsoft Store**: la web ya se puede instalar como app; Google Play cobra una cuota única de alta, así que solo con tu sí.
 
+
+## DAZ Performance · lista única de lo que te toca, en orden (18/12/2026 ~16:50, sustituye a las sueltas de arriba)
+Todo lo demás está hecho y funciona solo: portada de coaching EN/ES con el plan diario de Telegram a la vista, prueba gratis de 7 días sin cuenta, más de 180 páginas y guías (también en inglés para EE. UU.), enlace a Instagram en todas, publicación diaria en redes con el botón «🚫 No publicar», motores de revisión, viralidad, predicción semanal y aviso diario a Google y Bing. Cuando te pongas, de uno en uno; Claude te guía en cada paso.
+1. **Fusionar las 4 mejoras, al día y sin choques**, en este orden: #9 (urgente: que no se pierda ninguna publicación diaria en Instagram y Facebook), #8 (estudio diario de Trainwell, Future y Caliber), #10 (SEO técnico y botón «Empieza gratis 7 días» en 130 guías y artículos) y #17 (las guías nuevas mantienen el enlace a Instagram) · di «fusiona las de DAZ Performance».
+2. **Precio en dólares y nivel de precio** (puntos 34, 79 y 87; hoy «desde 1,99 €» también al cliente de EE. UU., y Trainwell o Future cobran 149-199 $/mes): propuesta Suplementos 4,99 $/mes, Entrenamiento 9,99 $/mes, Nutrición 9,99 $/mes, Completo 19,99 $/mes o 179 $/año y Elite 1:1 49 $/mes con tu revisión semanal · di «sí al precio de DAZ Performance» o el que prefieras. Con tu sí, y avisándote antes, preparo los enlaces en Stripe y los pongo en la versión inglesa.
+3. **Volver a subir el bot de Cloudflare** (punto 24): lleva el arreglo de las libras y conecta cada pago de la web con el Telegram del cliente · di «sí a los servicios de Cloudflare de DAZ Performance».
+4. **«Coach certificado»** (punto 97): la web promete revisión de un entrenador certificado · di «el coach soy yo, con estos títulos: …» (se pone tu nombre y títulos reales, da mucha confianza) o «quítalo».
+5. **Biografía de Instagram** (punto 71): dice Premium 4,99 €/mes y la web «desde 1,99 €» · se iguala con el precio que elijas en el paso 2.
+6. **Google Search Console y Bing** (puntos 31 y 32): verificar dazperformance.com en Search Console, enviar el mapa del sitio y después importar en Bing con 1 clic.
+7. **Redes con social@dazperformance.com** (puntos 37, 55 y 85): TikTok, YouTube, X, Threads y LinkedIn (tú pones contraseña y código; fichas listas en noche/kits/daz-performance.md), llave de Meta que no caduca, y ordenar Pinterest (pinterest.com/dazperformance) con tableros de entreno, nutrición, suplementos y rutinas.
+8. **Plataformas de clientes** (punto 37): Thumbtack, Bark, Fiverr, perfil de empresa de Google, Reddit y Quora.
+9. **«Programa DAZ 12 semanas»** en Hotmart, Gumroad y Payhip (punto 32; alta gratis, solo comisión al vender; propuesta 19,99 $) · di «sí al programa DAZ 12 semanas».
+10. **Dos dudas cortas**: ¿quito los enlaces a la tienda DAZ Premium Fit que quedan en páginas y mensajes? («quítalos» o «déjalos», punto 42) y ¿hay un 5.º plan en Stripe? (punto 43; en el repositorio hay 4).
+Ya no hace falta: la parte de DAZ Performance del punto 76 (Instagram en todas las páginas e idioma para Google) quedó hecha y en vivo el 08/12 y el 15/12.
