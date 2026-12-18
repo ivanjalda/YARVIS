@@ -890,3 +890,15 @@ Todo lo demás ya está hecho y funciona solo. Cuando te pongas, hazlo de uno en
 7. **Google Search Console y Bing** con nichopro.com (verificación en Cloudflare y enviar el mapa del sitio; Bing se importa desde Google en 1 clic).
 8. **Redes con social@nichopro.com**: Instagram, Facebook (tras pasar tú el control de seguridad de Facebook), TikTok, YouTube, Pinterest y X; fichas listas en noche/kits/nichopro-plataformas.md.
 9. **Plataformas**: Product Hunt, Indie Hackers, AlternativeTo, SaaSHub, G2, Capterra y Medium (textos listos en el mismo archivo).
+
+## ✅ APROBADO por Iván (18/12 15:13) — PRECIOS de los enlaces de pago Premium
+Iván confirma estos precios. Claude crea los enlaces de pago en Stripe y los conecta a cada web; NO se cobra nada hasta que un cliente compre. En dólares (mercado principal EE. UU.).
+- Equity Intrinsic Premium — 9,99 $/mes
+- LotoPulse Premium — 4,99 $/mes
+- Valmont «El Pulso de Valmont» — 9,99 $/mes
+- Valmont «The Valmont Insider» — 9,99 $/mes
+- VisaGlobo Premium — 12,99 $/mes (+ anual 99 $)
+- Promozia Premium — 4,99 $/mes
+- LinguaTurbo Premium — 12,99 $/mes (+ anual 89 $)
+- DAZMOND «Círculo Privé» — DESCARTADO por ahora (DAZMOND es tienda de ropa, no suscripción; revisar en el futuro como club VIP con ventaja clara).
+Tarea Claude: crear los 7 enlaces, conectarlos al botón Premium de cada web, comprobar que cada uno abre y cobra el precio correcto, y avisar. Marca estos planes como «activar Premium solo al pagar» (punto 7).
