@@ -4,11 +4,6 @@
  "funcion": "Mira la última ejecución de cada workflow de cada repo y avisa de fallos nuevos y de los que se arreglan",
  "historial": [
   {
-   "metrica": 2,
-   "ok": true,
-   "t": "2026-12-16T08:05:23Z"
-  },
-  {
    "metrica": 3,
    "ok": true,
    "t": "2026-12-16T12:50:39Z"
@@ -152,12 +147,17 @@
    "metrica": 3,
    "ok": true,
    "t": "2026-12-18T21:54:40Z"
+  },
+  {
+   "metrica": 3,
+   "ok": true,
+   "t": "2026-12-18T23:37:01Z"
   }
  ],
  "metrica": 3,
  "metrica_que_mide": "workflows en fallo",
  "nombre": "salud_workflows",
  "ok": true,
- "segundos": 16.6,
- "ultima": "2026-12-18T21:54:40Z"
+ "segundos": 19.8,
+ "ultima": "2026-12-18T23:37:01Z"
 }
