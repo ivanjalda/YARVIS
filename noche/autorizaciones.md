@@ -867,3 +867,14 @@ Sesión de Chrome abierta en la cuenta "DAZMOND & Co.". Conclusión: SÍ figurá
 - **Nexus Terminal y SportEVLab** · no revisados (cuentas aparte con otro correo); pendientes de mirar.
 
 **Lo que necesita un TOKEN de Iván:** crear la app gratuita de Pinterest (developers.pinterest.com) para publicar pines automáticos diarios con veto en todas las marcas → sin eso, los perfiles siguen vacíos aunque tengan visitas. Es EL paso que de verdad convierte las visitas en ventas. El resto (arreglar usuario/bio/portada de DAZMOND, crear tableros ordenados) lo hace Claude en la sesión abierta.
+
+## FALLO DE VIGILANCIA (detectado por Iván, 18/12 ~14:32) — PRIORIDAD ALTA, equipo
+
+Problemas reales llegaron hasta Iván SIN que ningún motor los detectara (Pinterest de DAZMOND vacío con 871 visitas/mes; perfiles de redes desordenados). «Saltaron todos los filtros.» Inadmisible: el equipo tiene que cazar esto, nunca el dueño. Dos causas de fondo:
+1. **No existe un motor que vigile la PRESENCIA SOCIAL.** Nadie comprueba si el Pinterest/Instagram/etc. de cada marca está lleno, ordenado, con logo, público y con enlace a la web.
+2. **Hay comprobaciones que salen en VERDE sin comprobar de verdad** (ej.: los 152 motores de Promozia rotos desde el 16/12 con el workflow equipo-radar en verde, sin analizar nada).
+
+ARREGLO (lo hace el equipo, no Iván):
+(a) **Motor de «vigilancia de presencia de marca»**: cada día revisa cada red de cada marca (¿llena? ¿ordenada? ¿con logo? ¿pública? ¿enlace a la web? ¿aparece en búsquedas?) y avisa al equipo y al Telegram de Iván cuando algo falle.
+(b) **Meta-motor «¿los motores corren de verdad?»**: comprueba que los motores de cada web se ejecutan (no solo que el workflow esté verde) y avisa si alguno lleva días sin correr.
+Objetivo: que estos fallos los cace el equipo solo. Añadir ambos a plan.md como motores nuevos prioritarios.
