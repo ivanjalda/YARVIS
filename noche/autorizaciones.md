@@ -845,3 +845,15 @@ Sin autorizaciones nuevas. DAZ Performance tiene una guía nueva en inglés para
 ## Apuntado por Claude con Iván (18/12 ~14:10) — SUPERVISADO, no lo hace el turno solo
 
 **Consumo de Claude · arreglar la causa REAL (releer conversaciones enteras).** El gasto alto NO es por la tarea «Reactivar conversaciones paradas» (esa mantiene los negocios avanzando y NO se pausa, decisión de Iván). Es porque las ~19 conversaciones fijadas son largas y se releen enteras cada hora al despertarlas. Arreglo acordado: dar a cada negocio un ayudante que empiece de cero y solo lea noche/plan.md (como ya hacen LotoPulse y las tandas de DPF), para gastar mucho menos SIN frenar el desarrollo; después, dejar de despertar las conversaciones gigantes. Lo hace Claude junto a Iván (toca tareas programadas), nunca un turno automático sin supervisión. Iván NO tiene que acordarse: queda aquí.
+
+## Apuntado por Claude con Iván (18/12 ~14:25) — ESTADO DE GOOGLE y PRIORIDAD
+
+**Hecho/comprobado hoy en Google Search Console (cuenta community16jalda@gmail.com):**
+- TODAS las webs principales ya están verificadas: auroraalma, dazmond, dazperformance, dazpremiumfit, equityintrinsic, linguaturbo, lotopulse, nexusterminalalerts, nichopro, sportevlab, studyanalytic, valmontco, visaglobo.
+- Valmont: mapa del sitio `sitemap.xml` CORRECTO, 115 páginas descubiertas por Google (el `sitemap-c16.xml` da «No se ha podido obtener» → quitarlo o arreglarlo). 
+- Por qué no hay visitas: NO es fallo técnico; son webs nuevas y Google tarda semanas/meses en mandar gente. La verificación y los mapas ya están.
+- `dynamitedaz.com` (antigua Valmont, dominio muerto) sale «sin verificar»; Google no deja borrarla sin verificarla y es inofensiva (la ignora). Dejar anotado por si se puede quitar más adelante.
+
+**PRIORIDAD PARA LOS TURNOS — «lo que se ve de cada web en Google» (orden de Iván 18/12):** para CADA web, revisar y dejar perfecto lo que ve el cliente en Google y al compartir el enlace: (1) título, (2) descripción, (3) imagen de vista previa (og:image) CON la marca, y (4) favicon = logo de la marca. Es lo primero que ve la gente; tiene que verse profesional y con el logo. No necesita permiso del dueño; es trabajo de los turnos, una web por vuelta, y se anota en plan.md.
+
+**Pinterest — ordenar, no abrir (nota de Iván):** las marcas YA están en Pinterest pero DESORDENADO. Pendiente: revisar el Pinterest de cada marca (DAZMOND, DAZ Performance, DPF, Valmont…) y ordenarlo (tableros con nombre y portada, pines en su sitio, perfil con logo y enlace a la web). Para pines automáticos diarios con veto sigue pendiente crear la app gratuita de Pinterest (autorización 52, DPF). Apuntado para hacerlo contigo cuando digas.
