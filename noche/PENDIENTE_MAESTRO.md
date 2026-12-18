@@ -43,6 +43,12 @@ El equipo mantiene este listado al día en cada turno.
 - `[TÚ]` Las PR que tocan cobros o precios necesitan tu sí.
 
 ## 6. ⚙️ DECISIONES Y VARIOS
+- `[TÚ]` **RealTribu · fusionar sus PR de motores** (#2 páginas de ciudad + Premium a los 10 min del pago; #7 a #19: calidad, competencia, redes con veto, moderación, activación, SEO, pagos sin terminar, bajas, velocidad, accesibilidad, Firebase, asistente, escaparate, referidos, valoraciones, idiomas). Todas probadas en seco. Di «fusiona las de RealTribu».
+- `[TÚ]` **RealTribu · precio de Premium**: propuesta 12,99 $/mes o 99 $/año (hoy 5 €); quien ya paga sigue a 5 €. Detalle en autorizaciones.
+- `[TÚ]` **RealTribu · «Citas +18»**: dejar esas tarjetas solo en su sección y quitar «citas» de 27 títulos de ciudad (parches listos).
+- `[TÚ]` **RealTribu · copia de seguridad**: elegir dónde se guarda (repositorio privado de GitHub o tu Google Drive); el motor ya está escrito.
+- `[TÚ]` **RealTribu · premio por invitar** (opcional): 1 mes Premium gratis por 3 amigos; toca cobros.
+- `[TÚ]` **RealTribu · Instagram y página de Facebook** (1-2 marcas al día; pones tú la contraseña).
 - `[TÚ]` Negocio nuevo «Plazo65»: tu sí al nombre y a comprar el dominio.
 - `[EQUIPO]` Cabeceras de seguridad y HTTPS obligatorio en las webs que faltan.
 - `[EQUIPO]` Quitar anuncios cruzados entre negocios (regla de no mezclar marcas).
