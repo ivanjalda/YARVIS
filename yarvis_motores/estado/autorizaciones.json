@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-18T14:05:07Z",
+ "actualizado": "2026-12-18T19:03:38Z",
  "avisos": [
   [
-   "autorizaciones_esperan:320",
-   "Esperan tu sí 320 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 9 días esperando."
+   "autorizaciones_esperan:370",
+   "Esperan tu sí 370 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 9 días esperando."
   ]
  ],
  "datos": {
-  "mas_antigua_horas": 223.2,
+  "mas_antigua_horas": 228.2,
   "por_apartado": {
    "1. Lo que hoy impide cobrar o vender": 27,
    "10. Para encender los motores nuevos (puntos 21, 24, 26 y 27": 49,
@@ -25,17 +25,21 @@
    "Añadido por el CEO (turno conversación, 18/12 ~05:50)": 3,
    "Añadido por el CEO (turno conversación, 18/12 ~09:55)": 2,
    "CEO (08/12)": 5,
+   "DAZ Performance · lista única de lo que te toca, en orden (1": 10,
    "Estado claves y redes (conversación con el dueño, 17/12 22:1": 9,
    "FALLO DE VIGILANCIA (detectado por Iván, 18/12 ~14:32) — PRI": 2,
    "Hecho (se quita de la lista)": 6,
    "NichoPro · lista única de lo que te toca, en orden (18/12/20": 9,
    "Nuevas desde las 04:30 (sin ordenar todavía)": 8,
+   "Promozia · lista única de lo que te toca, en orden (18/12/20": 10,
    "Resumen para la mañana (turno 09/12 04:50) — por orden de ve": 6,
    "Resumen para la mañana (turno 09/12 08:15) — por orden de ve": 6,
    "Resumen para la mañana (turno 09/12 10:15) — por orden de ve": 6,
    "Resumen para la mañana (turno 09/12 12:15) — por orden de ve": 7,
    "Resumen para la mañana (turnos 07/12, 05:30 y 06:35) — hazlo": 14,
    "Revisión de Pinterest hecha por Claude (18/12 ~14:30) — qué ": 4,
+   "SingVoz · lista única de lo que te toca, en orden (18/12/202": 11,
+   "SportEVLab · lista única de lo que te toca, en orden (18/12/": 12,
    "Turno conversación 18/12 ~14:30 (Valmont)": 1,
    "Turno de las 01:15 del 10/12 (DAZ Premium Fit y DAZ Performa": 12,
    "Turno de las 03:15 del 10/12 (RealTribu y SingVoz, publicado": 1,
@@ -58,34 +62,36 @@
    "Turno de las 23:15 del 09/12 (NichoPro y LinguaTurbo, public": 11,
    "Turno de noche (09/12 madrugada)": 2,
    "Turno del 15/12 por la tarde · CEO (puntos 35, 36, 38 y 42) ": 81,
-   "YARVIS · nombres del panel y web de voz repetida (conversaci": 9
+   "Valmont · lista única de lo que te toca, en orden (18/12/202": 7,
+   "YARVIS · nombres del panel y web de voz repetida (conversaci": 9,
+   "✅ APROBADO por Iván (18/12 15:13) — PRECIOS de los enlaces d": 8
   },
   "por_negocio": {
    "Aurora Alma": 20,
-   "DAZ Performance": 31,
-   "DAZ Premium Fit": 61,
-   "DAZMOND": 75,
-   "Equity Intrinsic": 22,
-   "LinguaTurbo": 21,
-   "LotoPulse": 26,
-   "Nexus Terminal": 22,
+   "DAZ Performance": 33,
+   "DAZ Premium Fit": 62,
+   "DAZMOND": 76,
+   "Equity Intrinsic": 24,
+   "LinguaTurbo": 22,
+   "LotoPulse": 27,
+   "Nexus Terminal": 23,
    "NichoPro": 17,
-   "Promozia": 33,
+   "Promozia": 41,
    "RealTribu": 17,
-   "SingVoz": 27,
-   "SportEVLab": 49,
+   "SingVoz": 31,
+   "SportEVLab": 52,
    "Study Analytic": 23,
-   "Valmont": 29,
-   "VisaGlobo": 19
+   "Valmont": 34,
+   "VisaGlobo": 20
   }
  },
  "funcion": "Cuenta lo que espera el sí del dueño por apartado y mide cuánto lleva esperando cada cosa",
- "metrica": 320,
- "ms": 28,
+ "metrica": 370,
+ "ms": 23,
  "nombre": "autorizaciones",
  "numero": 6,
  "ok": true,
- "resumen": "320 autorizaciones numeradas y 166 líneas «También»; 27 nuevas desde la última vuelta",
+ "resumen": "370 autorizaciones numeradas y 174 líneas «También»; 58 nuevas desde la última vuelta",
  "riesgo": {
   "Aurora Alma": 3,
   "DAZ Performance": 3,

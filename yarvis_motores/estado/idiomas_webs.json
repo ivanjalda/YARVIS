@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T14:05:09Z",
+ "actualizado": "2026-12-18T19:03:39Z",
  "avisos": [],
  "datos": {
   "por_negocio": {
@@ -63,7 +63,7 @@
     "dos_idiomas": true,
     "hreflang_en_portada": true,
     "lang_portada": "es",
-    "paginas_en": 120,
+    "paginas_en": 121,
     "paginas_es": 0,
     "portada": "index.html"
    },
@@ -71,8 +71,8 @@
     "dos_idiomas": true,
     "hreflang_en_portada": true,
     "lang_portada": "es",
-    "paginas_en": 461,
-    "paginas_es": 16,
+    "paginas_en": 462,
+    "paginas_es": 17,
     "portada": "index.html"
    },
    "Promozia": {
@@ -103,7 +103,7 @@
     "dos_idiomas": true,
     "hreflang_en_portada": true,
     "lang_portada": "es",
-    "paginas_en": 18,
+    "paginas_en": 19,
     "paginas_es": 0,
     "portada": "index.html"
    },
@@ -127,15 +127,15 @@
     "dos_idiomas": true,
     "hreflang_en_portada": true,
     "lang_portada": "es",
-    "paginas_en": 684,
-    "paginas_es": 684,
+    "paginas_en": 685,
+    "paginas_es": 685,
     "portada": "index.html"
    }
   }
  },
  "funcion": "Comprueba carpetas /en/ y /es/, hreflang y lang en la portada de cada repo",
  "metrica": 0,
- "ms": 1065,
+ "ms": 600,
  "nombre": "idiomas_webs",
  "numero": 18,
  "ok": true,
