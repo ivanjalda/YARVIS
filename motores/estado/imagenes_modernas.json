@@ -17,12 +17,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-17T18:57:57Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-18T19:44:03Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con casi todas las imágenes en formato antiguo",
  "nombre": "imagenes_modernas",
  "ok": true,
- "segundos": 5.1,
- "ultima": "2026-12-17T18:57:57Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-18T19:44:03Z"
 }

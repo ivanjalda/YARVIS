@@ -47,12 +47,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-17T18:58:39Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-18T19:44:47Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "motores sin prueba",
  "nombre": "pruebas_cobertura",
  "ok": true,
- "segundos": 0.7,
- "ultima": "2026-12-17T18:58:39Z"
+ "segundos": 0.6,
+ "ultima": "2026-12-18T19:44:47Z"
 }

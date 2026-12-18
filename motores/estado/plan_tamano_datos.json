@@ -1,8 +1,9 @@
 {
  "activos": {
-  "plan.md|grande": "pesa 361 KB y el límite cómodo es 300 KB; conviene archivar lo viejo en otro archivo."
+  "autorizaciones.md|grande": "pesa 173 KB y el límite cómodo es 150 KB; conviene archivar lo viejo en otro archivo.",
+  "plan.md|grande": "pesa 435 KB y el límite cómodo es 300 KB; conviene archivar lo viejo en otro archivo."
  },
- "ultima": "2026-12-17T18:58:29Z",
+ "ultima": "2026-12-18T19:44:42Z",
  "vistos": [
   "autorizaciones.md",
   "plan.md"

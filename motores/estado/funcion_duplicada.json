@@ -17,6 +17,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-17T18:57:48Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-18T19:43:56Z"
   }
  ],
  "metrica": 0,
@@ -24,5 +29,5 @@
  "nombre": "funcion_duplicada",
  "ok": true,
  "segundos": 5.2,
- "ultima": "2026-12-17T18:57:48Z"
+ "ultima": "2026-12-18T19:43:56Z"
 }

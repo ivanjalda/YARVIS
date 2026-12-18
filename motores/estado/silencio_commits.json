@@ -1,13 +1,8 @@
 {
  "cada_horas": 2,
- "detalle": "Último cambio de una persona o de Claude en YARVIS: hace 0.3 h",
+ "detalle": "Último cambio de una persona o de Claude en YARVIS: hace 2.1 h",
  "funcion": "Cuenta las horas desde el último cambio de una persona o de Claude en YARVIS (sin contar robots) y avisa si pasan de 4",
  "historial": [
-  {
-   "metrica": 6.1,
-   "ok": true,
-   "t": "2026-12-14T18:06:53Z"
-  },
   {
    "metrica": 10.5,
    "ok": true,
@@ -152,12 +147,17 @@
    "metrica": 0.3,
    "ok": true,
    "t": "2026-12-18T17:41:34Z"
+  },
+  {
+   "metrica": 2.1,
+   "ok": true,
+   "t": "2026-12-18T19:50:50Z"
   }
  ],
- "metrica": 0.3,
+ "metrica": 2.1,
  "metrica_que_mide": "horas desde el último cambio de una persona o de Claude",
  "nombre": "silencio_commits",
  "ok": true,
- "segundos": 0.8,
- "ultima": "2026-12-18T17:41:34Z"
+ "segundos": 1.0,
+ "ultima": "2026-12-18T19:50:50Z"
 }

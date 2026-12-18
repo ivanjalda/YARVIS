@@ -1,14 +1,14 @@
 {
- "firma": "52159c40f3fa",
- "ultima": "2026-12-17T18:56:18Z",
+ "firma": "434f40f03caa",
+ "ultima": "2026-12-18T19:42:37Z",
  "vistos": {
   "1": {
-   "desde": "2026-12-16T18:20:52Z",
-   "titulo": "Lo que hoy impide cobrar (apartado 1): PR #2 de SportEVLab, Merchant C"
+   "desde": "2026-12-09T00:00:00Z",
+   "titulo": "Llave nueva de Meta (punto 121)"
   },
   "10": {
-   "desde": "2026-12-16T18:20:52Z",
-   "titulo": "Acceso del turno a CEO-Community16 y a los dominios de las webs (Ajust"
+   "desde": "2026-12-18T19:42:37Z",
+   "titulo": "Archivar la web vieja vocal-dna-studio (punto 115): GitHub → vocal-dna"
   },
   "100": {
    "desde": "2026-12-11T15:07:51Z",
@@ -51,8 +51,8 @@
    "titulo": "Cloudflare"
   },
   "11": {
-   "desde": "2026-12-16T18:20:52Z",
-   "titulo": "Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí "
+   "desde": "2026-12-18T19:42:37Z",
+   "titulo": "Opcional"
   },
   "110": {
    "desde": "2026-12-15T00:00:00Z",
@@ -70,9 +70,41 @@
    "desde": "2026-12-15T00:00:00Z",
    "titulo": "SportEVLab"
   },
+  "114": {
+   "desde": "2026-12-18T19:42:37Z",
+   "titulo": "DAZMOND y DAZ Premium Fit"
+  },
+  "115": {
+   "desde": "2026-12-18T19:42:37Z",
+   "titulo": "Archivar la web duplicada vocal-dna-studio (duplica a SingVoz/Talento-"
+  },
+  "116": {
+   "desde": "2026-12-18T19:42:37Z",
+   "titulo": "ORION"
+  },
+  "117": {
+   "desde": "2026-12-18T19:42:37Z",
+   "titulo": "LinguaTurbo"
+  },
+  "118": {
+   "desde": "2026-12-18T00:00:00Z",
+   "titulo": "Permitir a la sesión de noche el acceso a webs oficiales de exámenes ("
+  },
+  "119": {
+   "desde": "2026-12-18T00:00:00Z",
+   "titulo": "DAZMOND"
+  },
   "12": {
-   "desde": "2026-12-11T15:07:51Z",
-   "titulo": "LotoPulse"
+   "desde": "2026-12-18T19:42:37Z",
+   "titulo": "IVA de la Unión Europea en la suscripción: pregúntalo a tu gestor (sol"
+  },
+  "120": {
+   "desde": "2026-12-10T00:00:00Z",
+   "titulo": "🔴 URGENTE"
+  },
+  "121": {
+   "desde": "2026-12-09T00:00:00Z",
+   "titulo": "Valmont"
   },
   "13": {
    "desde": "2026-12-11T15:07:51Z",
@@ -103,8 +135,8 @@
    "titulo": "Study Analytic"
   },
   "2": {
-   "desde": "2026-12-16T18:20:52Z",
-   "titulo": "«Sí a todos los servicios de Cloudflare» (punto 24): entre otras cosas"
+   "desde": "2026-12-18T19:42:37Z",
+   "titulo": "Correos de interesados con «primer capítulo gratis» (puntos 82, 58 y 5"
   },
   "20": {
    "desde": "2026-12-11T15:07:51Z",
@@ -147,8 +179,8 @@
    "titulo": "Abrir las redes que faltan (tú pones contraseña, teléfono y código; bi"
   },
   "3": {
-   "desde": "2026-12-16T18:20:52Z",
-   "titulo": "SportEVLab"
+   "desde": "2026-12-18T19:42:37Z",
+   "titulo": "Precios tachados (punto 69)"
   },
   "30": {
    "desde": "2026-12-11T15:07:51Z",
@@ -191,8 +223,8 @@
    "titulo": "LotoPulse"
   },
   "4": {
-   "desde": "2026-12-16T18:20:52Z",
-   "titulo": "URGENTE"
+   "desde": "2026-12-18T19:42:37Z",
+   "titulo": "Arreglos de web frenados por el control automático (punto 76, incluye "
   },
   "40": {
    "desde": "2026-12-11T15:07:51Z",
@@ -235,8 +267,8 @@
    "titulo": "LotoPulse"
   },
   "5": {
-   "desde": "2026-12-16T18:20:52Z",
-   "titulo": "Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí "
+   "desde": "2026-12-18T19:42:37Z",
+   "titulo": "Threads y TikTok (punto 27)"
   },
   "50": {
    "desde": "2026-12-11T15:07:51Z",
@@ -279,8 +311,8 @@
    "titulo": "Borrar dos ramas sobrantes (no tienen nada útil): LotoLab «motores-vir"
   },
   "6": {
-   "desde": "2026-12-16T18:20:52Z",
-   "titulo": "Una frase para lo ya probado: «fusiona todas las PR pendientes» y «sí "
+   "desde": "2026-12-18T19:42:37Z",
+   "titulo": "Biografía de Instagram en español e inglés (punto 71)"
   },
   "60": {
    "desde": "2026-12-11T15:07:51Z",
@@ -319,8 +351,8 @@
    "titulo": "Valmont"
   },
   "7": {
-   "desde": "2026-12-16T18:20:52Z",
-   "titulo": "Precios en dólares para EE. UU. (puntos 5, 34 y 87): Equity Intrinsic "
+   "desde": "2026-12-18T19:42:37Z",
+   "titulo": "Anuncios de Nexus y Equity en Valmont (punto 44)"
   },
   "70": {
    "desde": "2026-12-11T15:07:51Z",
@@ -363,8 +395,8 @@
    "titulo": "Precios a probar según la competencia (noche/competencia.md y competen"
   },
   "8": {
-   "desde": "2026-12-16T18:20:52Z",
-   "titulo": "Anuncios entre marcas (puntos 80 y 90): di «déjalos» o «quítalos»."
+   "desde": "2026-12-18T19:42:37Z",
+   "titulo": "Plataformas donde está el cliente (puntos 32 y 113): Product Hunt, Alt"
   },
   "80": {
    "desde": "2026-12-11T15:07:51Z",
@@ -407,8 +439,8 @@
    "titulo": "Nexus Terminal y SingVoz"
   },
   "9": {
-   "desde": "2026-12-16T18:20:52Z",
-   "titulo": "CEO (104-109): bot de Telegram del CEO, llaves gratis del juez de foto"
+   "desde": "2026-12-18T19:42:37Z",
+   "titulo": "Canal privado PRO de Telegram (punto 30): créalo y añade el bot como a"
   },
   "90": {
    "desde": "2026-12-11T15:07:51Z",

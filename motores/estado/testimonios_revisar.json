@@ -17,12 +17,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-17T19:01:36Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-18T19:50:58Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con testimonios o reseñas que revisar",
  "nombre": "testimonios_revisar",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-17T19:01:36Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-18T19:50:58Z"
 }

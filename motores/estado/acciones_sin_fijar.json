@@ -17,6 +17,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-17T18:55:35Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-18T19:41:53Z"
   }
  ],
  "metrica": 0,
@@ -24,5 +29,5 @@
  "nombre": "acciones_sin_fijar",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-17T18:55:35Z"
+ "ultima": "2026-12-18T19:41:53Z"
 }

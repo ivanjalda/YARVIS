@@ -1,14 +1,18 @@
 {
  "activos": {
+  "avisos|11c44b396918": "El aviso con clave 11c44b39 ha salido 3 días distintos; conviene agruparlo o arreglar su causa para que Telegram hable solo cuando aporta.",
   "avisos|2ac360dd1290": "El aviso con clave 2ac360dd ha salido 3 días distintos; conviene agruparlo o arreglar su causa para que Telegram hable solo cuando aporta.",
   "avisos|365d63800078": "El aviso con clave 365d6380 ha salido 4 días distintos; conviene agruparlo o arreglar su causa para que Telegram hable solo cuando aporta.",
   "avisos|3acf46f9c6dd": "El aviso con clave 3acf46f9 ha salido 3 días distintos; conviene agruparlo o arreglar su causa para que Telegram hable solo cuando aporta.",
   "avisos|400dcc3bdc61": "El aviso con clave 400dcc3b ha salido 4 días distintos; conviene agruparlo o arreglar su causa para que Telegram hable solo cuando aporta.",
   "avisos|4e662b5627ad": "El aviso con clave 4e662b56 ha salido 5 días distintos; conviene agruparlo o arreglar su causa para que Telegram hable solo cuando aporta.",
-  "avisos|5ca4cb304cbc": "El aviso con clave 5ca4cb30 ha salido 4 días distintos; conviene agruparlo o arreglar su causa para que Telegram hable solo cuando aporta.",
-  "avisos|616024abf87a": "El aviso con clave 616024ab ha salido 5 días distintos; conviene agruparlo o arreglar su causa para que Telegram hable solo cuando aporta.",
-  "avisos|abc948abe64d": "El aviso con clave abc948ab ha salido 3 días distintos; conviene agruparlo o arreglar su causa para que Telegram hable solo cuando aporta.",
+  "avisos|5ca4cb304cbc": "El aviso con clave 5ca4cb30 ha salido 5 días distintos; conviene agruparlo o arreglar su causa para que Telegram hable solo cuando aporta.",
+  "avisos|616024abf87a": "El aviso con clave 616024ab ha salido 6 días distintos; conviene agruparlo o arreglar su causa para que Telegram hable solo cuando aporta.",
+  "avisos|aaacae4db7be": "El aviso con clave aaacae4d ha salido 3 días distintos; conviene agruparlo o arreglar su causa para que Telegram hable solo cuando aporta.",
+  "avisos|abc948abe64d": "El aviso con clave abc948ab ha salido 4 días distintos; conviene agruparlo o arreglar su causa para que Telegram hable solo cuando aporta.",
+  "avisos|b3d410560e99": "El aviso con clave b3d41056 ha salido 3 días distintos; conviene agruparlo o arreglar su causa para que Telegram hable solo cuando aporta.",
   "avisos|c96c6c60c832": "El aviso con clave c96c6c60 ha salido 3 días distintos; conviene agruparlo o arreglar su causa para que Telegram hable solo cuando aporta.",
+  "avisos|d772e89ae1eb": "El aviso con clave d772e89a ha salido 3 días distintos; conviene agruparlo o arreglar su causa para que Telegram hable solo cuando aporta.",
   "avisos|d87038ad6bb0": "El aviso con clave d87038ad ha salido 3 días distintos; conviene agruparlo o arreglar su causa para que Telegram hable solo cuando aporta.",
   "avisos|fce21fafdf15": "El aviso con clave fce21faf ha salido 3 días distintos; conviene agruparlo o arreglar su causa para que Telegram hable solo cuando aporta."
  },
@@ -55,6 +59,9 @@
   ],
   "08bd659c6082db9778a6efd1e8ae474681fba503": [
    "2026-12-12"
+  ],
+  "0910d1f861c3ae5a55c437e1a5390c47c99af2cb": [
+   "2026-12-17"
   ],
   "0a8400fd41a7c03c2e78f86d780262d40da1b802": [
    "2026-12-17"
@@ -137,7 +144,8 @@
   ],
   "11c44b396918d6fbd57aebb14312512e4f518b9a": [
    "2026-12-11",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-17"
   ],
   "11f5ec56b00d8cd31505904d9a7ff5b8d4b8054f": [
    "2026-12-11"
@@ -179,6 +187,9 @@
   "15dc58931ba5e80fda5fe7aec85c8ce7a62a1b96": [
    "2026-12-15"
   ],
+  "162aa0405c457690ca2720401dfd4753e2f34e47": [
+   "2026-12-18"
+  ],
   "16fee06fbbc43edd622e3b468cf95d1c3c077deb": [
    "2026-12-10"
   ],
@@ -204,6 +215,9 @@
    "2026-12-13",
    "2026-12-17"
   ],
+  "19b500757f81036df87a20070f41edb746d01ce6": [
+   "2026-12-18"
+  ],
   "19d7282f8c721a312b8987885387ab9c33fe3c9f": [
    "2026-12-12"
   ],
@@ -216,6 +230,9 @@
   ],
   "1ad5f14cb263a3b3963dc3169b1090d6a30d7aeb": [
    "2026-12-12"
+  ],
+  "1adbfc08e846b37fa57449a615fc5c1d4cd1198a": [
+   "2026-12-17"
   ],
   "1b6cc841f21ff007291353aba22e3f8676e048cc": [
    "2026-12-16"
@@ -251,11 +268,17 @@
   "21d1da4e8c35cf7d3c0a3a53fbf662cefb9dd477": [
    "2026-12-16"
   ],
+  "223d820f7d1bea5da4ede44cbb24b509613e1973": [
+   "2026-12-18"
+  ],
   "22473b2d64f8055e6100c6697ab44d1f6e959fe3": [
    "2026-12-10"
   ],
   "225819419bfb19e9ef808f98202144784863379f": [
    "2026-12-11"
+  ],
+  "23e8fbc8a815d4bfa2b46e54ae006b9fe58811a8": [
+   "2026-12-17"
   ],
   "2407043b1072458d46b479f6f798e6a8f0135a0f": [
    "2026-12-12"
@@ -273,7 +296,11 @@
    "2026-12-11"
   ],
   "255880177a2b547c7a75e93ac039698546f45317": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-17"
+  ],
+  "25b3b0346eca090358c0ac854bdcd5a590cf9a07": [
+   "2026-12-17"
   ],
   "263172976d5f9e322b1c4aaf7d750cb63a83d127": [
    "2026-12-14"
@@ -283,6 +310,15 @@
   ],
   "263b4a229e05aef197ed36800e40c97baa60558d": [
    "2026-12-12"
+  ],
+  "26588a900b72f51b3b9862d0934877051c847801": [
+   "2026-12-17"
+  ],
+  "269ac17c94a8c37dfebb269f605ca5fad4f78ad4": [
+   "2026-12-18"
+  ],
+  "26b9cc620170669609917e989cd8755859b882ff": [
+   "2026-12-18"
   ],
   "26ddfc7d2d3cad181a4bec7d44f2a994ca183449": [
    "2026-12-15"
@@ -304,7 +340,8 @@
    "2026-12-11"
   ],
   "29295f605127eb10560a1c2c5f978910cc9b9cb6": [
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-18"
   ],
   "2935364c0f5d92348b8c6049e79611bd627b811a": [
    "2026-12-11"
@@ -356,6 +393,9 @@
   ],
   "31648496af7017b4fe5043c093e5294758705bcd": [
    "2026-12-13"
+  ],
+  "31a12ab7859f0a12dfb219a711fa940dfcf7e589": [
+   "2026-12-18"
   ],
   "322480bc94dc2fdcb5a31f7a29cbf0772bf64cce": [
    "2026-12-17"
@@ -433,6 +473,9 @@
    "2026-12-11",
    "2026-12-13"
   ],
+  "394852860f4b3318d199a08a3091e29d2073fad6": [
+   "2026-12-17"
+  ],
   "39a1b9c26a182e7cfa186a45b791b2a47be6eb3a": [
    "2026-12-16"
   ],
@@ -441,6 +484,9 @@
   ],
   "3a4feb7eef9081a32c0b7a34a5e256065549ff02": [
    "2026-12-11"
+  ],
+  "3a73aee8bb404ed68ed196708b9c2438c2f25a0d": [
+   "2026-12-18"
   ],
   "3acee469dee8dd5c66c3f02044eb9cf5aebc1ae4": [
    "2026-12-12"
@@ -452,6 +498,9 @@
   ],
   "3b26b5b215f0d021e6456748e3968cc2e8cc7bd2": [
    "2026-12-10"
+  ],
+  "3b31216694d252d81396a117da9f208f93aea8af": [
+   "2026-12-17"
   ],
   "3bb8f7c0ecf126c832ed27a00f47b90597047be3": [
    "2026-12-14"
@@ -522,6 +571,9 @@
   "431886b970c990aaad24d5612ec8f641c402fcb1": [
    "2026-12-10"
   ],
+  "4331cf6235692b01363bcd6da514c45671a018f9": [
+   "2026-12-18"
+  ],
   "4344e78be47f9c44f6573ca2eb13fdfbc09c518a": [
    "2026-12-11"
   ],
@@ -588,7 +640,11 @@
    "2026-12-11"
   ],
   "4af9093f6850bdf7470eff5963ebc0ae7448c0d6": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-17"
+  ],
+  "4bbbfe9234021bbb49118e39777d18f5bb67a710": [
+   "2026-12-18"
   ],
   "4bc72fd94348cb1595ba3ac8240ccbad174644f0": [
    "2026-12-17"
@@ -614,6 +670,9 @@
   "4d250df678e5119fb65b3f444e7b4b8e4df10081": [
    "2026-12-11"
   ],
+  "4d35c809b11310d888ee4974276a40650ee10388": [
+   "2026-12-18"
+  ],
   "4e566bbb2c18cdbfc117077c0f1d87531ccc3356": [
    "2026-12-10"
   ],
@@ -627,6 +686,12 @@
   "4f037654ce83a01b1a6d82e25232970b9c51e084": [
    "2026-12-16"
   ],
+  "4f5d910c9e21efe3120f059ac5f124af1e3de1c6": [
+   "2026-12-18"
+  ],
+  "4f5e5aa9af4ec855c0f0a7bf131e065a206654bf": [
+   "2026-12-17"
+  ],
   "4ff4630a14bc8b0c7bdcdcb09e4235d78cc5a91a": [
    "2026-12-12",
    "2026-12-14"
@@ -636,6 +701,9 @@
   ],
   "5030f5d14ee078ace947f688dae0285dd443ee95": [
    "2026-12-13"
+  ],
+  "5090a6bc20e1df1d17d875cb767a1de16d46d47a": [
+   "2026-12-18"
   ],
   "50f0b450b9b5b7fe4665f32d1e11a5a74772a530": [
    "2026-12-17"
@@ -664,17 +732,24 @@
   "53dbb92f1ccd0189fbebd0017de56d55c0e37a74": [
    "2026-12-11"
   ],
+  "544d703ebd28aa784bda7b606f9e90b75799b41b": [
+   "2026-12-18"
+  ],
   "547e67033906ee59b572caf3dd4ffd461a5f9640": [
    "2026-12-13"
   ],
   "558b76cd8d4df2e2aad8a2e95c75ddf010032548": [
    "2026-12-13"
   ],
+  "55f2625593c4511b8757a019237ca07710a5d34a": [
+   "2026-12-17"
+  ],
   "56531184195fbb3e1ac7650ede0327fc2f0ca560": [
    "2026-12-12"
   ],
   "567be9108be29568632e28b247bfdb9059f35ffc": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-17"
   ],
   "5763607a06e701ced7e989b424d87c216ab7e44f": [
    "2026-12-16"
@@ -692,8 +767,14 @@
   "5898dd975b1daefc65dfe2f1f2799843b0854702": [
    "2026-12-11"
   ],
+  "58e91f268ca9380d660a710634f6ddc07ab4bde7": [
+   "2026-12-18"
+  ],
   "5929a7863c188df99908b6a3a163e31365b2e51c": [
    "2026-12-17"
+  ],
+  "596939f80a241824588e46c585c06c81c89bdf88": [
+   "2026-12-18"
   ],
   "59a7f617de395ea403996f8423bbd8781f6f9803": [
    "2026-12-16"
@@ -714,10 +795,12 @@
    "2026-12-11"
   ],
   "5befe6d6f948dc00dd0c515830e8ed8603c916ba": [
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-17"
   ],
   "5c0b8ffdb2a0700f2962a344a06d9141ecd94ddb": [
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-18"
   ],
   "5c886a66b0a10803cf01e76aeaa44ddb6b03a8b3": [
    "2026-12-17"
@@ -726,7 +809,11 @@
    "2026-12-11",
    "2026-12-12",
    "2026-12-14",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-18"
+  ],
+  "5cc159f91fd7d8db72bc3b16fccaf5aee31d4adc": [
+   "2026-12-17"
   ],
   "5d1362b30885f7ed451de32468744479d11f08fa": [
    "2026-12-15"
@@ -739,6 +826,9 @@
   ],
   "5d759b113ebe5e1c045dd0072d9ae32b86d07b05": [
    "2026-12-16"
+  ],
+  "5e226341bbd4f3e75b9e63a3809bb90a5ccf48bb": [
+   "2026-12-18"
   ],
   "5e4709ff2f7557956833a231687434f689cb515f": [
    "2026-12-13"
@@ -770,7 +860,8 @@
    "2026-12-12",
    "2026-12-13",
    "2026-12-15",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-17"
   ],
   "617c9bcbc69cf3d31239cf387d05fb62ca13c6ff": [
    "2026-12-17"
@@ -807,7 +898,8 @@
    "2026-12-16"
   ],
   "64aff6d453a1ed4ab8e9e05657d49c7a8d927182": [
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-18"
   ],
   "64e5fe8b22a63433171b7859c87f21d7f36538fb": [
    "2026-12-15"
@@ -884,6 +976,9 @@
   "739827e1ed246fd40d03f27c9421dfcb12a21a84": [
    "2026-12-12"
   ],
+  "747687d566bd9e480338601f8dcbb6e9d579b399": [
+   "2026-12-17"
+  ],
   "74d386aa905c1bdffb8dad391553459d96c44283": [
    "2026-12-12"
   ],
@@ -901,6 +996,9 @@
   ],
   "7623d3514dadd5b7d451a054c8a255e2535598e3": [
    "2026-12-13"
+  ],
+  "7686d872691f54c7af85b4ccb1c00e558dd203d6": [
+   "2026-12-17"
   ],
   "769bcac111310fa2068647ffa89f9fe0929898b5": [
    "2026-12-12",
@@ -920,16 +1018,26 @@
    "2026-12-13"
   ],
   "77c78cdbf11c3380be05c2c3bea0f3d7bda36f72": [
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-18"
+  ],
+  "7840f6dcf3a3a13545b4464a077020c54ea60aa0": [
+   "2026-12-18"
   ],
   "78e47112f381027e64c0f483c6b80960e04eac54": [
    "2026-12-14"
+  ],
+  "7956443b1722d243f07bbdc1146f36911596973a": [
+   "2026-12-18"
   ],
   "7973689601d45379375f809ccea392b80bf73e08": [
    "2026-12-12"
   ],
   "79948b3794012984e1a7a831ad3bada8cbbe1473": [
    "2026-12-12"
+  ],
+  "79c025fbeef9840ab6dc2fb5b4f2fa2a541f9b0c": [
+   "2026-12-17"
   ],
   "79ce7c1b740b920426dbaf3958918cfb5da359a1": [
    "2026-12-16"
@@ -945,6 +1053,9 @@
   ],
   "7b220dca6378c746d000b575b47e66141a850c8e": [
    "2026-12-16"
+  ],
+  "7bcb72548190949211788573f2beb5d134b54cbd": [
+   "2026-12-17"
   ],
   "7c7138b6b122649d6089e8bebf7f9107e36558f5": [
    "2026-12-11"
@@ -1005,6 +1116,9 @@
   "825e27245ab5e2f233adbe27e0daf983566b1862": [
    "2026-12-11"
   ],
+  "8290e9befc9295c8916da90ade572330c31d0270": [
+   "2026-12-17"
+  ],
   "82c9071a988fc5389284a81d80d7ec89331bad11": [
    "2026-12-17"
   ],
@@ -1020,11 +1134,17 @@
   "842bbed1f185714f7da969e319be4fd5b10f902c": [
    "2026-12-16"
   ],
+  "8457ff6dcccf0751685358d1c312f9189ad4b4a0": [
+   "2026-12-18"
+  ],
   "84a1305128c4d7a98db873e3df899020d20c3a7a": [
    "2026-12-16"
   ],
   "8533f3e1be68d3a0872c0b3ce2e81038c0461492": [
    "2026-12-16"
+  ],
+  "855455a8efa3814aa1ba87a16994d873f8603462": [
+   "2026-12-18"
   ],
   "861b372c94c9f2adc7da8b9f2a3d0aaf241cf154": [
    "2026-12-16"
@@ -1042,6 +1162,9 @@
   "86a6c372d03b75c9e0e801f46465de9dd010d9ac": [
    "2026-12-13"
   ],
+  "86c0aa2654b864426f9398c6545d1265788fd645": [
+   "2026-12-17"
+  ],
   "8807c741430017e9b0309116103a1020b8071b38": [
    "2026-12-13"
   ],
@@ -1050,6 +1173,9 @@
   ],
   "886f19078b0a45c717a59cbcf076369af8a95df6": [
    "2026-12-13"
+  ],
+  "88d6afce6c7ed69751e97cebdd158d925679f635": [
+   "2026-12-18"
   ],
   "8c16efc91ff669573ec48b2e5a86ba594aaa98ae": [
    "2026-12-14"
@@ -1062,6 +1188,9 @@
   ],
   "8ce8f0176fd2f12d8d231852c75b4f71868e9b57": [
    "2026-12-10"
+  ],
+  "8d5354134b26a7858f4410ca25fbe7621d8d7ad0": [
+   "2026-12-18"
   ],
   "8e2b5e71e9978d8ef598bb9be4df13bc5096abee": [
    "2026-12-11"
@@ -1115,7 +1244,8 @@
    "2026-12-16"
   ],
   "9671225000aea88924af2f30b90825f1a0dbc143": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-17"
   ],
   "96ab055df0444eb656c47ffd97132c5916982f38": [
    "2026-12-11"
@@ -1130,6 +1260,9 @@
    "2026-12-15"
   ],
   "97f67dbbcd3acc556c473eba7ca257d1156aeccb": [
+   "2026-12-17"
+  ],
+  "98192fbe6fe08842038b3d2bf729f179fd65fe38": [
    "2026-12-17"
   ],
   "9853e5b27e2b401bdcbd4f52620b50a4b387c7b0": [
@@ -1147,6 +1280,9 @@
   "9b8f12175d81660112901a0df2f5ddfeedd57e66": [
    "2026-12-12"
   ],
+  "9c270cb8f52e584ab20d2e8f89af3a67e903c503": [
+   "2026-12-18"
+  ],
   "9d205817bae323cf123e9bfdcd239eafc00fdc0f": [
    "2026-12-10"
   ],
@@ -1159,6 +1295,12 @@
   "9df9925d0648d9295369822b6c9138899a5a6525": [
    "2026-12-15"
   ],
+  "9eeec7a2425465822b9a4bd09a8e38705b85a37c": [
+   "2026-12-17"
+  ],
+  "9f22a4812d2921128a1efdfd9a54ed1a76fb57cc": [
+   "2026-12-18"
+  ],
   "9f5a789d69e702066b9d10ed4d5168222103ba42": [
    "2026-12-16"
   ],
@@ -1169,7 +1311,14 @@
    "2026-12-11"
   ],
   "9fe744f82293c922c5e74c9742c1ae95afa5d88f": [
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-17"
+  ],
+  "a06f88d404ee462222f6d0a9a0b28a0698e7a14b": [
+   "2026-12-18"
+  ],
+  "a09ea9cd1700898963ab17cab19c133651e205e8": [
+   "2026-12-18"
   ],
   "a1282fe6e000ef1143ede42f71e56f8c9df37ba1": [
    "2026-12-16"
@@ -1182,6 +1331,12 @@
   ],
   "a1ef93062311bca55c4c0c08a0621a71d26cd5a8": [
    "2026-12-16"
+  ],
+  "a24e9af61a7db297bcd1f02ae58358ab8ea943fe": [
+   "2026-12-18"
+  ],
+  "a271ecc160a258ec7b174b8b1ea717218e6818d0": [
+   "2026-12-17"
   ],
   "a2a568bf39cb5934916fc6fe810787fc9bae9e1c": [
    "2026-12-10"
@@ -1201,6 +1356,9 @@
   "a65100d127575cddca5aa8da5e8dfb3bd4d1e743": [
    "2026-12-15"
   ],
+  "a69433fd95553fe8c9f553a3319eef95c6dfdabc": [
+   "2026-12-17"
+  ],
   "a8834a35269d269f7906e935636881fa234d98bb": [
    "2026-12-11"
   ],
@@ -1210,15 +1368,22 @@
   "a97cc777ce7cb159216f03eeb2057e5cfb8ac7de": [
    "2026-12-12"
   ],
+  "a9982a7f35fa2076e8f947cad19177b3028556c9": [
+   "2026-12-17"
+  ],
   "a9fa487e309f7bbc02f3312b61da0162bfdca536": [
    "2026-12-13"
   ],
   "aa297678d92877ace648fc24f955d27d396701bb": [
    "2026-12-13"
   ],
+  "aa7885cd5c2d94d3b0b29f7e2309a0f980570594": [
+   "2026-12-17"
+  ],
   "aaacae4db7beb43acafc73edc31d08aec47b1fa6": [
    "2026-12-11",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-18"
   ],
   "ab76c600035da504b210a882eb6c12872e3d1aca": [
    "2026-12-10"
@@ -1226,7 +1391,8 @@
   "abc948abe64da81a06ceceebf9875cb84a0f11cd": [
    "2026-12-13",
    "2026-12-15",
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-18"
   ],
   "abd7e033ef4970a0afdd9ea9a980d9d2d5fb1fb1": [
    "2026-12-13"
@@ -1237,8 +1403,14 @@
   "ac640be18caea3bfbe928a4dfb921578f1760538": [
    "2026-12-13"
   ],
+  "acb8dc5ba596380aef17e1939808d19420b67741": [
+   "2026-12-18"
+  ],
   "acc20c1ee2d4841665252f3ca1eac4ece2c0771f": [
    "2026-12-13"
+  ],
+  "ae03ce5ada3d947cebf1409d7168b325c25e2771": [
+   "2026-12-18"
   ],
   "ae124c672c0a42d671cf1d9383d1684f4ab9a658": [
    "2026-12-15"
@@ -1283,7 +1455,8 @@
   ],
   "b3d410560e990e8d7d08ff6f28a9749f4dcef1f4": [
    "2026-12-11",
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-17"
   ],
   "b3fcd61b9dfdf66f903e17bed6f7c4f9f7e9bda0": [
    "2026-12-13"
@@ -1306,6 +1479,9 @@
   "b5a969380e8585fcdc19ffd2d31aa949b7a3ed1e": [
    "2026-12-16"
   ],
+  "b5c141e5bde99359cb6a837830a687f6a2e29a49": [
+   "2026-12-17"
+  ],
   "b65f3634ef9f220457e9fd877d811935b5d3411b": [
    "2026-12-12"
   ],
@@ -1324,6 +1500,9 @@
   "b7a095f94e4448c548882cb212ac6fa8d98c4477": [
    "2026-12-12"
   ],
+  "b7b0f5a2f835de3b65f3b1cef8524b124b4005fa": [
+   "2026-12-17"
+  ],
   "b87da3bbf0c866ccc77d9b966c4ec799f7674787": [
    "2026-12-14"
   ],
@@ -1339,9 +1518,18 @@
   "b98d7b8d666ea95cfc08ed04c567592bb988a5d7": [
    "2026-12-11"
   ],
+  "b996470d434c199d4830d5901a6e8d2fc5fdd475": [
+   "2026-12-17"
+  ],
+  "b9da4d8c9d6c8bf614ada29cb9618f8cceb2c19a": [
+   "2026-12-17"
+  ],
   "ba438a8e9bba8c06156e4add42d743542f752053": [
    "2026-12-12",
    "2026-12-16"
+  ],
+  "baf3b5ab6ec36fdf8ff22ca047f7a285c38fddd7": [
+   "2026-12-17"
   ],
   "bb068eae0ab5bfd83299b707afaf3589b2be96be": [
    "2026-12-11"
@@ -1407,6 +1595,12 @@
   "c124495cb339372ab800640929ecfaad965ab201": [
    "2026-12-16"
   ],
+  "c16951b3f88543872f04b77242672bf2884a9330": [
+   "2026-12-17"
+  ],
+  "c19c5f360f17807904a7690f19c40dfbc15b1f54": [
+   "2026-12-17"
+  ],
   "c2309d5ddb21342fd310426e8fad19ec5fc151e0": [
    "2026-12-16"
   ],
@@ -1443,6 +1637,9 @@
   "c5c6b88bebc4ef14435a5eadf6ef3bf298e49083": [
    "2026-12-11"
   ],
+  "c6deeb127e17b0a6f5f27acaaadc22f251b83172": [
+   "2026-12-17"
+  ],
   "c6f19414a53cddce1b885bbcc094da6dcb7d414f": [
    "2026-12-11"
   ],
@@ -1454,8 +1651,14 @@
    "2026-12-14",
    "2026-12-16"
   ],
+  "c97f995ee7edda0714d0e74edf5091e4dcd4bbf9": [
+   "2026-12-17"
+  ],
   "c996c97f637729140c968680c8abd8324a5c778a": [
    "2026-12-11"
+  ],
+  "c99a15812b681e506aeead047f16040c5bee08db": [
+   "2026-12-17"
   ],
   "c9f914aff437aa54737e09181c36fbe68ea4ad51": [
    "2026-12-12"
@@ -1476,11 +1679,15 @@
   "cb7d202a9f68045d9ae252b7cc9e259d559408e2": [
    "2026-12-11"
   ],
+  "cba45afc120c6f61a4fcf0e8c6e7e94f9ca0326d": [
+   "2026-12-18"
+  ],
   "cba69c4fd554e867ddb1042e1b6ca90bbafac5ab": [
    "2026-12-16"
   ],
   "cc1ab5fa1118f9f89e20da24265643d3b8571805": [
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-18"
   ],
   "cc5d1962395ec25525bd4a8d6a9b750416dc6233": [
    "2026-12-16"
@@ -1517,6 +1724,9 @@
   "d025e011db514135461f6f9bcd05739e337d1beb": [
    "2026-12-16"
   ],
+  "d03ff285d6e526f453e727bc301023f86b86a428": [
+   "2026-12-17"
+  ],
   "d1144aef58c31260b4c363630b0514bda12ba2e3": [
    "2026-12-11"
   ],
@@ -1534,6 +1744,9 @@
   ],
   "d3aaaf1a1433813b3c7c6045feceb2bfec5162fc": [
    "2026-12-13"
+  ],
+  "d3bb6616805f7343dcbe245892722cb892168df1": [
+   "2026-12-18"
   ],
   "d45a0a6d1face6f5842d026ed3b0f81bf3660456": [
    "2026-12-13"
@@ -1556,12 +1769,16 @@
   "d66ec3a410fa65e71baf8c65d53d46dc0969cc94": [
    "2026-12-14"
   ],
+  "d67c030dcbfacf51a4cc55ec06ccc2fcfdfbe51f": [
+   "2026-12-18"
+  ],
   "d6ef789e08020aa9da3aa32c5558cb450c74135e": [
    "2026-12-12"
   ],
   "d772e89ae1eb6506997834885ba0fc840475c3bc": [
    "2026-12-14",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-18"
   ],
   "d777c1697ec5d94e0b91b6af9c48202f8ddd7424": [
    "2026-12-13"
@@ -1581,6 +1798,9 @@
   "d8e2295678d4d4c98aa662ddc21ca29cb2cc4eb0": [
    "2026-12-16"
   ],
+  "d90e4ab7975a9ae0a5e54cb199ef6d186b3c90e0": [
+   "2026-12-18"
+  ],
   "da7425a59892fdb19a33dfdb4d49aa649ec32078": [
    "2026-12-12"
   ],
@@ -1592,6 +1812,9 @@
   ],
   "dbf81c7a8a191551d193c0ce5a52bd43235e1ea1": [
    "2026-12-16"
+  ],
+  "dd4e4e957469f5fadfc34d783efd72fb8826431e": [
+   "2026-12-18"
   ],
   "dd72f6512959c5931db4ae1feaeb64621defa08a": [
    "2026-12-11"
@@ -1613,6 +1836,9 @@
   ],
   "df7331a1fa049ebef545c3f258b9f068fc4085cc": [
    "2026-12-16"
+  ],
+  "dfece741489b83b0ebd90492df7ed53a259339db": [
+   "2026-12-18"
   ],
   "e09925b1e5b7e788397918b77f682e35bb7ea294": [
    "2026-12-13"
@@ -1680,7 +1906,8 @@
    "2026-12-15"
   ],
   "e887c63253501c525d2c3ed3b4574dd3cb0bd957": [
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-17"
   ],
   "e88b5b7a17e150b27bacc0500079915032222291": [
    "2026-12-11"
@@ -1693,6 +1920,9 @@
   ],
   "e8abc9218bfbd363d94bc1e3f62f70f88453015b": [
    "2026-12-13"
+  ],
+  "e8d1d41007a9e41db310b242e59a36d21adee82a": [
+   "2026-12-17"
   ],
   "e8d25b655f195940ebfdcabd575a65f14ecda3be": [
    "2026-12-17"
@@ -1728,7 +1958,8 @@
    "2026-12-16"
   ],
   "ecb011b06972586f0740b2b2c69f2ee1ac28de9e": [
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-17"
   ],
   "ed0fb8fef5778dcb37120330fff210626b92283b": [
    "2026-12-14"
@@ -1742,8 +1973,14 @@
   "ee3e139a686fa00bfdbd901bcf59e5ef83640509": [
    "2026-12-16"
   ],
+  "ee5c0f22e374093db85c3c7863a79e97a49eb732": [
+   "2026-12-18"
+  ],
   "ee66a36ed34c03a4509429e9ed2fb1dd9874292f": [
    "2026-12-16"
+  ],
+  "ef1c4b9886beb8a1bed469ec3339298fecffcdf3": [
+   "2026-12-18"
   ],
   "ef8f08c6316b9706db90f23da6a75b1d8808228a": [
    "2026-12-11"
@@ -1753,6 +1990,9 @@
   ],
   "f1804b23a03ced414ea12fb52e225e396c5edf6d": [
    "2026-12-10"
+  ],
+  "f2642f6dd1dd89798775377422a1ea6dc98cd523": [
+   "2026-12-18"
   ],
   "f2652f2e8f2321d67e309fd2a9fb241cfd3e016c": [
    "2026-12-11"
@@ -1785,14 +2025,21 @@
   "f668282faef92a5440673756315e0bce633ad6be": [
    "2026-12-16"
   ],
+  "f6eb1ea3c200b630783db9315f0fdcb9c34e0481": [
+   "2026-12-17"
+  ],
   "f7db4b571584d72234617f1835c86e42b76e151b": [
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-18"
   ],
   "f7e631f5b577a0eb4bb48440ea682207342856ea": [
    "2026-12-16"
   ],
   "f91e154a2017a77639d022a158d8643972a14bbd": [
    "2026-12-12"
+  ],
+  "f94cfbdf7d2604cfc59150d160b18ebd35712791": [
+   "2026-12-18"
   ],
   "f99162cc3abd993cf03100bfd4554e3cac449bad": [
    "2026-12-11"
@@ -1824,6 +2071,9 @@
   "fbf72bd688bce1d25b155c29ae632477485a7368": [
    "2026-12-10"
   ],
+  "fc2716c774157cafdc1a77af924a8bef4b8992d6": [
+   "2026-12-17"
+  ],
   "fc4ba8b87c7021d76423178399b8351004b7d838": [
    "2026-12-11"
   ],
@@ -1854,7 +2104,7 @@
    "2026-12-12"
   ]
  },
- "ultima": "2026-12-17T18:56:19Z",
+ "ultima": "2026-12-18T19:42:38Z",
  "vistos": [
   "avisos"
  ]

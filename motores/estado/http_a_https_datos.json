@@ -1,7 +1,6 @@
 {
  "activos": [
   "auroraalma.com|http",
-  "dazpremiumfit.com|http",
   "linguaturbo.com|http",
   "nichopro.com|http",
   "promozia.com|http",
@@ -9,7 +8,6 @@
  ],
  "textos": {
   "auroraalma.com|http": "http://auroraalma.com se abre sin cifrar y no redirige a https.",
-  "dazpremiumfit.com|http": "http://dazpremiumfit.com se abre sin cifrar y no redirige a https.",
   "linguaturbo.com|http": "http://linguaturbo.com se abre sin cifrar y no redirige a https.",
   "nichopro.com|http": "http://nichopro.com se abre sin cifrar y no redirige a https.",
   "promozia.com|http": "http://promozia.com se abre sin cifrar y no redirige a https.",

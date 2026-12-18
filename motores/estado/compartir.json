@@ -77,12 +77,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-17T18:57:03Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-18T19:43:10Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con etiquetas de compartir incompletas",
  "nombre": "compartir",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-17T18:57:03Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-18T19:43:10Z"
 }

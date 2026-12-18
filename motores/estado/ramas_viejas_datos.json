@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T19:01:01Z",
+ "actualizado": "2026-12-18T19:50:10Z",
  "viejas": [
   "ivanjalda/Aprende-Idiomas:captacion-diaria",
   "ivanjalda/Aprende-Idiomas:cookies",
@@ -201,8 +201,6 @@
   "ivanjalda/dazmond-store:motores",
   "ivanjalda/dazmond-store:operaciones",
   "ivanjalda/dazmond-store:pdp-en",
-  "ivanjalda/dazmond-store:pedidos",
-  "ivanjalda/dazmond-store:portada-aria",
   "ivanjalda/dazpremiumfit-store:acciones-y-redes",
   "ivanjalda/dazpremiumfit-store:analitica-consentimiento",
   "ivanjalda/dazpremiumfit-store:asistente-dpf",
@@ -229,10 +227,6 @@
   "ivanjalda/dazpremiumfit-store:motores-44-46",
   "ivanjalda/dazpremiumfit-store:motores-doc",
   "ivanjalda/dazpremiumfit-store:noche/dpf-ventas",
-  "ivanjalda/dazpremiumfit-store:nombres-en-ingles",
-  "ivanjalda/dazpremiumfit-store:pedidos-en-seco",
-  "ivanjalda/dazpremiumfit-store:portada-es",
-  "ivanjalda/dazpremiumfit-store:publicacion-automatica-veto",
   "ivanjalda/equity-intelligence:arreglo-enlace-telegram-premium",
   "ivanjalda/equity-intelligence:buscador-portada",
   "ivanjalda/equity-intelligence:correo-marca-sec",
@@ -266,6 +260,7 @@
   "ivanjalda/sports-edge:ivanjalda-patch-2",
   "ivanjalda/sports-edge:noche/cookies-un-idioma",
   "ivanjalda/sports-edge:portada-pick-gratis-y-titulo",
+  "ivanjalda/sports-edge:revisor-fuera-de-temporada",
   "ivanjalda/sports-edge:turno-1012-idioma-alta",
   "ivanjalda/sports-edge:yarvis-director"
  ]

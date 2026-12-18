@@ -17,6 +17,11 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-17T19:01:36Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-18T19:50:58Z"
   }
  ],
  "metrica": 1,
@@ -24,5 +29,5 @@
  "nombre": "telegram_marca",
  "ok": true,
  "segundos": 0.2,
- "ultima": "2026-12-17T19:01:36Z"
+ "ultima": "2026-12-18T19:50:58Z"
 }

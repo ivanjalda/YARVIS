@@ -52,12 +52,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-17T18:56:18Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-18T19:42:36Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "webs sin asistente virtual a la vista",
  "nombre": "asistente_web",
  "ok": true,
- "segundos": 9.3,
- "ultima": "2026-12-17T18:56:18Z"
+ "segundos": 0.8,
+ "ultima": "2026-12-18T19:42:36Z"
 }

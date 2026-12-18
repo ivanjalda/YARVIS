@@ -17,6 +17,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-17T18:58:11Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-18T19:44:24Z"
   }
  ],
  "metrica": 0,
@@ -24,5 +29,5 @@
  "nombre": "logo_presente",
  "ok": true,
  "segundos": 0.2,
- "ultima": "2026-12-17T18:58:11Z"
+ "ultima": "2026-12-18T19:44:24Z"
 }

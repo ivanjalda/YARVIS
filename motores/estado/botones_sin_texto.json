@@ -17,12 +17,17 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-17T18:56:20Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-18T19:42:39Z"
   }
  ],
  "metrica": 2,
  "metrica_que_mide": "webs con más de 5 botones o enlaces sin nombre",
  "nombre": "botones_sin_texto",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-17T18:56:20Z"
+ "segundos": 0.2,
+ "ultima": "2026-12-18T19:42:39Z"
 }

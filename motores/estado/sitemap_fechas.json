@@ -52,6 +52,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-17T19:01:32Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-18T19:50:51Z"
   }
  ],
  "metrica": 0,
@@ -59,5 +64,5 @@
  "nombre": "sitemap_fechas",
  "ok": true,
  "segundos": 0.4,
- "ultima": "2026-12-17T19:01:32Z"
+ "ultima": "2026-12-18T19:50:51Z"
 }

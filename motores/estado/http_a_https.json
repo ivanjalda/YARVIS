@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "16 webs revisadas, 6 con fallos · auroraalma.com: http; dazpremiumfit.com: http; linguaturbo.com: http; nichopro.com: http; promozia.com: http; visaglobo.com: http",
+ "detalle": "16 webs revisadas, 5 con fallos · auroraalma.com: http; linguaturbo.com: http; nichopro.com: http; promozia.com: http; visaglobo.com: http",
  "funcion": "Comprueba que http://<dominio> redirige a https",
  "historial": [
   {
@@ -77,12 +77,17 @@
    "metrica": 6,
    "ok": true,
    "t": "2026-12-17T18:57:51Z"
+  },
+  {
+   "metrica": 5,
+   "ok": true,
+   "t": "2026-12-18T19:44:02Z"
   }
  ],
- "metrica": 6,
+ "metrica": 5,
  "metrica_que_mide": "webs que no redirigen de http a https",
  "nombre": "http_a_https",
  "ok": true,
- "segundos": 0.5,
- "ultima": "2026-12-17T18:57:51Z"
+ "segundos": 1.2,
+ "ultima": "2026-12-18T19:44:02Z"
 }

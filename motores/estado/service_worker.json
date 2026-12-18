@@ -17,12 +17,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-17T19:01:32Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-18T19:50:49Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con un service worker que no existe",
  "nombre": "service_worker",
  "ok": true,
- "segundos": 0.6,
- "ultima": "2026-12-17T19:01:32Z"
+ "segundos": 1.1,
+ "ultima": "2026-12-18T19:50:49Z"
 }

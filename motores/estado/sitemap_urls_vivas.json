@@ -47,12 +47,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-17T19:01:34Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-18T19:50:55Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con direcciones del sitemap que ya no existen",
  "nombre": "sitemap_urls_vivas",
  "ok": true,
- "segundos": 1.9,
- "ultima": "2026-12-17T19:01:34Z"
+ "segundos": 4.1,
+ "ultima": "2026-12-18T19:50:55Z"
 }
