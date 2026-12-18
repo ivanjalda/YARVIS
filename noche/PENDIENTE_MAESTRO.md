@@ -88,3 +88,9 @@ Confirmado leyendo el montaje de la tienda:
 - RED DE SEGURIDAD: si un proveedor no tuviera llaves conectadas, el pedido NO se pierde → llega al Telegram de Iván con todos los datos para pedirlo en 1 minuto. Así es imposible un pedido pagado sin servir.
 - ÚNICO por confirmar para que sea 100 % AUTO (y no caiga a manual): que estén cargadas como secretos las llaves de cada proveedor (PRINTIFY_TOKEN; INTERESTPRINT_APPKEY/APPSECRET/STOREID; Printful). `[EQUIPO]` el motor de vigilancia debe PROBAR que cada llave funciona y avisar si falta una.
 - `[VERIFICAR]` DAZMOND: confirmar que tiene el mismo `order_router` (es otra tienda).
+
+### Actualización 18/12 15:31 — Printify CONFIRMADO (visto en vivo)
+- Printify (cuenta de community16jalda, facturación a nivel de CUENTA): **2 tarjetas puestas** (•••• 2389 y •••• 6629, dirección Community16 LLC), moneda USD. Saldo 0 USD pero las tarjetas cubren los pedidos.
+- La cuenta tiene las dos tiendas dentro: **DAZMond**, **DazPremiumFit** y **DAZMOND Web** → las tarjetas cubren AMBAS tiendas. ✅ Printify es el proveedor de la mayoría de la ropa (66 productos DPF + DAZMOND).
+- `[VERIFICAR/EQUIPO]` AVISO: en Printify, «DazPremiumFit» y «DAZMond» salen «Not Connected»; solo «DAZMOND Web» «Connected». Confirmar a qué shop_id apunta el order_router de cada tienda y que los pedidos de DPF salgan por la tienda correcta (no afecta a la tarjeta, sí al envío automático).
+- Falta confirmar con ojos: **InterestPrint** (7 productos DPF) y **Printful**. El motor de vigilancia debe probar las llaves de cada proveedor.
