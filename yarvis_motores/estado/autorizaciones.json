@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-18T00:52:45Z",
+ "actualizado": "2026-12-18T06:47:34Z",
  "avisos": [
   [
    "autorizaciones_esperan:300",
-   "Esperan tu sí 301 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 8 días esperando."
+   "Esperan tu sí 304 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 8 días esperando."
   ]
  ],
  "datos": {
-  "mas_antigua_horas": 210.0,
+  "mas_antigua_horas": 215.9,
   "por_apartado": {
    "1. Lo que hoy impide cobrar o vender": 26,
    "10. Para encender los motores nuevos (puntos 21, 24, 26 y 27": 49,
@@ -21,6 +21,7 @@
    "7. Tiendas y plataformas externas": 15,
    "8. Decisiones de respuesta corta": 14,
    "9. Limpieza y seguridad": 1,
+   "Añadido por el CEO (turno conversación, 18/12 ~05:50)": 3,
    "CEO (08/12)": 5,
    "Estado claves y redes (conversación con el dueño, 17/12 22:1": 9,
    "Hecho (se quita de la lista)": 6,
@@ -55,8 +56,8 @@
   "por_negocio": {
    "Aurora Alma": 20,
    "DAZ Performance": 29,
-   "DAZ Premium Fit": 57,
-   "DAZMOND": 71,
+   "DAZ Premium Fit": 58,
+   "DAZMOND": 72,
    "Equity Intrinsic": 21,
    "LinguaTurbo": 19,
    "LotoPulse": 25,
@@ -64,20 +65,20 @@
    "NichoPro": 12,
    "Promozia": 32,
    "RealTribu": 17,
-   "SingVoz": 26,
+   "SingVoz": 27,
    "SportEVLab": 48,
    "Study Analytic": 23,
-   "Valmont": 25,
+   "Valmont": 26,
    "VisaGlobo": 18
   }
  },
  "funcion": "Cuenta lo que espera el sí del dueño por apartado y mide cuánto lleva esperando cada cosa",
- "metrica": 301,
- "ms": 20,
+ "metrica": 304,
+ "ms": 13,
  "nombre": "autorizaciones",
  "numero": 6,
  "ok": true,
- "resumen": "301 autorizaciones numeradas y 157 líneas «También»; 0 nuevas desde la última vuelta",
+ "resumen": "304 autorizaciones numeradas y 157 líneas «También»; 3 nuevas desde la última vuelta",
  "riesgo": {
   "Aurora Alma": 3,
   "DAZ Performance": 3,

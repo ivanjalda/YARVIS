@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T00:52:46Z",
+ "actualizado": "2026-12-18T06:47:35Z",
  "avisos": [],
  "datos": {
   "por_negocio": {
@@ -39,7 +39,7 @@
     "dos_idiomas": true,
     "hreflang_en_portada": true,
     "lang_portada": "es",
-    "paginas_en": 626,
+    "paginas_en": 627,
     "paginas_es": 0,
     "portada": "index.html"
    },
@@ -63,7 +63,7 @@
     "dos_idiomas": true,
     "hreflang_en_portada": true,
     "lang_portada": "es",
-    "paginas_en": 119,
+    "paginas_en": 120,
     "paginas_es": 0,
     "portada": "index.html"
    },
@@ -71,8 +71,8 @@
     "dos_idiomas": true,
     "hreflang_en_portada": true,
     "lang_portada": "es",
-    "paginas_en": 448,
-    "paginas_es": 15,
+    "paginas_en": 449,
+    "paginas_es": 16,
     "portada": "index.html"
    },
    "Promozia": {
@@ -80,14 +80,14 @@
     "hreflang_en_portada": true,
     "lang_portada": "es",
     "paginas_en": 8,
-    "paginas_es": 19,
+    "paginas_es": 20,
     "portada": "index.html"
    },
    "RealTribu": {
     "dos_idiomas": true,
     "hreflang_en_portada": true,
     "lang_portada": "es",
-    "paginas_en": 221,
+    "paginas_en": 222,
     "paginas_es": 0,
     "portada": "index.html"
    },
@@ -135,7 +135,7 @@
  },
  "funcion": "Comprueba carpetas /en/ y /es/, hreflang y lang en la portada de cada repo",
  "metrica": 0,
- "ms": 437,
+ "ms": 510,
  "nombre": "idiomas_webs",
  "numero": 18,
  "ok": true,

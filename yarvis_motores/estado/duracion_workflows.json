@@ -1,48 +1,32 @@
 {
- "actualizado": "2026-12-18T00:52:45Z",
+ "actualizado": "2026-12-18T06:47:34Z",
  "avisos": [
   [
+   "workflow_lento:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria",
+   "DAZMOND: «Médico (mantenimiento cada hora) y mejora diaria» tarda 20.1 min y lo normal eran 6.2 min."
+  ],
+  [
    "workflow_lento:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)",
-   "DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 90.8 min y lo normal eran 32.5 min."
+   "DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 59.9 min y lo normal eran 35.0 min."
   ],
   [
-   "workflow_lento:dazpremiumfit-store|Publicar en redes (Facebook, Instagram, Threads y TikTok)",
-   "DAZ Premium Fit: «Publicar en redes (Facebook, Instagram, Threads y TikTok)» tarda 8.0 min y lo normal eran 2.8 min."
-  ],
-  [
-   "workflow_lento:dazpremiumfit-store|Tienda cada hora (bot, diseños, productos y pedidos)",
-   "DAZ Premium Fit: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 85.7 min y lo normal eran 48.3 min."
-  ],
-  [
-   "workflow_lento:EXAM-ANALITICS|Mantenimiento y mejora diaria",
-   "Study Analytic: «Mantenimiento y mejora diaria» tarda 4.5 min y lo normal eran 3.0 min."
+   "workflow_lento:EXAM-ANALITICS|Motor diario",
+   "Study Analytic: «Motor diario» tarda 11.4 min y lo normal eran 6.7 min."
   ]
  ],
  "datos": {
   "alargados": [
    {
-    "ahora_s": 5449,
+    "ahora_s": 1205,
     "negocio": "DAZMOND",
-    "normal_s": 1952,
+    "normal_s": 373,
+    "workflow": "Médico (mantenimiento cada hora) y mejora diaria"
+   },
+   {
+    "ahora_s": 3596,
+    "negocio": "DAZMOND",
+    "normal_s": 2101,
     "workflow": "Tienda cada hora (bot, diseños, productos y pedidos)"
-   },
-   {
-    "ahora_s": 478,
-    "negocio": "DAZ Premium Fit",
-    "normal_s": 168,
-    "workflow": "Publicar en redes (Facebook, Instagram, Threads y TikTok)"
-   },
-   {
-    "ahora_s": 5140,
-    "negocio": "DAZ Premium Fit",
-    "normal_s": 2898,
-    "workflow": "Tienda cada hora (bot, diseños, productos y pedidos)"
-   },
-   {
-    "ahora_s": 272,
-    "negocio": "Study Analytic",
-    "normal_s": 179,
-    "workflow": "Mantenimiento y mejora diaria"
    },
    {
     "ahora_s": 686,
@@ -51,18 +35,17 @@
     "workflow": "Motor diario"
    }
   ],
-  "medidos": 155
+  "medidos": 149
  },
  "funcion": "Mide cuánto tarda cada proceso, guarda su tiempo normal y avisa de los que se alargan",
- "metrica": 5,
- "ms": 13,
+ "metrica": 3,
+ "ms": 10,
  "nombre": "duracion_workflows",
  "numero": 10,
  "ok": true,
- "resumen": "5 procesos más lentos de lo normal de 155 medidos",
+ "resumen": "3 procesos más lentos de lo normal de 149 medidos",
  "riesgo": {
-  "DAZ Premium Fit": 2,
-  "DAZMOND": 1,
-  "Study Analytic": 2
+  "DAZMOND": 2,
+  "Study Analytic": 1
  }
 }

@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-18T00:52:45Z",
+ "actualizado": "2026-12-18T06:47:34Z",
  "avisos": [
   [
-   "respaldo_sin_revisar:13",
-   "Hay 13 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 11 días."
+   "respaldo_sin_revisar:15",
+   "Hay 15 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 11 días."
   ]
  ],
  "datos": {
@@ -19,9 +19,9 @@
    "2026-12-15": 2,
    "2026-12-16": 4,
    "2026-12-17": 8,
-   "2026-12-18": 2
+   "2026-12-18": 4
   },
-  "mas_antigua_horas": 264.9,
+  "mas_antigua_horas": 270.8,
   "pendientes": [
    "noche/propuestas/2026-12-07/0515-lotopulse-revision.md",
    "noche/propuestas/2026-12-16/1922-study-analytic-revision.md",
@@ -35,13 +35,17 @@
    "noche/propuestas/2026-12-17/2017-realtribu-publicaciones.md",
    "noche/propuestas/2026-12-17/2042-realtribu-publicaciones.md",
    "noche/propuestas/2026-12-18/0003-singvoz-publicaciones.md",
-   "noche/propuestas/2026-12-18/0036-singvoz-publicaciones.md"
+   "noche/propuestas/2026-12-18/0036-singvoz-publicaciones.md",
+   "noche/propuestas/2026-12-18/0342-promozia-revision.md",
+   "noche/propuestas/2026-12-18/0610-nichopro-publicaciones.md"
   ],
   "por_negocio": {
    "DAZMOND": 2,
    "LinguaTurbo": 2,
    "LotoPulse": 1,
    "Nexus Terminal": 1,
+   "NichoPro": 1,
+   "Promozia": 1,
    "RealTribu": 2,
    "SingVoz": 2,
    "Study Analytic": 2,
@@ -49,17 +53,19 @@
   }
  },
  "funcion": "Cuenta las propuestas que dejaron las IA de respaldo y siguen sin revisar por Claude, con su antigüedad",
- "metrica": 13,
- "ms": 1,
+ "metrica": 15,
+ "ms": 0,
  "nombre": "propuestas_respaldo",
  "numero": 7,
  "ok": true,
- "resumen": "13 propuestas pendientes de revisión de 44 guardadas",
+ "resumen": "15 propuestas pendientes de revisión de 46 guardadas",
  "riesgo": {
   "DAZMOND": 1,
   "LinguaTurbo": 1,
   "LotoPulse": 1,
   "Nexus Terminal": 1,
+  "NichoPro": 1,
+  "Promozia": 1,
   "RealTribu": 1,
   "SingVoz": 1,
   "Study Analytic": 1,
