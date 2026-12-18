@@ -133,3 +133,11 @@ Confirmado leyendo el montaje de la tienda:
 - `[TÚ]` Comprobar en Search Console y Bing que visaglobo.com está dado de alta (lo hago yo contigo en un minuto si no lo está).
 - `[TÚ]` Abrir sus redes con social@visaglobo.com (usuario visaglobo.oficial) y Hotmart/Gumroad para sus 6 guías PDF (fichas listas en noche/kits/visaglobo.md).
 - `[EQUIPO]` Cargar el boletín de visas de enero de 2027 en cuanto lo publique EE. UU. (aún no ha salido).
+
+### 🔴 PASOS EXACTOS — activar tienda DPF (5 min con Iván, cuando tenga límite)
+Objetivo: que los pedidos de ropa de DPF por Printify/Printful salgan 100% solos (hoy la tienda DPF está inactiva).
+- PRINTIFY: printify.com → selector de tiendas (arriba izq.) → «Add a new store» → tipo «API / Manual order platform» → nombre «DAZ Premium Fit» → copiar el API token → pegarlo como secreto PRINTIFY_TOKEN en dazpremiumfit-store (Settings→Secrets) y fijar PRINTIFY_SHOP_ID con el id de ESA tienda. (Alternativa: reconectar la tienda «DazPremiumFit» como API si Printify lo permite.)
+- PRINTFUL: printful.com → Tiendas → crear/activar la tienda de DAZ Premium Fit tipo «plataforma de pedidos manuales / API» → copiar su token → pegarlo como secreto de Printful en dazpremiumfit-store.
+- Confirmar con un pedido de prueba. Borrar tiendas muertas: DAZMond duplicada y Dynamitedaz (en Printify y Printful).
+- Iván cree que ambas marcas figuran en InterestPrint: `[VERIFICAR]` confirmar DAZMOND + DPF en InterestPrint.
+- Claude hace TODO lo técnico (secretos, config, prueba); Iván solo entra y copia los 2 tokens.
