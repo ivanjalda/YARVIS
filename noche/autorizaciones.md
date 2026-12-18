@@ -830,3 +830,6 @@ Sin autorizaciones nuevas. Valmont tiene una guía nueva para el ahorrador de EE
 
 ## Turno de las 11:13 del 18/12 (LotoPulse y Nexus Terminal, publicados)
 Sin autorizaciones nuevas. LotoPulse tiene ya el comprobador de la Lotería de Navidad: la gente guarda sus décimos y el martes 22 ve si tienen premio y cuánto le queda, con el botón de cuenta gratis y Premium al lado. Ese día va a ser el de más visitas del año, así que lo que más ayudaría a cobrar es el **punto 4 (enlace de pago de Premium de LotoPulse)** antes del martes. Nexus Terminal: encabezados de 12 páginas ordenados para Google; sigue pendiente de ti el **punto 91** (precio en la misma moneda que Stripe en inglés).
+
+## Turno de las 13:13 del 18/12 (DAZ Performance publicado, Aurora Alma revisada)
+Sin autorizaciones nuevas. DAZ Performance tiene una guía nueva en inglés para EE. UU., «Rest days & deload weeks» (cuánto descansar para ganar músculo y cuándo hacer una semana suave), con el botón de prueba gratis de 7 días. Aurora Alma: revisión de seguridad sin problemas (teléfonos de ayuda arriba y el chat responde bien a las frases de riesgo). Lo que más ayudaría a vender en DAZ Performance sigue siendo subir el asistente de la web (autorización 24).
