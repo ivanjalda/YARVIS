@@ -94,3 +94,9 @@ Confirmado leyendo el montaje de la tienda:
 - La cuenta tiene las dos tiendas dentro: **DAZMond**, **DazPremiumFit** y **DAZMOND Web** → las tarjetas cubren AMBAS tiendas. ✅ Printify es el proveedor de la mayoría de la ropa (66 productos DPF + DAZMOND).
 - `[VERIFICAR/EQUIPO]` AVISO: en Printify, «DazPremiumFit» y «DAZMond» salen «Not Connected»; solo «DAZMOND Web» «Connected». Confirmar a qué shop_id apunta el order_router de cada tienda y que los pedidos de DPF salgan por la tienda correcta (no afecta a la tarjeta, sí al envío automático).
 - Falta confirmar con ojos: **InterestPrint** (7 productos DPF) y **Printful**. El motor de vigilancia debe probar las llaves de cada proveedor.
+
+### 🔴 18/12 15:37 — POSIBLE FALLO REAL (lo cazó Iván): a qué tienda de Printify manda DPF
+- En Printify hay 3 tiendas con «daz» en el nombre: DAZMond (Not Connected), DazPremiumFit (Not Connected), DAZMOND Web (Connected).
+- `scripts/dz_common.py::printify_shop_id()` de DPF elige así: (1) data/printify_migration.json → active_shop (NO existe en el repo), (2) secreto PRINTIFY_SHOP_ID, (3) si no, ADIVINA la primera tienda cuyo título contenga «daz» (config.printify_shop_name está vacío → por defecto «daz»). Con 3 tiendas «daz», la adivinanza puede coger la equivocada.
+- Printify suele exigir tienda «Connected» (tipo API) para aceptar pedidos por API; solo «DAZMOND Web» está Connected.
+- RIESGO: pedidos de DPF podrían ir a la tienda equivocada o ser rechazados. `[TÚ+EQUIPO]` ARREGLO: conectar «DazPremiumFit» como tienda API en Printify y fijar el secreto PRINTIFY_SHOP_ID de dazpremiumfit-store a ESA tienda (y el de dazmond-store a la suya). Confirmar con un pedido de prueba. El motor de vigilancia debe avisar si un order_router no encuentra su tienda.
