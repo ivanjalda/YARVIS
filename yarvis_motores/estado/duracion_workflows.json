@@ -1,35 +1,41 @@
 {
- "actualizado": "2026-12-17T21:23:04Z",
+ "actualizado": "2026-12-18T00:52:45Z",
  "avisos": [
   [
+   "workflow_lento:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)",
+   "DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 90.8 min y lo normal eran 32.5 min."
+  ],
+  [
    "workflow_lento:dazpremiumfit-store|Publicar en redes (Facebook, Instagram, Threads y TikTok)",
-   "DAZ Premium Fit: «Publicar en redes (Facebook, Instagram, Threads y TikTok)» tarda 8.5 min y lo normal eran 2.8 min."
+   "DAZ Premium Fit: «Publicar en redes (Facebook, Instagram, Threads y TikTok)» tarda 8.0 min y lo normal eran 2.8 min."
   ],
   [
    "workflow_lento:dazpremiumfit-store|Tienda cada hora (bot, diseños, productos y pedidos)",
-   "DAZ Premium Fit: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 78.4 min y lo normal eran 29.7 min."
+   "DAZ Premium Fit: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 85.7 min y lo normal eran 48.3 min."
   ],
   [
    "workflow_lento:EXAM-ANALITICS|Mantenimiento y mejora diaria",
    "Study Analytic: «Mantenimiento y mejora diaria» tarda 4.5 min y lo normal eran 3.0 min."
-  ],
-  [
-   "workflow_lento:EXAM-ANALITICS|Motor diario",
-   "Study Analytic: «Motor diario» tarda 11.4 min y lo normal eran 6.7 min."
   ]
  ],
  "datos": {
   "alargados": [
    {
-    "ahora_s": 510,
+    "ahora_s": 5449,
+    "negocio": "DAZMOND",
+    "normal_s": 1952,
+    "workflow": "Tienda cada hora (bot, diseños, productos y pedidos)"
+   },
+   {
+    "ahora_s": 478,
     "negocio": "DAZ Premium Fit",
     "normal_s": 168,
     "workflow": "Publicar en redes (Facebook, Instagram, Threads y TikTok)"
    },
    {
-    "ahora_s": 4705,
+    "ahora_s": 5140,
     "negocio": "DAZ Premium Fit",
-    "normal_s": 1783,
+    "normal_s": 2898,
     "workflow": "Tienda cada hora (bot, diseños, productos y pedidos)"
    },
    {
@@ -45,17 +51,18 @@
     "workflow": "Motor diario"
    }
   ],
-  "medidos": 157
+  "medidos": 155
  },
  "funcion": "Mide cuánto tarda cada proceso, guarda su tiempo normal y avisa de los que se alargan",
- "metrica": 4,
- "ms": 10,
+ "metrica": 5,
+ "ms": 13,
  "nombre": "duracion_workflows",
  "numero": 10,
  "ok": true,
- "resumen": "4 procesos más lentos de lo normal de 157 medidos",
+ "resumen": "5 procesos más lentos de lo normal de 155 medidos",
  "riesgo": {
   "DAZ Premium Fit": 2,
+  "DAZMOND": 1,
   "Study Analytic": 2
  }
 }

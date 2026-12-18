@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T21:23:03Z",
+ "actualizado": "2026-12-18T00:52:45Z",
  "avisos": [],
  "datos": {
   "por_negocio": {
@@ -199,7 +199,7 @@
     ]
    },
    "Nexus Terminal": {
-    "abiertos": 3,
+    "abiertos": 2,
     "directos": [
      "5",
      "21",
@@ -276,7 +276,7 @@
     ]
    },
    "RealTribu": {
-    "abiertos": 4,
+    "abiertos": 3,
     "directos": [
      "7",
      "31",
@@ -433,10 +433,10 @@
  },
  "funcion": "Reparte los puntos de la cola entre los 16 negocios (directos y generales) y marca los negocios sin atención",
  "metrica": 0,
- "ms": 10,
+ "ms": 12,
  "nombre": "cola_por_negocio",
  "numero": 5,
  "ok": true,
- "resumen": "0 negocios sin punto propio en la cola; más cargados: RealTribu (4), VisaGlobo (4), Nexus Terminal (3)",
+ "resumen": "0 negocios sin punto propio en la cola; más cargados: VisaGlobo (4), Equity Intrinsic (3), RealTribu (3)",
  "riesgo": {}
 }

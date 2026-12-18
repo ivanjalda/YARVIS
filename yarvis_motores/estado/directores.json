@@ -1,119 +1,119 @@
 {
- "actualizado": "2026-12-17T21:23:03Z",
+ "actualizado": "2026-12-18T00:52:45Z",
  "avisos": [],
  "datos": {
   "por_negocio": {
    "Aurora Alma": {
-    "actualizado": "2026-12-17T19:41:04Z",
-    "edad_horas": 1.7,
-    "limite_horas": 46.2,
+    "actualizado": "2026-12-18T00:27:12Z",
+    "edad_horas": 0.4,
+    "limite_horas": 46.0,
     "obsoleto": false,
-    "ritmo_normal_horas": 15.4
+    "ritmo_normal_horas": 15.3
    },
    "DAZ Performance": {
-    "actualizado": "2026-12-17T19:42:33Z",
-    "edad_horas": 1.7,
-    "limite_horas": 45.6,
+    "actualizado": "2026-12-18T00:30:05Z",
+    "edad_horas": 0.4,
+    "limite_horas": 45.4,
     "obsoleto": false,
-    "ritmo_normal_horas": 15.2
+    "ritmo_normal_horas": 15.1
    },
    "DAZ Premium Fit": {
-    "actualizado": "2026-12-17T19:42:09Z",
-    "edad_horas": 1.7,
-    "limite_horas": 45.0,
+    "actualizado": "2026-12-18T00:29:10Z",
+    "edad_horas": 0.4,
+    "limite_horas": 44.7,
     "obsoleto": false,
-    "ritmo_normal_horas": 15.0
+    "ritmo_normal_horas": 14.9
    },
    "DAZMOND": {
     "actualizado": "2026-12-17T13:25:01Z",
-    "edad_horas": 8.0,
+    "edad_horas": 11.5,
     "limite_horas": 73.6,
     "obsoleto": false,
     "ritmo_normal_horas": 24.5
    },
    "Equity Intrinsic": {
-    "actualizado": "2026-12-17T19:42:51Z",
-    "edad_horas": 1.7,
-    "limite_horas": 45.6,
+    "actualizado": "2026-12-18T00:30:27Z",
+    "edad_horas": 0.4,
+    "limite_horas": 45.5,
     "obsoleto": false,
     "ritmo_normal_horas": 15.2
    },
    "LinguaTurbo": {
-    "actualizado": "2026-12-17T19:41:49Z",
-    "edad_horas": 1.7,
-    "limite_horas": 46.2,
+    "actualizado": "2026-12-18T00:27:20Z",
+    "edad_horas": 0.4,
+    "limite_horas": 45.9,
     "obsoleto": false,
-    "ritmo_normal_horas": 15.4
+    "ritmo_normal_horas": 15.3
    },
    "LotoPulse": {
-    "actualizado": "2026-12-17T19:42:12Z",
-    "edad_horas": 1.7,
-    "limite_horas": 46.2,
+    "actualizado": "2026-12-18T00:27:48Z",
+    "edad_horas": 0.4,
+    "limite_horas": 45.9,
     "obsoleto": false,
-    "ritmo_normal_horas": 15.4
+    "ritmo_normal_horas": 15.3
    },
    "Nexus Terminal": {
-    "actualizado": "2026-12-17T19:42:24Z",
-    "edad_horas": 1.7,
-    "limite_horas": 45.6,
+    "actualizado": "2026-12-18T00:30:19Z",
+    "edad_horas": 0.4,
+    "limite_horas": 45.5,
     "obsoleto": false,
     "ritmo_normal_horas": 15.2
    },
    "NichoPro": {
-    "actualizado": "2026-12-17T19:42:04Z",
-    "edad_horas": 1.7,
-    "limite_horas": 46.2,
+    "actualizado": "2026-12-18T00:29:57Z",
+    "edad_horas": 0.4,
+    "limite_horas": 45.9,
     "obsoleto": false,
-    "ritmo_normal_horas": 15.4
+    "ritmo_normal_horas": 15.3
    },
    "Promozia": {
-    "actualizado": "2026-12-17T19:41:52Z",
-    "edad_horas": 1.7,
-    "limite_horas": 46.2,
+    "actualizado": "2026-12-18T00:28:53Z",
+    "edad_horas": 0.4,
+    "limite_horas": 45.9,
     "obsoleto": false,
-    "ritmo_normal_horas": 15.4
+    "ritmo_normal_horas": 15.3
    },
    "RealTribu": {
-    "actualizado": "2026-12-17T19:41:54Z",
-    "edad_horas": 1.7,
-    "limite_horas": 46.2,
+    "actualizado": "2026-12-18T00:28:42Z",
+    "edad_horas": 0.4,
+    "limite_horas": 45.9,
     "obsoleto": false,
-    "ritmo_normal_horas": 15.4
+    "ritmo_normal_horas": 15.3
    },
    "SingVoz": {
-    "actualizado": "2026-12-17T19:41:14Z",
-    "edad_horas": 1.7,
-    "limite_horas": 46.2,
+    "actualizado": "2026-12-18T00:27:10Z",
+    "edad_horas": 0.4,
+    "limite_horas": 45.9,
     "obsoleto": false,
-    "ritmo_normal_horas": 15.4
+    "ritmo_normal_horas": 15.3
    },
    "SportEVLab": {
-    "actualizado": "2026-12-17T19:44:06Z",
-    "edad_horas": 1.6,
+    "actualizado": "2026-12-18T00:31:57Z",
+    "edad_horas": 0.3,
     "limite_horas": 45.6,
     "obsoleto": false,
     "ritmo_normal_horas": 15.2
    },
    "Study Analytic": {
-    "actualizado": "2026-12-17T19:41:46Z",
-    "edad_horas": 1.7,
-    "limite_horas": 46.2,
+    "actualizado": "2026-12-18T00:28:50Z",
+    "edad_horas": 0.4,
+    "limite_horas": 45.9,
     "obsoleto": false,
-    "ritmo_normal_horas": 15.4
+    "ritmo_normal_horas": 15.3
    },
    "Valmont": {
-    "actualizado": "2026-12-17T19:42:09Z",
-    "edad_horas": 1.7,
-    "limite_horas": 46.2,
+    "actualizado": "2026-12-18T00:28:37Z",
+    "edad_horas": 0.4,
+    "limite_horas": 45.9,
     "obsoleto": false,
-    "ritmo_normal_horas": 15.4
+    "ritmo_normal_horas": 15.3
    },
    "VisaGlobo": {
-    "actualizado": "2026-12-17T19:41:55Z",
-    "edad_horas": 1.7,
-    "limite_horas": 41.9,
+    "actualizado": "2026-12-18T00:28:55Z",
+    "edad_horas": 0.4,
+    "limite_horas": 39.1,
     "obsoleto": false,
-    "ritmo_normal_horas": 14.0
+    "ritmo_normal_horas": 13.0
    }
   }
  },

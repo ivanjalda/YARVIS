@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-17T21:23:04Z",
+ "actualizado": "2026-12-18T00:52:45Z",
  "avisos": [
   [
-   "respaldo_sin_revisar:9",
-   "Hay 9 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 10 días."
+   "respaldo_sin_revisar:13",
+   "Hay 13 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 11 días."
   ]
  ],
  "datos": {
@@ -18,9 +18,10 @@
    "2026-12-14": 4,
    "2026-12-15": 2,
    "2026-12-16": 4,
-   "2026-12-17": 8
+   "2026-12-17": 8,
+   "2026-12-18": 2
   },
-  "mas_antigua_horas": 261.4,
+  "mas_antigua_horas": 264.9,
   "pendientes": [
    "noche/propuestas/2026-12-07/0515-lotopulse-revision.md",
    "noche/propuestas/2026-12-16/1922-study-analytic-revision.md",
@@ -30,29 +31,37 @@
    "noche/propuestas/2026-12-17/0734-dazmond-revision.md",
    "noche/propuestas/2026-12-17/0812-dazmond-publicaciones.md",
    "noche/propuestas/2026-12-17/1444-valmont-co-publicaciones.md",
-   "noche/propuestas/2026-12-17/1601-nexus-terminal-publicaciones.md"
+   "noche/propuestas/2026-12-17/1601-nexus-terminal-publicaciones.md",
+   "noche/propuestas/2026-12-17/2017-realtribu-publicaciones.md",
+   "noche/propuestas/2026-12-17/2042-realtribu-publicaciones.md",
+   "noche/propuestas/2026-12-18/0003-singvoz-publicaciones.md",
+   "noche/propuestas/2026-12-18/0036-singvoz-publicaciones.md"
   ],
   "por_negocio": {
    "DAZMOND": 2,
    "LinguaTurbo": 2,
    "LotoPulse": 1,
    "Nexus Terminal": 1,
+   "RealTribu": 2,
+   "SingVoz": 2,
    "Study Analytic": 2,
    "Valmont": 1
   }
  },
  "funcion": "Cuenta las propuestas que dejaron las IA de respaldo y siguen sin revisar por Claude, con su antigüedad",
- "metrica": 9,
- "ms": 0,
+ "metrica": 13,
+ "ms": 1,
  "nombre": "propuestas_respaldo",
  "numero": 7,
  "ok": true,
- "resumen": "9 propuestas pendientes de revisión de 42 guardadas",
+ "resumen": "13 propuestas pendientes de revisión de 44 guardadas",
  "riesgo": {
   "DAZMOND": 1,
   "LinguaTurbo": 1,
   "LotoPulse": 1,
   "Nexus Terminal": 1,
+  "RealTribu": 1,
+  "SingVoz": 1,
   "Study Analytic": 1,
   "Valmont": 1
  }

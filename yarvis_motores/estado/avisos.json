@@ -1,26 +1,12 @@
 {
- "actualizado": "2026-12-17T21:23:04Z",
+ "actualizado": "2026-12-18T00:52:46Z",
  "avisos": [
   {
-   "clave": "respaldo_sin_revisar:9",
-   "desde": "2026-12-17T21:23:04Z",
+   "clave": "respaldo_sin_revisar:13",
+   "desde": "2026-12-18T00:52:46Z",
    "motor": "propuestas_respaldo",
    "nuevo": true,
-   "texto": "Hay 9 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 10 días."
-  },
-  {
-   "clave": "workflow_lento:EXAM-ANALITICS|Motor diario",
-   "desde": "2026-12-17T21:23:04Z",
-   "motor": "duracion_workflows",
-   "nuevo": true,
-   "texto": "Study Analytic: «Motor diario» tarda 11.4 min y lo normal eran 6.7 min."
-  },
-  {
-   "clave": "ruido_volumen:10",
-   "desde": "2026-12-17T21:23:04Z",
-   "motor": "telegram_ruido",
-   "nuevo": true,
-   "texto": "Se enviaron 109 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
+   "texto": "Hay 13 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 11 días."
   },
   {
    "clave": "redes_no_vigente:Aurora Alma",
@@ -58,18 +44,25 @@
    "texto": "Esperan tu sí 301 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 8 días esperando."
   },
   {
+   "clave": "workflow_lento:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)",
+   "desde": "2026-12-16T14:38:19Z",
+   "motor": "duracion_workflows",
+   "nuevo": false,
+   "texto": "DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 90.8 min y lo normal eran 32.5 min."
+  },
+  {
    "clave": "workflow_lento:dazpremiumfit-store|Tienda cada hora (bot, diseños, productos y pedidos)",
    "desde": "2026-12-16T14:38:19Z",
    "motor": "duracion_workflows",
    "nuevo": false,
-   "texto": "DAZ Premium Fit: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 78.4 min y lo normal eran 29.7 min."
+   "texto": "DAZ Premium Fit: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 85.7 min y lo normal eran 48.3 min."
   },
   {
    "clave": "workflow_lento:dazpremiumfit-store|Publicar en redes (Facebook, Instagram, Threads y TikTok)",
    "desde": "2026-12-17T03:21:09Z",
    "motor": "duracion_workflows",
    "nuevo": false,
-   "texto": "DAZ Premium Fit: «Publicar en redes (Facebook, Instagram, Threads y TikTok)» tarda 8.5 min y lo normal eran 2.8 min."
+   "texto": "DAZ Premium Fit: «Publicar en redes (Facebook, Instagram, Threads y TikTok)» tarda 8.0 min y lo normal eran 2.8 min."
   },
   {
    "clave": "workflow_lento:EXAM-ANALITICS|Mantenimiento y mejora diaria",
@@ -77,6 +70,13 @@
    "motor": "duracion_workflows",
    "nuevo": false,
    "texto": "Study Analytic: «Mantenimiento y mejora diaria» tarda 4.5 min y lo normal eran 3.0 min."
+  },
+  {
+   "clave": "ruido_volumen:10",
+   "desde": "2026-12-17T21:23:04Z",
+   "motor": "telegram_ruido",
+   "nuevo": false,
+   "texto": "Se enviaron 108 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
   }
  ],
  "nota": "Los avisos con nuevo=true no se han dado antes; el coordinador solo debe enviar esos. Texto en español sencillo, sin datos personales.",
