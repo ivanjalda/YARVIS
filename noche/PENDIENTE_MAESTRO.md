@@ -1,0 +1,55 @@
+# LISTADO MAESTRO — qué falta y qué está hecho (actualizado 18/12/2026)
+
+Este es el resumen ordenado de TODO lo pendiente. El detalle largo sigue en `autorizaciones.md`; aquí se ve de un vistazo.
+`[TÚ]` = te necesita (token, contraseña, decisión o permiso). `[EQUIPO]` = lo hacemos Claude y los motores.
+El equipo mantiene este listado al día en cada turno.
+
+## 🥇 Lo que de verdad te necesita HOY, por orden de dinero
+1. `[TÚ]` **Enlaces de pago en Stripe** — 7 planes Premium NO pueden cobrar aún.
+2. `[TÚ]` **DAZMOND · Google Merchant Center** — hoy Google no enseña ningún producto.
+3. `[TÚ]` **DAZ Premium Fit · tarjeta en wish4 (Billing)** — sin ella no se puede servir un pedido de suplementos.
+4. `[TÚ]` **Una sesión de @BotFather** — crear los bots que faltan y renovar el de Valmont.
+
+---
+
+## 1. 💰 COBRAR DINERO (lo más importante: sin esto no entra ni un euro)
+- `[TÚ]` Crear en Stripe los enlaces de pago que faltan (7 planes): Equity Intrinsic, LotoPulse, Valmont (El Pulso / Insider), VisaGlobo, Promozia, LinguaTurbo, DAZMOND «Círculo Privé».
+- `[TÚ]` DAZMOND · arreglar Google Merchant Center (ningún producto visible en Google).
+- `[TÚ]` DAZ Premium Fit · meter tarjeta en wish4 → Billing (para servir suplementos).
+- `[TÚ]` DAZMOND · encender correo «pedido recibido» (probado, apagado). DPF · aviso de envío de Printify.
+- `[TÚ/EQUIPO]` Decidir precios de Premium de cada web (hay estudio de competencia en `noche/competencia.md`): muchos están demasiado bajos.
+- `[TÚ]` Precios en dólares para el cliente de EE. UU.
+
+## 2. 🔑 CLAVES Y TOKENS (una sola sesión saca casi todos)
+- `[TÚ]` @BotFather: crear bots que faltan (Study Analytic, Promozia, LotoPulse, Equity Intrinsic…) y pasarme cada token; renovar el de Valmont (da error 401).
+- `[TÚ]` Token de Meta que no caduca para publicar y medir (Equity Intrinsic, NichoPro, SportEVLab, SingVoz, Study Analytic).
+- `[TÚ]` Claves que pegas en GitHub → Settings → Secrets (yo te guío, nunca las escribo).
+- `[TÚ]` Encender servicios gratis de Cloudflare (chat de la web → tu Telegram).
+- ✅ HECHO: claves de Gemini de LinguaTurbo y Study Analytic (ya existen desde el 7/12).
+
+## 3. 🔎 APARECER Y TRAER VISITAS
+- ✅ HECHO: Google Search Console verificado en casi todas las webs; Valmont con 115 páginas descubiertas y mapa correcto. (No hay visitas aún porque son webs nuevas: es cuestión de semanas.)
+- `[EQUIPO]` Llenar y ORDENAR Pinterest de cada marca (empezar por DAZMOND: vacío con 871 visitas/mes; usuario genérico y bio sin rellenar).
+- `[TÚ]` Bing Webmaster: importar desde Google en 1 clic (tu sesión de Microsoft).
+- `[TÚ]` ORION ↔ tus redes personales: meter la cuenta «Ivan J. Valmont» en la app de Meta (quedó a medias; lo demás listo).
+
+## 4. 📣 ABRIR CUENTAS DONDE ESTÁ EL CLIENTE (tú pones contraseña y código)
+- `[TÚ]` Amazon KDP (libros de Valmont y LinguaTurbo); Gumroad / Payhip (guías de varias webs); Amazon Afiliados (Promozia: su principal ingreso).
+- `[TÚ]` Redes y plataformas que faltan por marca (LinkedIn, Reddit, Quora, Threads, TikTok, Hotmart, Udemy…). Fichas listas en `noche/kits/`.
+
+## 5. 🔀 FUSIONAR MEJORAS QUE ESPERAN
+- `[EQUIPO]` El equipo fusiona las PR de solo-web tras comprobarlas. Hay muchas listas en SportEVLab, DAZ Performance, Promozia, RealTribu, SingVoz, Study Analytic, Aurora Alma y DAZMOND.
+- `[TÚ]` Las PR que tocan cobros o precios necesitan tu sí.
+
+## 6. ⚙️ DECISIONES Y VARIOS
+- `[TÚ]` Negocio nuevo «Plazo65»: tu sí al nombre y a comprar el dominio.
+- `[EQUIPO]` Cabeceras de seguridad y HTTPS obligatorio en las webs que faltan.
+- `[EQUIPO]` Quitar anuncios cruzados entre negocios (regla de no mezclar marcas).
+
+## 7. 🚨 FALLOS DE VIGILANCIA A ARREGLAR (equipo)
+- `[EQUIPO]` Motor de «vigilancia de presencia de marca» (que caze perfiles vacíos/desordenados antes que el dueño).
+- `[EQUIPO]` Meta-motor «¿los motores corren de verdad?» (los 152 de Promozia están parados desde el 16/12 con el workflow en verde).
+- `[EQUIPO]` Arreglar los motores de Promozia (ejecutar.py / perfil.py rotos por la fábrica de motores el 16/12).
+
+---
+**Consumo de Claude** (aparte): arreglar la causa real (conversaciones que se releen enteras) dándole a cada negocio un ayudante que empieza de cero. Supervisado, lo hace Claude con Iván.
