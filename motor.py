@@ -130,6 +130,23 @@ def repo_completo(nombre):
     return nombre if "/" in nombre else f"{dueno()}/{nombre}"
 
 
+def nombre_marca(repo):
+    """Nombre comercial del negocio segun su repositorio; si no, el nombre corto del repo."""
+    cache = getattr(nombre_marca, "_cache", None)
+    if cache is None:
+        cache = {}
+        try:
+            from motores import negocios as _neg
+            for n in _neg.NEGOCIOS:
+                cache[n["repo"].split("/")[-1].lower()] = n["nombre"]
+        except Exception:
+            pass
+        nombre_marca._cache = cache
+    corto_r = str(repo).split("/")[-1]
+    return cache.get(corto_r.lower(), corto_r)
+
+
+
 def leer(repo, ruta):
     s, d = gh("GET", f"/repos/{repo}/contents/{urllib.parse.quote(ruta)}")
     if s != 200 or isinstance(d, list) or not d.get("sha"):
@@ -955,7 +972,7 @@ Devuelve SOLO un JSON con:
     wf = [a.split("/")[-1] for a in lista_archivos(repo) if a.startswith(".github/workflows/")]
     return {
         "version": 1, "repo": web["repo"], "url": web["url"],
-        "nombre": datos.get("nombre") or web["repo"], "marca": datos.get("marca") or {},
+        "nombre": datos.get("nombre") or nombre_marca(web["repo"]), "marca": datos.get("marca") or {},
         "tipo": tipo, "descripcion": datos.get("descripcion", ""),
         "productos": datos.get("productos") or [], "enlaces_pago": pagos,
         "idiomas": datos.get("idiomas") or [], "paises": datos.get("paises") or [],
@@ -1058,7 +1075,7 @@ def coordinar_directores(est):
         if not e:
             sin_director.append(repo)
             continue
-        nombre = e.get("negocio") or repo
+        nombre = e.get("negocio") or nombre_marca(repo)
         horas = horas_desde_iso(e.get("actualizado"))
         probs = {p.get("codigo"): p.get("texto", "") for p in (e.get("problemas") or []) if p.get("codigo")}
         if horas is not None and horas > 26:
