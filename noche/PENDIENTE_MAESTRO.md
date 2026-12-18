@@ -53,3 +53,18 @@ El equipo mantiene este listado al día en cada turno.
 
 ---
 **Consumo de Claude** (aparte): arreglar la causa real (conversaciones que se releen enteras) dándole a cada negocio un ayudante que empieza de cero. Supervisado, lo hace Claude con Iván.
+
+## 8. 📌 Añadido por Iván (18/12 tarde)
+- `[TÚ]` **Hotmart** (gratis): abrir cuenta y subir nuestros cursos/guías para vender ahí (Valmont, DAZ Performance, Study Analytic, LinguaTurbo, VisaGlobo, SingVoz).
+- `[TÚ/EQUIPO]` **Foros** (ForoCoches y similares) para visibilidad; y más páginas de venta donde encaje cada marca.
+- `[TÚ]` **TRABAJO DE SEGURIDAD**: apuntarte en empresas de seguridad con tu CV. Es tu ingreso MÁS RÁPIDO mientras los negocios arrancan. (Necesito tu CV.)
+- `[TÚ/largo plazo]` **Grandes tiendas de EE. UU.** (Walmart, Target, Whole Foods…): es a meses y necesita relación de proveedor/mayorista (UPC, catálogo, etc.). Lo preparo como plan, no es de hoy.
+- `[TÚ]` **Amazon a comisión** donde se pueda (afiliados o vendedor).
+- `[EQUIPO]` **ORION ↔ tus redes personales**: PRIORIDAD BAJA mientras te lleguen cada día las publicaciones a tu Telegram.
+- `[IMPORTANTE]` **ORION que te acompañe en TRADING y APUESTAS**: que lea lo que ves y te dé datos y % de éxito, para ganar algo. Función nueva de ORION (la diseña el equipo; si en algún momento necesita un permiso tuyo, se apunta aquí).
+- `[TÚ/EQUIPO]` **Invertir en Galicia** en algo físico que se adhiera a Community16 (ya anotado el asador de pollos/empanadas en Vigo). Buscar opciones.
+- `[EQUIPO]` **Gastos de empresa para el IRS**: llevar anotados los gastos (dominios, Claude, Cloudflare…) y ver qué hay que presentar, para hacerlo interno sin depender de la gestora.
+
+## 9. 🖨️ InterestPrint — estado real
+- La máquina AUTOMÁTICA funciona: crea modelos nuevos solos los lunes y jueves y sube a la tienda los aprobados. ✅
+- A medias: los 16 diseños nuevos que hizo Claude (8 DAZMOND + 8 DPF) están en 2 PR sin fusionar; además InterestPrint NO tiene forma automática de crear el producto, así que esos productos hay que montarlos a mano en su panel (o dejarlos para la tanda de los lunes/jueves). `[TÚ/EQUIPO]` revisar y decidir.
