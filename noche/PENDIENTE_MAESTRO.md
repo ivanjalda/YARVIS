@@ -110,3 +110,10 @@ Confirmado leyendo el montaje de la tienda:
 - Visto en vivo en app.interestprint.com: «Billing» = solo dirección de facturación; «Payment» (/trade) = historial de pagos (vacío). InterestPrint NO tiene tarjeta guardada para auto-cobro como Printify/Printful/wish4; cobra por pedido (PayPal/tarjeta al pagar cada orden).
 - Impacto: los 7 productos DPF de InterestPrint no se auto-pagan con tarjeta fija → o se montan con PayPal/billing agreement si InterestPrint lo permite, o caen al Telegram manual (no se pierden).
 - `[EQUIPO]` RECOMENDACIÓN: Printify (66 productos DPF) y Printful ya son automáticos con tarjeta. Migrar los 7 de InterestPrint a Printify para que TODA la ropa de DPF sea automática, y dejar InterestPrint solo como respaldo. Pendiente del arreglo mayor: activar la tienda API de DPF en Printify/Printful (ver nota 🔴 anterior).
+
+### 18/12 15:47 — DECISIONES de Iván (proveedores, catálogo, avisos)
+- MANTENER InterestPrint: da variedad que falta (pantalones de traje, vaqueros, muchos bañadores y más) y más barato. Clave para el catálogo. El precio, el diseño y el CORTE importan mucho.
+- OBJETIVO catálogo: ~300 productos DIFERENTES por tienda.
+- Regla de pedidos: InterestPrint son los ÚNICOS pedidos manuales (los hace Iván). TODO lo demás (Printify/Printful/wish4) = 100% automático, sin depender de que Iván mire el móvil.
+- Los pedidos de InterestPrint deben avisarse con un mensaje DEDICADO y separado («📦 Pedido de InterestPrint para hacer», con todos los datos del pedido y dirección), por el Telegram de YARVIS Y también por ORION, para que NO se pierdan entre cientos de mensajes. `[EQUIPO]` mejorar order_router + bots para este aviso distinto y agrupado.
+- Pendiente real (prioridad): activar la tienda API de DPF en Printify/Printful para que esos pedidos sí salgan solos.
