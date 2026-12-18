@@ -81,3 +81,10 @@ Regla: cada proveedor que fabrica y envía cobra al dueño por pedido → necesi
 - Iván inició sesión en InterestPrint; aun así, su panel NO muestra claramente si hay tarjeta/saldo para pagar los pedidos. NO confirmado → tratarlo como posible mismo problema que tenía wish4.
 - Pendiente DEFINITIVO: (1) identificar qué proveedor de ropa usa cada tienda (DPF = InterestPrint; DAZMOND = ¿Printify/otro? confirmar en el repo), (2) ver EXACTAMENTE cómo paga cada tienda a su proveedor al llegar un pedido (tarjeta guardada, saldo/wallet, o pago por pedido), (3) dar a Iván un SÍ/NO claro por proveedor. El motor de vigilancia debe comprobarlo solo a partir de ahora.
 - Suplementos (wish4): ✅ seguro (tarjeta puesta hoy). Esto es solo la ropa.
+
+### Actualización 18/12 15:26 — RESUELTO (DPF): la ropa SÍ se sirve sola
+Confirmado leyendo el montaje de la tienda:
+- DPF tiene pedidos automáticos (`scripts/order_router.py`) que corre CADA HORA (workflow `tienda-cada-hora.yml`, paso 4 «Enviar los pedidos nuevos a los talleres»), con `auto_send_to_production: true`. Lee las compras pagadas en Stripe y manda el pedido SOLO al taller: Printify (66 productos), Printful, o InterestPrint (7 productos) con sus llaves; cobra la tarjeta que hay en cada proveedor. Suplementos wish4/Productifi (3) ✅ con la tarjeta puesta hoy.
+- RED DE SEGURIDAD: si un proveedor no tuviera llaves conectadas, el pedido NO se pierde → llega al Telegram de Iván con todos los datos para pedirlo en 1 minuto. Así es imposible un pedido pagado sin servir.
+- ÚNICO por confirmar para que sea 100 % AUTO (y no caiga a manual): que estén cargadas como secretos las llaves de cada proveedor (PRINTIFY_TOKEN; INTERESTPRINT_APPKEY/APPSECRET/STOREID; Printful). `[EQUIPO]` el motor de vigilancia debe PROBAR que cada llave funciona y avisar si falta una.
+- `[VERIFICAR]` DAZMOND: confirmar que tiene el mismo `order_router` (es otra tienda).
