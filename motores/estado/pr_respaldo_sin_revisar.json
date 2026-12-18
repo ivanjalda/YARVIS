@@ -4,11 +4,6 @@
  "funcion": "Avisa de las PR abiertas hace más de 24 h hechas por una IA de respaldo (respaldo, gemini, cloudflare, ia-) sin revisar",
  "historial": [
   {
-   "metrica": 0,
-   "ok": false,
-   "t": "2026-12-09T15:25:51Z"
-  },
-  {
    "metrica": 1,
    "ok": true,
    "t": "2026-12-10T02:15:11Z"
@@ -152,6 +147,11 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-18T14:56:43Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-18T20:53:52Z"
   }
  ],
  "metrica": 1,
@@ -159,5 +159,5 @@
  "nombre": "pr_respaldo_sin_revisar",
  "ok": true,
  "segundos": 1.0,
- "ultima": "2026-12-18T14:56:43Z"
+ "ultima": "2026-12-18T20:53:52Z"
 }

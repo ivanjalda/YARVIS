@@ -6,11 +6,6 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-09T15:25:50Z"
-  },
-  {
-   "metrica": 0,
-   "ok": true,
    "t": "2026-12-10T02:14:43Z"
   },
   {
@@ -152,12 +147,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-18T14:56:37Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-18T20:53:50Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "enlaces de pago rotos",
  "nombre": "enlaces_pago",
  "ok": true,
- "segundos": 1.1,
- "ultima": "2026-12-18T14:56:37Z"
+ "segundos": 1.2,
+ "ultima": "2026-12-18T20:53:50Z"
 }

@@ -1,6 +1,9 @@
 {
- "activos": {},
- "ultima": "2026-12-18T14:56:43Z",
+ "activos": {
+  "yarvis|prop:noche/propuestas/2026-12-16/1922-study-analytic-revision.md": "La propuesta noche/propuestas/2026-12-16/1922-study-analytic-revision.md lleva más de 48 horas sin revisar.",
+  "yarvis|prop:noche/propuestas/2026-12-16/1954-study-analytic-revision.md": "La propuesta noche/propuestas/2026-12-16/1954-study-analytic-revision.md lleva más de 48 horas sin revisar."
+ },
+ "ultima": "2026-12-18T20:53:52Z",
  "vistos": [
   "yarvis"
  ]

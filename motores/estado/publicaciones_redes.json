@@ -5,11 +5,6 @@
  "historial": [
   {
    "metrica": 0,
-   "ok": false,
-   "t": "2026-12-09T15:25:53Z"
-  },
-  {
-   "metrica": 0,
    "ok": true,
    "t": "2026-12-10T02:15:19Z"
   },
@@ -152,12 +147,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-18T14:57:01Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-18T20:54:04Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "publicaciones salidas en 24 h",
  "nombre": "publicaciones_redes",
  "ok": true,
- "segundos": 18.1,
- "ultima": "2026-12-18T14:57:01Z"
+ "segundos": 11.2,
+ "ultima": "2026-12-18T20:54:04Z"
 }

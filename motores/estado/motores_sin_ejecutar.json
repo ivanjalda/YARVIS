@@ -142,6 +142,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-18T14:56:41Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-18T20:53:50Z"
   }
  ],
  "metrica": 0,
@@ -149,5 +154,5 @@
  "nombre": "motores_sin_ejecutar",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-18T14:56:41Z"
+ "ultima": "2026-12-18T20:53:50Z"
 }
