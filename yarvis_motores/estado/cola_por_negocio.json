@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T06:47:34Z",
+ "actualizado": "2026-12-18T14:05:07Z",
  "avisos": [],
  "datos": {
   "por_negocio": {
@@ -149,7 +149,7 @@
     ]
    },
    "LinguaTurbo": {
-    "abiertos": 3,
+    "abiertos": 4,
     "directos": [
      "13",
      "21",
@@ -350,7 +350,7 @@
     ]
    },
    "Study Analytic": {
-    "abiertos": 3,
+    "abiertos": 4,
     "directos": [
      "10",
      "21",
@@ -404,7 +404,7 @@
     ]
    },
    "VisaGlobo": {
-    "abiertos": 3,
+    "abiertos": 4,
     "directos": [
      "14",
      "21",
@@ -433,10 +433,10 @@
  },
  "funcion": "Reparte los puntos de la cola entre los 16 negocios (directos y generales) y marca los negocios sin atención",
  "metrica": 0,
- "ms": 10,
+ "ms": 19,
  "nombre": "cola_por_negocio",
  "numero": 5,
  "ok": true,
- "resumen": "0 negocios sin punto propio en la cola; más cargados: Equity Intrinsic (3), RealTribu (3), SportEVLab (3)",
+ "resumen": "0 negocios sin punto propio en la cola; más cargados: Study Analytic (4), LinguaTurbo (4), VisaGlobo (4)",
  "riesgo": {}
 }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T06:47:34Z",
+ "actualizado": "2026-12-18T14:05:07Z",
  "avisos": [],
  "datos": {
   "por_negocio": {
@@ -9,17 +9,33 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T02:07:05Z",
+      "ultimo_exito": "2026-12-18T12:34:47Z",
       "ultimo_fallo": null,
-      "workflow": "Aurora en Telegram (responde mensajes)"
+      "workflow": "Motores diarios"
      },
      {
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T00:27:04Z",
+      "ultimo_exito": "2026-12-18T10:47:48Z",
+      "ultimo_fallo": null,
+      "workflow": "Fábrica de motores"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T09:25:56Z",
       "ultimo_fallo": null,
       "workflow": "Director (informa a YARVIS)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T08:13:40Z",
+      "ultimo_fallo": null,
+      "workflow": "Aurora en Telegram (responde mensajes)"
      },
      {
       "falla_ahora": false,
@@ -28,22 +44,6 @@
       "ultimo_exito": "2026-12-17T16:01:37Z",
       "ultimo_fallo": null,
       "workflow": "C16 SEO diario (IndexNow + mapa del sitio)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T12:54:18Z",
-      "ultimo_fallo": null,
-      "workflow": "Motores diarios"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:15:15Z",
-      "ultimo_fallo": null,
-      "workflow": "Fábrica de motores"
      }
     ],
     "fallando": [],
@@ -55,15 +55,15 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T06:20:25Z",
+      "ultimo_exito": "2026-12-18T13:41:50Z",
       "ultimo_fallo": null,
-      "workflow": "DAZ Revisor & Huellas SHA-256"
+      "workflow": "DAZ Performance · Motor diario de la web"
      },
      {
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T05:54:51Z",
+      "ultimo_exito": "2026-12-18T13:22:31Z",
       "ultimo_fallo": null,
       "workflow": "DAZ Bot · Conectar Telegram con el asistente de asesorías"
      },
@@ -71,15 +71,47 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T01:33:23Z",
+      "ultimo_exito": "2026-12-18T13:01:53Z",
       "ultimo_fallo": null,
-      "workflow": "DAZ Guardián (revisa, repara y relanza motores cada 2 horas)"
+      "workflow": "DAZ Redes · Publicación diaria"
      },
      {
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T00:29:59Z",
+      "ultimo_exito": "2026-12-18T12:56:43Z",
+      "ultimo_fallo": null,
+      "workflow": "DAZ Redes · Publicar en Facebook e Instagram"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T12:19:08Z",
+      "ultimo_fallo": null,
+      "workflow": "DAZ Revisor & Huellas SHA-256"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T12:12:39Z",
+      "ultimo_fallo": null,
+      "workflow": "DAZ Engine & Morning Coach Diario"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T11:27:21Z",
+      "ultimo_fallo": null,
+      "workflow": "Motor de viralidad (diario)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T09:28:07Z",
       "ultimo_fallo": null,
       "workflow": "Director (informa a YARVIS)"
      },
@@ -87,9 +119,9 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-17T22:52:07Z",
+      "ultimo_exito": "2026-12-18T08:27:03Z",
       "ultimo_fallo": null,
-      "workflow": "DAZ Redes · Publicar en Facebook e Instagram"
+      "workflow": "DAZ Guardián (revisa, repara y relanza motores cada 2 horas)"
      },
      {
       "falla_ahora": false,
@@ -114,38 +146,6 @@
       "ultimo_exito": "2026-12-17T14:38:43Z",
       "ultimo_fallo": null,
       "workflow": "DAZ Mejora diaria (blog, calidad web e informe)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T14:01:21Z",
-      "ultimo_fallo": null,
-      "workflow": "DAZ Performance · Motor diario de la web"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T13:29:27Z",
-      "ultimo_fallo": null,
-      "workflow": "DAZ Redes · Publicación diaria"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T12:36:58Z",
-      "ultimo_fallo": null,
-      "workflow": "DAZ Engine & Morning Coach Diario"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:46:30Z",
-      "ultimo_fallo": null,
-      "workflow": "Motor de viralidad (diario)"
      }
     ],
     "fallando": [],
@@ -157,7 +157,7 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T06:44:20Z",
+      "ultimo_exito": "2026-12-18T14:00:28Z",
       "ultimo_fallo": null,
       "workflow": "Publicar en redes (Facebook, Instagram, Threads y TikTok)"
      },
@@ -165,39 +165,7 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T06:03:41Z",
-      "ultimo_fallo": null,
-      "workflow": "Director (informa a YARVIS)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-18T05:55:01Z",
-      "ultimo_fallo": null,
-      "workflow": "Tienda cada hora (bot, diseños, productos y pedidos)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "cancelled",
-      "ultimo_exito": "2026-12-18T05:22:36Z",
-      "ultimo_fallo": null,
-      "workflow": "Bot de Telegram (siempre escuchando)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-18T04:44:59Z",
-      "ultimo_fallo": null,
-      "workflow": "Médico (mantenimiento cada hora) y mejora diaria"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-18T01:17:39Z",
+      "ultimo_exito": "2026-12-18T13:57:27Z",
       "ultimo_fallo": null,
       "workflow": "Publicar la web"
      },
@@ -205,53 +173,31 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-17T19:16:21Z",
-      "ultimo_fallo": null,
-      "workflow": "Equipo Podium (motores diarios)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T19:14:20Z",
-      "ultimo_fallo": null,
-      "workflow": "Capa de aprendizaje (puntúa motores y propone cambios)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T16:52:40Z",
-      "ultimo_fallo": null,
-      "workflow": "C16 SEO diario (IndexNow + mapa del sitio)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T14:51:48Z",
-      "ultimo_fallo": null,
-      "workflow": "Aviso diario - encender el ordenador (InterestPrint)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T14:19:45Z",
+      "ultimo_exito": "2026-12-18T13:49:46Z",
       "ultimo_fallo": null,
       "workflow": "InterestPrint DAZ Premium Fit (30 productos nuevos al día)"
-     }
-    ],
-    "fallando": [],
-    "workflows": 11
-   },
-   "DAZMOND": {
-    "detalle": [
+     },
      {
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T06:26:57Z",
+      "ultimo_exito": "2026-12-18T12:58:12Z",
+      "ultimo_fallo": null,
+      "workflow": "Bot de Telegram (siempre escuchando)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T12:55:08Z",
+      "ultimo_fallo": null,
+      "workflow": "Tienda cada hora (bot, diseños, productos y pedidos)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T12:47:30Z",
       "ultimo_fallo": null,
       "workflow": "Médico (mantenimiento cada hora) y mejora diaria"
      },
@@ -259,9 +205,87 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T05:41:08Z",
+      "ultimo_exito": "2026-12-18T11:21:47Z",
+      "ultimo_fallo": null,
+      "workflow": "Motor diario DPF"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T09:26:54Z",
+      "ultimo_fallo": null,
+      "workflow": "Director (informa a YARVIS)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T08:42:30Z",
+      "ultimo_fallo": null,
+      "workflow": "Fábrica de motores"
+     }
+    ],
+    "fallando": [],
+    "workflows": 9
+   },
+   "DAZMOND": {
+    "detalle": [
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T13:51:48Z",
+      "ultimo_fallo": null,
+      "workflow": "InterestPrint DAZMOND (30 productos nuevos al día)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T13:12:23Z",
+      "ultimo_fallo": null,
+      "workflow": "Médico (mantenimiento cada hora) y mejora diaria"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T12:58:04Z",
+      "ultimo_fallo": null,
+      "workflow": "Director DAZMOND (coordina motores e informa a YARVIS)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T12:52:22Z",
+      "ultimo_fallo": null,
+      "workflow": "Publicar la web"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T12:41:08Z",
       "ultimo_fallo": null,
       "workflow": "Tienda cada hora (bot, diseños, productos y pedidos)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T11:16:19Z",
+      "ultimo_fallo": null,
+      "workflow": "Motor diario DAZMOND"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T08:26:33Z",
+      "ultimo_fallo": null,
+      "workflow": "Fábrica de motores"
      },
      {
       "falla_ahora": false,
@@ -270,14 +294,6 @@
       "ultimo_exito": "2026-12-17T19:11:49Z",
       "ultimo_fallo": null,
       "workflow": "Capa de aprendizaje (puntúa motores y propone cambios)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T16:45:18Z",
-      "ultimo_fallo": null,
-      "workflow": "Publicar la web"
      },
      {
       "falla_ahora": false,
@@ -294,38 +310,6 @@
       "ultimo_exito": "2026-12-17T16:03:20Z",
       "ultimo_fallo": null,
       "workflow": "Equipo Maison (motores diarios)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T14:21:48Z",
-      "ultimo_fallo": null,
-      "workflow": "InterestPrint DAZMOND (30 productos nuevos al día)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T13:24:10Z",
-      "ultimo_fallo": null,
-      "workflow": "Director DAZMOND (coordina motores e informa a YARVIS)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:39:33Z",
-      "ultimo_fallo": null,
-      "workflow": "Motor diario DAZMOND"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T08:34:23Z",
-      "ultimo_fallo": null,
-      "workflow": "Fábrica de motores"
      }
     ],
     "fallando": [],
@@ -337,17 +321,73 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T06:33:20Z",
+      "ultimo_exito": "2026-12-18T13:50:38Z",
       "ultimo_fallo": null,
       "workflow": "Publicación en redes con veto de 2 horas"
+     },
+     {
+      "falla_ahora": true,
+      "tasa_fallo": 1.0,
+      "ultimo": "failure",
+      "ultimo_exito": null,
+      "ultimo_fallo": "2026-12-18T13:49:55Z",
+      "workflow": "Mesa de las Leyendas (Legends Table)"
      },
      {
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T05:14:48Z",
+      "ultimo_exito": "2026-12-18T13:23:59Z",
+      "ultimo_fallo": null,
+      "workflow": "Motores del kit (suscriptores y viralidad)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T13:13:01Z",
+      "ultimo_fallo": null,
+      "workflow": "Páginas de búsqueda por empresa"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T13:12:46Z",
+      "ultimo_fallo": null,
+      "workflow": "Motor Equity Intelligence"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T12:37:54Z",
       "ultimo_fallo": null,
       "workflow": "Mantenimiento automático"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T11:33:38Z",
+      "ultimo_fallo": null,
+      "workflow": "Asistente virtual (conocimiento)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T09:40:19Z",
+      "ultimo_fallo": null,
+      "workflow": "Noticias de mercado"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T09:28:51Z",
+      "ultimo_fallo": null,
+      "workflow": "Director (informa a YARVIS)"
      },
      {
       "falla_ahora": false,
@@ -356,38 +396,6 @@
       "ultimo_exito": "2026-12-18T01:46:41Z",
       "ultimo_fallo": null,
       "workflow": "Tesorería de prueba (dinero ficticio)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-18T00:38:34Z",
-      "ultimo_fallo": null,
-      "workflow": "Noticias de mercado"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-18T00:30:20Z",
-      "ultimo_fallo": null,
-      "workflow": "Director (informa a YARVIS)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T20:39:14Z",
-      "ultimo_fallo": null,
-      "workflow": "Páginas de búsqueda por empresa"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T20:38:58Z",
-      "ultimo_fallo": null,
-      "workflow": "Motor Equity Intelligence"
      },
      {
       "falla_ahora": false,
@@ -444,35 +452,11 @@
       "ultimo_exito": "2026-12-17T14:34:04Z",
       "ultimo_fallo": null,
       "workflow": "Mejora diaria automática"
-     },
-     {
-      "falla_ahora": true,
-      "tasa_fallo": 1.0,
-      "ultimo": "failure",
-      "ultimo_exito": null,
-      "ultimo_fallo": "2026-12-17T14:19:19Z",
-      "workflow": "Mesa de las Leyendas (Legends Table)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T13:47:51Z",
-      "ultimo_fallo": null,
-      "workflow": "Motores del kit (suscriptores y viralidad)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:52:38Z",
-      "ultimo_fallo": null,
-      "workflow": "Asistente virtual (conocimiento)"
      }
     ],
     "fallando": [
-     "Revisión automática de datos y cálculos",
-     "Mesa de las Leyendas (Legends Table)"
+     "Mesa de las Leyendas (Legends Table)",
+     "Revisión automática de datos y cálculos"
     ],
     "workflows": 17
    },
@@ -480,25 +464,9 @@
     "detalle": [
      {
       "falla_ahora": false,
-      "tasa_fallo": 0.0,
+      "tasa_fallo": 0.27,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T00:57:31Z",
-      "ultimo_fallo": null,
-      "workflow": "Kit de motores"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-18T00:27:15Z",
-      "ultimo_fallo": null,
-      "workflow": "Director (informa a YARVIS)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.43,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T23:09:02Z",
+      "ultimo_exito": "2026-12-18T12:34:18Z",
       "ultimo_fallo": "2026-12-17T03:21:35Z",
       "workflow": "Motores extra"
      },
@@ -506,9 +474,33 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-17T22:28:41Z",
+      "ultimo_exito": "2026-12-18T12:34:18Z",
+      "ultimo_fallo": null,
+      "workflow": "Kit de motores"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T12:33:49Z",
       "ultimo_fallo": null,
       "workflow": "Motor diario"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T11:35:20Z",
+      "ultimo_fallo": null,
+      "workflow": "Asistente virtual (conocimiento)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T09:26:34Z",
+      "ultimo_fallo": null,
+      "workflow": "Director (informa a YARVIS)"
      },
      {
       "falla_ahora": false,
@@ -525,14 +517,6 @@
       "ultimo_exito": "2026-12-17T15:50:12Z",
       "ultimo_fallo": null,
       "workflow": "C16 SEO diario (IndexNow + mapa del sitio)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:53:18Z",
-      "ultimo_fallo": null,
-      "workflow": "Asistente virtual (conocimiento)"
      }
     ],
     "fallando": [],
@@ -542,17 +526,25 @@
     "detalle": [
      {
       "falla_ahora": false,
-      "tasa_fallo": 0.11,
+      "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T06:36:38Z",
-      "ultimo_fallo": "2026-12-16T08:55:57Z",
+      "ultimo_exito": "2026-12-18T13:53:59Z",
+      "ultimo_fallo": null,
       "workflow": "Actualizar datos LotoLab"
      },
      {
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T05:36:46Z",
+      "ultimo_exito": "2026-12-18T13:19:43Z",
+      "ultimo_fallo": null,
+      "workflow": "Mejora diaria LotoPulse"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T12:59:23Z",
       "ultimo_fallo": null,
       "workflow": "Mantenimiento LotoLab"
      },
@@ -560,17 +552,33 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T00:27:24Z",
+      "ultimo_exito": "2026-12-18T12:43:27Z",
       "ultimo_fallo": null,
-      "workflow": "Director (informa a YARVIS)"
+      "workflow": "Publicación en redes con veto de 2 horas (en seco hasta tener token)"
      },
      {
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-17T22:48:26Z",
+      "ultimo_exito": "2026-12-18T11:28:24Z",
       "ultimo_fallo": null,
-      "workflow": "Publicación en redes con veto de 2 horas (en seco hasta tener token)"
+      "workflow": "Motor de viralidad (diario)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T11:26:28Z",
+      "ultimo_fallo": null,
+      "workflow": "Motores de LotoPulse (diario)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T09:26:47Z",
+      "ultimo_fallo": null,
+      "workflow": "Director (informa a YARVIS)"
      },
      {
       "falla_ahora": false,
@@ -595,30 +603,6 @@
       "ultimo_exito": "2026-12-17T14:36:53Z",
       "ultimo_fallo": null,
       "workflow": "Motor de suscriptores (diario, en seco hasta tener almacén)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T13:44:17Z",
-      "ultimo_fallo": null,
-      "workflow": "Mejora diaria LotoPulse"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:47:32Z",
-      "ultimo_fallo": null,
-      "workflow": "Motor de viralidad (diario)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:45:09Z",
-      "ultimo_fallo": null,
-      "workflow": "Motores de LotoPulse (diario)"
      }
     ],
     "fallando": [],
@@ -630,9 +614,33 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T05:27:47Z",
+      "ultimo_exito": "2026-12-18T12:50:39Z",
       "ultimo_fallo": null,
       "workflow": "Noticias"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T11:34:14Z",
+      "ultimo_fallo": null,
+      "workflow": "Asistente virtual (conocimiento)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T11:27:33Z",
+      "ultimo_fallo": null,
+      "workflow": "Kit de motores"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T09:28:45Z",
+      "ultimo_fallo": null,
+      "workflow": "Director (informa a YARVIS)"
      },
      {
       "falla_ahora": false,
@@ -641,22 +649,6 @@
       "ultimo_exito": "2026-12-18T01:29:28Z",
       "ultimo_fallo": null,
       "workflow": "Tesorería de prueba (dinero ficticio)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-18T00:57:36Z",
-      "ultimo_fallo": null,
-      "workflow": "Kit de motores"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-18T00:30:06Z",
-      "ultimo_fallo": null,
-      "workflow": "Director (informa a YARVIS)"
      },
      {
       "falla_ahora": false,
@@ -689,14 +681,6 @@
       "ultimo_exito": "2026-12-17T14:29:12Z",
       "ultimo_fallo": null,
       "workflow": "Motores del equipo Vector (una pasada diaria, datos, ventas y calidad)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:52:55Z",
-      "ultimo_fallo": null,
-      "workflow": "Asistente virtual (conocimiento)"
      }
     ],
     "fallando": [],
@@ -708,7 +692,7 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T06:34:48Z",
+      "ultimo_exito": "2026-12-18T13:51:39Z",
       "ultimo_fallo": null,
       "workflow": "Publicación en redes con veto de 2 horas"
      },
@@ -716,17 +700,9 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T02:44:15Z",
+      "ultimo_exito": "2026-12-18T13:21:31Z",
       "ultimo_fallo": null,
-      "workflow": "Noticias cada hora"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-18T00:29:51Z",
-      "ultimo_fallo": null,
-      "workflow": "Director (informa a YARVIS)"
+      "workflow": "Motores del kit (suscriptores y viralidad)"
      },
      {
       "falla_ahora": false,
@@ -740,9 +716,33 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-17T21:17:28Z",
+      "ultimo_exito": "2026-12-18T11:21:41Z",
       "ultimo_fallo": null,
       "workflow": "Motores diarios"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T10:03:09Z",
+      "ultimo_fallo": null,
+      "workflow": "Noticias cada hora"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T09:59:59Z",
+      "ultimo_fallo": null,
+      "workflow": "Fábrica de motores"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T09:28:13Z",
+      "ultimo_fallo": null,
+      "workflow": "Director (informa a YARVIS)"
      },
      {
       "falla_ahora": false,
@@ -767,22 +767,6 @@
       "ultimo_exito": "2026-12-17T16:00:26Z",
       "ultimo_fallo": null,
       "workflow": "C16 SEO diario (IndexNow + mapa del sitio)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T13:44:54Z",
-      "ultimo_fallo": null,
-      "workflow": "Motores del kit (suscriptores y viralidad)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T10:28:56Z",
-      "ultimo_fallo": null,
-      "workflow": "Fábrica de motores"
      }
     ],
     "fallando": [],
@@ -794,7 +778,15 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T05:54:18Z",
+      "ultimo_exito": "2026-12-18T13:25:23Z",
+      "ultimo_fallo": null,
+      "workflow": "Motores del kit (suscriptores y viralidad)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T13:22:22Z",
       "ultimo_fallo": null,
       "workflow": "Mantenimiento automático"
      },
@@ -802,9 +794,41 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T05:39:23Z",
+      "ultimo_exito": "2026-12-18T13:03:16Z",
       "ultimo_fallo": null,
       "workflow": "Equipo de motores"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T11:35:22Z",
+      "ultimo_fallo": null,
+      "workflow": "Asistente virtual (conocimiento)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T11:21:06Z",
+      "ultimo_fallo": null,
+      "workflow": "Motor de mejora diaria"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T10:37:20Z",
+      "ultimo_fallo": null,
+      "workflow": "Fábrica de motores"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T09:27:30Z",
+      "ultimo_fallo": null,
+      "workflow": "Director (informa a YARVIS)"
      },
      {
       "falla_ahora": false,
@@ -813,14 +837,6 @@
       "ultimo_exito": "2026-12-18T05:27:39Z",
       "ultimo_fallo": null,
       "workflow": "Rastreador de precios"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-18T00:28:47Z",
-      "ultimo_fallo": null,
-      "workflow": "Director (informa a YARVIS)"
      },
      {
       "falla_ahora": false,
@@ -845,38 +861,6 @@
       "ultimo_exito": "2026-12-17T15:45:18Z",
       "ultimo_fallo": null,
       "workflow": "Publicaciones diarias"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T13:49:40Z",
-      "ultimo_fallo": null,
-      "workflow": "Motores del kit (suscriptores y viralidad)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:53:46Z",
-      "ultimo_fallo": null,
-      "workflow": "Asistente virtual (conocimiento)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:42:00Z",
-      "ultimo_fallo": null,
-      "workflow": "Motor de mejora diaria"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:00:13Z",
-      "ultimo_fallo": null,
-      "workflow": "Fábrica de motores"
      }
     ],
     "fallando": [],
@@ -888,7 +872,15 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T05:54:55Z",
+      "ultimo_exito": "2026-12-18T13:23:54Z",
+      "ultimo_fallo": null,
+      "workflow": "Motor de gestion"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T13:23:18Z",
       "ultimo_fallo": null,
       "workflow": "Motor de mantenimiento"
      },
@@ -896,7 +888,7 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T05:38:02Z",
+      "ultimo_exito": "2026-12-18T13:01:37Z",
       "ultimo_fallo": null,
       "workflow": "Premium automatico"
      },
@@ -904,7 +896,7 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T05:18:57Z",
+      "ultimo_exito": "2026-12-18T12:41:52Z",
       "ultimo_fallo": null,
       "workflow": "Motor de soporte"
      },
@@ -912,17 +904,49 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T02:39:05Z",
+      "ultimo_exito": "2026-12-18T11:35:20Z",
       "ultimo_fallo": null,
-      "workflow": "Motor de Telegram"
+      "workflow": "Asistente virtual (conocimiento)"
      },
      {
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T00:28:31Z",
+      "ultimo_exito": "2026-12-18T11:10:11Z",
+      "ultimo_fallo": null,
+      "workflow": "Motor de mejora diaria"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T10:46:10Z",
+      "ultimo_fallo": null,
+      "workflow": "Motores de diseno y psicologia"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T10:43:14Z",
+      "ultimo_fallo": null,
+      "workflow": "C16 viralidad diaria"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T09:26:42Z",
       "ultimo_fallo": null,
       "workflow": "Director (informa a YARVIS)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T08:47:56Z",
+      "ultimo_fallo": null,
+      "workflow": "Motor de Telegram"
      },
      {
       "falla_ahora": false,
@@ -947,46 +971,6 @@
       "ultimo_exito": "2026-12-17T16:06:14Z",
       "ultimo_fallo": null,
       "workflow": "C16 SEO diario (IndexNow + mapa del sitio)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T13:47:57Z",
-      "ultimo_fallo": null,
-      "workflow": "Motor de gestion"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:53:51Z",
-      "ultimo_fallo": null,
-      "workflow": "Asistente virtual (conocimiento)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:35:42Z",
-      "ultimo_fallo": null,
-      "workflow": "Motor de mejora diaria"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:13:32Z",
-      "ultimo_fallo": null,
-      "workflow": "Motores de diseno y psicologia"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:10:34Z",
-      "ultimo_fallo": null,
-      "workflow": "C16 viralidad diaria"
      }
     ],
     "fallando": [],
@@ -998,7 +982,7 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T05:50:56Z",
+      "ultimo_exito": "2026-12-18T13:50:07Z",
       "ultimo_fallo": null,
       "workflow": "Mantenimiento y mejora diaria"
      },
@@ -1006,7 +990,47 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T02:19:59Z",
+      "ultimo_exito": "2026-12-18T13:50:06Z",
+      "ultimo_fallo": null,
+      "workflow": "Motor de mejora diaria"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T13:49:46Z",
+      "ultimo_fallo": null,
+      "workflow": "Motor diario Talento Vocal"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T13:26:45Z",
+      "ultimo_fallo": null,
+      "workflow": "C16 viralidad diaria"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T11:35:45Z",
+      "ultimo_fallo": null,
+      "workflow": "Asistente virtual (conocimiento)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T09:26:09Z",
+      "ultimo_fallo": null,
+      "workflow": "Director (informa a YARVIS)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T08:33:02Z",
       "ultimo_fallo": null,
       "workflow": "Suscriptores PRO (Stripe)"
      },
@@ -1014,17 +1038,9 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T01:54:44Z",
+      "ultimo_exito": "2026-12-18T07:41:44Z",
       "ultimo_fallo": null,
       "workflow": "C16 revisar veto y publicar"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-18T00:27:04Z",
-      "ultimo_fallo": null,
-      "workflow": "Director (informa a YARVIS)"
      },
      {
       "falla_ahora": false,
@@ -1046,38 +1062,6 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-17T15:18:58Z",
-      "ultimo_fallo": null,
-      "workflow": "Motor de mejora diaria"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T14:19:46Z",
-      "ultimo_fallo": null,
-      "workflow": "Motor diario Talento Vocal"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T13:49:52Z",
-      "ultimo_fallo": null,
-      "workflow": "C16 viralidad diaria"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:53:32Z",
-      "ultimo_fallo": null,
-      "workflow": "Asistente virtual (conocimiento)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
       "ultimo_exito": "2026-12-16T17:53:45Z",
       "ultimo_fallo": null,
       "workflow": "C16 competencia semanal"
@@ -1091,48 +1075,8 @@
      {
       "falla_ahora": false,
       "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-18T03:43:52Z",
-      "ultimo_fallo": null,
-      "workflow": "C16 revisar veto y publicar"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-18T01:48:26Z",
-      "ultimo_fallo": null,
-      "workflow": "Revision diaria"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-18T01:39:05Z",
-      "ultimo_fallo": null,
-      "workflow": "Motor"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-18T01:36:11Z",
-      "ultimo_fallo": null,
-      "workflow": "Mantenimiento"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-18T00:59:45Z",
-      "ultimo_fallo": null,
-      "workflow": "Premium"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
       "ultimo": "cancelled",
-      "ultimo_exito": "2026-12-17T21:45:24Z",
+      "ultimo_exito": "2026-12-18T06:42:40Z",
       "ultimo_fallo": null,
       "workflow": "Resultados Telegram"
      },
@@ -1140,9 +1084,65 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T00:31:47Z",
+      "ultimo_exito": "2026-12-18T13:48:47Z",
+      "ultimo_fallo": null,
+      "workflow": "Revision diaria"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T13:38:54Z",
+      "ultimo_fallo": null,
+      "workflow": "Motor"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T13:15:51Z",
+      "ultimo_fallo": null,
+      "workflow": "C16 viralidad diaria"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T10:07:16Z",
+      "ultimo_fallo": null,
+      "workflow": "C16 revisar veto y publicar"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T09:31:12Z",
       "ultimo_fallo": null,
       "workflow": "Director (informa a YARVIS)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T09:27:50Z",
+      "ultimo_fallo": null,
+      "workflow": "Fábrica de motores"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T08:31:35Z",
+      "ultimo_fallo": null,
+      "workflow": "Mantenimiento"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T07:12:13Z",
+      "ultimo_fallo": null,
+      "workflow": "Premium"
      },
      {
       "falla_ahora": false,
@@ -1167,34 +1167,10 @@
       "ultimo_exito": "2026-12-17T15:01:52Z",
       "ultimo_fallo": null,
       "workflow": "Mejora diaria"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T13:42:09Z",
-      "ultimo_fallo": null,
-      "workflow": "C16 viralidad diaria"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T09:40:41Z",
-      "ultimo_fallo": null,
-      "workflow": "Fábrica de motores"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-16T17:54:18Z",
-      "ultimo_fallo": null,
-      "workflow": "C16 competencia semanal"
      }
     ],
     "fallando": [],
-    "workflows": 13
+    "workflows": 12
    },
    "Study Analytic": {
     "detalle": [
@@ -1202,7 +1178,7 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T05:54:49Z",
+      "ultimo_exito": "2026-12-18T13:22:31Z",
       "ultimo_fallo": null,
       "workflow": "Mantenimiento y mejora diaria"
      },
@@ -1210,7 +1186,7 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T05:51:37Z",
+      "ultimo_exito": "2026-12-18T13:18:21Z",
       "ultimo_fallo": null,
       "workflow": "Guardián (relanza motores que fallaron)"
      },
@@ -1218,17 +1194,41 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T00:51:37Z",
+      "ultimo_exito": "2026-12-18T11:35:32Z",
       "ultimo_fallo": null,
-      "workflow": "Publicación diaria con veto"
+      "workflow": "Asistente virtual (conocimiento)"
      },
      {
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T00:28:41Z",
+      "ultimo_exito": "2026-12-18T11:30:01Z",
+      "ultimo_fallo": null,
+      "workflow": "Motor diario"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T11:20:32Z",
+      "ultimo_fallo": null,
+      "workflow": "Kit de motores diario (analítica, suscriptores, viralidad, competencia)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T09:27:21Z",
       "ultimo_fallo": null,
       "workflow": "Director (informa a YARVIS)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T06:51:43Z",
+      "ultimo_fallo": null,
+      "workflow": "Publicación diaria con veto"
      },
      {
       "falla_ahora": false,
@@ -1245,42 +1245,10 @@
       "ultimo_exito": "2026-12-17T15:56:43Z",
       "ultimo_fallo": null,
       "workflow": "C16 SEO diario (IndexNow + mapa del sitio)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:53:22Z",
-      "ultimo_fallo": null,
-      "workflow": "Asistente virtual (conocimiento)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:49:22Z",
-      "ultimo_fallo": null,
-      "workflow": "Motor diario"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:41:26Z",
-      "ultimo_fallo": null,
-      "workflow": "Kit de motores diario (analítica, suscriptores, viralidad, competencia)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-15T04:04:35Z",
-      "ultimo_fallo": null,
-      "workflow": "Previsión semanal (resumen a Telegram)"
      }
     ],
     "fallando": [],
-    "workflows": 10
+    "workflows": 9
    },
    "Valmont": {
     "detalle": [
@@ -1288,7 +1256,7 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T05:52:38Z",
+      "ultimo_exito": "2026-12-18T13:19:32Z",
       "ultimo_fallo": null,
       "workflow": "Redes de Valmont (contenido diario a las 13:00 y 20:00)"
      },
@@ -1296,23 +1264,7 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T02:27:33Z",
-      "ultimo_fallo": null,
-      "workflow": "Academia (copia de Shopify, cobros, ventas y web)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-18T02:22:01Z",
-      "ultimo_fallo": null,
-      "workflow": "Asistente de Valmont por Telegram (cada hora)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-18T02:21:59Z",
+      "ultimo_exito": "2026-12-18T12:54:42Z",
       "ultimo_fallo": null,
       "workflow": "Publicar la web"
      },
@@ -1320,7 +1272,47 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T00:28:31Z",
+      "ultimo_exito": "2026-12-18T12:36:06Z",
+      "ultimo_fallo": null,
+      "workflow": "Web diaria y mantenimiento (artículo del día, destacado, revisión y plataformas)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T11:34:08Z",
+      "ultimo_fallo": null,
+      "workflow": "Asistente virtual (conocimiento)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T11:28:45Z",
+      "ultimo_fallo": null,
+      "workflow": "Motor de viralidad (diario)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T09:47:01Z",
+      "ultimo_fallo": null,
+      "workflow": "Academia (copia de Shopify, cobros, ventas y web)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T09:39:47Z",
+      "ultimo_fallo": null,
+      "workflow": "Asistente de Valmont por Telegram (cada hora)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T09:27:05Z",
       "ultimo_fallo": null,
       "workflow": "Director (informa a YARVIS)"
      },
@@ -1331,14 +1323,6 @@
       "ultimo_exito": "2026-12-17T19:44:51Z",
       "ultimo_fallo": null,
       "workflow": "Capa de aprendizaje (puntúa motores y propone cambios)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T19:24:38Z",
-      "ultimo_fallo": null,
-      "workflow": "Web diaria y mantenimiento (artículo del día, destacado, revisión y plataformas)"
      },
      {
       "falla_ahora": false,
@@ -1371,22 +1355,6 @@
       "ultimo_exito": "2026-12-17T14:33:46Z",
       "ultimo_fallo": null,
       "workflow": "Reunión semanal e informe diario (ventas y servicio al alumno)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:52:57Z",
-      "ultimo_fallo": null,
-      "workflow": "Asistente virtual (conocimiento)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:48:01Z",
-      "ultimo_fallo": null,
-      "workflow": "Motor de viralidad (diario)"
      }
     ],
     "fallando": [],
@@ -1398,7 +1366,7 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T05:52:31Z",
+      "ultimo_exito": "2026-12-18T13:19:56Z",
       "ultimo_fallo": null,
       "workflow": "Guardián (relanza motores que fallaron o se retrasaron)"
      },
@@ -1406,7 +1374,7 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T05:38:03Z",
+      "ultimo_exito": "2026-12-18T13:00:21Z",
       "ultimo_fallo": null,
       "workflow": "Publicación diaria con veto"
      },
@@ -1414,7 +1382,31 @@
       "falla_ahora": false,
       "tasa_fallo": 0.0,
       "ultimo": "success",
-      "ultimo_exito": "2026-12-18T00:28:42Z",
+      "ultimo_exito": "2026-12-18T12:51:28Z",
+      "ultimo_fallo": null,
+      "workflow": "Asistente virtual (conocimiento)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T12:50:25Z",
+      "ultimo_fallo": null,
+      "workflow": "Motor diario de visados"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T11:25:43Z",
+      "ultimo_fallo": null,
+      "workflow": "Kit de motores diario (analítica, suscriptores, viralidad, competencia)"
+     },
+     {
+      "falla_ahora": false,
+      "tasa_fallo": 0.0,
+      "ultimo": "success",
+      "ultimo_exito": "2026-12-18T09:27:43Z",
       "ultimo_fallo": null,
       "workflow": "Director (informa a YARVIS)"
      },
@@ -1433,30 +1425,6 @@
       "ultimo_exito": "2026-12-17T15:53:56Z",
       "ultimo_fallo": null,
       "workflow": "Motores del equipo (una vuelta diaria, en paralelo)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T13:11:22Z",
-      "ultimo_fallo": null,
-      "workflow": "Asistente virtual (conocimiento)"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T13:10:23Z",
-      "ultimo_fallo": null,
-      "workflow": "Motor diario de visados"
-     },
-     {
-      "falla_ahora": false,
-      "tasa_fallo": 0.0,
-      "ultimo": "success",
-      "ultimo_exito": "2026-12-17T11:44:23Z",
-      "ultimo_fallo": null,
-      "workflow": "Kit de motores diario (analítica, suscriptores, viralidad, competencia)"
      }
     ],
     "fallando": [],
@@ -1471,7 +1439,7 @@
  "nombre": "salud_negocios",
  "numero": 1,
  "ok": true,
- "resumen": "2 procesos en fallo de 170 revisados en 16 negocios",
+ "resumen": "2 procesos en fallo de 166 revisados en 16 negocios",
  "riesgo": {
   "Equity Intrinsic": 6
  }

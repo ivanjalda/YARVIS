@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-18T06:47:34Z",
+ "actualizado": "2026-12-18T14:05:07Z",
  "avisos": [
   [
-   "respaldo_sin_revisar:15",
-   "Hay 15 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 11 días."
+   "respaldo_sin_revisar:16",
+   "Hay 16 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 11 días."
   ]
  ],
  "datos": {
@@ -19,9 +19,9 @@
    "2026-12-15": 2,
    "2026-12-16": 4,
    "2026-12-17": 8,
-   "2026-12-18": 4
+   "2026-12-18": 6
   },
-  "mas_antigua_horas": 270.8,
+  "mas_antigua_horas": 278.1,
   "pendientes": [
    "noche/propuestas/2026-12-07/0515-lotopulse-revision.md",
    "noche/propuestas/2026-12-16/1922-study-analytic-revision.md",
@@ -37,12 +37,13 @@
    "noche/propuestas/2026-12-18/0003-singvoz-publicaciones.md",
    "noche/propuestas/2026-12-18/0036-singvoz-publicaciones.md",
    "noche/propuestas/2026-12-18/0342-promozia-revision.md",
-   "noche/propuestas/2026-12-18/0610-nichopro-publicaciones.md"
+   "noche/propuestas/2026-12-18/0610-nichopro-publicaciones.md",
+   "noche/propuestas/2026-12-18/1102-lotopulse-revision.md"
   ],
   "por_negocio": {
    "DAZMOND": 2,
    "LinguaTurbo": 2,
-   "LotoPulse": 1,
+   "LotoPulse": 2,
    "Nexus Terminal": 1,
    "NichoPro": 1,
    "Promozia": 1,
@@ -53,12 +54,12 @@
   }
  },
  "funcion": "Cuenta las propuestas que dejaron las IA de respaldo y siguen sin revisar por Claude, con su antigüedad",
- "metrica": 15,
- "ms": 0,
+ "metrica": 16,
+ "ms": 1,
  "nombre": "propuestas_respaldo",
  "numero": 7,
  "ok": true,
- "resumen": "15 propuestas pendientes de revisión de 46 guardadas",
+ "resumen": "16 propuestas pendientes de revisión de 48 guardadas",
  "riesgo": {
   "DAZMOND": 1,
   "LinguaTurbo": 1,

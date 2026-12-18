@@ -1,51 +1,62 @@
 {
- "actualizado": "2026-12-18T06:47:34Z",
+ "actualizado": "2026-12-18T14:05:07Z",
  "avisos": [
   [
-   "workflow_lento:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria",
-   "DAZMOND: «Médico (mantenimiento cada hora) y mejora diaria» tarda 20.1 min y lo normal eran 6.2 min."
+   "workflow_lento:dazpremiumfit-store|Publicar la web",
+   "DAZ Premium Fit: «Publicar la web» tarda 1.9 min y lo normal eran 0.9 min."
   ],
   [
-   "workflow_lento:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)",
-   "DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 59.9 min y lo normal eran 35.0 min."
+   "workflow_lento:dazpremiumfit-store|Motor diario DPF",
+   "DAZ Premium Fit: «Motor diario DPF» tarda 31.0 min y lo normal eran 18.8 min."
   ],
   [
-   "workflow_lento:EXAM-ANALITICS|Motor diario",
-   "Study Analytic: «Motor diario» tarda 11.4 min y lo normal eran 6.7 min."
+   "workflow_lento:Negocios-An-lisis-y-Predicci-n|Motores diarios",
+   "NichoPro: «Motores diarios» tarda 17.2 min y lo normal eran 3.0 min."
+  ],
+  [
+   "workflow_lento:LotoLab|Mejora diaria LotoPulse",
+   "LotoPulse: «Mejora diaria LotoPulse» tarda 1.4 min y lo normal eran 0.3 min."
   ]
  ],
  "datos": {
   "alargados": [
    {
-    "ahora_s": 1205,
-    "negocio": "DAZMOND",
-    "normal_s": 373,
-    "workflow": "Médico (mantenimiento cada hora) y mejora diaria"
+    "ahora_s": 116,
+    "negocio": "DAZ Premium Fit",
+    "normal_s": 54,
+    "workflow": "Publicar la web"
    },
    {
-    "ahora_s": 3596,
-    "negocio": "DAZMOND",
-    "normal_s": 2101,
-    "workflow": "Tienda cada hora (bot, diseños, productos y pedidos)"
+    "ahora_s": 1861,
+    "negocio": "DAZ Premium Fit",
+    "normal_s": 1128,
+    "workflow": "Motor diario DPF"
    },
    {
-    "ahora_s": 686,
-    "negocio": "Study Analytic",
-    "normal_s": 400,
-    "workflow": "Motor diario"
+    "ahora_s": 1034,
+    "negocio": "NichoPro",
+    "normal_s": 178,
+    "workflow": "Motores diarios"
+   },
+   {
+    "ahora_s": 82,
+    "negocio": "LotoPulse",
+    "normal_s": 19,
+    "workflow": "Mejora diaria LotoPulse"
    }
   ],
-  "medidos": 149
+  "medidos": 147
  },
  "funcion": "Mide cuánto tarda cada proceso, guarda su tiempo normal y avisa de los que se alargan",
- "metrica": 3,
- "ms": 10,
+ "metrica": 4,
+ "ms": 17,
  "nombre": "duracion_workflows",
  "numero": 10,
  "ok": true,
- "resumen": "3 procesos más lentos de lo normal de 149 medidos",
+ "resumen": "4 procesos más lentos de lo normal de 147 medidos",
  "riesgo": {
-  "DAZMOND": 2,
-  "Study Analytic": 1
+  "DAZ Premium Fit": 2,
+  "LotoPulse": 1,
+  "NichoPro": 1
  }
 }

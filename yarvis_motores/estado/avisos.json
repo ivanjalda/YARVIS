@@ -1,19 +1,54 @@
 {
- "actualizado": "2026-12-18T06:47:35Z",
+ "actualizado": "2026-12-18T14:05:09Z",
  "avisos": [
   {
-   "clave": "respaldo_sin_revisar:15",
-   "desde": "2026-12-18T06:47:35Z",
-   "motor": "propuestas_respaldo",
+   "clave": "autorizaciones_esperan:320",
+   "desde": "2026-12-18T14:05:09Z",
+   "motor": "autorizaciones",
    "nuevo": true,
-   "texto": "Hay 15 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 11 días."
+   "texto": "Esperan tu sí 320 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 9 días esperando."
   },
   {
-   "clave": "ruido_volumen:9",
-   "desde": "2026-12-18T06:47:35Z",
+   "clave": "respaldo_sin_revisar:16",
+   "desde": "2026-12-18T14:05:09Z",
+   "motor": "propuestas_respaldo",
+   "nuevo": true,
+   "texto": "Hay 16 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 11 días."
+  },
+  {
+   "clave": "workflow_lento:dazpremiumfit-store|Publicar la web",
+   "desde": "2026-12-18T14:05:09Z",
+   "motor": "duracion_workflows",
+   "nuevo": true,
+   "texto": "DAZ Premium Fit: «Publicar la web» tarda 1.9 min y lo normal eran 0.9 min."
+  },
+  {
+   "clave": "workflow_lento:Negocios-An-lisis-y-Predicci-n|Motores diarios",
+   "desde": "2026-12-18T14:05:09Z",
+   "motor": "duracion_workflows",
+   "nuevo": true,
+   "texto": "NichoPro: «Motores diarios» tarda 17.2 min y lo normal eran 3.0 min."
+  },
+  {
+   "clave": "workflow_lento:LotoLab|Mejora diaria LotoPulse",
+   "desde": "2026-12-18T14:05:09Z",
+   "motor": "duracion_workflows",
+   "nuevo": true,
+   "texto": "LotoPulse: «Mejora diaria LotoPulse» tarda 1.4 min y lo normal eran 0.3 min."
+  },
+  {
+   "clave": "pr_viejas:47",
+   "desde": "2026-12-18T14:05:09Z",
+   "motor": "pr_abiertas",
+   "nuevo": true,
+   "texto": "Hay 47 pull request(s) abiertas desde hace más de 3 días (la más antigua: DAZMOND #1, 11 días)."
+  },
+  {
+   "clave": "ruido_volumen:8",
+   "desde": "2026-12-18T14:05:09Z",
    "motor": "telegram_ruido",
    "nuevo": true,
-   "texto": "Se enviaron 93 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
+   "texto": "Se enviaron 83 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
   },
   {
    "clave": "redes_no_vigente:Aurora Alma",
@@ -27,51 +62,23 @@
    "desde": "2026-12-11T04:34:40Z",
    "motor": "cola",
    "nuevo": false,
-   "texto": "Cola: el punto 32 lleva más de 8 día(s) «en curso»; conviene revisar que alguien lo siga."
+   "texto": "Cola: el punto 32 lleva más de 9 día(s) «en curso»; conviene revisar que alguien lo siga."
   },
   {
    "clave": "cola_en_curso:37",
    "desde": "2026-12-11T04:34:40Z",
    "motor": "cola",
    "nuevo": false,
-   "texto": "Cola: el punto 37 lleva más de 8 día(s) «en curso»; conviene revisar que alguien lo siga."
+   "texto": "Cola: el punto 37 lleva más de 9 día(s) «en curso»; conviene revisar que alguien lo siga."
   },
   {
-   "clave": "pr_viejas:48",
-   "desde": "2026-12-13T04:43:21Z",
-   "motor": "pr_abiertas",
-   "nuevo": false,
-   "texto": "Hay 48 pull request(s) abiertas desde hace más de 3 días (la más antigua: DAZMOND #1, 11 días)."
-  },
-  {
-   "clave": "workflow_lento:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria",
-   "desde": "2026-12-15T06:51:24Z",
-   "motor": "duracion_workflows",
-   "nuevo": false,
-   "texto": "DAZMOND: «Médico (mantenimiento cada hora) y mejora diaria» tarda 20.1 min y lo normal eran 6.2 min."
-  },
-  {
-   "clave": "autorizaciones_esperan:300",
-   "desde": "2026-12-16T14:38:19Z",
-   "motor": "autorizaciones",
-   "nuevo": false,
-   "texto": "Esperan tu sí 304 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 8 días esperando."
-  },
-  {
-   "clave": "workflow_lento:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)",
+   "clave": "workflow_lento:dazpremiumfit-store|Motor diario DPF",
    "desde": "2026-12-16T14:38:19Z",
    "motor": "duracion_workflows",
    "nuevo": false,
-   "texto": "DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 59.9 min y lo normal eran 35.0 min."
-  },
-  {
-   "clave": "workflow_lento:EXAM-ANALITICS|Motor diario",
-   "desde": "2026-12-17T21:23:04Z",
-   "motor": "duracion_workflows",
-   "nuevo": false,
-   "texto": "Study Analytic: «Motor diario» tarda 11.4 min y lo normal eran 6.7 min."
+   "texto": "DAZ Premium Fit: «Motor diario DPF» tarda 31.0 min y lo normal eran 18.8 min."
   }
  ],
  "nota": "Los avisos con nuevo=true no se han dado antes; el coordinador solo debe enviar esos. Texto en español sencillo, sin datos personales.",
- "total_activos": 10
+ "total_activos": 11
 }
