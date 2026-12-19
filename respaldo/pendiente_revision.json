@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T17:51:07Z",
+ "actualizado": "2026-12-19T19:50:17Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -189,7 +189,21 @@
    "negocio": "VisaGlobo",
    "ruta": "noche/propuestas/2026-12-19/1504-visaglobo-revision.md",
    "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-19",
+   "ia": "Groq/openai/gpt-oss-120b",
+   "negocio": "LotoPulse",
+   "ruta": "noche/propuestas/2026-12-19/1853-lotopulse-publicaciones.md",
+   "tarea": "publicaciones"
+  },
+  {
+   "fecha": "2026-12-19",
+   "ia": "Gemini/gemini-flash-latest",
+   "negocio": "DAZMOND",
+   "ruta": "noche/propuestas/2026-12-19/1921-dazmond-revision.md",
+   "tarea": "revision"
   }
  ],
- "total": 27
+ "total": 29
 }

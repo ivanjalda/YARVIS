@@ -52,12 +52,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-18T19:44:24Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-19T19:47:07Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con jQuery o Bootstrap antiguos",
  "nombre": "librerias_viejas",
  "ok": true,
- "segundos": 0.4,
- "ultima": "2026-12-18T19:44:24Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-19T19:47:07Z"
 }

@@ -77,12 +77,17 @@
    "metrica": 12,
    "ok": true,
    "t": "2026-12-18T19:50:12Z"
+  },
+  {
+   "metrica": 12,
+   "ok": true,
+   "t": "2026-12-19T19:50:14Z"
   }
  ],
  "metrica": 12,
  "metrica_que_mide": "repos sin README o con README casi vacío",
  "nombre": "readmes_repos",
  "ok": true,
- "segundos": 1.5,
- "ultima": "2026-12-18T19:50:12Z"
+ "segundos": 0.9,
+ "ultima": "2026-12-19T19:50:14Z"
 }

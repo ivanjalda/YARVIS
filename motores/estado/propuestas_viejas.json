@@ -1,6 +1,6 @@
 {
  "cada_horas": 6,
- "detalle": "56 propuestas, 6 sin revisar con más de 48 h: noche/propuestas/2026-12-16/1922-study-analytic-revision.md, noche/propuestas/2026-12-16/1954-study-analytic-revision.md, noche/propuestas/2026-12-17/0136-linguaturbo-revision.md, noche/propuestas/2026-12-17/0154-linguaturbo-revision.md, noche/propuestas/2026-12-17/0734-dazmond-revision.md",
+ "detalle": "60 propuestas, 10 sin revisar con más de 48 h: noche/propuestas/2026-12-16/1922-study-analytic-revision.md, noche/propuestas/2026-12-16/1954-study-analytic-revision.md, noche/propuestas/2026-12-17/0136-linguaturbo-revision.md, noche/propuestas/2026-12-17/0154-linguaturbo-revision.md, noche/propuestas/2026-12-17/0734-dazmond-revision.md",
  "funcion": "Busca en noche/propuestas las que siguen «SIN REVISAR» pasadas 48 horas y avisa de las más viejas",
  "historial": [
   {
@@ -72,12 +72,17 @@
    "metrica": 6,
    "ok": true,
    "t": "2026-12-19T12:52:33Z"
+  },
+  {
+   "metrica": 10,
+   "ok": true,
+   "t": "2026-12-19T19:47:14Z"
   }
  ],
- "metrica": 6,
+ "metrica": 10,
  "metrica_que_mide": "propuestas sin revisar con más de 48 h",
  "nombre": "propuestas_viejas",
  "ok": true,
- "segundos": 0.4,
- "ultima": "2026-12-19T12:52:33Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-19T19:47:14Z"
 }

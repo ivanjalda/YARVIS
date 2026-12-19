@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "16 webs revisadas, 0 fallos",
+ "detalle": "16 webs revisadas, 0 fallos · dazpremiumfit.com: lang_texto",
  "funcion": "Comprueba <html lang>, que el texto coincide con el idioma declarado y que existe la versión en el otro idioma",
  "historial": [
   {
@@ -82,6 +82,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-18T19:44:02Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-19T19:46:59Z"
   }
  ],
  "metrica": 0,
@@ -89,5 +94,5 @@
  "nombre": "idiomas",
  "ok": true,
  "segundos": 0.5,
- "ultima": "2026-12-18T19:44:02Z"
+ "ultima": "2026-12-19T19:46:59Z"
 }

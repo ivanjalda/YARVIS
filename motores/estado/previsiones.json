@@ -82,12 +82,17 @@
    "metrica": 13,
    "ok": true,
    "t": "2026-12-18T19:44:46Z"
+  },
+  {
+   "metrica": 13,
+   "ok": true,
+   "t": "2026-12-19T19:47:13Z"
   }
  ],
  "metrica": 13,
  "metrica_que_mide": "negocios con previsión con datos reales",
  "nombre": "previsiones",
  "ok": true,
- "segundos": 2.5,
- "ultima": "2026-12-18T19:44:46Z"
+ "segundos": 1.1,
+ "ultima": "2026-12-19T19:47:13Z"
 }

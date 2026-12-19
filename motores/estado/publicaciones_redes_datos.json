@@ -34,7 +34,7 @@
   },
   "ivanjalda/nexus-terminal": {
    "avisado": true,
-   "espera": 9,
+   "espera": 10,
    "h24": 0,
    "primera_vista": "2026-12-10T02:15:11Z",
    "ultima_pub": "",
@@ -49,5 +49,5 @@
    "vetadas": 0
   }
  },
- "ultima": "2026-12-19T12:52:40Z"
+ "ultima": "2026-12-19T19:47:15Z"
 }

@@ -52,6 +52,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-18T19:44:54Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-19T19:47:17Z"
   }
  ],
  "metrica": 0,
@@ -59,5 +64,5 @@
  "nombre": "rama_principal",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-18T19:44:54Z"
+ "ultima": "2026-12-19T19:47:17Z"
 }

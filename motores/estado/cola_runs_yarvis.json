@@ -6,11 +6,6 @@
   {
    "metrica": 3,
    "ok": true,
-   "t": "2026-12-16T04:17:29Z"
-  },
-  {
-   "metrica": 3,
-   "ok": true,
    "t": "2026-12-16T07:09:11Z"
   },
   {
@@ -152,12 +147,17 @@
    "metrica": 4,
    "ok": true,
    "t": "2026-12-19T17:50:59Z"
+  },
+  {
+   "metrica": 4,
+   "ok": true,
+   "t": "2026-12-19T19:46:22Z"
   }
  ],
  "metrica": 4,
  "metrica_que_mide": "ejecuciones de YARVIS en cola o en marcha",
  "nombre": "cola_runs_yarvis",
  "ok": true,
- "segundos": 0.6,
- "ultima": "2026-12-19T17:50:59Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-19T19:46:22Z"
 }

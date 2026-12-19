@@ -52,12 +52,17 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-18T19:44:43Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-19T19:47:11Z"
   }
  ],
  "metrica": 2,
  "metrica_que_mide": "archivos de la noche que pasan de su límite de tamaño",
  "nombre": "plan_tamano",
  "ok": true,
- "segundos": 0.5,
- "ultima": "2026-12-18T19:44:43Z"
+ "segundos": 0.0,
+ "ultima": "2026-12-19T19:47:11Z"
 }

@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "16 sitemaps leídos; +731 páginas en 7 días",
+ "detalle": "16 sitemaps leídos; +781 páginas en 7 días",
  "funcion": "Cuenta las URLs del sitemap de cada negocio y manda un resumen semanal de cuánto crecen",
  "historial": [
   {
@@ -77,12 +77,17 @@
    "metrica": 731,
    "ok": true,
    "t": "2026-12-18T19:43:16Z"
+  },
+  {
+   "metrica": 781,
+   "ok": true,
+   "t": "2026-12-19T19:46:24Z"
   }
  ],
- "metrica": 731,
+ "metrica": 781,
  "metrica_que_mide": "páginas nuevas en los sitemaps en 7 días",
  "nombre": "crecimiento_paginas",
  "ok": true,
- "segundos": 2.5,
- "ultima": "2026-12-18T19:43:16Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-19T19:46:24Z"
 }

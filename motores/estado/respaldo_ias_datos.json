@@ -1,8 +1,8 @@
 {
  "activos": [
-  "respaldo|parado"
+  "respaldo|openrouter"
  ],
  "textos": {
-  "respaldo|parado": "Hace más de 4 h que ningún turno de respaldo termina bien."
+  "respaldo|openrouter": "OpenRouter no respondió en el último turno (modelo retirado)."
  }
 }

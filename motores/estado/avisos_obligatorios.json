@@ -77,12 +77,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-18T19:42:38Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-19T19:46:10Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs a las que les falta un aviso obligatorio",
  "nombre": "avisos_obligatorios",
  "ok": true,
- "segundos": 0.4,
- "ultima": "2026-12-18T19:42:38Z"
+ "segundos": 0.1,
+ "ultima": "2026-12-19T19:46:10Z"
 }

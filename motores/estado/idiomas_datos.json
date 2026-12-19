@@ -1,4 +1,8 @@
 {
- "activos": [],
- "textos": {}
+ "activos": [
+  "dazpremiumfit.com|lang_texto"
+ ],
+ "textos": {
+  "dazpremiumfit.com|lang_texto": "La web dice estar en inglés pero el texto está en español."
+ }
 }

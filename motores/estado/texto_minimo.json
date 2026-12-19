@@ -22,6 +22,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-18T19:50:58Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-19T19:50:39Z"
   }
  ],
  "metrica": 0,
@@ -29,5 +34,5 @@
  "nombre": "texto_minimo",
  "ok": true,
  "segundos": 0.2,
- "ultima": "2026-12-18T19:50:58Z"
+ "ultima": "2026-12-19T19:50:39Z"
 }

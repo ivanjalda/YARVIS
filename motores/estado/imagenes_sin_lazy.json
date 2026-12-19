@@ -52,12 +52,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-18T19:44:04Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-19T19:46:59Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs con muchas imágenes sin carga diferida",
  "nombre": "imagenes_sin_lazy",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-18T19:44:04Z"
+ "segundos": 0.1,
+ "ultima": "2026-12-19T19:46:59Z"
 }
