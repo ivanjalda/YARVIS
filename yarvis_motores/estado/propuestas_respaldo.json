@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-19T18:39:22Z",
+ "actualizado": "2026-12-19T22:21:24Z",
  "avisos": [
   [
-   "respaldo_sin_revisar:27",
-   "Hay 27 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 12 días."
+   "respaldo_sin_revisar:31",
+   "Hay 31 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 12 días."
   ]
  ],
  "datos": {
@@ -20,9 +20,9 @@
    "2026-12-16": 4,
    "2026-12-17": 8,
    "2026-12-18": 10,
-   "2026-12-19": 8
+   "2026-12-19": 10
   },
-  "mas_antigua_horas": 306.7,
+  "mas_antigua_horas": 310.4,
   "pendientes": [
    "noche/propuestas/2026-12-07/0515-lotopulse-revision.md",
    "noche/propuestas/2026-12-16/1922-study-analytic-revision.md",
@@ -50,13 +50,18 @@
    "noche/propuestas/2026-12-19/0756-study-analytic-revision.md",
    "noche/propuestas/2026-12-19/0849-study-analytic-publicaciones.md",
    "noche/propuestas/2026-12-19/1434-linguaturbo-publicaciones.md",
-   "noche/propuestas/2026-12-19/1504-visaglobo-revision.md"
+   "noche/propuestas/2026-12-19/1504-visaglobo-revision.md",
+   "noche/propuestas/2026-12-19/1853-lotopulse-publicaciones.md",
+   "noche/propuestas/2026-12-19/1921-dazmond-revision.md",
+   "noche/propuestas/2026-12-19/2240-daz-premium-fit-publicaciones.md",
+   "noche/propuestas/2026-12-19/2304-daz-performance-revision.md"
   ],
   "por_negocio": {
-   "DAZ Performance": 2,
-   "DAZMOND": 2,
+   "DAZ Performance": 3,
+   "DAZ Premium Fit": 1,
+   "DAZMOND": 3,
    "LinguaTurbo": 3,
-   "LotoPulse": 3,
+   "LotoPulse": 4,
    "Nexus Terminal": 3,
    "NichoPro": 1,
    "Promozia": 1,
@@ -68,14 +73,15 @@
   }
  },
  "funcion": "Cuenta las propuestas que dejaron las IA de respaldo y siguen sin revisar por Claude, con su antigüedad",
- "metrica": 27,
+ "metrica": 31,
  "ms": 1,
  "nombre": "propuestas_respaldo",
  "numero": 7,
  "ok": true,
- "resumen": "27 propuestas pendientes de revisión de 60 guardadas",
+ "resumen": "31 propuestas pendientes de revisión de 62 guardadas",
  "riesgo": {
   "DAZ Performance": 1,
+  "DAZ Premium Fit": 1,
   "DAZMOND": 1,
   "LinguaTurbo": 1,
   "LotoPulse": 1,
