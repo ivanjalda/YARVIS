@@ -6,11 +6,6 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-10T07:26:16Z"
-  },
-  {
-   "metrica": 0,
-   "ok": true,
    "t": "2026-12-10T12:52:23Z"
   },
   {
@@ -152,12 +147,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-19T04:59:07Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-19T12:51:26Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs lentas (más de 3 segundos)",
  "nombre": "velocidad",
  "ok": true,
- "segundos": 0.4,
- "ultima": "2026-12-19T04:59:07Z"
+ "segundos": 0.3,
+ "ultima": "2026-12-19T12:51:26Z"
 }

@@ -4,11 +4,6 @@
  "funcion": "Cuenta las ejecuciones de YARVIS en cola o en marcha y avisa si hay más de 4 a la vez",
  "historial": [
   {
-   "metrica": 7,
-   "ok": true,
-   "t": "2026-12-15T16:21:11Z"
-  },
-  {
    "metrica": 3,
    "ok": true,
    "t": "2026-12-15T21:01:21Z"
@@ -152,12 +147,17 @@
    "metrica": 4,
    "ok": true,
    "t": "2026-12-19T10:40:14Z"
+  },
+  {
+   "metrica": 4,
+   "ok": true,
+   "t": "2026-12-19T12:50:07Z"
   }
  ],
  "metrica": 4,
  "metrica_que_mide": "ejecuciones de YARVIS en cola o en marcha",
  "nombre": "cola_runs_yarvis",
  "ok": true,
- "segundos": 0.7,
- "ultima": "2026-12-19T10:40:14Z"
+ "segundos": 0.5,
+ "ultima": "2026-12-19T12:50:07Z"
 }

@@ -6,11 +6,6 @@
   {
    "metrica": 1,
    "ok": true,
-   "t": "2026-12-10T07:20:28Z"
-  },
-  {
-   "metrica": 1,
-   "ok": true,
    "t": "2026-12-10T12:49:06Z"
   },
   {
@@ -152,6 +147,11 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-19T04:58:11Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-19T12:50:37Z"
   }
  ],
  "metrica": 1,
@@ -159,5 +159,5 @@
  "nombre": "motores_lentos",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-19T04:58:11Z"
+ "ultima": "2026-12-19T12:50:37Z"
 }

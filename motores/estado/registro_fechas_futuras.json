@@ -67,6 +67,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-19T04:58:31Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-19T12:50:56Z"
   }
  ],
  "metrica": 0,
@@ -74,5 +79,5 @@
  "nombre": "registro_fechas_futuras",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-19T04:58:31Z"
+ "ultima": "2026-12-19T12:50:56Z"
 }

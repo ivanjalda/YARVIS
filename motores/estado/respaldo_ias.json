@@ -6,11 +6,6 @@
   {
    "metrica": 2,
    "ok": true,
-   "t": "2026-12-10T07:25:04Z"
-  },
-  {
-   "metrica": 2,
-   "ok": true,
    "t": "2026-12-10T12:51:42Z"
   },
   {
@@ -152,6 +147,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-19T04:58:33Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-19T12:50:57Z"
   }
  ],
  "metrica": 0,
@@ -159,5 +159,5 @@
  "nombre": "respaldo_ias",
  "ok": true,
  "segundos": 1.3,
- "ultima": "2026-12-19T04:58:33Z"
+ "ultima": "2026-12-19T12:50:57Z"
 }
