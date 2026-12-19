@@ -1,12 +1,26 @@
 {
- "actualizado": "2026-12-19T08:15:27Z",
+ "actualizado": "2026-12-19T14:23:04Z",
  "avisos": [
   {
-   "clave": "respaldo_sin_revisar:23",
-   "desde": "2026-12-19T08:15:27Z",
+   "clave": "respaldo_sin_revisar:25",
+   "desde": "2026-12-19T14:23:04Z",
    "motor": "propuestas_respaldo",
    "nuevo": true,
-   "texto": "Hay 23 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 12 días."
+   "texto": "Hay 25 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 12 días."
+  },
+  {
+   "clave": "workflow_lento:dazmond-store|Motor diario DAZMOND",
+   "desde": "2026-12-19T14:23:04Z",
+   "motor": "duracion_workflows",
+   "nuevo": true,
+   "texto": "DAZMOND: «Motor diario DAZMOND» tarda 20.9 min y lo normal eran 9.8 min."
+  },
+  {
+   "clave": "ruido_volumen:11",
+   "desde": "2026-12-19T14:23:04Z",
+   "motor": "telegram_ruido",
+   "nuevo": true,
+   "texto": "Se enviaron 118 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
   },
   {
    "clave": "redes_no_vigente:Aurora Alma",
@@ -37,20 +51,6 @@
    "texto": "Hay 48 pull request(s) abiertas desde hace más de 3 días (la más antigua: DAZMOND #1, 12 días)."
   },
   {
-   "clave": "workflow_lento:Negocios-An-lisis-y-Predicci-n|Motores diarios",
-   "desde": "2026-12-18T14:05:09Z",
-   "motor": "duracion_workflows",
-   "nuevo": false,
-   "texto": "NichoPro: «Motores diarios» tarda 17.2 min y lo normal eran 7.7 min."
-  },
-  {
-   "clave": "ruido_volumen:8",
-   "desde": "2026-12-18T14:05:09Z",
-   "motor": "telegram_ruido",
-   "nuevo": false,
-   "texto": "Se enviaron 88 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
-  },
-  {
    "clave": "autorizaciones_esperan:370",
    "desde": "2026-12-18T19:03:39Z",
    "motor": "autorizaciones",
@@ -58,11 +58,11 @@
    "texto": "Esperan tu sí 370 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 10 días esperando."
   },
   {
-   "clave": "workflow_lento:DAZ-Premium-Fit-Performance|DAZ Guardián (revisa, repara y relanza motores cada 2 horas)",
+   "clave": "workflow_lento:Vamont-Academy|Motores del equipo Bóveda (una pasada diaria, ventas y calidad)",
    "desde": "2026-12-18T19:03:39Z",
    "motor": "duracion_workflows",
    "nuevo": false,
-   "texto": "DAZ Performance: «DAZ Guardián (revisa, repara y relanza motores cada 2 horas)» tarda 1.6 min y lo normal eran 0.4 min."
+   "texto": "Valmont: «Motores del equipo Bóveda (una pasada diaria, ventas y calidad)» tarda 2.2 min y lo normal eran 0.8 min."
   }
  ],
  "nota": "Los avisos con nuevo=true no se han dado antes; el coordinador solo debe enviar esos. Texto en español sencillo, sin datos personales.",

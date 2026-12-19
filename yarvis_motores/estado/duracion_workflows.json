@@ -1,41 +1,41 @@
 {
- "actualizado": "2026-12-19T08:15:27Z",
+ "actualizado": "2026-12-19T14:23:03Z",
  "avisos": [
   [
-   "workflow_lento:DAZ-Premium-Fit-Performance|DAZ Guardián (revisa, repara y relanza motores cada 2 horas)",
-   "DAZ Performance: «DAZ Guardián (revisa, repara y relanza motores cada 2 horas)» tarda 1.6 min y lo normal eran 0.4 min."
+   "workflow_lento:dazmond-store|Motor diario DAZMOND",
+   "DAZMOND: «Motor diario DAZMOND» tarda 20.9 min y lo normal eran 9.8 min."
   ],
   [
-   "workflow_lento:Negocios-An-lisis-y-Predicci-n|Motores diarios",
-   "NichoPro: «Motores diarios» tarda 17.2 min y lo normal eran 7.7 min."
+   "workflow_lento:Vamont-Academy|Motores del equipo Bóveda (una pasada diaria, ventas y calidad)",
+   "Valmont: «Motores del equipo Bóveda (una pasada diaria, ventas y calidad)» tarda 2.2 min y lo normal eran 0.8 min."
   ]
  ],
  "datos": {
   "alargados": [
    {
-    "ahora_s": 97,
-    "negocio": "DAZ Performance",
-    "normal_s": 26,
-    "workflow": "DAZ Guardián (revisa, repara y relanza motores cada 2 horas)"
+    "ahora_s": 1257,
+    "negocio": "DAZMOND",
+    "normal_s": 589,
+    "workflow": "Motor diario DAZMOND"
    },
    {
-    "ahora_s": 1034,
-    "negocio": "NichoPro",
-    "normal_s": 461,
-    "workflow": "Motores diarios"
+    "ahora_s": 130,
+    "negocio": "Valmont",
+    "normal_s": 47,
+    "workflow": "Motores del equipo Bóveda (una pasada diaria, ventas y calidad)"
    }
   ],
-  "medidos": 139
+  "medidos": 146
  },
  "funcion": "Mide cuánto tarda cada proceso, guarda su tiempo normal y avisa de los que se alargan",
  "metrica": 2,
- "ms": 15,
+ "ms": 18,
  "nombre": "duracion_workflows",
  "numero": 10,
  "ok": true,
- "resumen": "2 procesos más lentos de lo normal de 139 medidos",
+ "resumen": "2 procesos más lentos de lo normal de 146 medidos",
  "riesgo": {
-  "DAZ Performance": 1,
-  "NichoPro": 1
+  "DAZMOND": 1,
+  "Valmont": 1
  }
 }

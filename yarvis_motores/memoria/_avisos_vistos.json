@@ -9,15 +9,15 @@
  },
  "autorizaciones_esperan:370": {
   "primera": "2026-12-18T19:03:39Z",
-  "ultima": "2026-12-19T08:15:27Z"
+  "ultima": "2026-12-19T14:23:04Z"
  },
  "cola_en_curso:32": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-19T08:15:27Z"
+  "ultima": "2026-12-19T14:23:04Z"
  },
  "cola_en_curso:37": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-19T08:15:27Z"
+  "ultima": "2026-12-19T14:23:04Z"
  },
  "pr_viejas:47": {
   "primera": "2026-12-18T14:05:09Z",
@@ -25,11 +25,11 @@
  },
  "pr_viejas:48": {
   "primera": "2026-12-13T04:43:21Z",
-  "ultima": "2026-12-19T08:15:27Z"
+  "ultima": "2026-12-19T14:23:04Z"
  },
  "redes_no_vigente:Aurora Alma": {
   "primera": "2026-12-10T11:22:55Z",
-  "ultima": "2026-12-19T08:15:27Z"
+  "ultima": "2026-12-19T14:23:04Z"
  },
  "respaldo_sin_revisar:13": {
   "primera": "2026-12-18T00:52:46Z",
@@ -55,9 +55,9 @@
   "primera": "2026-12-19T08:15:27Z",
   "ultima": "2026-12-19T08:15:27Z"
  },
- "respaldo_sin_revisar:5": {
-  "primera": "2026-12-17T03:21:09Z",
-  "ultima": "2026-12-17T10:13:43Z"
+ "respaldo_sin_revisar:25": {
+  "primera": "2026-12-19T14:23:04Z",
+  "ultima": "2026-12-19T14:23:04Z"
  },
  "respaldo_sin_revisar:7": {
   "primera": "2026-12-17T16:43:54Z",
@@ -70,6 +70,10 @@
  "ruido_volumen:10": {
   "primera": "2026-12-17T21:23:04Z",
   "ultima": "2026-12-18T00:52:46Z"
+ },
+ "ruido_volumen:11": {
+  "primera": "2026-12-19T14:23:04Z",
+  "ultima": "2026-12-19T14:23:04Z"
  },
  "ruido_volumen:13": {
   "primera": "2026-12-17T10:13:43Z",
@@ -86,10 +90,6 @@
  "ruido_volumen:9": {
   "primera": "2026-12-18T06:47:35Z",
   "ultima": "2026-12-19T02:22:11Z"
- },
- "wf_ok:Aprende-Idiomas|Motores extra": {
-  "primera": "2026-12-16T14:38:19Z",
-  "ultima": "2026-12-17T10:13:43Z"
  },
  "workflow_lento:DAZ-Premium-Fit-Performance|DAZ Guardián (revisa, repara y relanza motores cada 2 horas)": {
   "primera": "2026-12-18T19:03:39Z",
@@ -113,7 +113,11 @@
  },
  "workflow_lento:Vamont-Academy|Motores del equipo Bóveda (una pasada diaria, ventas y calidad)": {
   "primera": "2026-12-18T19:03:39Z",
-  "ultima": "2026-12-18T19:03:39Z"
+  "ultima": "2026-12-19T14:23:04Z"
+ },
+ "workflow_lento:dazmond-store|Motor diario DAZMOND": {
+  "primera": "2026-12-19T14:23:04Z",
+  "ultima": "2026-12-19T14:23:04Z"
  },
  "workflow_lento:dazmond-store|Médico (mantenimiento cada hora) y mejora diaria": {
   "primera": "2026-12-15T06:51:24Z",
