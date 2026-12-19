@@ -1,7 +1,7 @@
 {
  "errores_carga": [],
  "fallan": [],
- "fecha": "2026-12-19T13:34:46Z",
+ "fecha": "2026-12-19T14:10:14Z",
  "funcionando": 200,
  "motores": [
   {
@@ -135,7 +135,7 @@
    "metrica": 0,
    "nombre": "autorizaciones_nuevas",
    "ok": true,
-   "ultima": "2026-12-19T10:39:54Z"
+   "ultima": "2026-12-19T14:09:45Z"
   },
   {
    "funcion": "Cuenta los puntos de noche/autorizaciones.md que nombran cada marca y avisa si una pasa de 10 pendientes",
@@ -212,7 +212,7 @@
    "metrica": 1,
    "nombre": "ceo_sincronia",
    "ok": true,
-   "ultima": "2026-12-19T10:40:02Z"
+   "ultima": "2026-12-19T14:09:46Z"
   },
   {
    "funcion": "Mide los días que quedan de certificado HTTPS de cada dominio y avisa si quedan menos de 14",
@@ -384,10 +384,10 @@
   },
   {
    "funcion": "Lista los repos cuyo director lleva más de 6 h sin actualizar yarvis/estado.json o no lo tiene",
-   "metrica": 4,
+   "metrica": 2,
    "nombre": "directores_frescos",
    "ok": true,
-   "ultima": "2026-12-19T10:40:50Z"
+   "ultima": "2026-12-19T14:09:50Z"
   },
   {
    "funcion": "Calcula en qué porcentaje de las comprobaciones de los últimos 7 días respondieron todas las webs y avisa si baja del 95 %",
@@ -471,7 +471,7 @@
    "metrica": 0,
    "nombre": "fallos_seguidos",
    "ok": true,
-   "ultima": "2026-12-19T10:40:53Z"
+   "ultima": "2026-12-19T14:09:53Z"
   },
   {
    "funcion": "Comprueba que el favicon responde y que, si la web es instalable, su manifest responde y tiene nombre",
@@ -622,10 +622,10 @@
   },
   {
    "funcion": "Comprueba que el informe del CEO (estado/INFORME.md) se actualizó hace menos de 3 h; avisa si se queda viejo y si vuelve",
-   "metrica": 2.0,
+   "metrica": 3.2,
    "nombre": "informe_ceo_fresco",
    "ok": true,
-   "ultima": "2026-12-19T12:52:31Z"
+   "ultima": "2026-12-19T14:09:53Z"
   },
   {
    "funcion": "Comprueba que la versión /en/ de cada web (si existe) tiene su texto en inglés y no en español",
@@ -1101,7 +1101,7 @@
    "metrica": 2,
    "nombre": "salud_workflows",
    "ok": true,
-   "ultima": "2026-12-19T12:52:56Z"
+   "ultima": "2026-12-19T14:10:12Z"
   },
   {
    "funcion": "Comprueba que el JSON-LD de organización o tienda de la portada (Organization, OnlineStore, Store, WebSite) tiene un name que se parece a la marca",
@@ -1367,7 +1367,7 @@
    "metrica": 16,
    "nombre": "webs_vivas",
    "ok": true,
-   "ultima": "2026-12-19T12:53:07Z"
+   "ultima": "2026-12-19T14:10:14Z"
   },
   {
    "funcion": "Busca workflows en estado disabled_* en cada repo (GitHub los apaga tras 60 días sin actividad) y avisa de los nuevos",
