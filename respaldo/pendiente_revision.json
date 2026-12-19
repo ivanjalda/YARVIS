@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T12:52:41Z",
+ "actualizado": "2026-12-19T15:50:14Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -175,7 +175,21 @@
    "negocio": "Study Analytic",
    "ruta": "noche/propuestas/2026-12-19/0849-study-analytic-publicaciones.md",
    "tarea": "publicaciones"
+  },
+  {
+   "fecha": "2026-12-19",
+   "ia": "Groq/openai/gpt-oss-120b",
+   "negocio": "LinguaTurbo",
+   "ruta": "noche/propuestas/2026-12-19/1434-linguaturbo-publicaciones.md",
+   "tarea": "publicaciones"
+  },
+  {
+   "fecha": "2026-12-19",
+   "ia": "Gemini/gemini-3.5-flash-lite",
+   "negocio": "VisaGlobo",
+   "ruta": "noche/propuestas/2026-12-19/1504-visaglobo-revision.md",
+   "tarea": "revision"
   }
  ],
- "total": 25
+ "total": 27
 }

@@ -6,11 +6,6 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-15T21:01:52Z"
-  },
-  {
-   "metrica": 0,
-   "ok": true,
    "t": "2026-12-16T02:20:21Z"
   },
   {
@@ -152,12 +147,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-19T12:53:05Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-19T15:50:31Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "turnos en curso sin cerrar tras 2 h",
  "nombre": "turnos_colgados",
  "ok": true,
- "segundos": 0.0,
- "ultima": "2026-12-19T12:53:05Z"
+ "segundos": 0.1,
+ "ultima": "2026-12-19T15:50:31Z"
 }
