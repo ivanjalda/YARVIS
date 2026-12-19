@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T22:08:51Z",
+ "actualizado": "2026-12-19T22:09:28Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -210,7 +210,14 @@
    "negocio": "DAZ Premium Fit",
    "ruta": "noche/propuestas/2026-12-19/2240-daz-premium-fit-publicaciones.md",
    "tarea": "publicaciones"
+  },
+  {
+   "fecha": "2026-12-19",
+   "ia": "Gemini/gemini-flash-latest",
+   "negocio": "DAZ Performance",
+   "ruta": "noche/propuestas/2026-12-19/2304-daz-performance-revision.md",
+   "tarea": "revision"
   }
  ],
- "total": 30
+ "total": 31
 }

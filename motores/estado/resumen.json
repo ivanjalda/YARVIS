@@ -1,7 +1,7 @@
 {
  "errores_carga": [],
  "fallan": [],
- "fecha": "2026-12-19T22:08:53Z",
+ "fecha": "2026-12-19T22:09:30Z",
  "funcionando": 200,
  "motores": [
   {
@@ -261,7 +261,7 @@
    "metrica": 5,
    "nombre": "cola_runs_yarvis",
    "ok": true,
-   "ultima": "2026-12-19T22:08:51Z"
+   "ultima": "2026-12-19T22:09:28Z"
   },
   {
    "funcion": "Mira los commits de las últimas 24 h y avisa de archivos nuevos de más de 10 MB",
@@ -349,10 +349,10 @@
   },
   {
    "funcion": "Mira cuántas consultas le quedan al cupo de GitHub y avisa si quedan menos de 500",
-   "metrica": 4508,
+   "metrica": 4500,
    "nombre": "cupo_github",
    "ok": true,
-   "ultima": "2026-12-19T22:08:51Z"
+   "ultima": "2026-12-19T22:09:28Z"
   },
   {
    "funcion": "Comprueba que la portada tiene datos estructurados para Google (ld+json) y que se pueden leer sin errores",
@@ -835,7 +835,7 @@
    "metrica": 0.4,
    "nombre": "pasada_tiempo_total",
    "ok": true,
-   "ultima": "2026-12-19T22:08:51Z"
+   "ultima": "2026-12-19T22:09:28Z"
   },
   {
    "funcion": "Si la portada enlaza /en/ y carga, avisa si su HTML pasa de 500 KB",
@@ -1077,10 +1077,10 @@
   },
   {
    "funcion": "Mantiene respaldo/pendiente_revision.json con lo de las IA de respaldo sin revisar y avisa si algo salió sin revisión",
-   "metrica": 30,
+   "metrica": 31,
    "nombre": "revision_respaldo",
    "ok": true,
-   "ultima": "2026-12-19T22:08:51Z"
+   "ultima": "2026-12-19T22:09:28Z"
   },
   {
    "funcion": "Comprueba que cada web tiene robots.txt, que no bloquea todo a los buscadores y que enlaza un sitemap que responde",
@@ -1164,7 +1164,7 @@
    "metrica": 10.1,
    "nombre": "silencio_commits",
    "ok": true,
-   "ultima": "2026-12-19T22:08:51Z"
+   "ultima": "2026-12-19T22:09:29Z"
   },
   {
    "funcion": "Marca los procesos con horario que suben cambios con git push y no tienen concurrency, porque pueden chocar entre pasadas",
@@ -1311,7 +1311,7 @@
    "metrica": 0,
    "nombre": "turnos_colgados",
    "ok": true,
-   "ultima": "2026-12-19T22:08:51Z"
+   "ultima": "2026-12-19T22:09:29Z"
   },
   {
    "funcion": "Avisa de textos de urgencia como «solo quedan», «only X left», «oferta termina en» o cuentas atrás para que una persona compruebe que son reales (solo informa)",
@@ -1346,7 +1346,7 @@
    "metrica": 0,
    "nombre": "vigilante_ceo",
    "ok": true,
-   "ultima": "2026-12-19T22:08:52Z"
+   "ultima": "2026-12-19T22:09:30Z"
   },
   {
    "funcion": "Lee data/viralidad.json de cada repo y resume el gancho, formato y hora que mejor funcionan y si hay datos suficientes",
