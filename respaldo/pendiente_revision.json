@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T06:54:18Z",
+ "actualizado": "2026-12-19T10:42:08Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -161,7 +161,21 @@
    "negocio": "RealTribu",
    "ruta": "noche/propuestas/2026-12-19/0214-realtribu-publicaciones.md",
    "tarea": "publicaciones"
+  },
+  {
+   "fecha": "2026-12-19",
+   "ia": "Gemini/gemini-3.5-flash-lite",
+   "negocio": "Study Analytic",
+   "ruta": "noche/propuestas/2026-12-19/0756-study-analytic-revision.md",
+   "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-19",
+   "ia": "Groq/openai/gpt-oss-120b",
+   "negocio": "Study Analytic",
+   "ruta": "noche/propuestas/2026-12-19/0849-study-analytic-publicaciones.md",
+   "tarea": "publicaciones"
   }
  ],
- "total": 23
+ "total": 25
 }

@@ -1,12 +1,11 @@
 {
  "activos": {
   "autorizaciones_antiguas|anomala": "«autorizaciones_antiguas» ha medido 96 y lo habitual es 1 (más de 3 veces); conviene mirar qué ha cambiado.",
-  "pasada_tiempo_total|anomala": "«pasada_tiempo_total» ha medido 3 y lo habitual es 0.65 (más de 3 veces); conviene mirar qué ha cambiado.",
   "pr_con_conflicto|anomala": "«pr_con_conflicto» ha medido 7 y lo habitual es 2 (más de 3 veces); conviene mirar qué ha cambiado.",
   "previsiones|anomala": "«previsiones» ha medido 13 y lo habitual es 1 (más de 3 veces); conviene mirar qué ha cambiado.",
-  "silencio_commits|anomala": "«silencio_commits» ha medido 2.1 y lo habitual es 0.3 (más de 3 veces); conviene mirar qué ha cambiado."
+  "silencio_commits|anomala": "«silencio_commits» ha medido 13.1 y lo habitual es 0.3 (más de 3 veces); conviene mirar qué ha cambiado."
  },
- "ultima": "2026-12-18T20:48:02Z",
+ "ultima": "2026-12-19T10:41:03Z",
  "vistos": [
   "404_personalizada",
   "acciones_obsoletas",

@@ -37,12 +37,17 @@
    "metrica": 28,
    "ok": true,
    "t": "2026-12-18T20:47:08Z"
+  },
+  {
+   "metrica": 28,
+   "ok": true,
+   "t": "2026-12-19T10:39:54Z"
   }
  ],
  "metrica": 28,
  "metrica_que_mide": "títulos repetidos en autorizaciones pendientes",
  "nombre": "autorizaciones_duplicadas",
  "ok": true,
- "segundos": 0.6,
- "ultima": "2026-12-18T20:47:08Z"
+ "segundos": 0.0,
+ "ultima": "2026-12-19T10:39:54Z"
 }
