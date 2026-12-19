@@ -25,7 +25,7 @@
   "sports-edge|cron:premium.yml": "El proceso «Premium» debería correr cada hora y lleva 4 horas sin hacerlo; conviene revisarlo.",
   "sports-edge|cron:resultados.yml": "El proceso «Resultados Telegram» debería correr cada hora y lleva 4 horas sin hacerlo; conviene revisarlo."
  },
- "ultima": "2026-12-19T12:50:26Z",
+ "ultima": "2026-12-19T12:52:25Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",

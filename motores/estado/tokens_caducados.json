@@ -151,13 +151,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-19T12:51:26Z"
+   "t": "2026-12-19T12:53:05Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "repos con señales de llave caducada",
  "nombre": "tokens_caducados",
  "ok": true,
- "segundos": 10.5,
- "ultima": "2026-12-19T12:51:26Z"
+ "segundos": 8.1,
+ "ultima": "2026-12-19T12:53:05Z"
 }
