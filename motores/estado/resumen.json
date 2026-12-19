@@ -1,7 +1,7 @@
 {
  "errores_carga": [],
  "fallan": [],
- "fecha": "2026-12-19T21:41:14Z",
+ "fecha": "2026-12-19T22:08:53Z",
  "funcionando": 200,
  "motores": [
   {
@@ -258,10 +258,10 @@
   },
   {
    "funcion": "Cuenta las ejecuciones de YARVIS en cola o en marcha y avisa si hay más de 4 a la vez",
-   "metrica": 4,
+   "metrica": 5,
    "nombre": "cola_runs_yarvis",
    "ok": true,
-   "ultima": "2026-12-19T19:46:22Z"
+   "ultima": "2026-12-19T22:08:51Z"
   },
   {
    "funcion": "Mira los commits de las últimas 24 h y avisa de archivos nuevos de más de 10 MB",
@@ -349,10 +349,10 @@
   },
   {
    "funcion": "Mira cuántas consultas le quedan al cupo de GitHub y avisa si quedan menos de 500",
-   "metrica": 4608,
+   "metrica": 4508,
    "nombre": "cupo_github",
    "ok": true,
-   "ultima": "2026-12-19T19:46:37Z"
+   "ultima": "2026-12-19T22:08:51Z"
   },
   {
    "funcion": "Comprueba que la portada tiene datos estructurados para Google (ld+json) y que se pueden leer sin errores",
@@ -832,10 +832,10 @@
   },
   {
    "funcion": "Suma los segundos de los motores ejecutados en las últimas 2 h y avisa si pasan de 40 minutos (el límite es 55)",
-   "metrica": 2.6,
+   "metrica": 0.4,
    "nombre": "pasada_tiempo_total",
    "ok": true,
-   "ultima": "2026-12-19T19:47:11Z"
+   "ultima": "2026-12-19T22:08:51Z"
   },
   {
    "funcion": "Si la portada enlaza /en/ y carga, avisa si su HTML pasa de 500 KB",
@@ -1077,10 +1077,10 @@
   },
   {
    "funcion": "Mantiene respaldo/pendiente_revision.json con lo de las IA de respaldo sin revisar y avisa si algo salió sin revisión",
-   "metrica": 29,
+   "metrica": 30,
    "nombre": "revision_respaldo",
    "ok": true,
-   "ultima": "2026-12-19T19:50:17Z"
+   "ultima": "2026-12-19T22:08:51Z"
   },
   {
    "funcion": "Comprueba que cada web tiene robots.txt, que no bloquea todo a los buscadores y que enlaza un sitemap que responde",
@@ -1161,10 +1161,10 @@
   },
   {
    "funcion": "Cuenta las horas desde el último cambio de una persona o de Claude en YARVIS (sin contar robots) y avisa si pasan de 4",
-   "metrica": 7.8,
+   "metrica": 10.1,
    "nombre": "silencio_commits",
    "ok": true,
-   "ultima": "2026-12-19T19:50:36Z"
+   "ultima": "2026-12-19T22:08:51Z"
   },
   {
    "funcion": "Marca los procesos con horario que suben cambios con git push y no tienen concurrency, porque pueden chocar entre pasadas",
@@ -1311,7 +1311,7 @@
    "metrica": 0,
    "nombre": "turnos_colgados",
    "ok": true,
-   "ultima": "2026-12-19T19:50:46Z"
+   "ultima": "2026-12-19T22:08:51Z"
   },
   {
    "funcion": "Avisa de textos de urgencia como «solo quedan», «only X left», «oferta termina en» o cuentas atrás para que una persona compruebe que son reales (solo informa)",
@@ -1343,10 +1343,10 @@
   },
   {
    "funcion": "Comprueba que el vigilante del CEO corrió en las últimas 3 h y que su última ejecución no falló",
-   "metrica": 1,
+   "metrica": 0,
    "nombre": "vigilante_ceo",
    "ok": true,
-   "ultima": "2026-12-19T19:50:46Z"
+   "ultima": "2026-12-19T22:08:52Z"
   },
   {
    "funcion": "Lee data/viralidad.json de cada repo y resume el gancho, formato y hora que mejor funcionan y si hay datos suficientes",

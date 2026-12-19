@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T19:50:17Z",
+ "actualizado": "2026-12-19T22:08:51Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -203,7 +203,14 @@
    "negocio": "DAZMOND",
    "ruta": "noche/propuestas/2026-12-19/1921-dazmond-revision.md",
    "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-19",
+   "ia": "Groq/openai/gpt-oss-120b",
+   "negocio": "DAZ Premium Fit",
+   "ruta": "noche/propuestas/2026-12-19/2240-daz-premium-fit-publicaciones.md",
+   "tarea": "publicaciones"
   }
  ],
- "total": 29
+ "total": 30
 }
