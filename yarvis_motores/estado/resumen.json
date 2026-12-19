@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T22:54:23Z",
+ "actualizado": "2026-12-19T02:22:11Z",
  "errores_github": 31,
  "llamadas_github": 144,
  "motores": 20,
@@ -25,9 +25,9 @@
    "resumen": "0 negocios sin punto propio en la cola; más cargados: LinguaTurbo (4), Equity Intrinsic (3), RealTribu (3)"
   },
   "commits_negocio": {
-   "metrica": 1489,
+   "metrica": 1481,
    "ok": true,
-   "resumen": "1489 commits en 7 días; 0 negocios sin cambios"
+   "resumen": "1481 commits en 7 días; 0 negocios sin cambios"
   },
   "directores": {
    "metrica": 0,
@@ -37,7 +37,7 @@
   "duracion_workflows": {
    "metrica": 3,
    "ok": true,
-   "resumen": "3 procesos más lentos de lo normal de 154 medidos"
+   "resumen": "3 procesos más lentos de lo normal de 149 medidos"
   },
   "fallos_repetidos": {
    "metrica": 0,
@@ -77,7 +77,7 @@
   "propuestas_respaldo": {
    "metrica": 21,
    "ok": true,
-   "resumen": "21 propuestas pendientes de revisión de 52 guardadas"
+   "resumen": "21 propuestas pendientes de revisión de 54 guardadas"
   },
   "publicar_redes": {
    "metrica": 1,
@@ -87,12 +87,12 @@
   "registro_actividad": {
    "metrica": 399,
    "ok": true,
-   "resumen": "399 líneas en el registro (50 fechadas hoy, 104 sin fecha); media 49.2/día; 0 negocios sin mención"
+   "resumen": "399 líneas en el registro (0 fechadas hoy, 104 sin fecha); media 49.2/día; 0 negocios sin mención"
   },
   "salud_negocios": {
    "metrica": 2,
    "ok": true,
-   "resumen": "2 procesos en fallo de 168 revisados en 16 negocios"
+   "resumen": "2 procesos en fallo de 167 revisados en 16 negocios"
   },
   "secretos_faltantes": {
    "metrica": 210,
@@ -102,9 +102,9 @@
   "telegram_ruido": {
    "metrica": 1,
    "ok": true,
-   "resumen": "0 avisos leídos en 414 estados; 0 repetidos 3+ veces; 97 envíos en 24 h"
+   "resumen": "0 avisos leídos en 414 estados; 0 repetidos 3+ veces; 98 envíos en 24 h"
   }
  },
  "ok": 20,
- "segundos": 12.5
+ "segundos": 14.0
 }

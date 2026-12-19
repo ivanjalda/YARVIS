@@ -1,13 +1,6 @@
 {
- "actualizado": "2026-12-18T22:54:23Z",
+ "actualizado": "2026-12-19T02:22:11Z",
  "avisos": [
-  {
-   "clave": "respaldo_sin_revisar:21",
-   "desde": "2026-12-18T22:54:23Z",
-   "motor": "propuestas_respaldo",
-   "nuevo": true,
-   "texto": "Hay 21 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 11 días."
-  },
   {
    "clave": "redes_no_vigente:Aurora Alma",
    "desde": "2026-12-10T11:22:55Z",
@@ -48,14 +41,14 @@
    "desde": "2026-12-18T06:47:35Z",
    "motor": "telegram_ruido",
    "nuevo": false,
-   "texto": "Se enviaron 97 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
+   "texto": "Se enviaron 98 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
   },
   {
    "clave": "workflow_lento:Negocios-An-lisis-y-Predicci-n|Motores diarios",
    "desde": "2026-12-18T14:05:09Z",
    "motor": "duracion_workflows",
    "nuevo": false,
-   "texto": "NichoPro: «Motores diarios» tarda 17.2 min y lo normal eran 5.3 min."
+   "texto": "NichoPro: «Motores diarios» tarda 17.2 min y lo normal eran 7.7 min."
   },
   {
    "clave": "autorizaciones_esperan:370",
@@ -69,7 +62,14 @@
    "desde": "2026-12-18T19:03:39Z",
    "motor": "duracion_workflows",
    "nuevo": false,
-   "texto": "DAZ Performance: «DAZ Guardián (revisa, repara y relanza motores cada 2 horas)» tarda 1.7 min y lo normal eran 0.4 min."
+   "texto": "DAZ Performance: «DAZ Guardián (revisa, repara y relanza motores cada 2 horas)» tarda 1.6 min y lo normal eran 0.4 min."
+  },
+  {
+   "clave": "respaldo_sin_revisar:21",
+   "desde": "2026-12-18T22:54:23Z",
+   "motor": "propuestas_respaldo",
+   "nuevo": false,
+   "texto": "Hay 21 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 12 días."
   }
  ],
  "nota": "Los avisos con nuevo=true no se han dado antes; el coordinador solo debe enviar esos. Texto en español sencillo, sin datos personales.",

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T22:54:23Z",
+ "actualizado": "2026-12-19T02:22:11Z",
  "avisos": [],
  "datos": {
   "lineas_sin_fecha": 104,
@@ -37,6 +37,6 @@
  "nombre": "registro_actividad",
  "numero": 8,
  "ok": true,
- "resumen": "399 líneas en el registro (50 fechadas hoy, 104 sin fecha); media 49.2/día; 0 negocios sin mención",
+ "resumen": "399 líneas en el registro (0 fechadas hoy, 104 sin fecha); media 49.2/día; 0 negocios sin mención",
  "riesgo": {}
 }
