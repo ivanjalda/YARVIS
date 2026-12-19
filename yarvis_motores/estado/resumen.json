@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-19T14:23:04Z",
+ "actualizado": "2026-12-19T18:39:22Z",
  "errores_github": 31,
- "llamadas_github": 147,
+ "llamadas_github": 144,
  "motores": 20,
  "motores_lista": {
   "aprendizaje": {
@@ -25,9 +25,9 @@
    "resumen": "0 negocios sin punto propio en la cola; más cargados: LinguaTurbo (4), Equity Intrinsic (3), RealTribu (3)"
   },
   "commits_negocio": {
-   "metrica": 1497,
+   "metrica": 1500,
    "ok": true,
-   "resumen": "1497 commits en 7 días; 0 negocios sin cambios"
+   "resumen": "1500 commits en 7 días; 0 negocios sin cambios"
   },
   "directores": {
    "metrica": 0,
@@ -35,9 +35,9 @@
    "resumen": "0 directores sin actualizar a tiempo; 0 sin archivo de estado"
   },
   "duracion_workflows": {
-   "metrica": 2,
+   "metrica": 3,
    "ok": true,
-   "resumen": "2 procesos más lentos de lo normal de 146 medidos"
+   "resumen": "3 procesos más lentos de lo normal de 156 medidos"
   },
   "fallos_repetidos": {
    "metrica": 0,
@@ -50,9 +50,9 @@
    "resumen": "16 de 16 repos con inglés y español detectados"
   },
   "informe_yarvis": {
-   "metrica": 83,
+   "metrica": 84,
    "ok": true,
-   "resumen": "Informe escrito (83 líneas) en yarvis_motores/estado/INFORME.md"
+   "resumen": "Informe escrito (84 líneas) en yarvis_motores/estado/INFORME.md"
   },
   "issues": {
    "metrica": 0,
@@ -75,9 +75,9 @@
    "resumen": "54 pull requests abiertas, 48 con más de 3 días"
   },
   "propuestas_respaldo": {
-   "metrica": 25,
+   "metrica": 27,
    "ok": true,
-   "resumen": "25 propuestas pendientes de revisión de 58 guardadas"
+   "resumen": "27 propuestas pendientes de revisión de 60 guardadas"
   },
   "publicar_redes": {
    "metrica": 1,
@@ -92,7 +92,7 @@
   "salud_negocios": {
    "metrica": 2,
    "ok": true,
-   "resumen": "2 procesos en fallo de 165 revisados en 16 negocios"
+   "resumen": "2 procesos en fallo de 166 revisados en 16 negocios"
   },
   "secretos_faltantes": {
    "metrica": 210,
@@ -102,9 +102,9 @@
   "telegram_ruido": {
    "metrica": 1,
    "ok": true,
-   "resumen": "0 avisos leídos en 414 estados; 0 repetidos 3+ veces; 118 envíos en 24 h"
+   "resumen": "0 avisos leídos en 414 estados; 0 repetidos 3+ veces; 109 envíos en 24 h"
   }
  },
  "ok": 20,
- "segundos": 10.5
+ "segundos": 10.9
 }

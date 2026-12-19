@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-19T14:23:03Z",
+ "actualizado": "2026-12-19T18:39:22Z",
  "avisos": [
   [
-   "respaldo_sin_revisar:25",
-   "Hay 25 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 12 días."
+   "respaldo_sin_revisar:27",
+   "Hay 27 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 12 días."
   ]
  ],
  "datos": {
@@ -20,9 +20,9 @@
    "2026-12-16": 4,
    "2026-12-17": 8,
    "2026-12-18": 10,
-   "2026-12-19": 6
+   "2026-12-19": 8
   },
-  "mas_antigua_horas": 302.4,
+  "mas_antigua_horas": 306.7,
   "pendientes": [
    "noche/propuestas/2026-12-07/0515-lotopulse-revision.md",
    "noche/propuestas/2026-12-16/1922-study-analytic-revision.md",
@@ -48,12 +48,14 @@
    "noche/propuestas/2026-12-19/0153-realtribu-revision.md",
    "noche/propuestas/2026-12-19/0214-realtribu-publicaciones.md",
    "noche/propuestas/2026-12-19/0756-study-analytic-revision.md",
-   "noche/propuestas/2026-12-19/0849-study-analytic-publicaciones.md"
+   "noche/propuestas/2026-12-19/0849-study-analytic-publicaciones.md",
+   "noche/propuestas/2026-12-19/1434-linguaturbo-publicaciones.md",
+   "noche/propuestas/2026-12-19/1504-visaglobo-revision.md"
   ],
   "por_negocio": {
    "DAZ Performance": 2,
    "DAZMOND": 2,
-   "LinguaTurbo": 2,
+   "LinguaTurbo": 3,
    "LotoPulse": 3,
    "Nexus Terminal": 3,
    "NichoPro": 1,
@@ -61,16 +63,17 @@
    "RealTribu": 4,
    "SingVoz": 2,
    "Study Analytic": 4,
-   "Valmont": 1
+   "Valmont": 1,
+   "VisaGlobo": 1
   }
  },
  "funcion": "Cuenta las propuestas que dejaron las IA de respaldo y siguen sin revisar por Claude, con su antigüedad",
- "metrica": 25,
+ "metrica": 27,
  "ms": 1,
  "nombre": "propuestas_respaldo",
  "numero": 7,
  "ok": true,
- "resumen": "25 propuestas pendientes de revisión de 58 guardadas",
+ "resumen": "27 propuestas pendientes de revisión de 60 guardadas",
  "riesgo": {
   "DAZ Performance": 1,
   "DAZMOND": 1,
@@ -82,6 +85,7 @@
   "RealTribu": 1,
   "SingVoz": 1,
   "Study Analytic": 1,
-  "Valmont": 1
+  "Valmont": 1,
+  "VisaGlobo": 1
  }
 }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T14:23:04Z",
+ "actualizado": "2026-12-19T18:39:22Z",
  "avisos": [],
  "datos": {
   "por_negocio": {
@@ -135,7 +135,7 @@
  },
  "funcion": "Comprueba carpetas /en/ y /es/, hreflang y lang en la portada de cada repo",
  "metrica": 0,
- "ms": 427,
+ "ms": 10,
  "nombre": "idiomas_webs",
  "numero": 18,
  "ok": true,

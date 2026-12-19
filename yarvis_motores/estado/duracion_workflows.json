@@ -1,13 +1,17 @@
 {
- "actualizado": "2026-12-19T14:23:03Z",
+ "actualizado": "2026-12-19T18:39:22Z",
  "avisos": [
   [
    "workflow_lento:dazmond-store|Motor diario DAZMOND",
    "DAZMOND: «Motor diario DAZMOND» tarda 20.9 min y lo normal eran 9.8 min."
   ],
   [
-   "workflow_lento:Vamont-Academy|Motores del equipo Bóveda (una pasada diaria, ventas y calidad)",
-   "Valmont: «Motores del equipo Bóveda (una pasada diaria, ventas y calidad)» tarda 2.2 min y lo normal eran 0.8 min."
+   "workflow_lento:equity-intelligence|Compras de directivos (formulario 4)",
+   "Equity Intrinsic: «Compras de directivos (formulario 4)» tarda 2.2 min y lo normal eran 0.3 min."
+  ],
+  [
+   "workflow_lento:Aprende-Idiomas|Motores extra",
+   "LinguaTurbo: «Motores extra» tarda 6.0 min y lo normal eran 3.2 min."
   ]
  ],
  "datos": {
@@ -19,23 +23,30 @@
     "workflow": "Motor diario DAZMOND"
    },
    {
-    "ahora_s": 130,
-    "negocio": "Valmont",
-    "normal_s": 47,
-    "workflow": "Motores del equipo Bóveda (una pasada diaria, ventas y calidad)"
+    "ahora_s": 132,
+    "negocio": "Equity Intrinsic",
+    "normal_s": 21,
+    "workflow": "Compras de directivos (formulario 4)"
+   },
+   {
+    "ahora_s": 358,
+    "negocio": "LinguaTurbo",
+    "normal_s": 191,
+    "workflow": "Motores extra"
    }
   ],
-  "medidos": 146
+  "medidos": 156
  },
  "funcion": "Mide cuánto tarda cada proceso, guarda su tiempo normal y avisa de los que se alargan",
- "metrica": 2,
- "ms": 18,
+ "metrica": 3,
+ "ms": 14,
  "nombre": "duracion_workflows",
  "numero": 10,
  "ok": true,
- "resumen": "2 procesos más lentos de lo normal de 146 medidos",
+ "resumen": "3 procesos más lentos de lo normal de 156 medidos",
  "riesgo": {
   "DAZMOND": 1,
-  "Valmont": 1
+  "Equity Intrinsic": 1,
+  "LinguaTurbo": 1
  }
 }

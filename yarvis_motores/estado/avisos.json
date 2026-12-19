@@ -1,26 +1,19 @@
 {
- "actualizado": "2026-12-19T14:23:04Z",
+ "actualizado": "2026-12-19T18:39:22Z",
  "avisos": [
   {
-   "clave": "respaldo_sin_revisar:25",
-   "desde": "2026-12-19T14:23:04Z",
+   "clave": "respaldo_sin_revisar:27",
+   "desde": "2026-12-19T18:39:22Z",
    "motor": "propuestas_respaldo",
    "nuevo": true,
-   "texto": "Hay 25 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 12 días."
+   "texto": "Hay 27 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 12 días."
   },
   {
-   "clave": "workflow_lento:dazmond-store|Motor diario DAZMOND",
-   "desde": "2026-12-19T14:23:04Z",
+   "clave": "workflow_lento:Aprende-Idiomas|Motores extra",
+   "desde": "2026-12-19T18:39:22Z",
    "motor": "duracion_workflows",
    "nuevo": true,
-   "texto": "DAZMOND: «Motor diario DAZMOND» tarda 20.9 min y lo normal eran 9.8 min."
-  },
-  {
-   "clave": "ruido_volumen:11",
-   "desde": "2026-12-19T14:23:04Z",
-   "motor": "telegram_ruido",
-   "nuevo": true,
-   "texto": "Se enviaron 118 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
+   "texto": "LinguaTurbo: «Motores extra» tarda 6.0 min y lo normal eran 3.2 min."
   },
   {
    "clave": "redes_no_vigente:Aurora Alma",
@@ -48,7 +41,21 @@
    "desde": "2026-12-13T04:43:21Z",
    "motor": "pr_abiertas",
    "nuevo": false,
-   "texto": "Hay 48 pull request(s) abiertas desde hace más de 3 días (la más antigua: DAZMOND #1, 12 días)."
+   "texto": "Hay 48 pull request(s) abiertas desde hace más de 3 días (la más antigua: DAZMOND #1, 13 días)."
+  },
+  {
+   "clave": "workflow_lento:equity-intelligence|Compras de directivos (formulario 4)",
+   "desde": "2026-12-16T22:41:46Z",
+   "motor": "duracion_workflows",
+   "nuevo": false,
+   "texto": "Equity Intrinsic: «Compras de directivos (formulario 4)» tarda 2.2 min y lo normal eran 0.3 min."
+  },
+  {
+   "clave": "ruido_volumen:10",
+   "desde": "2026-12-17T21:23:04Z",
+   "motor": "telegram_ruido",
+   "nuevo": false,
+   "texto": "Se enviaron 109 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
   },
   {
    "clave": "autorizaciones_esperan:370",
@@ -58,13 +65,13 @@
    "texto": "Esperan tu sí 370 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 10 días esperando."
   },
   {
-   "clave": "workflow_lento:Vamont-Academy|Motores del equipo Bóveda (una pasada diaria, ventas y calidad)",
-   "desde": "2026-12-18T19:03:39Z",
+   "clave": "workflow_lento:dazmond-store|Motor diario DAZMOND",
+   "desde": "2026-12-19T14:23:04Z",
    "motor": "duracion_workflows",
    "nuevo": false,
-   "texto": "Valmont: «Motores del equipo Bóveda (una pasada diaria, ventas y calidad)» tarda 2.2 min y lo normal eran 0.8 min."
+   "texto": "DAZMOND: «Motor diario DAZMOND» tarda 20.9 min y lo normal eran 9.8 min."
   }
  ],
  "nota": "Los avisos con nuevo=true no se han dado antes; el coordinador solo debe enviar esos. Texto en español sencillo, sin datos personales.",
- "total_activos": 9
+ "total_activos": 10
 }
