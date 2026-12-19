@@ -9,15 +9,15 @@
  },
  "autorizaciones_esperan:370": {
   "primera": "2026-12-18T19:03:39Z",
-  "ultima": "2026-12-19T02:22:11Z"
+  "ultima": "2026-12-19T08:15:27Z"
  },
  "cola_en_curso:32": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-19T02:22:11Z"
+  "ultima": "2026-12-19T08:15:27Z"
  },
  "cola_en_curso:37": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-19T02:22:11Z"
+  "ultima": "2026-12-19T08:15:27Z"
  },
  "pr_viejas:47": {
   "primera": "2026-12-18T14:05:09Z",
@@ -25,11 +25,11 @@
  },
  "pr_viejas:48": {
   "primera": "2026-12-13T04:43:21Z",
-  "ultima": "2026-12-19T02:22:11Z"
+  "ultima": "2026-12-19T08:15:27Z"
  },
  "redes_no_vigente:Aurora Alma": {
   "primera": "2026-12-10T11:22:55Z",
-  "ultima": "2026-12-19T02:22:11Z"
+  "ultima": "2026-12-19T08:15:27Z"
  },
  "respaldo_sin_revisar:13": {
   "primera": "2026-12-18T00:52:46Z",
@@ -51,6 +51,10 @@
   "primera": "2026-12-18T22:54:23Z",
   "ultima": "2026-12-19T02:22:11Z"
  },
+ "respaldo_sin_revisar:23": {
+  "primera": "2026-12-19T08:15:27Z",
+  "ultima": "2026-12-19T08:15:27Z"
+ },
  "respaldo_sin_revisar:5": {
   "primera": "2026-12-17T03:21:09Z",
   "ultima": "2026-12-17T10:13:43Z"
@@ -71,25 +75,17 @@
   "primera": "2026-12-17T10:13:43Z",
   "ultima": "2026-12-17T16:43:54Z"
  },
- "ruido_volumen:14": {
-  "primera": "2026-12-16T22:41:46Z",
-  "ultima": "2026-12-17T03:21:09Z"
- },
  "ruido_volumen:6": {
   "primera": "2026-12-18T19:03:39Z",
   "ultima": "2026-12-18T19:03:39Z"
  },
  "ruido_volumen:8": {
   "primera": "2026-12-18T14:05:09Z",
-  "ultima": "2026-12-18T14:05:09Z"
+  "ultima": "2026-12-19T08:15:27Z"
  },
  "ruido_volumen:9": {
   "primera": "2026-12-18T06:47:35Z",
   "ultima": "2026-12-19T02:22:11Z"
- },
- "wf_cae:Aprende-Idiomas|Motores extra": {
-  "primera": "2026-12-17T03:21:09Z",
-  "ultima": "2026-12-17T03:21:09Z"
  },
  "wf_ok:Aprende-Idiomas|Motores extra": {
   "primera": "2026-12-16T14:38:19Z",
@@ -97,7 +93,7 @@
  },
  "workflow_lento:DAZ-Premium-Fit-Performance|DAZ Guardián (revisa, repara y relanza motores cada 2 horas)": {
   "primera": "2026-12-18T19:03:39Z",
-  "ultima": "2026-12-19T02:22:11Z"
+  "ultima": "2026-12-19T08:15:27Z"
  },
  "workflow_lento:EXAM-ANALITICS|Mantenimiento y mejora diaria": {
   "primera": "2026-12-17T16:43:54Z",
@@ -113,7 +109,7 @@
  },
  "workflow_lento:Negocios-An-lisis-y-Predicci-n|Motores diarios": {
   "primera": "2026-12-18T14:05:09Z",
-  "ultima": "2026-12-19T02:22:11Z"
+  "ultima": "2026-12-19T08:15:27Z"
  },
  "workflow_lento:Vamont-Academy|Motores del equipo Bóveda (una pasada diaria, ventas y calidad)": {
   "primera": "2026-12-18T19:03:39Z",

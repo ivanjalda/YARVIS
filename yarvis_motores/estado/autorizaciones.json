@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-19T02:22:11Z",
+ "actualizado": "2026-12-19T08:15:27Z",
  "avisos": [
   [
    "autorizaciones_esperan:370",
-   "Esperan tu sí 370 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 9 días esperando."
+   "Esperan tu sí 370 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 10 días esperando."
   ]
  ],
  "datos": {
-  "mas_antigua_horas": 235.5,
+  "mas_antigua_horas": 241.4,
   "por_apartado": {
    "1. Lo que hoy impide cobrar o vender": 27,
    "10. Para encender los motores nuevos (puntos 21, 24, 26 y 27": 49,

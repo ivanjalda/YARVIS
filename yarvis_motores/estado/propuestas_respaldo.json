@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-19T02:22:11Z",
+ "actualizado": "2026-12-19T08:15:27Z",
  "avisos": [
   [
-   "respaldo_sin_revisar:21",
-   "Hay 21 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 12 días."
+   "respaldo_sin_revisar:23",
+   "Hay 23 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 12 días."
   ]
  ],
  "datos": {
@@ -20,9 +20,9 @@
    "2026-12-16": 4,
    "2026-12-17": 8,
    "2026-12-18": 10,
-   "2026-12-19": 2
+   "2026-12-19": 4
   },
-  "mas_antigua_horas": 290.4,
+  "mas_antigua_horas": 296.3,
   "pendientes": [
    "noche/propuestas/2026-12-07/0515-lotopulse-revision.md",
    "noche/propuestas/2026-12-16/1922-study-analytic-revision.md",
@@ -44,7 +44,9 @@
    "noche/propuestas/2026-12-18/1729-daz-performance-revision.md",
    "noche/propuestas/2026-12-18/1840-daz-performance-publicaciones.md",
    "noche/propuestas/2026-12-18/2147-nexus-terminal-revision.md",
-   "noche/propuestas/2026-12-18/2253-nexus-terminal-publicaciones.md"
+   "noche/propuestas/2026-12-18/2253-nexus-terminal-publicaciones.md",
+   "noche/propuestas/2026-12-19/0153-realtribu-revision.md",
+   "noche/propuestas/2026-12-19/0214-realtribu-publicaciones.md"
   ],
   "por_negocio": {
    "DAZ Performance": 2,
@@ -54,19 +56,19 @@
    "Nexus Terminal": 3,
    "NichoPro": 1,
    "Promozia": 1,
-   "RealTribu": 2,
+   "RealTribu": 4,
    "SingVoz": 2,
    "Study Analytic": 2,
    "Valmont": 1
   }
  },
  "funcion": "Cuenta las propuestas que dejaron las IA de respaldo y siguen sin revisar por Claude, con su antigüedad",
- "metrica": 21,
+ "metrica": 23,
  "ms": 1,
  "nombre": "propuestas_respaldo",
  "numero": 7,
  "ok": true,
- "resumen": "21 propuestas pendientes de revisión de 54 guardadas",
+ "resumen": "23 propuestas pendientes de revisión de 56 guardadas",
  "riesgo": {
   "DAZ Performance": 1,
   "DAZMOND": 1,

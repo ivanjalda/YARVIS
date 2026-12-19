@@ -1,13 +1,9 @@
 {
- "actualizado": "2026-12-19T02:22:11Z",
+ "actualizado": "2026-12-19T08:15:27Z",
  "avisos": [
   [
    "workflow_lento:DAZ-Premium-Fit-Performance|DAZ Guardián (revisa, repara y relanza motores cada 2 horas)",
    "DAZ Performance: «DAZ Guardián (revisa, repara y relanza motores cada 2 horas)» tarda 1.6 min y lo normal eran 0.4 min."
-  ],
-  [
-   "workflow_lento:equity-intelligence|Compras de directivos (formulario 4)",
-   "Equity Intrinsic: «Compras de directivos (formulario 4)» tarda 2.3 min y lo normal eran 0.3 min."
   ],
   [
    "workflow_lento:Negocios-An-lisis-y-Predicci-n|Motores diarios",
@@ -23,30 +19,23 @@
     "workflow": "DAZ Guardián (revisa, repara y relanza motores cada 2 horas)"
    },
    {
-    "ahora_s": 138,
-    "negocio": "Equity Intrinsic",
-    "normal_s": 21,
-    "workflow": "Compras de directivos (formulario 4)"
-   },
-   {
     "ahora_s": 1034,
     "negocio": "NichoPro",
     "normal_s": 461,
     "workflow": "Motores diarios"
    }
   ],
-  "medidos": 149
+  "medidos": 139
  },
  "funcion": "Mide cuánto tarda cada proceso, guarda su tiempo normal y avisa de los que se alargan",
- "metrica": 3,
- "ms": 16,
+ "metrica": 2,
+ "ms": 15,
  "nombre": "duracion_workflows",
  "numero": 10,
  "ok": true,
- "resumen": "3 procesos más lentos de lo normal de 149 medidos",
+ "resumen": "2 procesos más lentos de lo normal de 139 medidos",
  "riesgo": {
   "DAZ Performance": 1,
-  "Equity Intrinsic": 1,
   "NichoPro": 1
  }
 }

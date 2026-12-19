@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-19T02:22:11Z",
+ "actualizado": "2026-12-19T08:15:27Z",
  "avisos": [
+  {
+   "clave": "respaldo_sin_revisar:23",
+   "desde": "2026-12-19T08:15:27Z",
+   "motor": "propuestas_respaldo",
+   "nuevo": true,
+   "texto": "Hay 23 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 12 días."
+  },
   {
    "clave": "redes_no_vigente:Aurora Alma",
    "desde": "2026-12-10T11:22:55Z",
@@ -13,14 +20,14 @@
    "desde": "2026-12-11T04:34:40Z",
    "motor": "cola",
    "nuevo": false,
-   "texto": "Cola: el punto 32 lleva más de 9 día(s) «en curso»; conviene revisar que alguien lo siga."
+   "texto": "Cola: el punto 32 lleva más de 10 día(s) «en curso»; conviene revisar que alguien lo siga."
   },
   {
    "clave": "cola_en_curso:37",
    "desde": "2026-12-11T04:34:40Z",
    "motor": "cola",
    "nuevo": false,
-   "texto": "Cola: el punto 37 lleva más de 9 día(s) «en curso»; conviene revisar que alguien lo siga."
+   "texto": "Cola: el punto 37 lleva más de 10 día(s) «en curso»; conviene revisar que alguien lo siga."
   },
   {
    "clave": "pr_viejas:48",
@@ -30,20 +37,6 @@
    "texto": "Hay 48 pull request(s) abiertas desde hace más de 3 días (la más antigua: DAZMOND #1, 12 días)."
   },
   {
-   "clave": "workflow_lento:equity-intelligence|Compras de directivos (formulario 4)",
-   "desde": "2026-12-16T22:41:46Z",
-   "motor": "duracion_workflows",
-   "nuevo": false,
-   "texto": "Equity Intrinsic: «Compras de directivos (formulario 4)» tarda 2.3 min y lo normal eran 0.3 min."
-  },
-  {
-   "clave": "ruido_volumen:9",
-   "desde": "2026-12-18T06:47:35Z",
-   "motor": "telegram_ruido",
-   "nuevo": false,
-   "texto": "Se enviaron 98 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
-  },
-  {
    "clave": "workflow_lento:Negocios-An-lisis-y-Predicci-n|Motores diarios",
    "desde": "2026-12-18T14:05:09Z",
    "motor": "duracion_workflows",
@@ -51,11 +44,18 @@
    "texto": "NichoPro: «Motores diarios» tarda 17.2 min y lo normal eran 7.7 min."
   },
   {
+   "clave": "ruido_volumen:8",
+   "desde": "2026-12-18T14:05:09Z",
+   "motor": "telegram_ruido",
+   "nuevo": false,
+   "texto": "Se enviaron 88 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
+  },
+  {
    "clave": "autorizaciones_esperan:370",
    "desde": "2026-12-18T19:03:39Z",
    "motor": "autorizaciones",
    "nuevo": false,
-   "texto": "Esperan tu sí 370 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 9 días esperando."
+   "texto": "Esperan tu sí 370 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 10 días esperando."
   },
   {
    "clave": "workflow_lento:DAZ-Premium-Fit-Performance|DAZ Guardián (revisa, repara y relanza motores cada 2 horas)",
@@ -63,15 +63,8 @@
    "motor": "duracion_workflows",
    "nuevo": false,
    "texto": "DAZ Performance: «DAZ Guardián (revisa, repara y relanza motores cada 2 horas)» tarda 1.6 min y lo normal eran 0.4 min."
-  },
-  {
-   "clave": "respaldo_sin_revisar:21",
-   "desde": "2026-12-18T22:54:23Z",
-   "motor": "propuestas_respaldo",
-   "nuevo": false,
-   "texto": "Hay 21 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 12 días."
   }
  ],
  "nota": "Los avisos con nuevo=true no se han dado antes; el coordinador solo debe enviar esos. Texto en español sencillo, sin datos personales.",
- "total_activos": 10
+ "total_activos": 9
 }
