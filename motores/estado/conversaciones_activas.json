@@ -6,11 +6,6 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-10T02:14:06Z"
-  },
-  {
-   "metrica": 0,
-   "ok": true,
    "t": "2026-12-10T07:18:34Z"
   },
   {
@@ -152,6 +147,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-18T20:53:23Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-19T04:57:38Z"
   }
  ],
  "metrica": 0,
@@ -159,5 +159,5 @@
  "nombre": "conversaciones_activas",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-18T20:53:23Z"
+ "ultima": "2026-12-19T04:57:38Z"
 }

@@ -4,11 +4,6 @@
  "funcion": "Revisa ejecuciones fallidas recientes y detecta señales de llaves o tokens caducados",
  "historial": [
   {
-   "metrica": 0,
-   "ok": true,
-   "t": "2026-12-10T02:16:36Z"
-  },
-  {
    "metrica": null,
    "ok": false,
    "t": "2026-12-10T07:26:16Z"
@@ -152,12 +147,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-18T20:54:20Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-19T04:59:07Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "repos con señales de llave caducada",
  "nombre": "tokens_caducados",
  "ok": true,
- "segundos": 11.3,
- "ultima": "2026-12-18T20:54:20Z"
+ "segundos": 9.9,
+ "ultima": "2026-12-19T04:59:07Z"
 }

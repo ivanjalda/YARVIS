@@ -1,6 +1,6 @@
 {
  "cada_horas": 12,
- "detalle": "0 líneas repetidas de 398 en el registro de la noche",
+ "detalle": "0 líneas repetidas de 405 en el registro de la noche",
  "funcion": "Busca líneas repetidas exactas en el «Registro de la noche» de noche/plan.md",
  "historial": [
   {
@@ -107,6 +107,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-18T14:57:01Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-19T04:58:31Z"
   }
  ],
  "metrica": 0,
@@ -114,5 +119,5 @@
  "nombre": "registro_duplicados",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-18T14:57:01Z"
+ "ultima": "2026-12-19T04:58:31Z"
 }

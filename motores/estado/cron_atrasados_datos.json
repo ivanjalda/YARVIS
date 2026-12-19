@@ -1,8 +1,19 @@
 {
  "activos": {
-  "dazpremiumfit-store|cron:bot-telegram.yml": "El proceso «Bot de Telegram (siempre escuchando)» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo."
+  "DAZ-Premium-Fit-Performance|cron:social-publish.yml": "El proceso «DAZ Redes · Publicar en Facebook e Instagram» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
+  "LotoLab|cron:publicar-redes.yml": "El proceso «Publicación en redes con veto de 2 horas (en seco hasta tener token)» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
+  "Negocios-An-lisis-y-Predicci-n|cron:noticias.yml": "El proceso «Noticias cada hora» debería correr cada hora y lleva 4 horas sin hacerlo; conviene revisarlo.",
+  "Quedarpara.com|cron:premium.yml": "El proceso «Premium automatico» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
+  "Quedarpara.com|cron:soporte.yml": "El proceso «Motor de soporte» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
+  "Talento-Vocal|cron:c16-publicar.yml": "El proceso «C16 revisar veto y publicar» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
+  "Vamont-Academy|cron:academia.yml": "El proceso «Academia (copia de Shopify, cobros, ventas y web)» debería correr cada hora y lleva 4 horas sin hacerlo; conviene revisarlo.",
+  "Vamont-Academy|cron:asistente-telegram.yml": "El proceso «Asistente de Valmont por Telegram (cada hora)» debería correr cada hora y lleva 4 horas sin hacerlo; conviene revisarlo.",
+  "Visados|cron:social_publisher.yml": "El proceso «Publicación diaria con veto» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
+  "YARVIS|cron:respaldo.yml": "El proceso «Turno de respaldo (IA gratis)» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
+  "dazpremiumfit-store|cron:bot-telegram.yml": "El proceso «Bot de Telegram (siempre escuchando)» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
+  "dazpremiumfit-store|cron:publicar-redes.yml": "El proceso «Publicar en redes (Facebook, Instagram, Threads y TikTok)» debería correr cada hora y lleva 4 horas sin hacerlo; conviene revisarlo."
  },
- "ultima": "2026-12-18T20:53:46Z",
+ "ultima": "2026-12-19T04:57:59Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",

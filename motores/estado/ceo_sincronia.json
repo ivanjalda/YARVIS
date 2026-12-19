@@ -1,13 +1,8 @@
 {
  "cada_horas": 3,
- "detalle": "16 de 17 en verde",
+ "detalle": "16 de 17 en verde · informe parado",
  "funcion": "Comprueba que estado/INFORME.md del CEO se actualiza cada pocas horas y lee «N de M en verde»",
  "historial": [
-  {
-   "metrica": 2,
-   "ok": true,
-   "t": "2026-12-13T21:46:23Z"
-  },
   {
    "metrica": 2,
    "ok": true,
@@ -152,12 +147,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-18T23:36:33Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-19T04:57:36Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "negocios que no están en verde",
  "nombre": "ceo_sincronia",
  "ok": true,
- "segundos": 0.5,
- "ultima": "2026-12-18T23:36:33Z"
+ "segundos": 0.9,
+ "ultima": "2026-12-19T04:57:36Z"
 }
