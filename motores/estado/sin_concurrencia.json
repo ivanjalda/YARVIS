@@ -27,6 +27,11 @@
    "metrica": 5,
    "ok": true,
    "t": "2026-12-19T19:50:36Z"
+  },
+  {
+   "metrica": 5,
+   "ok": true,
+   "t": "2026-12-20T20:21:27Z"
   }
  ],
  "metrica": 5,
@@ -34,5 +39,5 @@
  "nombre": "sin_concurrencia",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-19T19:50:36Z"
+ "ultima": "2026-12-20T20:21:27Z"
 }

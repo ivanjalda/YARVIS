@@ -1,8 +1,10 @@
 {
  "activos": [
-  "dazperformance.com|reembolso"
+  "dazperformance.com|reembolso",
+  "equityintrinsic.com|reembolso"
  ],
  "textos": {
-  "dazperformance.com|reembolso": "La portada tiene enlaces de pago pero no se ve enlace ni texto de devoluciones o reembolsos."
+  "dazperformance.com|reembolso": "La portada tiene enlaces de pago pero no se ve enlace ni texto de devoluciones o reembolsos.",
+  "equityintrinsic.com|reembolso": "La portada tiene enlaces de pago pero no se ve enlace ni texto de devoluciones o reembolsos."
  }
 }

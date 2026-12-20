@@ -6,7 +6,7 @@
   "equity-intelligence|conc:market-data.yml": "El proceso market-data.yml corre con horario y sube cambios con git push, pero no tiene concurrency; dos pasadas a la vez pueden chocar.",
   "sports-edge|conc:engine.yml": "El proceso engine.yml corre con horario y sube cambios con git push, pero no tiene concurrency; dos pasadas a la vez pueden chocar."
  },
- "ultima": "2026-12-19T19:50:36Z",
+ "ultima": "2026-12-20T20:21:27Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",

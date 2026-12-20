@@ -57,6 +57,11 @@
    "metrica": 3,
    "ok": true,
    "t": "2026-12-19T19:50:39Z"
+  },
+  {
+   "metrica": 3,
+   "ok": true,
+   "t": "2026-12-20T20:21:30Z"
   }
  ],
  "metrica": 3,
@@ -64,5 +69,5 @@
  "nombre": "titulo_longitud",
  "ok": true,
  "segundos": 0.2,
- "ultima": "2026-12-19T19:50:39Z"
+ "ultima": "2026-12-20T20:21:30Z"
 }

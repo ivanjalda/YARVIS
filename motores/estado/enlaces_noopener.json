@@ -57,6 +57,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-19T19:46:44Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-20T20:17:42Z"
   }
  ],
  "metrica": 0,
@@ -64,5 +69,5 @@
  "nombre": "enlaces_noopener",
  "ok": true,
  "segundos": 0.1,
- "ultima": "2026-12-19T19:46:44Z"
+ "ultima": "2026-12-20T20:17:42Z"
 }

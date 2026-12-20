@@ -27,6 +27,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-19T19:46:50Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-20T20:17:44Z"
   }
  ],
  "metrica": 0,
@@ -34,5 +39,5 @@
  "nombre": "fecha_legal_vieja",
  "ok": true,
  "segundos": 0.2,
- "ultima": "2026-12-19T19:46:50Z"
+ "ultima": "2026-12-20T20:17:44Z"
 }

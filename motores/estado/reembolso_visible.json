@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "16 webs revisadas, 1 con fallos · dazperformance.com: reembolso",
+ "detalle": "16 webs revisadas, 2 con fallos · dazperformance.com: reembolso; equityintrinsic.com: reembolso",
  "funcion": "Comprueba que, si la portada tiene enlaces de pago (Stripe, checkout, PayPal), la web tiene enlace o texto de devoluciones o reembolsos",
  "historial": [
   {
@@ -27,12 +27,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-19T19:50:15Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-20T20:21:06Z"
   }
  ],
- "metrica": 1,
+ "metrica": 2,
  "metrica_que_mide": "webs con pago y sin devoluciones a la vista",
  "nombre": "reembolso_visible",
  "ok": true,
- "segundos": 0.5,
- "ultima": "2026-12-19T19:50:15Z"
+ "segundos": 0.9,
+ "ultima": "2026-12-20T20:21:06Z"
 }

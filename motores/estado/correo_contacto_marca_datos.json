@@ -1,10 +1,12 @@
 {
  "activos": [
   "auroraalma.com|correo_marca",
-  "dazperformance.com|correo_marca"
+  "dazperformance.com|correo_marca",
+  "equityintrinsic.com|correo_marca"
  ],
  "textos": {
   "auroraalma.com|correo_marca": "Se ve el correo general community16jalda@gmail.com en la portada; la regla es poner el correo de la propia marca.",
-  "dazperformance.com|correo_marca": "Se ve el correo general community16jalda@gmail.com en la portada; la regla es poner el correo de la propia marca."
+  "dazperformance.com|correo_marca": "Se ve el correo general community16jalda@gmail.com en la portada; la regla es poner el correo de la propia marca.",
+  "equityintrinsic.com|correo_marca": "Se ve el correo general community16jalda@gmail.com en la portada; la regla es poner el correo de la propia marca."
  }
 }

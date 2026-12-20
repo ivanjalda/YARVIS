@@ -6,11 +6,6 @@
   {
    "metrica": 1,
    "ok": true,
-   "t": "2026-12-11T22:27:40Z"
-  },
-  {
-   "metrica": 1,
-   "ok": true,
    "t": "2026-12-12T06:07:27Z"
   },
   {
@@ -152,6 +147,11 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-20T14:24:30Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-20T20:21:29Z"
   }
  ],
  "metrica": 1,
@@ -159,5 +159,5 @@
  "nombre": "telegram_bot_vivo",
  "ok": true,
  "segundos": 0.3,
- "ultima": "2026-12-20T14:24:30Z"
+ "ultima": "2026-12-20T20:21:29Z"
 }

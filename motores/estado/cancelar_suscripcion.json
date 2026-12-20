@@ -27,6 +27,11 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-19T19:46:11Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-20T20:17:20Z"
   }
  ],
  "metrica": 1,
@@ -34,5 +39,5 @@
  "nombre": "cancelar_suscripcion",
  "ok": true,
  "segundos": 0.2,
- "ultima": "2026-12-19T19:46:11Z"
+ "ultima": "2026-12-20T20:17:20Z"
 }

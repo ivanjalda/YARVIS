@@ -57,12 +57,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-19T19:46:02Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-20T20:17:17Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "archivos de más de 50 MB",
  "nombre": "archivos_enormes",
  "ok": true,
- "segundos": 6.5,
- "ultima": "2026-12-19T19:46:02Z"
+ "segundos": 3.6,
+ "ultima": "2026-12-20T20:17:17Z"
 }

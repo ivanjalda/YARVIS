@@ -1,4 +1,8 @@
 {
- "activos": [],
- "textos": {}
+ "activos": [
+  "respaldo|openrouter"
+ ],
+ "textos": {
+  "respaldo|openrouter": "OpenRouter no respondió en el último turno (modelo retirado)."
+ }
 }

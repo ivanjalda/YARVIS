@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "16 webs revisadas, 1 con fallos · nichopro.com: og_completo",
+ "detalle": "16 webs revisadas, 0 con fallos",
  "funcion": "Comprueba que la portada tiene og:title, og:description, og:url y og:type para verse bien al compartirla",
  "historial": [
   {
@@ -57,12 +57,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-19T19:47:10Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-20T20:18:09Z"
   }
  ],
- "metrica": 1,
+ "metrica": 0,
  "metrica_que_mide": "webs con etiquetas Open Graph incompletas",
  "nombre": "og_completo",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-19T19:47:10Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-20T20:18:09Z"
 }

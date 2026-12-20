@@ -57,12 +57,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-19T19:47:03Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-20T20:17:59Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "negocios con el kit de motores en modo seco",
  "nombre": "kits_en_seco",
  "ok": true,
- "segundos": 1.1,
- "ultima": "2026-12-19T19:47:03Z"
+ "segundos": 2.3,
+ "ultima": "2026-12-20T20:17:59Z"
 }

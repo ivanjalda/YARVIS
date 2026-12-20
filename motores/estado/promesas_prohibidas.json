@@ -1,6 +1,6 @@
 {
  "cada_horas": 24,
- "detalle": "16 webs revisadas, 1 con fallos · dazperformance.com: promesa_e3fb63",
+ "detalle": "16 webs revisadas, 1 con fallos · dazperformance.com: promesa_4518a1, promesa_a3b99c, promesa_e3fb63",
  "funcion": "Busca promesas como «garantizado», «sin riesgo», «ganancias seguras» o «cura» en portadas de inversión, apuestas y salud",
  "historial": [
   {
@@ -82,12 +82,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-19T19:47:14Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-20T20:18:12Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "webs con promesas prohibidas en la portada",
  "nombre": "promesas_prohibidas",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-19T19:47:14Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-20T20:18:12Z"
 }

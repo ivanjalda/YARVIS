@@ -87,6 +87,11 @@
    "metrica": 13,
    "ok": true,
    "t": "2026-12-19T19:47:13Z"
+  },
+  {
+   "metrica": 13,
+   "ok": true,
+   "t": "2026-12-20T20:18:12Z"
   }
  ],
  "metrica": 13,
@@ -94,5 +99,5 @@
  "nombre": "previsiones",
  "ok": true,
  "segundos": 1.1,
- "ultima": "2026-12-19T19:47:13Z"
+ "ultima": "2026-12-20T20:18:12Z"
 }
