@@ -31,13 +31,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-20T20:21:29Z"
+   "t": "2026-12-20T20:27:36Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs que podrían verse en blanco para Google",
  "nombre": "texto_minimo",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-20T20:21:29Z"
+ "segundos": 0.2,
+ "ultima": "2026-12-20T20:27:36Z"
 }

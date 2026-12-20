@@ -1,6 +1,6 @@
 {
  "cada_horas": 2,
- "detalle": "103 motores sumaron 2.2 minutos en las últimas 2 h (aviso a partir de 40)",
+ "detalle": "99 motores sumaron 2.2 minutos en las últimas 2 h (aviso a partir de 40)",
  "funcion": "Suma los segundos de los motores ejecutados en las últimas 2 h y avisa si pasan de 40 minutos (el límite es 55)",
  "historial": [
   {
@@ -151,7 +151,7 @@
   {
    "metrica": 2.2,
    "ok": true,
-   "t": "2026-12-20T20:18:10Z"
+   "t": "2026-12-20T20:24:32Z"
   }
  ],
  "metrica": 2.2,
@@ -159,5 +159,5 @@
  "nombre": "pasada_tiempo_total",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-20T20:18:10Z"
+ "ultima": "2026-12-20T20:24:32Z"
 }

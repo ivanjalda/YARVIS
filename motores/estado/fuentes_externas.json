@@ -31,13 +31,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-20T20:17:45Z"
+   "t": "2026-12-20T20:24:06Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs que piden demasiadas fuentes de Google",
  "nombre": "fuentes_externas",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-20T20:17:45Z"
+ "segundos": 0.2,
+ "ultima": "2026-12-20T20:24:06Z"
 }

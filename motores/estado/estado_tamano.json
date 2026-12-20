@@ -61,7 +61,7 @@
   {
    "metrica": 0.7,
    "ok": true,
-   "t": "2026-12-20T20:17:44Z"
+   "t": "2026-12-20T20:24:04Z"
   }
  ],
  "metrica": 0.7,
@@ -69,5 +69,5 @@
  "nombre": "estado_tamano",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-20T20:17:44Z"
+ "ultima": "2026-12-20T20:24:04Z"
 }

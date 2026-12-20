@@ -31,7 +31,7 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-20T20:21:05Z"
+   "t": "2026-12-20T20:27:05Z"
   }
  ],
  "metrica": 0,
@@ -39,5 +39,5 @@
  "nombre": "redes_ajenas",
  "ok": true,
  "segundos": 0.1,
- "ultima": "2026-12-20T20:21:05Z"
+ "ultima": "2026-12-20T20:27:05Z"
 }

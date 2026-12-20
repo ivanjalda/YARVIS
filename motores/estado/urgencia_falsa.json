@@ -31,7 +31,7 @@
   {
    "metrica": 1,
    "ok": true,
-   "t": "2026-12-20T20:21:37Z"
+   "t": "2026-12-20T20:27:47Z"
   }
  ],
  "metrica": 1,
@@ -39,5 +39,5 @@
  "nombre": "urgencia_falsa",
  "ok": true,
  "segundos": 0.2,
- "ultima": "2026-12-20T20:21:37Z"
+ "ultima": "2026-12-20T20:27:47Z"
 }

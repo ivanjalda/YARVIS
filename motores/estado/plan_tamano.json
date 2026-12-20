@@ -61,7 +61,7 @@
   {
    "metrica": 2,
    "ok": true,
-   "t": "2026-12-20T20:18:10Z"
+   "t": "2026-12-20T20:24:33Z"
   }
  ],
  "metrica": 2,
@@ -69,5 +69,5 @@
  "nombre": "plan_tamano",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-20T20:18:10Z"
+ "ultima": "2026-12-20T20:24:33Z"
 }

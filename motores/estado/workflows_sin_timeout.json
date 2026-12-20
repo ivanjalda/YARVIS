@@ -66,7 +66,7 @@
   {
    "metrica": 67,
    "ok": true,
-   "t": "2026-12-20T20:21:40Z"
+   "t": "2026-12-20T20:27:50Z"
   }
  ],
  "metrica": 67,
@@ -74,5 +74,5 @@
  "nombre": "workflows_sin_timeout",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-20T20:21:40Z"
+ "ultima": "2026-12-20T20:27:50Z"
 }

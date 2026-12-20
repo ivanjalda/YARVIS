@@ -61,13 +61,13 @@
   {
    "metrica": 8,
    "ok": true,
-   "t": "2026-12-20T20:17:52Z"
+   "t": "2026-12-20T20:24:12Z"
   }
  ],
  "metrica": 8,
  "metrica_que_mide": "repos sin .gitignore útil",
  "nombre": "gitignore_basico",
  "ok": true,
- "segundos": 0.5,
- "ultima": "2026-12-20T20:17:52Z"
+ "segundos": 0.6,
+ "ultima": "2026-12-20T20:24:12Z"
 }

@@ -61,13 +61,13 @@
   {
    "metrica": 2,
    "ok": true,
-   "t": "2026-12-20T20:17:39Z"
+   "t": "2026-12-20T20:23:56Z"
   }
  ],
  "metrica": 2,
  "metrica_que_mide": "archivos JSON de data/ vacíos",
  "nombre": "datos_vacios",
  "ok": true,
- "segundos": 4.9,
- "ultima": "2026-12-20T20:17:39Z"
+ "segundos": 7.9,
+ "ultima": "2026-12-20T20:23:56Z"
 }

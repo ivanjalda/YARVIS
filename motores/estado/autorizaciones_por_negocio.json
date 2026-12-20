@@ -61,7 +61,7 @@
   {
    "metrica": 16,
    "ok": true,
-   "t": "2026-12-20T20:17:19Z"
+   "t": "2026-12-20T20:23:07Z"
   }
  ],
  "metrica": 16,
@@ -69,5 +69,5 @@
  "nombre": "autorizaciones_por_negocio",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-20T20:17:19Z"
+ "ultima": "2026-12-20T20:23:07Z"
 }

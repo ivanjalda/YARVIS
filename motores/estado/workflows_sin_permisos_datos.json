@@ -9,7 +9,7 @@
   "sports-edge|perm:correo.yml": "El proceso correo.yml no limita sus permisos (falta el bloque permissions); añadirlo es una buena práctica de seguridad.",
   "sports-edge|perm:telegram.yml": "El proceso telegram.yml no limita sus permisos (falta el bloque permissions); añadirlo es una buena práctica de seguridad."
  },
- "ultima": "2026-12-20T20:21:40Z",
+ "ultima": "2026-12-20T20:27:50Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",

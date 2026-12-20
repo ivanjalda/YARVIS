@@ -91,13 +91,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-20T20:17:45Z"
+   "t": "2026-12-20T20:24:06Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "formularios rotos",
  "nombre": "formularios",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-20T20:17:45Z"
+ "segundos": 0.6,
+ "ultima": "2026-12-20T20:24:06Z"
 }

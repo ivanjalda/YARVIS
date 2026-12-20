@@ -31,13 +31,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-20T20:18:15Z"
+   "t": "2026-12-20T20:24:40Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "archivos Python con error de escritura",
  "nombre": "python_compila",
  "ok": true,
- "segundos": 1.5,
- "ultima": "2026-12-20T20:18:15Z"
+ "segundos": 1.8,
+ "ultima": "2026-12-20T20:24:40Z"
 }

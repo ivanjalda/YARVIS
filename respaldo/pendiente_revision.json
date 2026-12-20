@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T20:21:08Z",
+ "actualizado": "2026-12-20T20:27:09Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -273,7 +273,14 @@
    "negocio": "LinguaTurbo",
    "ruta": "noche/propuestas/2026-12-20/1918-linguaturbo-revision.md",
    "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-20",
+   "ia": "Gemini/gemini-3.5-flash-lite",
+   "negocio": "VisaGlobo",
+   "ruta": "noche/propuestas/2026-12-20/2117-visaglobo-revision.md",
+   "tarea": "revision"
   }
  ],
- "total": 39
+ "total": 40
 }

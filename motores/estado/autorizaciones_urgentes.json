@@ -6,11 +6,6 @@
   {
    "metrica": 11,
    "ok": true,
-   "t": "2026-12-11T22:26:35Z"
-  },
-  {
-   "metrica": 11,
-   "ok": true,
    "t": "2026-12-12T06:06:34Z"
   },
   {
@@ -152,12 +147,17 @@
    "metrica": 12,
    "ok": true,
    "t": "2026-12-20T14:23:34Z"
+  },
+  {
+   "metrica": 12,
+   "ok": true,
+   "t": "2026-12-20T20:23:07Z"
   }
  ],
  "metrica": 12,
  "metrica_que_mide": "puntos pendientes marcados como urgentes",
  "nombre": "autorizaciones_urgentes",
  "ok": true,
- "segundos": 0.1,
- "ultima": "2026-12-20T14:23:34Z"
+ "segundos": 0.0,
+ "ultima": "2026-12-20T20:23:07Z"
 }

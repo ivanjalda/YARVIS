@@ -151,7 +151,7 @@
   {
    "metrica": 19,
    "ok": true,
-   "t": "2026-12-20T20:21:06Z"
+   "t": "2026-12-20T20:27:07Z"
   }
  ],
  "metrica": 19,
@@ -159,5 +159,5 @@
  "nombre": "registro_al_dia",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-20T20:21:06Z"
+ "ultima": "2026-12-20T20:27:07Z"
 }

@@ -91,7 +91,7 @@
   {
    "metrica": 5,
    "ok": true,
-   "t": "2026-12-20T20:17:14Z"
+   "t": "2026-12-20T20:22:55Z"
   }
  ],
  "metrica": 5,
@@ -99,5 +99,5 @@
  "nombre": "analitica_estado",
  "ok": true,
  "segundos": 0.2,
- "ultima": "2026-12-20T20:17:14Z"
+ "ultima": "2026-12-20T20:22:55Z"
 }

@@ -91,13 +91,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-20T20:17:54Z"
+   "t": "2026-12-20T20:24:15Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "imágenes rotas en portadas",
  "nombre": "imagenes_rotas",
  "ok": true,
- "segundos": 0.4,
- "ultima": "2026-12-20T20:17:54Z"
+ "segundos": 0.7,
+ "ultima": "2026-12-20T20:24:15Z"
 }

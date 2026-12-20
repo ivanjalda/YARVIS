@@ -6,11 +6,6 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-11T22:27:17Z"
-  },
-  {
-   "metrica": 0,
-   "ok": true,
    "t": "2026-12-12T06:07:10Z"
   },
   {
@@ -152,12 +147,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-20T14:24:13Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-20T20:24:39Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "publicaciones salidas en 24 h",
  "nombre": "publicaciones_redes",
  "ok": true,
- "segundos": 9.7,
- "ultima": "2026-12-20T14:24:13Z"
+ "segundos": 0.8,
+ "ultima": "2026-12-20T20:24:39Z"
 }

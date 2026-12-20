@@ -86,13 +86,13 @@
   {
    "metrica": 818,
    "ok": true,
-   "t": "2026-12-20T20:17:34Z"
+   "t": "2026-12-20T20:23:32Z"
   }
  ],
  "metrica": 818,
  "metrica_que_mide": "páginas nuevas en los sitemaps en 7 días",
  "nombre": "crecimiento_paginas",
  "ok": true,
- "segundos": 0.4,
- "ultima": "2026-12-20T20:17:34Z"
+ "segundos": 0.6,
+ "ultima": "2026-12-20T20:23:32Z"
 }

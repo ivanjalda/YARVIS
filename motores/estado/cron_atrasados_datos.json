@@ -1,13 +1,8 @@
 {
  "activos": {
-  "Psicologo-NO-TE-QUITES-LA-VIDA|cron:telegram_bot.yml": "El proceso «Aurora en Telegram (responde mensajes)» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
-  "Quedarpara.com|cron:soporte.yml": "El proceso «Motor de soporte» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
-  "Quedarpara.com|cron:telegram.yml": "El proceso «Motor de Telegram» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
-  "Talento-Vocal|cron:c16-publicar.yml": "El proceso «C16 revisar veto y publicar» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
-  "dazpremiumfit-store|cron:bot-telegram.yml": "El proceso «Bot de Telegram (siempre escuchando)» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
-  "dazpremiumfit-store|cron:medico-y-mejora.yml": "El proceso «Médico (mantenimiento cada hora) y mejora diaria» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo."
+  "LotoLab|cron:publicar-redes.yml": "El proceso «Publicación en redes con veto de 2 horas (en seco hasta tener token)» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo."
  },
- "ultima": "2026-12-20T14:23:52Z",
+ "ultima": "2026-12-20T20:23:46Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",
