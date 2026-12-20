@@ -1,39 +1,39 @@
 {
- "actualizado": "2026-12-20T06:38:59Z",
+ "actualizado": "2026-12-20T13:34:52Z",
  "avisos": [
   [
-   "workflow_lento:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)",
-   "DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 96.1 min y lo normal eran 38.7 min."
+   "workflow_lento:dazmond-store|Motor diario DAZMOND",
+   "DAZMOND: «Motor diario DAZMOND» tarda 35.1 min y lo normal eran 9.8 min."
   ],
   [
    "workflow_lento:EXAM-ANALITICS|Motor diario",
-   "Study Analytic: «Motor diario» tarda 9.3 min y lo normal eran 6.0 min."
+   "Study Analytic: «Motor diario» tarda 11.0 min y lo normal eran 6.0 min."
   ]
  ],
  "datos": {
   "alargados": [
    {
-    "ahora_s": 5768,
+    "ahora_s": 2106,
     "negocio": "DAZMOND",
-    "normal_s": 2323,
-    "workflow": "Tienda cada hora (bot, diseños, productos y pedidos)"
+    "normal_s": 589,
+    "workflow": "Motor diario DAZMOND"
    },
    {
-    "ahora_s": 558,
+    "ahora_s": 659,
     "negocio": "Study Analytic",
     "normal_s": 358,
     "workflow": "Motor diario"
    }
   ],
-  "medidos": 141
+  "medidos": 142
  },
  "funcion": "Mide cuánto tarda cada proceso, guarda su tiempo normal y avisa de los que se alargan",
  "metrica": 2,
- "ms": 19,
+ "ms": 15,
  "nombre": "duracion_workflows",
  "numero": 10,
  "ok": true,
- "resumen": "2 procesos más lentos de lo normal de 141 medidos",
+ "resumen": "2 procesos más lentos de lo normal de 142 medidos",
  "riesgo": {
   "DAZMOND": 1,
   "Study Analytic": 1

@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-20T06:38:59Z",
+ "actualizado": "2026-12-20T13:34:52Z",
  "avisos": [
   [
-   "respaldo_sin_revisar:33",
-   "Hay 33 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 13 días."
+   "respaldo_sin_revisar:37",
+   "Hay 37 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 13 días."
   ]
  ],
  "datos": {
@@ -21,9 +21,9 @@
    "2026-12-17": 8,
    "2026-12-18": 10,
    "2026-12-19": 10,
-   "2026-12-20": 4
+   "2026-12-20": 6
   },
-  "mas_antigua_horas": 318.6,
+  "mas_antigua_horas": 325.6,
   "pendientes": [
    "noche/propuestas/2026-12-07/0515-lotopulse-revision.md",
    "noche/propuestas/2026-12-16/1922-study-analytic-revision.md",
@@ -57,35 +57,41 @@
    "noche/propuestas/2026-12-19/2240-daz-premium-fit-publicaciones.md",
    "noche/propuestas/2026-12-19/2304-daz-performance-revision.md",
    "noche/propuestas/2026-12-20/0101-valmont-co-revision.md",
-   "noche/propuestas/2026-12-20/0153-valmont-co-revision.md"
+   "noche/propuestas/2026-12-20/0153-valmont-co-revision.md",
+   "noche/propuestas/2026-12-20/0637-equity-intrinsic-publicaciones.md",
+   "noche/propuestas/2026-12-20/0713-realtribu-revision.md",
+   "noche/propuestas/2026-12-20/1208-singvoz-publicaciones.md",
+   "noche/propuestas/2026-12-20/1414-study-analytic-publicaciones.md"
   ],
   "por_negocio": {
    "DAZ Performance": 3,
    "DAZ Premium Fit": 1,
    "DAZMOND": 3,
+   "Equity Intrinsic": 1,
    "LinguaTurbo": 3,
    "LotoPulse": 4,
    "Nexus Terminal": 3,
    "NichoPro": 1,
    "Promozia": 1,
-   "RealTribu": 4,
-   "SingVoz": 2,
-   "Study Analytic": 4,
+   "RealTribu": 5,
+   "SingVoz": 3,
+   "Study Analytic": 5,
    "Valmont": 3,
    "VisaGlobo": 1
   }
  },
  "funcion": "Cuenta las propuestas que dejaron las IA de respaldo y siguen sin revisar por Claude, con su antigüedad",
- "metrica": 33,
+ "metrica": 37,
  "ms": 1,
  "nombre": "propuestas_respaldo",
  "numero": 7,
  "ok": true,
- "resumen": "33 propuestas pendientes de revisión de 66 guardadas",
+ "resumen": "37 propuestas pendientes de revisión de 68 guardadas",
  "riesgo": {
   "DAZ Performance": 1,
   "DAZ Premium Fit": 1,
   "DAZMOND": 1,
+  "Equity Intrinsic": 1,
   "LinguaTurbo": 1,
   "LotoPulse": 1,
   "Nexus Terminal": 1,

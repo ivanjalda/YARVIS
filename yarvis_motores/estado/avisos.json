@@ -1,19 +1,26 @@
 {
- "actualizado": "2026-12-20T06:38:59Z",
+ "actualizado": "2026-12-20T13:34:52Z",
  "avisos": [
   {
-   "clave": "cola_en_curso:13",
-   "desde": "2026-12-20T06:38:59Z",
-   "motor": "cola",
+   "clave": "wf_cae:dazmond-store|Fábrica de motores",
+   "desde": "2026-12-20T13:34:52Z",
+   "motor": "salud_negocios",
    "nuevo": true,
-   "texto": "Cola: el punto 13 lleva más de 1 día(s) «en curso»; conviene revisar que alguien lo siga."
+   "texto": "DAZMOND: el proceso «Fábrica de motores» ha fallado en su última vuelta."
   },
   {
-   "clave": "respaldo_sin_revisar:33",
-   "desde": "2026-12-20T06:38:59Z",
+   "clave": "respaldo_sin_revisar:37",
+   "desde": "2026-12-20T13:34:52Z",
    "motor": "propuestas_respaldo",
    "nuevo": true,
-   "texto": "Hay 33 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 13 días."
+   "texto": "Hay 37 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 13 días."
+  },
+  {
+   "clave": "ruido_volumen:5",
+   "desde": "2026-12-20T13:34:52Z",
+   "motor": "telegram_ruido",
+   "nuevo": true,
+   "texto": "Se enviaron 56 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
   },
   {
    "clave": "redes_no_vigente:Aurora Alma",
@@ -27,14 +34,14 @@
    "desde": "2026-12-11T04:34:40Z",
    "motor": "cola",
    "nuevo": false,
-   "texto": "Cola: el punto 32 lleva más de 10 día(s) «en curso»; conviene revisar que alguien lo siga."
+   "texto": "Cola: el punto 32 lleva más de 11 día(s) «en curso»; conviene revisar que alguien lo siga."
   },
   {
    "clave": "cola_en_curso:37",
    "desde": "2026-12-11T04:34:40Z",
    "motor": "cola",
    "nuevo": false,
-   "texto": "Cola: el punto 37 lleva más de 10 día(s) «en curso»; conviene revisar que alguien lo siga."
+   "texto": "Cola: el punto 37 lleva más de 11 día(s) «en curso»; conviene revisar que alguien lo siga."
   },
   {
    "clave": "pr_viejas:48",
@@ -44,32 +51,25 @@
    "texto": "Hay 48 pull request(s) abiertas desde hace más de 3 días (la más antigua: DAZMOND #1, 13 días)."
   },
   {
-   "clave": "workflow_lento:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)",
-   "desde": "2026-12-16T14:38:19Z",
-   "motor": "duracion_workflows",
-   "nuevo": false,
-   "texto": "DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 96.1 min y lo normal eran 38.7 min."
-  },
-  {
    "clave": "workflow_lento:EXAM-ANALITICS|Motor diario",
    "desde": "2026-12-17T21:23:04Z",
    "motor": "duracion_workflows",
    "nuevo": false,
-   "texto": "Study Analytic: «Motor diario» tarda 9.3 min y lo normal eran 6.0 min."
+   "texto": "Study Analytic: «Motor diario» tarda 11.0 min y lo normal eran 6.0 min."
   },
   {
    "clave": "autorizaciones_esperan:370",
    "desde": "2026-12-18T19:03:39Z",
    "motor": "autorizaciones",
    "nuevo": false,
-   "texto": "Esperan tu sí 370 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 10 días esperando."
+   "texto": "Esperan tu sí 370 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 11 días esperando."
   },
   {
-   "clave": "ruido_volumen:7",
-   "desde": "2026-12-19T22:21:24Z",
-   "motor": "telegram_ruido",
+   "clave": "workflow_lento:dazmond-store|Motor diario DAZMOND",
+   "desde": "2026-12-19T14:23:04Z",
+   "motor": "duracion_workflows",
    "nuevo": false,
-   "texto": "Se enviaron 74 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
+   "texto": "DAZMOND: «Motor diario DAZMOND» tarda 35.1 min y lo normal eran 9.8 min."
   },
   {
    "clave": "registro_parado",
@@ -77,8 +77,15 @@
    "motor": "registro_actividad",
    "nuevo": false,
    "texto": "El registro de la noche no tiene ninguna línea fechada de ayer ni de hoy: puede que el trabajo se haya parado."
+  },
+  {
+   "clave": "cola_en_curso:13",
+   "desde": "2026-12-20T06:38:59Z",
+   "motor": "cola",
+   "nuevo": false,
+   "texto": "Cola: el punto 13 lleva más de 1 día(s) «en curso»; conviene revisar que alguien lo siga."
   }
  ],
  "nota": "Los avisos con nuevo=true no se han dado antes; el coordinador solo debe enviar esos. Texto en español sencillo, sin datos personales.",
- "total_activos": 11
+ "total_activos": 12
 }
