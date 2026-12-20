@@ -4,11 +4,6 @@
  "funcion": "Mira los procesos con horario (cron) de cada repo y avisa si llevan más de 3 veces su intervalo sin ejecutarse",
  "historial": [
   {
-   "metrica": 49,
-   "ok": true,
-   "t": "2026-12-10T20:08:39Z"
-  },
-  {
    "metrica": 27,
    "ok": true,
    "t": "2026-12-11T06:33:30Z"
@@ -152,12 +147,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-19T19:46:37Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-20T01:50:14Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "procesos programados atrasados",
  "nombre": "cron_atrasados",
  "ok": true,
- "segundos": 12.8,
- "ultima": "2026-12-19T19:46:37Z"
+ "segundos": 20.8,
+ "ultima": "2026-12-20T01:50:14Z"
 }
