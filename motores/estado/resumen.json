@@ -1,7 +1,7 @@
 {
  "errores_carga": [],
  "fallan": [],
- "fecha": "2026-12-20T09:52:45Z",
+ "fecha": "2026-12-20T09:53:41Z",
  "funcionando": 200,
  "motores": [
   {
@@ -258,10 +258,10 @@
   },
   {
    "funcion": "Cuenta las ejecuciones de YARVIS en cola o en marcha y avisa si hay más de 4 a la vez",
-   "metrica": 4,
+   "metrica": 5,
    "nombre": "cola_runs_yarvis",
    "ok": true,
-   "ultima": "2026-12-20T09:52:23Z"
+   "ultima": "2026-12-20T09:53:23Z"
   },
   {
    "funcion": "Mira los commits de las últimas 24 h y avisa de archivos nuevos de más de 10 MB",
@@ -349,10 +349,10 @@
   },
   {
    "funcion": "Mira cuántas consultas le quedan al cupo de GitHub y avisa si quedan menos de 500",
-   "metrica": 4715,
+   "metrica": 4698,
    "nombre": "cupo_github",
    "ok": true,
-   "ultima": "2026-12-20T09:52:24Z"
+   "ultima": "2026-12-20T09:53:23Z"
   },
   {
    "funcion": "Comprueba que la portada tiene datos estructurados para Google (ld+json) y que se pueden leer sin errores",
@@ -625,7 +625,7 @@
    "metrica": 13.5,
    "nombre": "informe_ceo_fresco",
    "ok": true,
-   "ultima": "2026-12-20T09:52:24Z"
+   "ultima": "2026-12-20T09:53:23Z"
   },
   {
    "funcion": "Comprueba que la versión /en/ de cada web (si existe) tiene su texto en inglés y no en español",
@@ -835,7 +835,7 @@
    "metrica": 1.4,
    "nombre": "pasada_tiempo_total",
    "ok": true,
-   "ultima": "2026-12-20T09:52:24Z"
+   "ultima": "2026-12-20T09:53:23Z"
   },
   {
    "funcion": "Si la portada enlaza /en/ y carga, avisa si su HTML pasa de 500 KB",
@@ -1080,7 +1080,7 @@
    "metrica": 35,
    "nombre": "revision_respaldo",
    "ok": true,
-   "ultima": "2026-12-20T07:57:36Z"
+   "ultima": "2026-12-20T09:53:23Z"
   },
   {
    "funcion": "Comprueba que cada web tiene robots.txt, que no bloquea todo a los buscadores y que enlaza un sitemap que responde",
@@ -1101,7 +1101,7 @@
    "metrica": 3,
    "nombre": "salud_workflows",
    "ok": true,
-   "ultima": "2026-12-20T09:52:42Z"
+   "ultima": "2026-12-20T09:53:38Z"
   },
   {
    "funcion": "Comprueba que el JSON-LD de organización o tienda de la portada (Organization, OnlineStore, Store, WebSite) tiene un name que se parece a la marca",
@@ -1161,10 +1161,10 @@
   },
   {
    "funcion": "Cuenta las horas desde el último cambio de una persona o de Claude en YARVIS (sin contar robots) y avisa si pasan de 4",
-   "metrica": 0.9,
+   "metrica": 2.8,
    "nombre": "silencio_commits",
    "ok": true,
-   "ultima": "2026-12-20T07:57:55Z"
+   "ultima": "2026-12-20T09:53:39Z"
   },
   {
    "funcion": "Marca los procesos con horario que suben cambios con git push y no tienen concurrency, porque pueden chocar entre pasadas",
@@ -1311,7 +1311,7 @@
    "metrica": 0,
    "nombre": "turnos_colgados",
    "ok": true,
-   "ultima": "2026-12-20T07:58:05Z"
+   "ultima": "2026-12-20T09:53:39Z"
   },
   {
    "funcion": "Avisa de textos de urgencia como «solo quedan», «only X left», «oferta termina en» o cuentas atrás para que una persona compruebe que son reales (solo informa)",
@@ -1346,7 +1346,7 @@
    "metrica": 1,
    "nombre": "vigilante_ceo",
    "ok": true,
-   "ultima": "2026-12-20T07:58:06Z"
+   "ultima": "2026-12-20T09:53:39Z"
   },
   {
    "funcion": "Lee data/viralidad.json de cada repo y resume el gancho, formato y hora que mejor funcionan y si hay datos suficientes",
@@ -1367,7 +1367,7 @@
    "metrica": 16,
    "nombre": "webs_vivas",
    "ok": true,
-   "ultima": "2026-12-20T09:52:45Z"
+   "ultima": "2026-12-20T09:53:41Z"
   },
   {
    "funcion": "Busca workflows en estado disabled_* en cada repo (GitHub los apaga tras 60 días sin actividad) y avisa de los nuevos",
