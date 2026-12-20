@@ -142,12 +142,17 @@
    "metrica": 1,
    "ok": true,
    "t": "2026-12-20T11:06:29Z"
+  },
+  {
+   "metrica": 1,
+   "ok": true,
+   "t": "2026-12-20T23:25:11Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "issues abiertas",
  "nombre": "issues_abiertas",
  "ok": true,
- "segundos": 7.5,
- "ultima": "2026-12-20T11:06:29Z"
+ "segundos": 6.0,
+ "ultima": "2026-12-20T23:25:11Z"
 }

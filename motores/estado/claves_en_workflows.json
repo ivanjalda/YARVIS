@@ -52,12 +52,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-20T11:05:54Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-20T23:24:46Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "procesos con una clave escrita a mano",
  "nombre": "claves_en_workflows",
  "ok": true,
- "segundos": 7.5,
- "ultima": "2026-12-20T11:05:54Z"
+ "segundos": 5.3,
+ "ultima": "2026-12-20T23:24:46Z"
 }

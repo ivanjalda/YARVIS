@@ -1,8 +1,8 @@
 {
- "ultima": "2026-12-20T11:05:54Z",
+ "ultima": "2026-12-20T23:24:46Z",
  "vistas": {
   "14": {
-   "avisado": false,
+   "avisado": true,
    "desde": "2026-12-17T18:56:49Z",
    "tarea": "VisaGlobo"
   },
