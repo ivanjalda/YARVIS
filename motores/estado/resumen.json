@@ -1,7 +1,7 @@
 {
  "errores_carga": [],
  "fallan": [],
- "fecha": "2026-12-20T05:38:25Z",
+ "fecha": "2026-12-20T06:17:34Z",
  "funcionando": 200,
  "motores": [
   {
@@ -1045,7 +1045,7 @@
    "metrica": 0,
    "nombre": "registro_duplicados",
    "ok": true,
-   "ultima": "2026-12-19T17:51:07Z"
+   "ultima": "2026-12-20T06:17:22Z"
   },
   {
    "funcion": "Mira el registro de la noche y avisa de líneas con fecha y hora más de 30 min por delante de la hora de Madrid (relojes mal puestos)",
@@ -1199,7 +1199,7 @@
    "metrica": 0,
    "nombre": "suscriptores",
    "ok": true,
-   "ultima": "2026-12-19T17:51:44Z"
+   "ultima": "2026-12-20T06:17:33Z"
   },
   {
    "funcion": "Suma lo que pesan los CSS y JS propios de la portada (hasta 15 archivos) y avisa si pasan de 1,5 MB",
@@ -1269,14 +1269,14 @@
    "metrica": 0,
    "nombre": "textos_internos_visibles",
    "ok": true,
-   "ultima": "2026-12-19T17:51:45Z"
+   "ultima": "2026-12-20T06:17:34Z"
   },
   {
    "funcion": "Si la portada enlaza /en/, comprueba que esa página responde en menos de 4 segundos (avisa si tarda dos pasadas seguidas)",
    "metrica": 0,
    "nombre": "tiempo_en",
    "ok": true,
-   "ultima": "2026-12-19T17:51:45Z"
+   "ultima": "2026-12-20T06:17:34Z"
   },
   {
    "funcion": "Comprueba que el título de la portada (title) tiene entre 10 y 70 caracteres para que Google lo muestre entero",

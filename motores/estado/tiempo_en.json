@@ -42,12 +42,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-19T17:51:45Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-20T06:17:34Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "webs cuya versión /en/ tarda más de 4 segundos",
  "nombre": "tiempo_en",
  "ok": true,
- "segundos": 0.4,
- "ultima": "2026-12-19T17:51:45Z"
+ "segundos": 0.5,
+ "ultima": "2026-12-20T06:17:34Z"
 }
