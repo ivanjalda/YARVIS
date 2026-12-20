@@ -6,11 +6,6 @@
   {
    "metrica": 2,
    "ok": true,
-   "t": "2026-12-15T16:20:50Z"
-  },
-  {
-   "metrica": 2,
-   "ok": true,
    "t": "2026-12-15T21:01:20Z"
   },
   {
@@ -152,12 +147,17 @@
    "metrica": 2,
    "ok": true,
    "t": "2026-12-20T14:23:35Z"
+  },
+  {
+   "metrica": 2,
+   "ok": true,
+   "t": "2026-12-20T18:22:01Z"
   }
  ],
  "metrica": 2,
  "metrica_que_mide": "negocios que no están en verde",
  "nombre": "ceo_sincronia",
  "ok": true,
- "segundos": 0.9,
- "ultima": "2026-12-20T14:23:35Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-20T18:22:01Z"
 }
