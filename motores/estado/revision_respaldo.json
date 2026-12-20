@@ -6,11 +6,6 @@
   {
    "metrica": 5,
    "ok": true,
-   "t": "2026-12-17T03:01:06Z"
-  },
-  {
-   "metrica": 5,
-   "ok": true,
    "t": "2026-12-17T06:32:30Z"
   },
   {
@@ -152,6 +147,11 @@
    "metrica": 37,
    "ok": true,
    "t": "2026-12-20T13:15:17Z"
+  },
+  {
+   "metrica": 37,
+   "ok": true,
+   "t": "2026-12-20T16:18:13Z"
   }
  ],
  "metrica": 37,
@@ -159,5 +159,5 @@
  "nombre": "revision_respaldo",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-20T13:15:17Z"
+ "ultima": "2026-12-20T16:18:13Z"
 }
