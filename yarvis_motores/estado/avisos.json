@@ -1,19 +1,19 @@
 {
- "actualizado": "2026-12-19T22:21:24Z",
+ "actualizado": "2026-12-20T01:13:42Z",
  "avisos": [
   {
-   "clave": "respaldo_sin_revisar:31",
-   "desde": "2026-12-19T22:21:24Z",
+   "clave": "respaldo_sin_revisar:32",
+   "desde": "2026-12-20T01:13:42Z",
    "motor": "propuestas_respaldo",
    "nuevo": true,
-   "texto": "Hay 31 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 12 días."
+   "texto": "Hay 32 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 13 días."
   },
   {
-   "clave": "ruido_volumen:7",
-   "desde": "2026-12-19T22:21:24Z",
-   "motor": "telegram_ruido",
+   "clave": "registro_parado",
+   "desde": "2026-12-20T01:13:42Z",
+   "motor": "registro_actividad",
    "nuevo": true,
-   "texto": "Se enviaron 76 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
+   "texto": "El registro de la noche no tiene ninguna línea fechada de ayer ni de hoy: puede que el trabajo se haya parado."
   },
   {
    "clave": "redes_no_vigente:Aurora Alma",
@@ -44,11 +44,11 @@
    "texto": "Hay 48 pull request(s) abiertas desde hace más de 3 días (la más antigua: DAZMOND #1, 13 días)."
   },
   {
-   "clave": "workflow_lento:equity-intelligence|Compras de directivos (formulario 4)",
-   "desde": "2026-12-16T22:41:46Z",
-   "motor": "duracion_workflows",
+   "clave": "ruido_volumen:8",
+   "desde": "2026-12-18T14:05:09Z",
+   "motor": "telegram_ruido",
    "nuevo": false,
-   "texto": "Equity Intrinsic: «Compras de directivos (formulario 4)» tarda 2.2 min y lo normal eran 1.1 min."
+   "texto": "Se enviaron 84 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
   },
   {
    "clave": "autorizaciones_esperan:370",
@@ -56,22 +56,8 @@
    "motor": "autorizaciones",
    "nuevo": false,
    "texto": "Esperan tu sí 370 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 10 días esperando."
-  },
-  {
-   "clave": "workflow_lento:DAZ-Premium-Fit-Performance|DAZ Guardián (revisa, repara y relanza motores cada 2 horas)",
-   "desde": "2026-12-18T19:03:39Z",
-   "motor": "duracion_workflows",
-   "nuevo": false,
-   "texto": "DAZ Performance: «DAZ Guardián (revisa, repara y relanza motores cada 2 horas)» tarda 1.9 min y lo normal eran 0.7 min."
-  },
-  {
-   "clave": "workflow_lento:Aprende-Idiomas|Motores extra",
-   "desde": "2026-12-19T18:39:22Z",
-   "motor": "duracion_workflows",
-   "nuevo": false,
-   "texto": "LinguaTurbo: «Motores extra» tarda 6.0 min y lo normal eran 3.2 min."
   }
  ],
  "nota": "Los avisos con nuevo=true no se han dado antes; el coordinador solo debe enviar esos. Texto en español sencillo, sin datos personales.",
- "total_activos": 10
+ "total_activos": 8
 }

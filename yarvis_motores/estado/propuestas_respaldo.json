@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-19T22:21:24Z",
+ "actualizado": "2026-12-20T01:13:42Z",
  "avisos": [
   [
-   "respaldo_sin_revisar:31",
-   "Hay 31 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 12 días."
+   "respaldo_sin_revisar:32",
+   "Hay 32 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 13 días."
   ]
  ],
  "datos": {
@@ -20,9 +20,10 @@
    "2026-12-16": 4,
    "2026-12-17": 8,
    "2026-12-18": 10,
-   "2026-12-19": 10
+   "2026-12-19": 10,
+   "2026-12-20": 2
   },
-  "mas_antigua_horas": 310.4,
+  "mas_antigua_horas": 313.2,
   "pendientes": [
    "noche/propuestas/2026-12-07/0515-lotopulse-revision.md",
    "noche/propuestas/2026-12-16/1922-study-analytic-revision.md",
@@ -54,7 +55,8 @@
    "noche/propuestas/2026-12-19/1853-lotopulse-publicaciones.md",
    "noche/propuestas/2026-12-19/1921-dazmond-revision.md",
    "noche/propuestas/2026-12-19/2240-daz-premium-fit-publicaciones.md",
-   "noche/propuestas/2026-12-19/2304-daz-performance-revision.md"
+   "noche/propuestas/2026-12-19/2304-daz-performance-revision.md",
+   "noche/propuestas/2026-12-20/0101-valmont-co-revision.md"
   ],
   "por_negocio": {
    "DAZ Performance": 3,
@@ -68,17 +70,17 @@
    "RealTribu": 4,
    "SingVoz": 2,
    "Study Analytic": 4,
-   "Valmont": 1,
+   "Valmont": 2,
    "VisaGlobo": 1
   }
  },
  "funcion": "Cuenta las propuestas que dejaron las IA de respaldo y siguen sin revisar por Claude, con su antigüedad",
- "metrica": 31,
+ "metrica": 32,
  "ms": 1,
  "nombre": "propuestas_respaldo",
  "numero": 7,
  "ok": true,
- "resumen": "31 propuestas pendientes de revisión de 62 guardadas",
+ "resumen": "32 propuestas pendientes de revisión de 64 guardadas",
  "riesgo": {
   "DAZ Performance": 1,
   "DAZ Premium Fit": 1,

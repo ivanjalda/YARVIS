@@ -1,6 +1,11 @@
 {
- "actualizado": "2026-12-19T22:21:24Z",
- "avisos": [],
+ "actualizado": "2026-12-20T01:13:42Z",
+ "avisos": [
+  [
+   "registro_parado",
+   "El registro de la noche no tiene ninguna línea fechada de ayer ni de hoy: puede que el trabajo se haya parado."
+  ]
+ ],
  "datos": {
   "lineas_sin_fecha": 104,
   "por_dia": {
@@ -33,7 +38,7 @@
  },
  "funcion": "Cuenta las líneas del registro por día y negocio y aprende cuántas escribe cada día normalmente",
  "metrica": 399,
- "ms": 5,
+ "ms": 6,
  "nombre": "registro_actividad",
  "numero": 8,
  "ok": true,

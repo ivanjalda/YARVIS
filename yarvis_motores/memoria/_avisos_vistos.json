@@ -9,15 +9,15 @@
  },
  "autorizaciones_esperan:370": {
   "primera": "2026-12-18T19:03:39Z",
-  "ultima": "2026-12-19T22:21:24Z"
+  "ultima": "2026-12-20T01:13:42Z"
  },
  "cola_en_curso:32": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-19T22:21:24Z"
+  "ultima": "2026-12-20T01:13:42Z"
  },
  "cola_en_curso:37": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-19T22:21:24Z"
+  "ultima": "2026-12-20T01:13:42Z"
  },
  "pr_viejas:47": {
   "primera": "2026-12-18T14:05:09Z",
@@ -25,15 +25,15 @@
  },
  "pr_viejas:48": {
   "primera": "2026-12-13T04:43:21Z",
-  "ultima": "2026-12-19T22:21:24Z"
+  "ultima": "2026-12-20T01:13:42Z"
  },
  "redes_no_vigente:Aurora Alma": {
   "primera": "2026-12-10T11:22:55Z",
-  "ultima": "2026-12-19T22:21:24Z"
+  "ultima": "2026-12-20T01:13:42Z"
  },
- "respaldo_sin_revisar:13": {
-  "primera": "2026-12-18T00:52:46Z",
-  "ultima": "2026-12-18T00:52:46Z"
+ "registro_parado": {
+  "primera": "2026-12-20T01:13:42Z",
+  "ultima": "2026-12-20T01:13:42Z"
  },
  "respaldo_sin_revisar:15": {
   "primera": "2026-12-18T06:47:35Z",
@@ -67,6 +67,10 @@
   "primera": "2026-12-19T22:21:24Z",
   "ultima": "2026-12-19T22:21:24Z"
  },
+ "respaldo_sin_revisar:32": {
+  "primera": "2026-12-20T01:13:42Z",
+  "ultima": "2026-12-20T01:13:42Z"
+ },
  "ruido_volumen:10": {
   "primera": "2026-12-17T21:23:04Z",
   "ultima": "2026-12-19T18:39:22Z"
@@ -85,7 +89,7 @@
  },
  "ruido_volumen:8": {
   "primera": "2026-12-18T14:05:09Z",
-  "ultima": "2026-12-19T08:15:27Z"
+  "ultima": "2026-12-20T01:13:42Z"
  },
  "ruido_volumen:9": {
   "primera": "2026-12-18T06:47:35Z",
@@ -98,10 +102,6 @@
  "workflow_lento:DAZ-Premium-Fit-Performance|DAZ Guardián (revisa, repara y relanza motores cada 2 horas)": {
   "primera": "2026-12-18T19:03:39Z",
   "ultima": "2026-12-19T22:21:24Z"
- },
- "workflow_lento:EXAM-ANALITICS|Mantenimiento y mejora diaria": {
-  "primera": "2026-12-17T16:43:54Z",
-  "ultima": "2026-12-18T00:52:46Z"
  },
  "workflow_lento:EXAM-ANALITICS|Motor diario": {
   "primera": "2026-12-17T21:23:04Z",
@@ -134,10 +134,6 @@
  "workflow_lento:dazpremiumfit-store|Motor diario DPF": {
   "primera": "2026-12-16T14:38:19Z",
   "ultima": "2026-12-18T14:05:09Z"
- },
- "workflow_lento:dazpremiumfit-store|Publicar en redes (Facebook, Instagram, Threads y TikTok)": {
-  "primera": "2026-12-17T03:21:09Z",
-  "ultima": "2026-12-18T00:52:46Z"
  },
  "workflow_lento:dazpremiumfit-store|Publicar la web": {
   "primera": "2026-12-18T14:05:09Z",
