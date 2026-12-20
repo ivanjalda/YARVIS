@@ -1,6 +1,13 @@
 {
- "activos": {},
- "ultima": "2026-12-20T01:50:14Z",
+ "activos": {
+  "DAZ-Premium-Fit-Performance|cron:social-publish.yml": "El proceso «DAZ Redes · Publicar en Facebook e Instagram» debería correr cada hora y lleva 6 horas sin hacerlo; conviene revisarlo.",
+  "LotoLab|cron:publicar-redes.yml": "El proceso «Publicación en redes con veto de 2 horas (en seco hasta tener token)» debería correr cada hora y lleva 8 horas sin hacerlo; conviene revisarlo.",
+  "Quedarpara.com|cron:soporte.yml": "El proceso «Motor de soporte» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
+  "Quedarpara.com|cron:telegram.yml": "El proceso «Motor de Telegram» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
+  "Talento-Vocal|cron:stripe_sync.yml": "El proceso «Suscriptores PRO (Stripe)» debería correr cada hora y lleva 5 horas sin hacerlo; conviene revisarlo.",
+  "dazpremiumfit-store|cron:bot-telegram.yml": "El proceso «Bot de Telegram (siempre escuchando)» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo."
+ },
+ "ultima": "2026-12-20T07:57:11Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",

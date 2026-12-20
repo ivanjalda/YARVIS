@@ -4,11 +4,6 @@
  "funcion": "Mira la última publicación de la web (GitHub Pages) de cada repo y avisa si terminó con error",
  "historial": [
   {
-   "metrica": 1,
-   "ok": true,
-   "t": "2026-12-11T06:33:44Z"
-  },
-  {
    "metrica": 0,
    "ok": true,
    "t": "2026-12-11T15:09:35Z"
@@ -152,12 +147,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-20T01:50:16Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-20T07:57:22Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "repos con la última publicación de Pages en error",
  "nombre": "pages_builds",
  "ok": true,
- "segundos": 0.6,
- "ultima": "2026-12-20T01:50:16Z"
+ "segundos": 0.8,
+ "ultima": "2026-12-20T07:57:22Z"
 }

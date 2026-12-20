@@ -1,13 +1,8 @@
 {
  "cada_horas": 6,
- "detalle": "20 repos leídos, 0 problemas",
+ "detalle": "20 repos leídos, 6 problemas en DAZ-Premium-Fit-Performance, LotoLab, Quedarpara.com, Talento-Vocal, dazpremiumfit-store",
  "funcion": "Mira los procesos con horario (cron) de cada repo y avisa si llevan más de 3 veces su intervalo sin ejecutarse",
  "historial": [
-  {
-   "metrica": 27,
-   "ok": true,
-   "t": "2026-12-11T06:33:30Z"
-  },
   {
    "metrica": 44,
    "ok": true,
@@ -152,12 +147,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-20T01:50:14Z"
+  },
+  {
+   "metrica": 6,
+   "ok": true,
+   "t": "2026-12-20T07:57:13Z"
   }
  ],
- "metrica": 0,
+ "metrica": 6,
  "metrica_que_mide": "procesos programados atrasados",
  "nombre": "cron_atrasados",
  "ok": true,
- "segundos": 20.8,
- "ultima": "2026-12-20T01:50:14Z"
+ "segundos": 23.5,
+ "ultima": "2026-12-20T07:57:13Z"
 }

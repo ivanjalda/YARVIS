@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T04:37:33Z",
+ "actualizado": "2026-12-20T07:57:36Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -231,7 +231,21 @@
    "negocio": "Valmont & Co.",
    "ruta": "noche/propuestas/2026-12-20/0153-valmont-co-revision.md",
    "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-20",
+   "ia": "Groq/openai/gpt-oss-120b",
+   "negocio": "Equity Intrinsic",
+   "ruta": "noche/propuestas/2026-12-20/0637-equity-intrinsic-publicaciones.md",
+   "tarea": "publicaciones"
+  },
+  {
+   "fecha": "2026-12-20",
+   "ia": "Gemini/gemini-3.6-flash",
+   "negocio": "RealTribu",
+   "ruta": "noche/propuestas/2026-12-20/0713-realtribu-revision.md",
+   "tarea": "revision"
   }
  ],
- "total": 33
+ "total": 35
 }
