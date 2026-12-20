@@ -2,7 +2,7 @@
  "activos": {
   "LotoLab|cron:publicar-redes.yml": "El proceso «Publicación en redes con veto de 2 horas (en seco hasta tener token)» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo."
  },
- "ultima": "2026-12-20T20:23:46Z",
+ "ultima": "2026-12-20T20:29:00Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",

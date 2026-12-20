@@ -151,7 +151,7 @@
   {
    "metrica": 12,
    "ok": true,
-   "t": "2026-12-20T20:23:07Z"
+   "t": "2026-12-20T20:28:38Z"
   }
  ],
  "metrica": 12,
@@ -159,5 +159,5 @@
  "nombre": "autorizaciones_urgentes",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-20T20:23:07Z"
+ "ultima": "2026-12-20T20:28:38Z"
 }
