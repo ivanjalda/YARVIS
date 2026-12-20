@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T00:04:34Z",
+ "actualizado": "2026-12-20T04:36:36Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -224,7 +224,14 @@
    "negocio": "Valmont & Co.",
    "ruta": "noche/propuestas/2026-12-20/0101-valmont-co-revision.md",
    "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-20",
+   "ia": "Gemini/gemini-3.5-flash-lite",
+   "negocio": "Valmont & Co.",
+   "ruta": "noche/propuestas/2026-12-20/0153-valmont-co-revision.md",
+   "tarea": "revision"
   }
  ],
- "total": 32
+ "total": 33
 }
