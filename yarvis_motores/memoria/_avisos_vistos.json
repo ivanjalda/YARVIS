@@ -1,43 +1,31 @@
 {
- "autorizaciones_esperan:320": {
-  "primera": "2026-12-18T14:05:09Z",
-  "ultima": "2026-12-18T14:05:09Z"
- },
  "autorizaciones_esperan:370": {
   "primera": "2026-12-18T19:03:39Z",
-  "ultima": "2026-12-20T13:34:52Z"
+  "ultima": "2026-12-20T18:38:57Z"
  },
  "cola_en_curso:13": {
   "primera": "2026-12-20T06:38:59Z",
-  "ultima": "2026-12-20T13:34:52Z"
+  "ultima": "2026-12-20T18:38:57Z"
  },
  "cola_en_curso:32": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-20T13:34:52Z"
+  "ultima": "2026-12-20T18:38:57Z"
  },
  "cola_en_curso:37": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-20T13:34:52Z"
- },
- "pr_viejas:47": {
-  "primera": "2026-12-18T14:05:09Z",
-  "ultima": "2026-12-18T14:05:09Z"
+  "ultima": "2026-12-20T18:38:57Z"
  },
  "pr_viejas:48": {
   "primera": "2026-12-13T04:43:21Z",
-  "ultima": "2026-12-20T13:34:52Z"
+  "ultima": "2026-12-20T18:38:57Z"
  },
  "redes_no_vigente:Aurora Alma": {
   "primera": "2026-12-10T11:22:55Z",
-  "ultima": "2026-12-20T13:34:52Z"
+  "ultima": "2026-12-20T18:38:57Z"
  },
  "registro_parado": {
   "primera": "2026-12-20T01:13:42Z",
-  "ultima": "2026-12-20T13:34:52Z"
- },
- "respaldo_sin_revisar:16": {
-  "primera": "2026-12-18T14:05:09Z",
-  "ultima": "2026-12-18T14:05:09Z"
+  "ultima": "2026-12-20T18:38:57Z"
  },
  "respaldo_sin_revisar:19": {
   "primera": "2026-12-18T19:03:39Z",
@@ -75,6 +63,10 @@
   "primera": "2026-12-20T13:34:52Z",
   "ultima": "2026-12-20T13:34:52Z"
  },
+ "respaldo_sin_revisar:39": {
+  "primera": "2026-12-20T18:38:57Z",
+  "ultima": "2026-12-20T18:38:57Z"
+ },
  "ruido_volumen:10": {
   "primera": "2026-12-17T21:23:04Z",
   "ultima": "2026-12-19T18:39:22Z"
@@ -89,7 +81,7 @@
  },
  "ruido_volumen:6": {
   "primera": "2026-12-18T19:03:39Z",
-  "ultima": "2026-12-18T19:03:39Z"
+  "ultima": "2026-12-20T18:38:57Z"
  },
  "ruido_volumen:7": {
   "primera": "2026-12-19T22:21:24Z",
@@ -109,7 +101,7 @@
  },
  "workflow_lento:Aprende-Idiomas|Motores extra": {
   "primera": "2026-12-19T18:39:22Z",
-  "ultima": "2026-12-19T22:21:24Z"
+  "ultima": "2026-12-20T18:38:57Z"
  },
  "workflow_lento:DAZ-Premium-Fit-Performance|DAZ Guardián (revisa, repara y relanza motores cada 2 horas)": {
   "primera": "2026-12-18T19:03:39Z",
@@ -117,11 +109,7 @@
  },
  "workflow_lento:EXAM-ANALITICS|Motor diario": {
   "primera": "2026-12-17T21:23:04Z",
-  "ultima": "2026-12-20T13:34:52Z"
- },
- "workflow_lento:LotoLab|Mejora diaria LotoPulse": {
-  "primera": "2026-12-18T14:05:09Z",
-  "ultima": "2026-12-18T14:05:09Z"
+  "ultima": "2026-12-20T18:38:57Z"
  },
  "workflow_lento:Negocios-An-lisis-y-Predicci-n|Motores diarios": {
   "primera": "2026-12-18T14:05:09Z",
@@ -133,19 +121,11 @@
  },
  "workflow_lento:dazmond-store|Motor diario DAZMOND": {
   "primera": "2026-12-19T14:23:04Z",
-  "ultima": "2026-12-20T13:34:52Z"
+  "ultima": "2026-12-20T18:38:57Z"
  },
  "workflow_lento:dazmond-store|Tienda cada hora (bot, diseños, productos y pedidos)": {
   "primera": "2026-12-16T14:38:19Z",
   "ultima": "2026-12-20T06:38:59Z"
- },
- "workflow_lento:dazpremiumfit-store|Motor diario DPF": {
-  "primera": "2026-12-16T14:38:19Z",
-  "ultima": "2026-12-18T14:05:09Z"
- },
- "workflow_lento:dazpremiumfit-store|Publicar la web": {
-  "primera": "2026-12-18T14:05:09Z",
-  "ultima": "2026-12-18T14:05:09Z"
  },
  "workflow_lento:dazpremiumfit-store|Tienda cada hora (bot, diseños, productos y pedidos)": {
   "primera": "2026-12-16T14:38:19Z",

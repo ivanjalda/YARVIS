@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T13:34:52Z",
+ "actualizado": "2026-12-20T18:38:57Z",
  "avisos": [],
  "datos": {
   "por_negocio": {
@@ -103,7 +103,7 @@
     "dos_idiomas": true,
     "hreflang_en_portada": true,
     "lang_portada": "es",
-    "paginas_en": 20,
+    "paginas_en": 21,
     "paginas_es": 0,
     "portada": "index.html"
    },
@@ -135,7 +135,7 @@
  },
  "funcion": "Comprueba carpetas /en/ y /es/, hreflang y lang en la portada de cada repo",
  "metrica": 0,
- "ms": 626,
+ "ms": 173,
  "nombre": "idiomas_webs",
  "numero": 18,
  "ok": true,

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T13:34:52Z",
+ "actualizado": "2026-12-20T18:38:57Z",
  "avisos": [
   [
    "workflow_lento:dazmond-store|Motor diario DAZMOND",
@@ -8,6 +8,10 @@
   [
    "workflow_lento:EXAM-ANALITICS|Motor diario",
    "Study Analytic: «Motor diario» tarda 11.0 min y lo normal eran 6.0 min."
+  ],
+  [
+   "workflow_lento:Aprende-Idiomas|Motores extra",
+   "LinguaTurbo: «Motores extra» tarda 5.0 min y lo normal eran 3.2 min."
   ]
  ],
  "datos": {
@@ -23,19 +27,26 @@
     "negocio": "Study Analytic",
     "normal_s": 358,
     "workflow": "Motor diario"
+   },
+   {
+    "ahora_s": 297,
+    "negocio": "LinguaTurbo",
+    "normal_s": 192,
+    "workflow": "Motores extra"
    }
   ],
-  "medidos": 142
+  "medidos": 154
  },
  "funcion": "Mide cuánto tarda cada proceso, guarda su tiempo normal y avisa de los que se alargan",
- "metrica": 2,
+ "metrica": 3,
  "ms": 15,
  "nombre": "duracion_workflows",
  "numero": 10,
  "ok": true,
- "resumen": "2 procesos más lentos de lo normal de 142 medidos",
+ "resumen": "3 procesos más lentos de lo normal de 154 medidos",
  "riesgo": {
   "DAZMOND": 1,
+  "LinguaTurbo": 1,
   "Study Analytic": 1
  }
 }
