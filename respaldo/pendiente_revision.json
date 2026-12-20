@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T22:09:28Z",
+ "actualizado": "2026-12-20T00:04:34Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -217,7 +217,14 @@
    "negocio": "DAZ Performance",
    "ruta": "noche/propuestas/2026-12-19/2304-daz-performance-revision.md",
    "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-20",
+   "ia": "Gemini/gemini-3.5-flash-lite",
+   "negocio": "Valmont & Co.",
+   "ruta": "noche/propuestas/2026-12-20/0101-valmont-co-revision.md",
+   "tarea": "revision"
   }
  ],
- "total": 31
+ "total": 32
 }
