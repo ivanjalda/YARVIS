@@ -87,12 +87,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-20T07:56:47Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-20T14:23:34Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "procesos que no arrancan",
  "nombre": "arranques_fallidos",
  "ok": true,
- "segundos": 6.3,
- "ultima": "2026-12-20T07:56:47Z"
+ "segundos": 5.5,
+ "ultima": "2026-12-20T14:23:34Z"
 }
