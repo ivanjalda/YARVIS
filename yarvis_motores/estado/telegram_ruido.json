@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T18:38:57Z",
+ "actualizado": "2026-12-20T22:35:15Z",
  "avisos": [
   [
    "ruido_volumen:6",
@@ -12,7 +12,7 @@
  },
  "funcion": "Detecta avisos repetidos en los estados de los negocios y de YARVIS y demasiados envíos en 24 h",
  "metrica": 1,
- "ms": 18,
+ "ms": 25,
  "nombre": "telegram_ruido",
  "numero": 14,
  "ok": true,

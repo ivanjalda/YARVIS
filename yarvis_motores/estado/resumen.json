@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T18:38:57Z",
+ "actualizado": "2026-12-20T22:35:15Z",
  "errores_github": 31,
  "llamadas_github": 145,
  "motores": 20,
@@ -25,9 +25,9 @@
    "resumen": "0 negocios sin punto propio en la cola; más cargados: LinguaTurbo (4), Equity Intrinsic (3), RealTribu (3)"
   },
   "commits_negocio": {
-   "metrica": 1510,
+   "metrica": 1506,
    "ok": true,
-   "resumen": "1510 commits en 7 días; 0 negocios sin cambios"
+   "resumen": "1506 commits en 7 días; 0 negocios sin cambios"
   },
   "directores": {
    "metrica": 0,
@@ -35,9 +35,9 @@
    "resumen": "0 directores sin actualizar a tiempo; 0 sin archivo de estado"
   },
   "duracion_workflows": {
-   "metrica": 3,
+   "metrica": 2,
    "ok": true,
-   "resumen": "3 procesos más lentos de lo normal de 154 medidos"
+   "resumen": "2 procesos más lentos de lo normal de 153 medidos"
   },
   "fallos_repetidos": {
    "metrica": 0,
@@ -50,9 +50,9 @@
    "resumen": "16 de 16 repos con inglés y español detectados"
   },
   "informe_yarvis": {
-   "metrica": 86,
+   "metrica": 85,
    "ok": true,
-   "resumen": "Informe escrito (86 líneas) en yarvis_motores/estado/INFORME.md"
+   "resumen": "Informe escrito (85 líneas) en yarvis_motores/estado/INFORME.md"
   },
   "issues": {
    "metrica": 0,
@@ -75,9 +75,9 @@
    "resumen": "54 pull requests abiertas, 48 con más de 3 días"
   },
   "propuestas_respaldo": {
-   "metrica": 39,
+   "metrica": 41,
    "ok": true,
-   "resumen": "39 propuestas pendientes de revisión de 70 guardadas"
+   "resumen": "41 propuestas pendientes de revisión de 72 guardadas"
   },
   "publicar_redes": {
    "metrica": 1,
@@ -92,7 +92,7 @@
   "salud_negocios": {
    "metrica": 3,
    "ok": true,
-   "resumen": "3 procesos en fallo de 166 revisados en 16 negocios"
+   "resumen": "3 procesos en fallo de 168 revisados en 16 negocios"
   },
   "secretos_faltantes": {
    "metrica": 210,
@@ -106,5 +106,5 @@
   }
  },
  "ok": 20,
- "segundos": 10.1
+ "segundos": 9.8
 }

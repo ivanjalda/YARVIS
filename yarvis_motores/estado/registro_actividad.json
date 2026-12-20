@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T18:38:57Z",
+ "actualizado": "2026-12-20T22:35:15Z",
  "avisos": [
   [
    "registro_parado",
@@ -38,7 +38,7 @@
  },
  "funcion": "Cuenta las líneas del registro por día y negocio y aprende cuántas escribe cada día normalmente",
  "metrica": 399,
- "ms": 5,
+ "ms": 6,
  "nombre": "registro_actividad",
  "numero": 8,
  "ok": true,

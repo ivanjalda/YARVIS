@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-20T18:38:57Z",
+ "actualizado": "2026-12-20T22:35:15Z",
  "avisos": [
   {
-   "clave": "respaldo_sin_revisar:39",
-   "desde": "2026-12-20T18:38:57Z",
+   "clave": "respaldo_sin_revisar:41",
+   "desde": "2026-12-20T22:35:15Z",
    "motor": "propuestas_respaldo",
    "nuevo": true,
-   "texto": "Hay 39 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 13 días."
+   "texto": "Hay 41 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 13 días."
   },
   {
    "clave": "redes_no_vigente:Aurora Alma",
@@ -58,18 +58,11 @@
    "texto": "Se enviaron 64 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
   },
   {
-   "clave": "workflow_lento:dazmond-store|Motor diario DAZMOND",
-   "desde": "2026-12-19T14:23:04Z",
-   "motor": "duracion_workflows",
-   "nuevo": false,
-   "texto": "DAZMOND: «Motor diario DAZMOND» tarda 35.1 min y lo normal eran 9.8 min."
-  },
-  {
    "clave": "workflow_lento:Aprende-Idiomas|Motores extra",
    "desde": "2026-12-19T18:39:22Z",
    "motor": "duracion_workflows",
    "nuevo": false,
-   "texto": "LinguaTurbo: «Motores extra» tarda 5.0 min y lo normal eran 3.2 min."
+   "texto": "LinguaTurbo: «Motores extra» tarda 5.0 min y lo normal eran 2.7 min."
   },
   {
    "clave": "registro_parado",
@@ -87,5 +80,5 @@
   }
  ],
  "nota": "Los avisos con nuevo=true no se han dado antes; el coordinador solo debe enviar esos. Texto en español sencillo, sin datos personales.",
- "total_activos": 12
+ "total_activos": 11
 }
