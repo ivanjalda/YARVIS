@@ -1,13 +1,8 @@
 {
  "cada_horas": 2,
- "detalle": "Quedan 3317 consultas del cupo de GitHub de 5000",
+ "detalle": "Quedan 4260 consultas del cupo de GitHub de 5000",
  "funcion": "Mira cuántas consultas le quedan al cupo de GitHub y avisa si quedan menos de 500",
  "historial": [
-  {
-   "metrica": 4553,
-   "ok": true,
-   "t": "2026-12-17T13:33:40Z"
-  },
   {
    "metrica": 4305,
    "ok": true,
@@ -152,12 +147,17 @@
    "metrica": 3317,
    "ok": true,
    "t": "2026-12-20T20:23:48Z"
+  },
+  {
+   "metrica": 4260,
+   "ok": true,
+   "t": "2026-12-20T22:22:45Z"
   }
  ],
- "metrica": 3317,
+ "metrica": 4260,
  "metrica_que_mide": "consultas restantes del cupo de GitHub",
  "nombre": "cupo_github",
  "ok": true,
- "segundos": 0.2,
- "ultima": "2026-12-20T20:23:48Z"
+ "segundos": 0.1,
+ "ultima": "2026-12-20T22:22:45Z"
 }

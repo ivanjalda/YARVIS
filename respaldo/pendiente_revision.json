@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T20:27:09Z",
+ "actualizado": "2026-12-20T22:22:51Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -280,7 +280,14 @@
    "negocio": "VisaGlobo",
    "ruta": "noche/propuestas/2026-12-20/2117-visaglobo-revision.md",
    "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-20",
+   "ia": "Gemini/gemini-flash-latest",
+   "negocio": "LotoPulse",
+   "ruta": "noche/propuestas/2026-12-20/2319-lotopulse-revision.md",
+   "tarea": "revision"
   }
  ],
- "total": 40
+ "total": 41
 }
