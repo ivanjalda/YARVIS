@@ -1,8 +1,4 @@
 {
- "activos": [
-  "agente|ganadores_motores_caidos"
- ],
- "textos": {
-  "agente|ganadores_motores_caidos": "5 motores de Agente-Tiendas sin funcionar hoy: M02 demanda_amazon_novedades, M03 demanda_amazon_mas_deseados, M04 demanda_amazon_regalos, M05 demanda_amazon_sub"
- }
+ "activos": [],
+ "textos": {}
 }
