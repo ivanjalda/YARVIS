@@ -1,6 +1,6 @@
 # Informe de YARVIS (motores de control)
 
-Actualizado: 2026-12-20T01:13:42Z · generado por `yarvis_motores/ejecutar.py` · lectura solo de repositorios públicos.
+Actualizado: 2026-12-20T06:38:59Z · generado por `yarvis_motores/ejecutar.py` · lectura solo de repositorios públicos.
 
 **Motores en marcha esta vuelta:** 19 de los 19 anteriores funcionan; este informe es el motor 20 de 20.
 
@@ -8,54 +8,57 @@ Actualizado: 2026-12-20T01:13:42Z · generado por `yarvis_motores/ejecutar.py` �
 
 | Negocio | Puntos | Procesos caídos | Director | PR | Issues | Commits 7 d | Redes |
 |---|---|---|---|---|---|---|---|
-| Equity Intrinsic | 15.0 | 2 | al día | 1 | 0 | 100+ | auto_con_veto |
-| DAZ Performance | 12.0 | 0 | al día | 4 | 0 | 100+ | auto_con_veto |
-| RealTribu | 12.0 | 0 | al día | 13 | 0 | 65 | auto_con_veto |
-| SingVoz | 12.0 | 0 | al día | 4 | 0 | 100+ | auto_con_veto |
-| Study Analytic | 12.0 | 0 | al día | 3 | 0 | 97 | auto_con_veto |
-| Promozia | 12.0 | 0 | al día | 10 | 0 | 100+ | auto_con_veto |
-| SportEVLab | 10.5 | 0 | al día | 9 | 0 | 100+ | auto_con_veto |
-| LotoPulse | 10.5 | 0 | al día | 2 | 0 | 100+ | auto_con_veto |
-| Aurora Alma | 9.6 | 0 | al día | 2 | 0 | 36 | pedir_permiso |
-| DAZMOND | 9.0 | 0 | al día | 2 | 0 | 100+ | auto_con_veto |
-| Nexus Terminal | 9.0 | 0 | al día | 1 | 0 | 100+ | auto_con_veto |
+| Equity Intrinsic | 14.6 | 2 | al día | 1 | 0 | 100+ | auto_con_veto |
+| Study Analytic | 13.4 | 0 | al día | 3 | 0 | 97 | auto_con_veto |
+| DAZ Performance | 11.9 | 0 | al día | 4 | 0 | 100+ | auto_con_veto |
+| RealTribu | 11.9 | 0 | al día | 13 | 0 | 64 | auto_con_veto |
+| SingVoz | 11.9 | 0 | al día | 4 | 0 | 100+ | auto_con_veto |
+| Promozia | 11.9 | 0 | al día | 10 | 0 | 100+ | auto_con_veto |
+| DAZMOND | 10.4 | 0 | al día | 2 | 0 | 100+ | auto_con_veto |
+| SportEVLab | 10.4 | 0 | al día | 9 | 0 | 100+ | auto_con_veto |
+| LotoPulse | 10.4 | 0 | al día | 2 | 0 | 100+ | auto_con_veto |
+| Aurora Alma | 9.5 | 0 | al día | 2 | 0 | 36 | pedir_permiso |
+| Nexus Terminal | 8.9 | 0 | al día | 1 | 0 | 100+ | auto_con_veto |
 | DAZ Premium Fit | 7.5 | 0 | al día | 2 | 0 | 100+ | auto_con_veto |
 | Valmont | 7.5 | 0 | al día | 0 | 0 | 100+ | auto_con_veto |
 | NichoPro | 7.5 | 0 | al día | 0 | 0 | 100+ | auto_con_veto |
 | LinguaTurbo | 7.5 | 0 | al día | 1 | 0 | 100+ | auto_con_veto |
-| VisaGlobo | 7.5 | 0 | al día | 0 | 0 | 100+ | auto_con_veto |
+| VisaGlobo | 7.5 | 0 | al día | 0 | 0 | 99 | auto_con_veto |
 
 ## Lo que cuenta cada motor
 
-1. **salud_negocios** [OK] — 2 procesos en fallo de 167 revisados en 16 negocios
+1. **salud_negocios** [OK] — 2 procesos en fallo de 165 revisados en 16 negocios
 2. **directores** [OK] — 0 directores sin actualizar a tiempo; 0 sin archivo de estado
 3. **ordenes** [OK] — 0 órdenes pendientes, 0 sin respuesta; 1 negocios con ordenes.json
 4. **cola** [OK] — 46 puntos: 1 a_medias, 3 en_curso, 1 espera, 41 hecho
 5. **cola_por_negocio** [OK] — 0 negocios sin punto propio en la cola; más cargados: LinguaTurbo (4), Equity Intrinsic (3), RealTribu (3)
 6. **autorizaciones** [OK] — 370 autorizaciones numeradas y 174 líneas «También»; 0 nuevas desde la última vuelta
-7. **propuestas_respaldo** [OK] — 32 propuestas pendientes de revisión de 64 guardadas
+7. **propuestas_respaldo** [OK] — 33 propuestas pendientes de revisión de 66 guardadas
 8. **registro_actividad** [OK] — 399 líneas en el registro (0 fechadas hoy, 104 sin fecha); media 49.2/día; 0 negocios sin mención
 9. **fallos_repetidos** [OK] — 0 procesos con 3+ fallos seguidos en 16 repos
-10. **duracion_workflows** [OK] — 0 procesos más lentos de lo normal de 147 medidos
-11. **commits_negocio** [OK] — 1498 commits en 7 días; 0 negocios sin cambios
+10. **duracion_workflows** [OK] — 2 procesos más lentos de lo normal de 141 medidos
+11. **commits_negocio** [OK] — 1496 commits en 7 días; 0 negocios sin cambios
 12. **pr_abiertas** [OK] — 54 pull requests abiertas, 48 con más de 3 días
 13. **issues** [OK] — 0 issues abiertas en 16 repos, 0 nuevas
-14. **telegram_ruido** [OK] — 0 avisos leídos en 414 estados; 0 repetidos 3+ veces; 84 envíos en 24 h
+14. **telegram_ruido** [OK] — 0 avisos leídos en 414 estados; 0 repetidos 3+ veces; 74 envíos en 24 h
 15. **secretos_faltantes** [OK] — 73 nombres de secretos distintos en uso; 210 usos de secretos que constan como pendientes en autorizaciones.md
 16. **kits** [OK] — 16 de 16 negocios con kit; 0 sin kit; 0 con menos de 4 plataformas preparadas
 17. **publicar_redes** [OK] — publicar_redes: auto_con_veto ×15, pedir_permiso ×1
 18. **idiomas_webs** [OK] — 16 de 16 repos con inglés y español detectados
-20. **aprendizaje** [OK] — 19 motores con memoria; primeros en prioridad: Equity Intrinsic, DAZ Performance, RealTribu
+20. **aprendizaje** [OK] — 19 motores con memoria; primeros en prioridad: Equity Intrinsic, Study Analytic, DAZ Performance
 
 ## Avisos activos
 
+- Cola: el punto 13 lleva más de 1 día(s) «en curso»; conviene revisar que alguien lo siga.
 - Cola: el punto 32 lleva más de 10 día(s) «en curso»; conviene revisar que alguien lo siga.
 - Cola: el punto 37 lleva más de 10 día(s) «en curso»; conviene revisar que alguien lo siga.
 - Esperan tu sí 370 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 10 días esperando.
-- Hay 32 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 13 días.
+- Hay 33 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 13 días.
 - El registro de la noche no tiene ninguna línea fechada de ayer ni de hoy: puede que el trabajo se haya parado.
+- DAZMOND: «Tienda cada hora (bot, diseños, productos y pedidos)» tarda 96.1 min y lo normal eran 38.7 min.
+- Study Analytic: «Motor diario» tarda 9.3 min y lo normal eran 6.0 min.
 - Hay 48 pull request(s) abiertas desde hace más de 3 días (la más antigua: DAZMOND #1, 13 días).
-- Se enviaron 84 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos.
+- Se enviaron 74 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos.
 - 1 negocios no tienen la regla «auto_con_veto» en publicar_redes: Aurora Alma.
 
 ## Lo que han aprendido
@@ -64,18 +67,18 @@ Actualizado: 2026-12-20T01:13:42Z · generado por `yarvis_motores/ejecutar.py` �
 - cola: recuerda desde (46) · peso 1.5 · aporta datos nuevos
 - cola_por_negocio: todavía no recuerda nada · peso 0.3 · sin cambios recientes
 - commits_negocio: recuerda ritmo_7d (16) · peso 1.5 · aporta datos nuevos
-- directores: recuerda fechas (16) · peso 0.6 · sin cambios recientes
+- directores: recuerda fechas (16) · peso 0.55 · sin cambios recientes
 - duracion_workflows: recuerda tiempos (167) · peso 1.5 · aporta datos nuevos
-- fallos_repetidos: recuerda desde (0) · peso 1.1 · sin cambios recientes
+- fallos_repetidos: recuerda desde (0) · peso 1.05 · sin cambios recientes
 - idiomas_webs: recuerda portadas (16) · peso 0.3 · sin cambios recientes
 - informe_yarvis: todavía no recuerda nada · peso 1.5 · aporta datos nuevos
-- issues: recuerda vistas (0) · peso 1.25 · aporta datos nuevos
+- issues: recuerda vistas (0) · peso 1.35 · aporta datos nuevos
 - kits: todavía no recuerda nada · peso 0.3 · sin cambios recientes
 - ordenes: recuerda primera_vez (0) · peso 0.3 · sin cambios recientes
 - pr_abiertas: todavía no recuerda nada · peso 1.5 · aporta datos nuevos
 - propuestas_respaldo: todavía no recuerda nada · peso 1.5 · aporta datos nuevos
-- publicar_redes: recuerda valores (16) · peso 0.6 · sin cambios recientes
+- publicar_redes: recuerda valores (16) · peso 0.55 · sin cambios recientes
 - registro_actividad: recuerda media_diaria (1) · peso 1.5 · aporta datos nuevos
-- salud_negocios: recuerda fallando (2), tasa_fallo (194) · peso 1.25 · sin cambios recientes
-- secretos_faltantes: recuerda por_sha (179) · peso 1.5 · aporta datos nuevos
-- telegram_ruido: recuerda max_envios_24h (1) · peso 0.65 · sin cambios recientes
+- salud_negocios: recuerda fallando (2), tasa_fallo (194) · peso 1.2 · sin cambios recientes
+- secretos_faltantes: recuerda por_sha (179) · peso 1.45 · sin cambios recientes
+- telegram_ruido: recuerda max_envios_24h (1) · peso 0.6 · sin cambios recientes

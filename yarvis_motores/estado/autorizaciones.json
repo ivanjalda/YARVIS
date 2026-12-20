@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T01:13:42Z",
+ "actualizado": "2026-12-20T06:38:59Z",
  "avisos": [
   [
    "autorizaciones_esperan:370",
@@ -7,7 +7,7 @@
   ]
  ],
  "datos": {
-  "mas_antigua_horas": 258.4,
+  "mas_antigua_horas": 263.8,
   "por_apartado": {
    "1. Lo que hoy impide cobrar o vender": 27,
    "10. Para encender los motores nuevos (puntos 21, 24, 26 y 27": 49,
@@ -87,7 +87,7 @@
  },
  "funcion": "Cuenta lo que espera el sí del dueño por apartado y mide cuánto lleva esperando cada cosa",
  "metrica": 370,
- "ms": 32,
+ "ms": 31,
  "nombre": "autorizaciones",
  "numero": 6,
  "ok": true,
