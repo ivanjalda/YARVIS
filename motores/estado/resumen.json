@@ -1,7 +1,7 @@
 {
  "errores_carga": [],
  "fallan": [],
- "fecha": "2026-12-21T06:11:59Z",
+ "fecha": "2026-12-21T06:20:05Z",
  "funcionando": 200,
  "motores": [
   {
@@ -622,10 +622,10 @@
   },
   {
    "funcion": "Comprueba que el informe del CEO (estado/INFORME.md) se actualizó hace menos de 3 h; avisa si se queda viejo y si vuelve",
-   "metrica": 8.7,
+   "metrica": 9.7,
    "nombre": "informe_ceo_fresco",
    "ok": true,
-   "ultima": "2026-12-21T05:21:19Z"
+   "ultima": "2026-12-21T06:19:29Z"
   },
   {
    "funcion": "Comprueba que la versión /en/ de cada web (si existe) tiene su texto en inglés y no en español",
@@ -1045,7 +1045,7 @@
    "metrica": 0,
    "nombre": "registro_duplicados",
    "ok": true,
-   "ultima": "2026-12-20T18:22:10Z"
+   "ultima": "2026-12-21T06:19:29Z"
   },
   {
    "funcion": "Mira el registro de la noche y avisa de líneas con fecha y hora más de 30 min por delante de la hora de Madrid (relojes mal puestos)",
@@ -1101,7 +1101,7 @@
    "metrica": 2,
    "nombre": "salud_workflows",
    "ok": true,
-   "ultima": "2026-12-21T05:21:52Z"
+   "ultima": "2026-12-21T06:19:47Z"
   },
   {
    "funcion": "Comprueba que el JSON-LD de organización o tienda de la portada (Organization, OnlineStore, Store, WebSite) tiene un name que se parece a la marca",
@@ -1199,7 +1199,7 @@
    "metrica": 0,
    "nombre": "suscriptores",
    "ok": true,
-   "ultima": "2026-12-20T18:22:42Z"
+   "ultima": "2026-12-21T06:20:04Z"
   },
   {
    "funcion": "Suma lo que pesan los CSS y JS propios de la portada (hasta 15 archivos) y avisa si pasan de 1,5 MB",
@@ -1269,14 +1269,14 @@
    "metrica": 0,
    "nombre": "textos_internos_visibles",
    "ok": true,
-   "ultima": "2026-12-20T18:22:42Z"
+   "ultima": "2026-12-21T06:20:04Z"
   },
   {
    "funcion": "Si la portada enlaza /en/, comprueba que esa página responde en menos de 4 segundos (avisa si tarda dos pasadas seguidas)",
    "metrica": 0,
    "nombre": "tiempo_en",
    "ok": true,
-   "ultima": "2026-12-20T18:22:43Z"
+   "ultima": "2026-12-21T06:20:04Z"
   },
   {
    "funcion": "Comprueba que el título de la portada (title) tiene entre 10 y 70 caracteres para que Google lo muestre entero",
@@ -1367,7 +1367,7 @@
    "metrica": 16,
    "nombre": "webs_vivas",
    "ok": true,
-   "ultima": "2026-12-21T05:22:04Z"
+   "ultima": "2026-12-21T06:20:05Z"
   },
   {
    "funcion": "Busca workflows en estado disabled_* en cada repo (GitHub los apaga tras 60 días sin actividad) y avisa de los nuevos",
