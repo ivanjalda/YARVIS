@@ -112,6 +112,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-20T23:25:19Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-21T12:10:46Z"
   }
  ],
  "metrica": 0,
@@ -119,5 +124,5 @@
  "nombre": "pr_checks_fallidos",
  "ok": true,
  "segundos": 0.8,
- "ultima": "2026-12-20T23:25:19Z"
+ "ultima": "2026-12-21T12:10:46Z"
 }

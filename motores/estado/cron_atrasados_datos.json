@@ -1,21 +1,22 @@
 {
  "activos": {
-  "DAZ-Premium-Fit-Performance|cron:social-publish.yml": "El proceso «DAZ Redes · Publicar en Facebook e Instagram» debería correr cada hora y lleva 4 horas sin hacerlo; conviene revisarlo.",
-  "LotoLab|cron:publicar-redes.yml": "El proceso «Publicación en redes con veto de 2 horas (en seco hasta tener token)» debería correr cada hora y lleva 4 horas sin hacerlo; conviene revisarlo.",
+  "DAZ-Premium-Fit-Performance|cron:auto-audit-repair.yml": "El proceso «DAZ Guardián (revisa, repara y relanza motores cada 2 horas)» debería correr cada 2 horas y lleva 6 horas sin hacerlo; conviene revisarlo.",
+  "DAZ-Premium-Fit-Performance|cron:social-publish.yml": "El proceso «DAZ Redes · Publicar en Facebook e Instagram» debería correr cada hora y lleva 10 horas sin hacerlo; conviene revisarlo.",
+  "LotoLab|cron:publicar-redes.yml": "El proceso «Publicación en redes con veto de 2 horas (en seco hasta tener token)» debería correr cada hora y lleva 10 horas sin hacerlo; conviene revisarlo.",
   "Negocios-An-lisis-y-Predicci-n|cron:social-publicar.yml": "El proceso «Publicación en redes con veto de 2 horas» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
-  "Quedarpara.com|cron:soporte.yml": "El proceso «Motor de soporte» debería correr cada hora y lleva 5 horas sin hacerlo; conviene revisarlo.",
-  "Quedarpara.com|cron:telegram.yml": "El proceso «Motor de Telegram» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
-  "Talento-Vocal|cron:stripe_sync.yml": "El proceso «Suscriptores PRO (Stripe)» debería correr cada hora y lleva 4 horas sin hacerlo; conviene revisarlo.",
+  "Quedarpara.com|cron:soporte.yml": "El proceso «Motor de soporte» debería correr cada hora y lleva 6 horas sin hacerlo; conviene revisarlo.",
+  "Quedarpara.com|cron:telegram.yml": "El proceso «Motor de Telegram» debería correr cada hora y lleva 4 horas sin hacerlo; conviene revisarlo.",
+  "Talento-Vocal|cron:stripe_sync.yml": "El proceso «Suscriptores PRO (Stripe)» debería correr cada hora y lleva 5 horas sin hacerlo; conviene revisarlo.",
   "Vamont-Academy|cron:academia.yml": "El proceso «Academia (copia de Shopify, cobros, ventas y web)» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
   "Vamont-Academy|cron:asistente-telegram.yml": "El proceso «Asistente de Valmont por Telegram (cada hora)» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
-  "Visados|cron:social_publisher.yml": "El proceso «Publicación diaria con veto» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
   "YARVIS|cron:motor.yml": "El proceso «Motor» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
+  "YARVIS|cron:motores.yml": "El proceso «Motores de YARVIS (cada hora)» debería correr cada hora y lleva 5 horas sin hacerlo; conviene revisarlo.",
   "YARVIS|cron:respaldo.yml": "El proceso «Turno de respaldo (IA gratis)» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
   "dazpremiumfit-store|cron:medico-y-mejora.yml": "El proceso «Médico (mantenimiento cada hora) y mejora diaria» debería correr cada hora y lleva 5 horas sin hacerlo; conviene revisarlo.",
   "equity-intelligence|cron:social-publicar.yml": "El proceso «Publicación en redes con veto de 2 horas» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
-  "sports-edge|cron:resultados.yml": "El proceso «Resultados Telegram» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo."
+  "sports-edge|cron:mantenimiento.yml": "El proceso «Mantenimiento» debería correr cada 2 horas y lleva 6 horas sin hacerlo; conviene revisarlo."
  },
- "ultima": "2026-12-21T05:21:06Z",
+ "ultima": "2026-12-21T12:10:16Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",

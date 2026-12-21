@@ -1,6 +1,6 @@
 {
  "cada_horas": 12,
- "detalle": "54 PR abiertas, 0 revisadas ahora, 7 con conflicto: EXAM-ANALITICS#2, EXAM-ANALITICS#7, LotoLab#13, Quedarpara.com#2, Quedarpara.com#9, sports-edge#13, sports-edge#14",
+ "detalle": "54 PR abiertas, 1 revisadas ahora, 7 con conflicto: EXAM-ANALITICS#2, EXAM-ANALITICS#7, LotoLab#13, Quedarpara.com#2, Quedarpara.com#9, sports-edge#13, sports-edge#14",
  "funcion": "Revisa (20 por pasada, rotando) las PR abiertas de los repos y avisa de las que tienen conflictos (dirty)",
  "historial": [
   {
@@ -112,6 +112,11 @@
    "metrica": 7,
    "ok": true,
    "t": "2026-12-20T23:25:20Z"
+  },
+  {
+   "metrica": 7,
+   "ok": true,
+   "t": "2026-12-21T12:10:47Z"
   }
  ],
  "metrica": 7,
@@ -119,5 +124,5 @@
  "nombre": "pr_con_conflicto",
  "ok": true,
  "segundos": 0.9,
- "ultima": "2026-12-20T23:25:20Z"
+ "ultima": "2026-12-21T12:10:47Z"
 }
