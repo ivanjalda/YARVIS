@@ -1,7 +1,7 @@
 {
  "errores_carga": [],
  "fallan": [],
- "fecha": "2026-12-21T16:14:01Z",
+ "fecha": "2026-12-21T17:26:19Z",
  "funcionando": 200,
  "motores": [
   {
@@ -261,7 +261,7 @@
    "metrica": 4,
    "nombre": "cola_runs_yarvis",
    "ok": true,
-   "ultima": "2026-12-21T14:56:56Z"
+   "ultima": "2026-12-21T17:25:49Z"
   },
   {
    "funcion": "Mira los commits de las últimas 24 h y avisa de archivos nuevos de más de 10 MB",
@@ -349,10 +349,10 @@
   },
   {
    "funcion": "Mira cuántas consultas le quedan al cupo de GitHub y avisa si quedan menos de 500",
-   "metrica": 4649,
+   "metrica": 4282,
    "nombre": "cupo_github",
    "ok": true,
-   "ultima": "2026-12-21T14:56:56Z"
+   "ultima": "2026-12-21T17:25:49Z"
   },
   {
    "funcion": "Comprueba que la portada tiene datos estructurados para Google (ld+json) y que se pueden leer sin errores",
@@ -622,10 +622,10 @@
   },
   {
    "funcion": "Comprueba que el informe del CEO (estado/INFORME.md) se actualizó hace menos de 3 h; avisa si se queda viejo y si vuelve",
-   "metrica": 2.8,
+   "metrica": 4.1,
    "nombre": "informe_ceo_fresco",
    "ok": true,
-   "ultima": "2026-12-21T16:05:43Z"
+   "ultima": "2026-12-21T17:25:50Z"
   },
   {
    "funcion": "Comprueba que la versión /en/ de cada web (si existe) tiene su texto en inglés y no en español",
@@ -832,10 +832,10 @@
   },
   {
    "funcion": "Suma los segundos de los motores ejecutados en las últimas 2 h y avisa si pasan de 40 minutos (el límite es 55)",
-   "metrica": 0.0,
+   "metrica": 0.5,
    "nombre": "pasada_tiempo_total",
    "ok": true,
-   "ultima": "2026-12-21T14:56:57Z"
+   "ultima": "2026-12-21T17:25:50Z"
   },
   {
    "funcion": "Si la portada enlaza /en/ y carga, avisa si su HTML pasa de 500 KB",
@@ -1077,10 +1077,10 @@
   },
   {
    "funcion": "Mantiene respaldo/pendiente_revision.json con lo de las IA de respaldo sin revisar y avisa si algo salió sin revisión",
-   "metrica": 45,
+   "metrica": 46,
    "nombre": "revision_respaldo",
    "ok": true,
-   "ultima": "2026-12-21T14:56:57Z"
+   "ultima": "2026-12-21T17:25:50Z"
   },
   {
    "funcion": "Comprueba que cada web tiene robots.txt, que no bloquea todo a los buscadores y que enlaza un sitemap que responde",
@@ -1101,7 +1101,7 @@
    "metrica": 2,
    "nombre": "salud_workflows",
    "ok": true,
-   "ultima": "2026-12-21T16:06:02Z"
+   "ultima": "2026-12-21T17:26:13Z"
   },
   {
    "funcion": "Comprueba que el JSON-LD de organización o tienda de la portada (Organization, OnlineStore, Store, WebSite) tiene un name que se parece a la marca",
@@ -1161,10 +1161,10 @@
   },
   {
    "funcion": "Cuenta las horas desde el último cambio de una persona o de Claude en YARVIS (sin contar robots) y avisa si pasan de 4",
-   "metrica": 3.0,
+   "metrica": 5.4,
    "nombre": "silencio_commits",
    "ok": true,
-   "ultima": "2026-12-21T14:57:17Z"
+   "ultima": "2026-12-21T17:26:14Z"
   },
   {
    "funcion": "Marca los procesos con horario que suben cambios con git push y no tienen concurrency, porque pueden chocar entre pasadas",
@@ -1311,7 +1311,7 @@
    "metrica": 0,
    "nombre": "turnos_colgados",
    "ok": true,
-   "ultima": "2026-12-21T14:57:17Z"
+   "ultima": "2026-12-21T17:26:14Z"
   },
   {
    "funcion": "Avisa de textos de urgencia como «solo quedan», «only X left», «oferta termina en» o cuentas atrás para que una persona compruebe que son reales (solo informa)",
@@ -1343,10 +1343,10 @@
   },
   {
    "funcion": "Comprueba que el vigilante del CEO corrió en las últimas 3 h y que su última ejecución no falló",
-   "metrica": 0,
+   "metrica": 1,
    "nombre": "vigilante_ceo",
    "ok": true,
-   "ultima": "2026-12-21T14:57:18Z"
+   "ultima": "2026-12-21T17:26:16Z"
   },
   {
    "funcion": "Lee data/viralidad.json de cada repo y resume el gancho, formato y hora que mejor funcionan y si hay datos suficientes",
@@ -1367,7 +1367,7 @@
    "metrica": 16,
    "nombre": "webs_vivas",
    "ok": true,
-   "ultima": "2026-12-21T16:06:04Z"
+   "ultima": "2026-12-21T17:26:19Z"
   },
   {
    "funcion": "Busca workflows en estado disabled_* en cada repo (GitHub los apaga tras 60 días sin actividad) y avisa de los nuevos",
