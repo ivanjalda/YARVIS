@@ -1,13 +1,9 @@
 {
- "actualizado": "2026-12-20T22:35:15Z",
+ "actualizado": "2026-12-21T02:22:20Z",
  "avisos": [
   [
    "workflow_lento:EXAM-ANALITICS|Motor diario",
    "Study Analytic: «Motor diario» tarda 11.0 min y lo normal eran 6.0 min."
-  ],
-  [
-   "workflow_lento:Aprende-Idiomas|Motores extra",
-   "LinguaTurbo: «Motores extra» tarda 5.0 min y lo normal eran 2.7 min."
   ]
  ],
  "datos": {
@@ -17,25 +13,18 @@
     "negocio": "Study Analytic",
     "normal_s": 358,
     "workflow": "Motor diario"
-   },
-   {
-    "ahora_s": 297,
-    "negocio": "LinguaTurbo",
-    "normal_s": 161,
-    "workflow": "Motores extra"
    }
   ],
-  "medidos": 153
+  "medidos": 148
  },
  "funcion": "Mide cuánto tarda cada proceso, guarda su tiempo normal y avisa de los que se alargan",
- "metrica": 2,
- "ms": 19,
+ "metrica": 1,
+ "ms": 16,
  "nombre": "duracion_workflows",
  "numero": 10,
  "ok": true,
- "resumen": "2 procesos más lentos de lo normal de 153 medidos",
+ "resumen": "1 procesos más lentos de lo normal de 148 medidos",
  "riesgo": {
-  "LinguaTurbo": 1,
   "Study Analytic": 1
  }
 }
