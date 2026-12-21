@@ -151,13 +151,13 @@
   {
    "metrica": 1,
    "ok": true,
-   "t": "2026-12-21T12:11:39Z"
+   "t": "2026-12-21T12:14:44Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "problemas del vigilante del CEO",
  "nombre": "vigilante_ceo",
  "ok": true,
- "segundos": 0.3,
- "ultima": "2026-12-21T12:11:39Z"
+ "segundos": 0.4,
+ "ultima": "2026-12-21T12:14:44Z"
 }

@@ -116,13 +116,13 @@
   {
    "metrica": 0,
    "ok": true,
-   "t": "2026-12-21T12:09:37Z"
+   "t": "2026-12-21T12:12:22Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "archivos con pinta de secreto en repos",
  "nombre": "archivos_sensibles_repo",
  "ok": true,
- "segundos": 2.0,
- "ultima": "2026-12-21T12:09:37Z"
+ "segundos": 2.7,
+ "ultima": "2026-12-21T12:12:22Z"
 }

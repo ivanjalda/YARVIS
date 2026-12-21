@@ -136,13 +136,13 @@
   {
    "metrica": 343,
    "ok": true,
-   "t": "2026-12-21T12:11:16Z"
+   "t": "2026-12-21T12:14:15Z"
   }
  ],
  "metrica": 343,
  "metrica_que_mide": "ramas con cambios y sin PR abierta",
  "nombre": "ramas_sin_pr",
  "ok": true,
- "segundos": 26.3,
- "ultima": "2026-12-21T12:11:16Z"
+ "segundos": 23.4,
+ "ultima": "2026-12-21T12:14:15Z"
 }

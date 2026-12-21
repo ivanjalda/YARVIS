@@ -10,13 +10,13 @@
   "Vamont-Academy|cron:academia.yml": "El proceso «Academia (copia de Shopify, cobros, ventas y web)» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
   "Vamont-Academy|cron:asistente-telegram.yml": "El proceso «Asistente de Valmont por Telegram (cada hora)» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
   "YARVIS|cron:motor.yml": "El proceso «Motor» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
-  "YARVIS|cron:motores.yml": "El proceso «Motores de YARVIS (cada hora)» debería correr cada hora y lleva 5 horas sin hacerlo; conviene revisarlo.",
+  "YARVIS|cron:motores.yml": "El proceso «Motores de YARVIS (cada hora)» debería correr cada hora y lleva 6 horas sin hacerlo; conviene revisarlo.",
   "YARVIS|cron:respaldo.yml": "El proceso «Turno de respaldo (IA gratis)» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
   "dazpremiumfit-store|cron:medico-y-mejora.yml": "El proceso «Médico (mantenimiento cada hora) y mejora diaria» debería correr cada hora y lleva 5 horas sin hacerlo; conviene revisarlo.",
   "equity-intelligence|cron:social-publicar.yml": "El proceso «Publicación en redes con veto de 2 horas» debería correr cada hora y lleva 3 horas sin hacerlo; conviene revisarlo.",
   "sports-edge|cron:mantenimiento.yml": "El proceso «Mantenimiento» debería correr cada 2 horas y lleva 6 horas sin hacerlo; conviene revisarlo."
  },
- "ultima": "2026-12-21T12:10:16Z",
+ "ultima": "2026-12-21T12:13:10Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",

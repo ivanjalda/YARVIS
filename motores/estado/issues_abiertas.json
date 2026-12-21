@@ -151,13 +151,13 @@
   {
    "metrica": 1,
    "ok": true,
-   "t": "2026-12-21T12:10:37Z"
+   "t": "2026-12-21T12:13:36Z"
   }
  ],
  "metrica": 1,
  "metrica_que_mide": "issues abiertas",
  "nombre": "issues_abiertas",
  "ok": true,
- "segundos": 6.6,
- "ultima": "2026-12-21T12:10:37Z"
+ "segundos": 7.2,
+ "ultima": "2026-12-21T12:13:36Z"
 }

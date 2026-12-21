@@ -5,14 +5,16 @@
   "LotoLab|pr13": "La PR #13 «Portada: los resultados vuelven a cargar (sin caja» tiene conflictos con la rama principal; conviene ponerla al día.",
   "Quedarpara.com|pr2": "La PR #2 «Captación EE. UU. y conversión: páginas de ciudad,» tiene conflictos con la rama principal; conviene ponerla al día.",
   "Quedarpara.com|pr9": "La PR #9 «Motores de moderación, activación y SEO técnico» tiene conflictos con la rama principal; conviene ponerla al día.",
+  "equity-intelligence|pr7": "La PR #7 «Motor 8 · ventas y cobros: pago de Stripe → Premiu» tiene conflictos con la rama principal; conviene ponerla al día.",
   "sports-edge|pr13": "La PR #13 «Motores nuevos: calibración de probabilidades y en» tiene conflictos con la rama principal; conviene ponerla al día.",
-  "sports-edge|pr14": "La PR #14 «Acciones de GitHub al día (checkout v7, setup-pyth» tiene conflictos con la rama principal; conviene ponerla al día."
+  "sports-edge|pr14": "La PR #14 «Acciones de GitHub al día (checkout v7, setup-pyth» tiene conflictos con la rama principal; conviene ponerla al día.",
+  "sports-edge|pr9": "La PR #9 «Motor 5: estudio diario de la competencia que apli» tiene conflictos con la rama principal; conviene ponerla al día."
  },
  "cursor": [
   "sports-edge",
   12
  ],
- "ultima": "2026-12-21T12:10:47Z",
+ "ultima": "2026-12-21T12:13:49Z",
  "vistos": [
   "Aprende-Idiomas",
   "CEO-Community16",
