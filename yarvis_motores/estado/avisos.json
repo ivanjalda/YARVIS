@@ -1,12 +1,26 @@
 {
- "actualizado": "2026-12-21T02:22:21Z",
+ "actualizado": "2026-12-21T09:19:52Z",
  "avisos": [
   {
-   "clave": "respaldo_sin_revisar:42",
-   "desde": "2026-12-21T02:22:21Z",
+   "clave": "wf_ok:dazmond-store|Fábrica de motores",
+   "desde": "2026-12-21T09:19:52Z",
+   "motor": "salud_negocios",
+   "nuevo": true,
+   "texto": "DAZMOND: «Fábrica de motores» vuelve a funcionar."
+  },
+  {
+   "clave": "respaldo_sin_revisar:45",
+   "desde": "2026-12-21T09:19:52Z",
    "motor": "propuestas_respaldo",
    "nuevo": true,
-   "texto": "Hay 42 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 14 días."
+   "texto": "Hay 45 propuesta(s) de las IA de respaldo sin revisar por Claude; la más antigua tiene 14 días."
+  },
+  {
+   "clave": "pr_viejas:52",
+   "desde": "2026-12-21T09:19:52Z",
+   "motor": "pr_abiertas",
+   "nuevo": true,
+   "texto": "Hay 52 pull request(s) abiertas desde hace más de 3 días (la más antigua: DAZMOND #1, 14 días)."
   },
   {
    "clave": "redes_no_vigente:Aurora Alma",
@@ -20,42 +34,35 @@
    "desde": "2026-12-11T04:34:40Z",
    "motor": "cola",
    "nuevo": false,
-   "texto": "Cola: el punto 32 lleva más de 11 día(s) «en curso»; conviene revisar que alguien lo siga."
+   "texto": "Cola: el punto 32 lleva más de 12 día(s) «en curso»; conviene revisar que alguien lo siga."
   },
   {
    "clave": "cola_en_curso:37",
    "desde": "2026-12-11T04:34:40Z",
    "motor": "cola",
    "nuevo": false,
-   "texto": "Cola: el punto 37 lleva más de 11 día(s) «en curso»; conviene revisar que alguien lo siga."
-  },
-  {
-   "clave": "pr_viejas:48",
-   "desde": "2026-12-13T04:43:21Z",
-   "motor": "pr_abiertas",
-   "nuevo": false,
-   "texto": "Hay 48 pull request(s) abiertas desde hace más de 3 días (la más antigua: DAZMOND #1, 14 días)."
+   "texto": "Cola: el punto 37 lleva más de 12 día(s) «en curso»; conviene revisar que alguien lo siga."
   },
   {
    "clave": "workflow_lento:EXAM-ANALITICS|Motor diario",
    "desde": "2026-12-17T21:23:04Z",
    "motor": "duracion_workflows",
    "nuevo": false,
-   "texto": "Study Analytic: «Motor diario» tarda 11.0 min y lo normal eran 6.0 min."
+   "texto": "Study Analytic: «Motor diario» tarda 12.9 min y lo normal eran 8.5 min."
   },
   {
    "clave": "autorizaciones_esperan:370",
    "desde": "2026-12-18T19:03:39Z",
    "motor": "autorizaciones",
    "nuevo": false,
-   "texto": "Esperan tu sí 370 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 11 días esperando."
+   "texto": "Esperan tu sí 370 autorizaciones (la lista está en noche/autorizaciones.md). La más antigua lleva 12 días esperando."
   },
   {
    "clave": "ruido_volumen:6",
    "desde": "2026-12-18T19:03:39Z",
    "motor": "telegram_ruido",
    "nuevo": false,
-   "texto": "Se enviaron 62 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
+   "texto": "Se enviaron 65 avisos a Telegram en 24 h: es mucho ruido; hay que agruparlos."
   },
   {
    "clave": "registro_parado",
@@ -73,5 +80,5 @@
   }
  ],
  "nota": "Los avisos con nuevo=true no se han dado antes; el coordinador solo debe enviar esos. Texto en español sencillo, sin datos personales.",
- "total_activos": 10
+ "total_activos": 11
 }

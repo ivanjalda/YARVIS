@@ -1,35 +1,35 @@
 {
  "autorizaciones_esperan:370": {
   "primera": "2026-12-18T19:03:39Z",
-  "ultima": "2026-12-21T02:22:21Z"
+  "ultima": "2026-12-21T09:19:52Z"
  },
  "cola_en_curso:13": {
   "primera": "2026-12-20T06:38:59Z",
-  "ultima": "2026-12-21T02:22:21Z"
+  "ultima": "2026-12-21T09:19:52Z"
  },
  "cola_en_curso:32": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-21T02:22:21Z"
+  "ultima": "2026-12-21T09:19:52Z"
  },
  "cola_en_curso:37": {
   "primera": "2026-12-11T04:34:40Z",
-  "ultima": "2026-12-21T02:22:21Z"
+  "ultima": "2026-12-21T09:19:52Z"
  },
  "pr_viejas:48": {
   "primera": "2026-12-13T04:43:21Z",
   "ultima": "2026-12-21T02:22:21Z"
  },
+ "pr_viejas:52": {
+  "primera": "2026-12-21T09:19:52Z",
+  "ultima": "2026-12-21T09:19:52Z"
+ },
  "redes_no_vigente:Aurora Alma": {
   "primera": "2026-12-10T11:22:55Z",
-  "ultima": "2026-12-21T02:22:21Z"
+  "ultima": "2026-12-21T09:19:52Z"
  },
  "registro_parado": {
   "primera": "2026-12-20T01:13:42Z",
-  "ultima": "2026-12-21T02:22:21Z"
- },
- "respaldo_sin_revisar:23": {
-  "primera": "2026-12-19T08:15:27Z",
-  "ultima": "2026-12-19T08:15:27Z"
+  "ultima": "2026-12-21T09:19:52Z"
  },
  "respaldo_sin_revisar:25": {
   "primera": "2026-12-19T14:23:04Z",
@@ -67,6 +67,10 @@
   "primera": "2026-12-21T02:22:21Z",
   "ultima": "2026-12-21T02:22:21Z"
  },
+ "respaldo_sin_revisar:45": {
+  "primera": "2026-12-21T09:19:52Z",
+  "ultima": "2026-12-21T09:19:52Z"
+ },
  "ruido_volumen:10": {
   "primera": "2026-12-17T21:23:04Z",
   "ultima": "2026-12-19T18:39:22Z"
@@ -81,7 +85,7 @@
  },
  "ruido_volumen:6": {
   "primera": "2026-12-18T19:03:39Z",
-  "ultima": "2026-12-21T02:22:21Z"
+  "ultima": "2026-12-21T09:19:52Z"
  },
  "ruido_volumen:7": {
   "primera": "2026-12-19T22:21:24Z",
@@ -95,6 +99,10 @@
   "primera": "2026-12-20T13:34:52Z",
   "ultima": "2026-12-20T13:34:52Z"
  },
+ "wf_ok:dazmond-store|Fábrica de motores": {
+  "primera": "2026-12-21T09:19:52Z",
+  "ultima": "2026-12-21T09:19:52Z"
+ },
  "workflow_lento:Aprende-Idiomas|Motores extra": {
   "primera": "2026-12-19T18:39:22Z",
   "ultima": "2026-12-20T22:35:15Z"
@@ -105,11 +113,7 @@
  },
  "workflow_lento:EXAM-ANALITICS|Motor diario": {
   "primera": "2026-12-17T21:23:04Z",
-  "ultima": "2026-12-21T02:22:21Z"
- },
- "workflow_lento:Negocios-An-lisis-y-Predicci-n|Motores diarios": {
-  "primera": "2026-12-18T14:05:09Z",
-  "ultima": "2026-12-19T08:15:27Z"
+  "ultima": "2026-12-21T09:19:52Z"
  },
  "workflow_lento:Vamont-Academy|Motores del equipo Bóveda (una pasada diaria, ventas y calidad)": {
   "primera": "2026-12-18T19:03:39Z",

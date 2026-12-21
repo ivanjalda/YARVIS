@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T02:22:21Z",
+ "actualizado": "2026-12-21T09:19:52Z",
  "avisos": [],
  "datos": {
   "motores": {
@@ -8,18 +8,18 @@
     "aprendido": "recuerda primera_vez (445)",
     "informativo": false,
     "ms_medio": 20,
-    "peso": 1.3,
+    "peso": 1.25,
     "tendencia": 0.0,
-    "vueltas": 36
+    "vueltas": 37
    },
    "cola": {
     "acierto": 1.0,
     "aprendido": "recuerda desde (46)",
     "informativo": false,
     "ms_medio": 12,
-    "peso": 1.3,
+    "peso": 1.25,
     "tendencia": 0.0,
-    "vueltas": 36
+    "vueltas": 37
    },
    "cola_por_negocio": {
     "acierto": 1.0,
@@ -28,7 +28,7 @@
     "ms_medio": 11,
     "peso": 0.3,
     "tendencia": 0.0,
-    "vueltas": 36
+    "vueltas": 37
    },
    "commits_negocio": {
     "acierto": 1.0,
@@ -36,17 +36,17 @@
     "informativo": true,
     "ms_medio": 1,
     "peso": 1.5,
-    "tendencia": 9.8,
-    "vueltas": 36
+    "tendencia": 9.4,
+    "vueltas": 37
    },
    "directores": {
     "acierto": 1.0,
     "aprendido": "recuerda fechas (16)",
     "informativo": false,
     "ms_medio": 4,
-    "peso": 0.35,
+    "peso": 0.3,
     "tendencia": 0.0,
-    "vueltas": 36
+    "vueltas": 37
    },
    "duracion_workflows": {
     "acierto": 1.0,
@@ -54,26 +54,26 @@
     "informativo": true,
     "ms_medio": 14,
     "peso": 1.5,
-    "tendencia": 0.0,
-    "vueltas": 36
+    "tendencia": -0.2,
+    "vueltas": 37
    },
    "fallos_repetidos": {
     "acierto": 1.0,
     "aprendido": "recuerda desde (0)",
     "informativo": false,
     "ms_medio": 1,
-    "peso": 0.85,
+    "peso": 0.8,
     "tendencia": 0.0,
-    "vueltas": 36
+    "vueltas": 37
    },
    "idiomas_webs": {
     "acierto": 1.0,
     "aprendido": "recuerda portadas (16)",
     "informativo": false,
-    "ms_medio": 685,
+    "ms_medio": 667,
     "peso": 0.3,
     "tendencia": 0.0,
-    "vueltas": 36
+    "vueltas": 37
    },
    "informe_yarvis": {
     "acierto": 1.0,
@@ -81,17 +81,17 @@
     "informativo": true,
     "ms_medio": 0,
     "peso": 1.5,
-    "tendencia": 1.2,
-    "vueltas": 35
+    "tendencia": 2.0,
+    "vueltas": 36
    },
    "issues": {
     "acierto": 1.0,
     "aprendido": "recuerda vistas (0)",
-    "informativo": true,
+    "informativo": false,
     "ms_medio": 0,
-    "peso": 1.5,
-    "tendencia": -0.2,
-    "vueltas": 36
+    "peso": 1.45,
+    "tendencia": 0.0,
+    "vueltas": 37
    },
    "kits": {
     "acierto": 1.0,
@@ -100,7 +100,7 @@
     "ms_medio": 33,
     "peso": 0.3,
     "tendencia": 0.0,
-    "vueltas": 36
+    "vueltas": 37
    },
    "ordenes": {
     "acierto": 1.0,
@@ -109,70 +109,70 @@
     "ms_medio": 0,
     "peso": 0.3,
     "tendencia": 0.0,
-    "vueltas": 36
+    "vueltas": 37
    },
    "pr_abiertas": {
     "acierto": 1.0,
     "aprendido": "todavía no recuerda nada",
     "informativo": false,
     "ms_medio": 0,
-    "peso": 1.3,
+    "peso": 1.25,
     "tendencia": 0.0,
-    "vueltas": 36
+    "vueltas": 37
    },
    "propuestas_respaldo": {
     "acierto": 1.0,
     "aprendido": "todavía no recuerda nada",
     "informativo": true,
-    "ms_medio": 0,
+    "ms_medio": 1,
     "peso": 1.5,
-    "tendencia": 10.8,
-    "vueltas": 36
+    "tendencia": 11.2,
+    "vueltas": 37
    },
    "publicar_redes": {
     "acierto": 1.0,
     "aprendido": "recuerda valores (16)",
     "informativo": false,
     "ms_medio": 0,
-    "peso": 0.35,
+    "peso": 0.3,
     "tendencia": 0.0,
-    "vueltas": 36
+    "vueltas": 37
    },
    "registro_actividad": {
     "acierto": 1.0,
     "aprendido": "recuerda media_diaria (1)",
     "informativo": false,
     "ms_medio": 5,
-    "peso": 1.3,
+    "peso": 1.25,
     "tendencia": 0.0,
-    "vueltas": 36
+    "vueltas": 37
    },
    "salud_negocios": {
     "acierto": 1.0,
-    "aprendido": "recuerda fallando (3), tasa_fallo (194)",
+    "aprendido": "recuerda fallando (2), tasa_fallo (194)",
     "informativo": true,
     "ms_medio": 2,
     "peso": 1.5,
     "tendencia": 0.8,
-    "vueltas": 36
+    "vueltas": 37
    },
    "secretos_faltantes": {
     "acierto": 1.0,
     "aprendido": "recuerda por_sha (179)",
     "informativo": false,
-    "ms_medio": 1298,
-    "peso": 1.25,
+    "ms_medio": 1264,
+    "peso": 1.2,
     "tendencia": 0.0,
-    "vueltas": 37
+    "vueltas": 38
    },
    "telegram_ruido": {
     "acierto": 1.0,
     "aprendido": "recuerda max_envios_24h (1)",
     "informativo": false,
     "ms_medio": 16,
-    "peso": 0.4,
+    "peso": 0.35,
     "tendencia": 0.0,
-    "vueltas": 36
+    "vueltas": 37
    }
   },
   "motores_sin_cambios_en_10_vueltas": [
@@ -182,6 +182,7 @@
    "directores",
    "fallos_repetidos",
    "idiomas_webs",
+   "issues",
    "kits",
    "ordenes",
    "pr_abiertas",
@@ -198,20 +199,9 @@
      "autorizaciones",
      "propuestas_respaldo"
     ],
-    "puntos": 17.0,
+    "puntos": 16.7,
     "revisar_cada_horas": 2,
-    "riesgo_suavizado": 16.77
-   },
-   {
-    "negocio": "DAZMOND",
-    "por_que": [
-     "salud_negocios",
-     "autorizaciones",
-     "propuestas_respaldo"
-    ],
-    "puntos": 12.5,
-    "revisar_cada_horas": 2,
-    "riesgo_suavizado": 12.55
+    "riesgo_suavizado": 16.74
    },
    {
     "negocio": "Study Analytic",
@@ -220,9 +210,9 @@
      "autorizaciones",
      "propuestas_respaldo"
     ],
-    "puntos": 12.1,
+    "puntos": 11.7,
     "revisar_cada_horas": 2,
-    "riesgo_suavizado": 12.39
+    "riesgo_suavizado": 12.11
    },
    {
     "negocio": "DAZ Performance",
@@ -231,9 +221,9 @@
      "autorizaciones",
      "propuestas_respaldo"
     ],
-    "puntos": 10.6,
+    "puntos": 10.2,
     "revisar_cada_horas": 2,
-    "riesgo_suavizado": 11.05
+    "riesgo_suavizado": 10.71
    },
    {
     "negocio": "RealTribu",
@@ -242,9 +232,9 @@
      "autorizaciones",
      "propuestas_respaldo"
     ],
-    "puntos": 10.6,
-    "revisar_cada_horas": 6,
-    "riesgo_suavizado": 11.01
+    "puntos": 10.2,
+    "revisar_cada_horas": 2,
+    "riesgo_suavizado": 10.69
    },
    {
     "negocio": "SingVoz",
@@ -253,9 +243,9 @@
      "autorizaciones",
      "propuestas_respaldo"
     ],
-    "puntos": 10.6,
+    "puntos": 10.2,
     "revisar_cada_horas": 6,
-    "riesgo_suavizado": 11.01
+    "riesgo_suavizado": 10.69
    },
    {
     "negocio": "Promozia",
@@ -264,9 +254,20 @@
      "autorizaciones",
      "propuestas_respaldo"
     ],
-    "puntos": 10.6,
+    "puntos": 10.2,
     "revisar_cada_horas": 6,
-    "riesgo_suavizado": 11.01
+    "riesgo_suavizado": 10.69
+   },
+   {
+    "negocio": "DAZMOND",
+    "por_que": [
+     "autorizaciones",
+     "pr_abiertas",
+     "propuestas_respaldo"
+    ],
+    "puntos": 8.9,
+    "revisar_cada_horas": 6,
+    "riesgo_suavizado": 11.11
    },
    {
     "negocio": "LotoPulse",
@@ -275,9 +276,9 @@
      "pr_abiertas",
      "propuestas_respaldo"
     ],
-    "puntos": 9.2,
+    "puntos": 8.9,
     "revisar_cada_horas": 6,
-    "riesgo_suavizado": 9.65
+    "riesgo_suavizado": 9.37
    },
    {
     "negocio": "SportEVLab",
@@ -286,9 +287,9 @@
      "autorizaciones",
      "secretos_faltantes"
     ],
-    "puntos": 9.1,
+    "puntos": 8.7,
     "revisar_cada_horas": 6,
-    "riesgo_suavizado": 9.51
+    "riesgo_suavizado": 9.19
    },
    {
     "negocio": "Aurora Alma",
@@ -297,9 +298,20 @@
      "pr_abiertas",
      "secretos_faltantes"
     ],
-    "puntos": 8.1,
+    "puntos": 7.8,
     "revisar_cada_horas": 6,
-    "riesgo_suavizado": 8.57
+    "riesgo_suavizado": 8.24
+   },
+   {
+    "negocio": "DAZ Premium Fit",
+    "por_que": [
+     "autorizaciones",
+     "propuestas_respaldo",
+     "pr_abiertas"
+    ],
+    "puntos": 7.7,
+    "revisar_cada_horas": 6,
+    "riesgo_suavizado": 7.21
    },
    {
     "negocio": "Nexus Terminal",
@@ -308,20 +320,20 @@
      "propuestas_respaldo",
      "pr_abiertas"
     ],
-    "puntos": 8.0,
+    "puntos": 7.7,
     "revisar_cada_horas": 6,
-    "riesgo_suavizado": 8.28
+    "riesgo_suavizado": 8.05
    },
    {
-    "negocio": "DAZ Premium Fit",
+    "negocio": "LinguaTurbo",
     "por_que": [
      "autorizaciones",
      "propuestas_respaldo",
-     "secretos_faltantes"
+     "pr_abiertas"
     ],
-    "puntos": 6.7,
+    "puntos": 7.7,
     "revisar_cada_horas": 6,
-    "riesgo_suavizado": 6.88
+    "riesgo_suavizado": 7.6
    },
    {
     "negocio": "Valmont",
@@ -330,9 +342,9 @@
      "propuestas_respaldo",
      "secretos_faltantes"
     ],
-    "puntos": 6.7,
+    "puntos": 6.5,
     "revisar_cada_horas": 6,
-    "riesgo_suavizado": 6.93
+    "riesgo_suavizado": 6.74
    },
    {
     "negocio": "NichoPro",
@@ -341,20 +353,9 @@
      "propuestas_respaldo",
      "secretos_faltantes"
     ],
-    "puntos": 6.7,
+    "puntos": 6.5,
     "revisar_cada_horas": 6,
-    "riesgo_suavizado": 6.93
-   },
-   {
-    "negocio": "LinguaTurbo",
-    "por_que": [
-     "autorizaciones",
-     "propuestas_respaldo",
-     "secretos_faltantes"
-    ],
-    "puntos": 6.7,
-    "revisar_cada_horas": 6,
-    "riesgo_suavizado": 7.54
+    "riesgo_suavizado": 6.74
    },
    {
     "negocio": "VisaGlobo",
@@ -363,9 +364,9 @@
      "propuestas_respaldo",
      "secretos_faltantes"
     ],
-    "puntos": 6.7,
+    "puntos": 6.5,
     "revisar_cada_horas": 6,
-    "riesgo_suavizado": 6.89
+    "riesgo_suavizado": 6.71
    }
   ]
  },
@@ -375,6 +376,6 @@
  "nombre": "aprendizaje",
  "numero": 20,
  "ok": true,
- "resumen": "19 motores con memoria; primeros en prioridad: Equity Intrinsic, DAZMOND, Study Analytic",
+ "resumen": "19 motores con memoria; primeros en prioridad: Equity Intrinsic, Study Analytic, DAZ Performance",
  "riesgo": {}
 }

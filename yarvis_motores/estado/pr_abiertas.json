@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-21T02:22:20Z",
+ "actualizado": "2026-12-21T09:19:52Z",
  "avisos": [
   [
-   "pr_viejas:48",
-   "Hay 48 pull request(s) abiertas desde hace más de 3 días (la más antigua: DAZMOND #1, 14 días)."
+   "pr_viejas:52",
+   "Hay 52 pull request(s) abiertas desde hace más de 3 días (la más antigua: DAZMOND #1, 14 días)."
   ]
  ],
  "datos": {
@@ -11,13 +11,13 @@
    "Aurora Alma": [
     {
      "borrador": false,
-     "horas": 298.3,
+     "horas": 305.3,
      "numero": 3,
      "titulo": "Aurora Alma: 28 motores de seguridad, crisis y recursos · Telegram contestador seguro · IA"
     },
     {
      "borrador": false,
-     "horas": 340.5,
+     "horas": 347.4,
      "numero": 2,
      "titulo": "Seguridad Aurora Alma: protocolo de crisis, Telegram cerrado y revisión automática de segu"
     }
@@ -25,25 +25,25 @@
    "DAZ Performance": [
     {
      "borrador": false,
-     "horas": 130.4,
+     "horas": 137.4,
      "numero": 17,
      "titulo": "Guías y blog nuevos con enlace a Instagram en el pie"
     },
     {
      "borrador": false,
-     "horas": 293.4,
+     "horas": 300.4,
      "numero": 10,
      "titulo": "Motor SEO técnico y botón «Empieza gratis 7 días» en guías y artículos"
     },
     {
      "borrador": false,
-     "horas": 298.5,
+     "horas": 305.5,
      "numero": 9,
      "titulo": "Redes: publicar cada día sin depender de horas que GitHub se salta + auditoría de lo publi"
     },
     {
      "borrador": false,
-     "horas": 319.4,
+     "horas": 326.4,
      "numero": 8,
      "titulo": "Motor 5: estudio diario de la competencia (Trainwell, Future, Caliber)"
     }
@@ -51,13 +51,13 @@
    "DAZ Premium Fit": [
     {
      "borrador": false,
-     "horas": 59.4,
+     "horas": 66.4,
      "numero": 60,
      "titulo": "DPF: motor de vigilancia de pedidos y proveedores"
     },
     {
      "borrador": false,
-     "horas": 69.5,
+     "horas": 76.4,
      "numero": 55,
      "titulo": "Disenos nuevos DAZ Premium Fit (tigre + frases fuertes)"
     }
@@ -65,13 +65,13 @@
    "DAZMOND": [
     {
      "borrador": false,
-     "horas": 69.5,
+     "horas": 76.4,
      "numero": 56,
      "titulo": "Disenos nuevos DAZMOND (diamante + frases de millonario)"
     },
     {
      "borrador": false,
-     "horas": 344.4,
+     "horas": 351.3,
      "numero": 1,
      "titulo": "DAZMOND: ocultar sin borrar 244 heredados de Shopify y 134 borradores…"
     }
@@ -79,7 +79,7 @@
    "Equity Intrinsic": [
     {
      "borrador": false,
-     "horas": 299.0,
+     "horas": 306.0,
      "numero": 7,
      "titulo": "Motor 8 · ventas y cobros: pago de Stripe → Premium automático (apagado hasta autorización"
     }
@@ -87,7 +87,7 @@
    "LinguaTurbo": [
     {
      "borrador": false,
-     "horas": 65.5,
+     "horas": 72.4,
      "numero": 34,
      "titulo": "Guía Cambridge B1 Preliminary (PET) ES/EN"
     }
@@ -95,13 +95,13 @@
    "LotoPulse": [
     {
      "borrador": false,
-     "horas": 274.0,
+     "horas": 281.0,
      "numero": 15,
      "titulo": "Vigía de horarios: relanza las tareas que GitHub se salta"
     },
     {
      "borrador": false,
-     "horas": 279.1,
+     "horas": 286.0,
      "numero": 13,
      "titulo": "Portada: los resultados vuelven a cargar (sin caja falsa de 1,99 €)"
     }
@@ -109,7 +109,7 @@
    "Nexus Terminal": [
     {
      "borrador": false,
-     "horas": 293.6,
+     "horas": 300.5,
      "numero": 7,
      "titulo": "Nexus: 3 motores nuevos (calidad de datos, aciertos por indicador, selector matinal)"
     }
@@ -118,61 +118,61 @@
    "Promozia": [
     {
      "borrador": false,
-     "horas": 61.5,
+     "horas": 68.5,
      "numero": 35,
      "titulo": "12 páginas de búsqueda para España por tienda (va después de la #5)"
     },
     {
      "borrador": false,
-     "horas": 291.5,
+     "horas": 298.5,
      "numero": 16,
      "titulo": "Precio más bajo que hemos visto, en cada oferta"
     },
     {
      "borrador": false,
-     "horas": 291.5,
+     "horas": 298.5,
      "numero": 15,
      "titulo": "Noticias de España: fuera las de Latinoamérica"
     },
     {
      "borrador": false,
-     "horas": 293.5,
+     "horas": 300.5,
      "numero": 14,
      "titulo": "Alertas con precio máximo para Premium (incluye #10 y #12)"
     },
     {
      "borrador": false,
-     "horas": 298.4,
+     "horas": 305.4,
      "numero": 13,
      "titulo": "6 motores nuevos que arreglan los datos solos"
     },
     {
      "borrador": false,
-     "horas": 298.5,
+     "horas": 305.4,
      "numero": 12,
      "titulo": "Asistente Zia: respaldo con IA gratis (incluye el motor 8 de la PR #10)"
     },
     {
      "borrador": false,
-     "horas": 298.6,
+     "horas": 305.5,
      "numero": 11,
      "titulo": "Motor 5: estudio diario de la competencia con una mejora comprobada"
     },
     {
      "borrador": false,
-     "horas": 315.6,
+     "horas": 322.5,
      "numero": 10,
      "titulo": "Motor 8: cobros de Premium con Stripe (solo escucha, apagado hasta tu permiso)"
     },
     {
      "borrador": false,
-     "horas": 330.0,
+     "horas": 336.9,
      "numero": 6,
      "titulo": "Páginas de EE. UU.: «Comparar precio en Amazon» en cada oferta (listo para la etiqueta de "
     },
     {
      "borrador": false,
-     "horas": 340.1,
+     "horas": 347.0,
      "numero": 5,
      "titulo": "Promozia: las páginas de búsqueda de EE. UU. se renuevan solas y avisan a Bing"
     }
@@ -180,79 +180,79 @@
    "RealTribu": [
     {
      "borrador": false,
-     "horas": 281.6,
+     "horas": 288.5,
      "numero": 19,
      "titulo": "Motor de idiomas ES/EN"
     },
     {
      "borrador": false,
-     "horas": 283.5,
+     "horas": 290.5,
      "numero": 18,
      "titulo": "Motor de valoraciones de quedadas"
     },
     {
      "borrador": false,
-     "horas": 284.5,
+     "horas": 291.5,
      "numero": 17,
      "titulo": "Motor de referidos"
     },
     {
      "borrador": false,
-     "horas": 286.6,
+     "horas": 293.5,
      "numero": 16,
      "titulo": "Motor del escaparate de quedadas reales"
     },
     {
      "borrador": false,
-     "horas": 288.5,
+     "horas": 295.5,
      "numero": 14,
      "titulo": "Motor de temas del asistente"
     },
     {
      "borrador": false,
-     "horas": 291.5,
+     "horas": 298.5,
      "numero": 13,
      "titulo": "Motor de consumo del plan gratis de Firebase"
     },
     {
      "borrador": false,
-     "horas": 292.4,
+     "horas": 299.4,
      "numero": 12,
      "titulo": "Portada en español en su propia dirección (hreflang y selector de idioma hacia /en/)"
     },
     {
      "borrador": false,
-     "horas": 293.5,
+     "horas": 300.5,
      "numero": 11,
      "titulo": "Motores de velocidad y accesibilidad"
     },
     {
      "borrador": false,
-     "horas": 293.5,
+     "horas": 300.5,
      "numero": 10,
      "titulo": "Motores de recuperación de pagos y de bajas"
     },
     {
      "borrador": false,
-     "horas": 298.5,
+     "horas": 305.4,
      "numero": 9,
      "titulo": "Motores de moderación, activación y SEO técnico"
     },
     {
      "borrador": false,
-     "horas": 298.5,
+     "horas": 305.5,
      "numero": 8,
      "titulo": "Motor 7: redes con veto (en seco hasta tener cuentas)"
     },
     {
      "borrador": false,
-     "horas": 319.5,
+     "horas": 326.4,
      "numero": 7,
      "titulo": "Motores 3 y 5: calidad antes de publicar y estudio diario de la competencia"
     },
     {
      "borrador": false,
-     "horas": 340.1,
+     "horas": 347.0,
      "numero": 2,
      "titulo": "Captación EE. UU. y conversión: páginas de ciudad, vuelta al pago, aviso de moneda"
     }
@@ -260,25 +260,25 @@
    "SingVoz": [
     {
      "borrador": false,
-     "horas": 279.5,
+     "horas": 286.5,
      "numero": 10,
      "titulo": "Tiempo máximo en 3 tareas automáticas"
     },
     {
      "borrador": false,
-     "horas": 298.4,
+     "horas": 305.4,
      "numero": 8,
      "titulo": "Reparar a diario las páginas que pierden sus datos para Google"
     },
     {
      "borrador": false,
-     "horas": 319.5,
+     "horas": 326.4,
      "numero": 6,
      "titulo": "Publicación con veto con el kit real del día, competencia diaria y asistente de venta"
     },
     {
      "borrador": false,
-     "horas": 340.1,
+     "horas": 347.0,
      "numero": 2,
      "titulo": "Motores: generar guías cada día, incluirlas en el mapa del sitio y av…"
     }
@@ -286,55 +286,55 @@
    "SportEVLab": [
     {
      "borrador": false,
-     "horas": 68.5,
+     "horas": 75.5,
      "numero": 27,
      "titulo": "Valor esperado: mejor propuesta de valor, calculadora y SEO (ES/EN)"
     },
     {
      "borrador": false,
-     "horas": 286.6,
+     "horas": 293.5,
      "numero": 14,
      "titulo": "Acciones de GitHub al día (checkout v7, setup-python v7)"
     },
     {
      "borrador": false,
-     "horas": 298.5,
+     "horas": 305.4,
      "numero": 13,
      "titulo": "Motores nuevos: calibración de probabilidades y enlaces rotos"
     },
     {
      "borrador": false,
-     "horas": 298.5,
+     "horas": 305.4,
      "numero": 12,
      "titulo": "Motor de embudo de ventas en tu panel"
     },
     {
      "borrador": false,
-     "horas": 315.6,
+     "horas": 322.5,
      "numero": 9,
      "titulo": "Motor 5: estudio diario de la competencia que aplica una mejora sola"
     },
     {
      "borrador": false,
-     "horas": 335.6,
+     "horas": 342.5,
      "numero": 5,
      "titulo": "Mejora diaria: avisar a Bing de las páginas de búsqueda EN/ES"
     },
     {
      "borrador": false,
-     "horas": 335.6,
+     "horas": 342.5,
      "numero": 4,
      "titulo": "Publicación diaria en Facebook e Instagram con veto por Telegram"
     },
     {
      "borrador": false,
-     "horas": 340.6,
+     "horas": 347.5,
      "numero": 3,
      "titulo": "Telegram personal para cada usuario y lista privada de socios"
     },
     {
      "borrador": false,
-     "horas": 340.6,
+     "horas": 347.6,
      "numero": 2,
      "titulo": "Telegram: los pronósticos de la mañana ya no se repiten cada 10 minutos"
     }
@@ -342,19 +342,19 @@
    "Study Analytic": [
     {
      "borrador": false,
-     "horas": 298.4,
+     "horas": 305.3,
      "numero": 7,
      "titulo": "Motores: 10 motores medibles, vigía de horarios y mapa del sitio con EE. UU."
     },
     {
      "borrador": false,
-     "horas": 319.4,
+     "horas": 326.4,
      "numero": 6,
      "titulo": "Motor 5: mejora diaria aprendida de la competencia"
     },
     {
      "borrador": false,
-     "horas": 340.8,
+     "horas": 347.7,
      "numero": 2,
      "titulo": "Motores: total de preguntas, Telegram personal y negocio.json"
     }
@@ -365,16 +365,18 @@
  },
  "funcion": "Lista las pull requests abiertas de los 16 negocios con su antigüedad; las viejas pasan a riesgo",
  "metrica": 54,
- "ms": 1,
+ "ms": 0,
  "nombre": "pr_abiertas",
  "numero": 12,
  "ok": true,
- "resumen": "54 pull requests abiertas, 48 con más de 3 días",
+ "resumen": "54 pull requests abiertas, 52 con más de 3 días",
  "riesgo": {
   "Aurora Alma": 2,
   "DAZ Performance": 3,
-  "DAZMOND": 1,
+  "DAZ Premium Fit": 1,
+  "DAZMOND": 2,
   "Equity Intrinsic": 1,
+  "LinguaTurbo": 1,
   "LotoPulse": 2,
   "Nexus Terminal": 1,
   "Promozia": 3,
