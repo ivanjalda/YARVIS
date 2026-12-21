@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T01:39:47Z",
+ "actualizado": "2026-12-21T05:21:35Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -294,7 +294,14 @@
    "negocio": "LotoPulse",
    "ruta": "noche/propuestas/2026-12-21/0049-lotopulse-publicaciones.md",
    "tarea": "publicaciones"
+  },
+  {
+   "fecha": "2026-12-21",
+   "ia": "Groq/openai/gpt-oss-120b",
+   "negocio": "DAZMOND",
+   "ruta": "noche/propuestas/2026-12-21/0259-dazmond-publicaciones.md",
+   "tarea": "publicaciones"
   }
  ],
- "total": 42
+ "total": 43
 }
