@@ -4,11 +4,6 @@
  "funcion": "Avisa de los procesos automáticos de cada repo cuyas 3 últimas ejecuciones terminadas han fallado",
  "historial": [
   {
-   "metrica": 1,
-   "ok": true,
-   "t": "2026-12-16T12:50:13Z"
-  },
-  {
    "metrica": 0,
    "ok": true,
    "t": "2026-12-16T15:55:24Z"
@@ -152,12 +147,17 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-21T05:21:19Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-21T08:50:20Z"
   }
  ],
  "metrica": 0,
  "metrica_que_mide": "procesos automáticos con 3 fallos seguidos",
  "nombre": "fallos_seguidos",
  "ok": true,
- "segundos": 2.4,
- "ultima": "2026-12-21T05:21:19Z"
+ "segundos": 3.3,
+ "ultima": "2026-12-21T08:50:20Z"
 }

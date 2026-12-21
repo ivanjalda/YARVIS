@@ -1,6 +1,8 @@
 {
- "activos": {},
- "ultima": "2026-12-21T05:20:46Z",
+ "activos": {
+  "yarvis|cola": "Hay 5 ejecuciones de YARVIS a la vez (0 en cola y 5 en marcha); conviene dejar que terminen."
+ },
+ "ultima": "2026-12-21T08:50:12Z",
  "vistos": [
   "yarvis"
  ]

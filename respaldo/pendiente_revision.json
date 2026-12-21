@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T05:21:35Z",
+ "actualizado": "2026-12-21T08:50:20Z",
  "pendientes": [
   {
    "fecha": "2026-12-07",
@@ -301,7 +301,21 @@
    "negocio": "DAZMOND",
    "ruta": "noche/propuestas/2026-12-21/0259-dazmond-publicaciones.md",
    "tarea": "publicaciones"
+  },
+  {
+   "fecha": "2026-12-21",
+   "ia": "Gemini/gemini-3.5-flash-lite",
+   "negocio": "Valmont & Co.",
+   "ruta": "noche/propuestas/2026-12-21/0716-valmont-co-revision.md",
+   "tarea": "revision"
+  },
+  {
+   "fecha": "2026-12-21",
+   "ia": "Gemini/gemini-3.5-flash-lite",
+   "negocio": "Nexus Terminal",
+   "ruta": "noche/propuestas/2026-12-21/0947-nexus-terminal-revision.md",
+   "tarea": "revision"
   }
  ],
- "total": 43
+ "total": 45
 }
