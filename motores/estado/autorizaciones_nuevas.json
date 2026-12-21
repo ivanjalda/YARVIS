@@ -4,11 +4,6 @@
  "funcion": "Compara los puntos numerados de autorizaciones.md con los ya vistos y manda un aviso corto con los títulos de los nuevos",
  "historial": [
   {
-   "metrica": 1,
-   "ok": true,
-   "t": "2026-12-16T02:19:09Z"
-  },
-  {
    "metrica": 0,
    "ok": true,
    "t": "2026-12-16T07:09:10Z"
@@ -152,6 +147,11 @@
    "metrica": 0,
    "ok": true,
    "t": "2026-12-20T22:22:44Z"
+  },
+  {
+   "metrica": 0,
+   "ok": true,
+   "t": "2026-12-21T01:38:39Z"
   }
  ],
  "metrica": 0,
@@ -159,5 +159,5 @@
  "nombre": "autorizaciones_nuevas",
  "ok": true,
  "segundos": 0.0,
- "ultima": "2026-12-20T22:22:44Z"
+ "ultima": "2026-12-21T01:38:39Z"
 }
